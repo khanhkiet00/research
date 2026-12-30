@@ -31,4 +31,5 @@ tags: [chu-de]
 - [[Dậy thì sớm, ăn uống và sinh hoạt]]: bé gái trước 8 tuổi, bé trai trước 9 tuổi thì đi khám; giữ cân, bớt nước ngọt, không cần cấm đậu nành.
 - [[Say tàu xe và buồn nôn]]: ngồi trước, nhìn xa, cất điện thoại; thuốc uống trước khi đi và không lái xe.
 - [[Nổi mề đay kéo dài và sinh hoạt]]: phần lớn không do món ăn; uống thuốc không gây ngủ đều mỗi ngày, tránh NSAID; mề đay do lạnh không bơi một mình.
+- [[Chảy máu cam và khô mũi]]: cúi ra trước, bóp phần mềm của mũi đủ 10 đến 15 phút; hay bị thì giữ mũi ẩm, đừng ngoáy.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
