@@ -5,5 +5,8 @@ tags: [chu-de]
 # Vận động
 
 - [[Vận động]]: Giảm triệu chứng trầm cảm, lo âu và giúp ngủ ngon hơn.
+- [[Tập gym cho người mới]]: Ba buổi toàn thân mỗi tuần, tăng dần, không cần tập tới kiệt sức.
+- [[Ăn uống khi tập gym]]: Khoảng 1,6 g đạm cho mỗi kg cân nặng. Creatine an toàn với người khỏe mạnh.
+- [[Giảm mỡ và tránh chấn thương khi tập gym]]: Kết hợp tạ và cardio, tăng từ từ, nghỉ đủ.
 - [[Tập sức mạnh sau 60 tuổi]]: Tập được và nên tập. Bắt đầu nhẹ, 2 buổi mỗi tuần, tăng từ từ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
