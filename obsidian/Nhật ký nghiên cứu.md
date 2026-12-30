@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Dọn nhà, ngăn nắp và chất tẩy rửa an toàn
 2. Chèo thuyền, máy chèo và đạp xe tại chỗ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tắm đêm, gội đầu và thói quen tắm rửa
+4. Giấm, dưa chua và ăn chua sao cho lành
+5. Lặn biển, chèo SUP và thể thao dưới nước
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
