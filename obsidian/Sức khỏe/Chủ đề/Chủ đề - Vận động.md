@@ -11,5 +11,6 @@ tags: [chu-de]
 - [[Khởi động, đau cơ và hồi phục]]: Khởi động bằng hiệp nhẹ. Giãn cơ sau tập không giảm đau cơ rõ, massage thì có.
 - [[Ăn uống khi tập gym]]: Khoảng 1,6 g đạm cho mỗi kg cân nặng. Creatine an toàn với người khỏe mạnh.
 - [[Giảm mỡ và tránh chấn thương khi tập gym]]: Kết hợp tạ và cardio, tăng từ từ, nghỉ đủ.
+- [[Phụ nữ tập gym]]: Tập giống nam, không cần chia lịch theo chu kỳ, đừng ăn quá ít.
 - [[Tập sức mạnh sau 60 tuổi]]: Tập được và nên tập. Bắt đầu nhẹ, 2 buổi mỗi tuần, tăng từ từ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
