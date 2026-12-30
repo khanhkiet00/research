@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Rượu bia: uống bao nhiêu là hại
-2. Bỏ thuốc lá và thuốc lá điện tử
-3. Tập khi trời nóng và bù nước
-4. Ăn chay: đủ chất thế nào
-5. Bong gân, căng cơ: xử lý và tập lại
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bỏ thuốc lá và thuốc lá điện tử
+2. Tập khi trời nóng và bù nước
+3. Ăn chay: đủ chất thế nào
+4. Bong gân, căng cơ: xử lý và tập lại
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -97,3 +96,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Sỏi thận]] (3 bài báo)
 - 30/12/2026: [[Đường ăn kiêng và chất tạo ngọt]] (5 bài báo)
 - 30/12/2026: [[Mỏi mắt khi dùng máy tính]] (4 bài báo)
+- 30/12/2026: [[Rượu bia]] (4 bài báo)
