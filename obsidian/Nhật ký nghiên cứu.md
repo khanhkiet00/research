@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Kết hợp chạy bộ và tập tạ, có mất cơ không
 2. Suy tuyến thượng thận, ăn uống và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Testosterone, tập tạ và lối sống của nam giới
+4. Túi thừa đại tràng, ăn uống và vận động
+5. Chấn động não khi chơi thể thao và quay lại tập
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
