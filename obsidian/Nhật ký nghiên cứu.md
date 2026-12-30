@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tiền bạc, lo tài chính và sức khỏe
-2. Cờ vua, trò chơi trí tuệ và bida
-3. Vận động trong nhà cho ngày mưa và phòng trọ nhỏ
-4. Bắp, mía, sắn và củ quả quê
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Cờ vua, trò chơi trí tuệ và bida
+2. Vận động trong nhà cho ngày mưa và phòng trọ nhỏ
+3. Bắp, mía, sắn và củ quả quê
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -409,3 +408,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập luyện theo mục tiêu và ghi nhật ký tập]] (12 bài báo mới)
 - 31/12/2026: [[Dùng máy lạnh, quạt và ngủ mát khi trời nóng]] (13 bài báo mới)
 - 31/12/2026: [[Chuối, khoai lang và món ăn trước buổi tập]] (12 bài báo mới)
+- 31/12/2026: [[Tiền bạc, lo tài chính và sức khỏe]] (12 bài báo mới)

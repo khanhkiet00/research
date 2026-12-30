@@ -45,4 +45,5 @@ tags: [chu-de]
 - [[Dọn nhà, ngăn nắp và chất tẩy rửa an toàn]]: 10 phút mỗi ngày, không trộn chất tẩy, mở cửa khi lau
 - [[Tức giận, trì hoãn và cách quản lý cảm xúc]]: hạ nhiệt trước, nói sau; việc khó thì bắt đầu 5 phút
 - [[Nghe nhạc, ca hát và chơi nhạc cụ]]: bớt căng, dễ ngủ, đỡ mệt khi tập; giữ âm lượng dưới 60%
+- [[Tiền bạc, lo tài chính và sức khỏe]]: lo nợ ảnh hưởng ra sao, lấy lại kiểm soát và giữ sức khỏe khi ít tiền
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
