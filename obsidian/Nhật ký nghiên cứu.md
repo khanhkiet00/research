@@ -35,3 +35,4 @@ Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác
 - 30/12/2026: [[Thủ thuật trị sẹo mụn]] (2 bài báo)
 - 30/12/2026: [[Mụn và tâm trạng]] (3 bài báo)
 - 30/12/2026: [[Lối sống của người bị mụn]] (6 bài báo mới)
+- 30/12/2026: [[Ca cao]] (6 bài báo mới), [[Glutathione]] (4 bài báo mới)
