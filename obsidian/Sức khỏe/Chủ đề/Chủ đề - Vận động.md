@@ -43,4 +43,5 @@ tags: [chu-de]
 - [[Sức khỏe nam giới sau 40 tuổi]]: Giữ vòng bụng, tập tạ, khám định kỳ. Đừng tự dùng testosterone.
 - [[Đau vai và đau khuỷu tay khi tập]]: Đừng nghỉ hẳn. Giảm tạ, đổi bài ít đau, tăng lại từ từ.
 - [[Tập bụng và cơ lõi]]: Cơ bụng khỏe nhờ tập, nhưng thấy múi là nhờ giảm mỡ toàn thân.
+- [[Tập nâng cao và tập quá sức]]: Chững lại thì xem giấc ngủ, ăn uống và sổ tập trước. Tuần nhẹ không làm mất cơ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
