@@ -114,4 +114,5 @@ tags: [chu-de]
 - [[Cong vẹo cột sống, tập luyện và sinh hoạt]]: Vẫn chơi thể thao được. Trẻ đang lớn cần đo góc và theo dõi đúng hẹn, cong nhiều thì đeo nẹp.
 - [[Sức khỏe cho nông dân và người làm ruộng]]: Mang ủng, che vết thương, bảo hộ khi phun thuốc, tránh nắng gắt, đổi tư thế mỗi 30 phút.
 - [[Bàn chân bẹt và chân vòng kiềng]]: Không đau thì thường không cần chữa. Tập bàn chân kèm cơ mông, lót giày khi đau. Trẻ lệch một bên thì khám.
+- [[Sức khỏe cho thợ xây và người làm việc trên cao]]: Dây an toàn phải móc, ngủ đủ và không rượu trước khi leo, chống bụi khi cắt đục, tập sức mạnh cho bớt đau.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
