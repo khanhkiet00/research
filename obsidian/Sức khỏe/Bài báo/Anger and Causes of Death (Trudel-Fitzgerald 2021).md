@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Hay giận không liên quan rõ tới tử vong chung, chỉ thấy liên quan với tử vong tim mạch.
 
-**Loại bằng chứng và giới hạn:** Quan sát hơn 20 năm.
+**Loại bằng chứng và giới hạn:** Quan sát hơn 20 năm, chỉ gồm nam giới.
 
 Khái niệm: [[Tức giận, trì hoãn và cách quản lý cảm xúc]] · [[Đột quỵ và nhồi máu cơ tim]]
 

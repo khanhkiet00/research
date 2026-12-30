@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Người hay giận dữ có nguy cơ suy tim và chết vì tim mạch cao hơn, rõ hơn ở nam và người tiểu đường.
 
-**Loại bằng chứng và giới hạn:** Quan sát, tự khai mức giận.
+**Loại bằng chứng và giới hạn:** Quan sát, tự khai mức giận. Mức tăng nhỏ (khoảng 16 đến 23%) và không thấy liên quan với nhồi máu cơ tim.
 
 Khái niệm: [[Tức giận, trì hoãn và cách quản lý cảm xúc]] · [[Đột quỵ và nhồi máu cơ tim]]
 

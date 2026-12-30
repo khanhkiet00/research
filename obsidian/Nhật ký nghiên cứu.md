@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Nghe nhạc, ca hát và chơi nhạc cụ
 2. Tập luyện theo mục tiêu và ghi nhật ký tập
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Dùng máy lạnh, quạt và ngủ mát khi trời nóng
+4. Chuối, khoai lang và món ăn trước buổi tập
+5. Tiền bạc, lo tài chính và sức khỏe
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
