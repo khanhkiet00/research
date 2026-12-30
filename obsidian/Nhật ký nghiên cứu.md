@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dị ứng thức ăn
-2. Liệt mặt và phục hồi
-3. Dậy thì sớm, ăn uống và sinh hoạt
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Liệt mặt và phục hồi
+2. Dậy thì sớm, ăn uống và sinh hoạt
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -316,3 +315,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Trật khớp vai và khớp lỏng lẻo, tập luyện]] (11 bài báo mới)
 - 31/12/2026: [[Tê chân và bệnh thần kinh ngoại biên]] (11 bài báo mới)
 - 31/12/2026: [[Trẻ thừa cân, béo phì, ăn uống và vận động]] (10 bài báo mới)
+- 31/12/2026: [[Dị ứng thức ăn]] (11 bài báo mới)

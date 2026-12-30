@@ -17,7 +17,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 | | Là gì | Phải làm |
 |---|---|---|
 | **Không dung nạp lactose** | Ruột thiếu men tiêu đường sữa. Đầy hơi, sôi bụng, tiêu chảy | Giảm lượng |
-| **Dị ứng đạm sữa** | Hệ miễn dịch phản ứng, có thể nguy hiểm | Tránh hẳn, khám chuyên khoa |
+| **Dị ứng đạm sữa** | Hệ miễn dịch phản ứng, có thể nguy hiểm | Tránh hẳn, khám chuyên khoa. Xem [[Dị ứng thức ăn]] |
 | **Bệnh celiac** | Gluten làm hỏng niêm mạc ruột | Bỏ gluten **suốt đời**, sau khi đã chẩn đoán |
 
 ## Lactose
