@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ăn uống khi làm việc nặng và làm ngoài trời
-2. Tập gym cùng bệnh nền: tim mạch, hen, tiểu đường, checklist trước khi bắt đầu
-3. Nấu ăn cho một người: rẻ, nhanh, đủ chất
-4. Leo núi, đi bộ đường dài và cắm trại an toàn
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập gym cùng bệnh nền: tim mạch, hen, tiểu đường, checklist trước khi bắt đầu
+2. Nấu ăn cho một người: rẻ, nhanh, đủ chất
+3. Leo núi, đi bộ đường dài và cắm trại an toàn
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -202,3 +201,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Thói quen buổi tối trước khi ngủ]] (6 bài báo mới)
 - 30/12/2026: [[Mất nước và bù nước]] (5 bài báo)
 - 30/12/2026: [[Số lần, số hiệp và nghỉ giữa hiệp]] (4 bài báo mới)
+- 30/12/2026: [[Ăn uống khi làm việc nặng và ngoài trời]] (5 bài báo mới)
