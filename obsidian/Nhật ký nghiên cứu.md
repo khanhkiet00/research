@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dầu ăn, mỡ và chất béo
-2. Ngủ trưa và làm việc ca đêm
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ngủ trưa và làm việc ca đêm
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -83,3 +82,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Mỡ máu cao]] (7 bài báo)
 - 30/12/2026: [[Gan nhiễm mỡ]] (4 bài báo)
 - 30/12/2026: [[Đau khớp gối và thoái hóa khớp]] (4 bài báo)
+- 30/12/2026: [[Dầu ăn, mỡ và chất béo]] (7 bài báo)

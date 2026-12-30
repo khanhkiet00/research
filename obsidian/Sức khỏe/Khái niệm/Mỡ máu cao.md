@@ -41,6 +41,7 @@ Mục tiêu của mỗi người khác nhau, tùy tuổi, huyết áp, tiểu đ
 
 ## Quan hệ
 
+- **Mỡ máu cao** chịu ảnh hưởng của [[Dầu ăn, mỡ và chất béo]]
 - **Mỡ máu cao** cải thiện nhờ [[Chất xơ]] và [[Đậu, đậu phụ và các loại hạt]]
 - **Mỡ máu cao** hay đi cùng [[Gan nhiễm mỡ]], [[Ăn uống và vận động khi tiểu đường]]
 
