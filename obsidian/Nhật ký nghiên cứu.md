@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trà xanh, trà thảo mộc và cà phê, uống sao cho lành
 2. Phòng cảm lạnh và viêm họng khi đổi mùa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Rau đông lạnh, đồ hộp và thực phẩm để lâu
+4. Tập luyện khi uống thuốc huyết áp, mỡ máu
+5. Leo tường, trượt patin và môn thể thao mới
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
