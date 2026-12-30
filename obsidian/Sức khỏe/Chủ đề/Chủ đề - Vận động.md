@@ -164,4 +164,5 @@ tags: [chu-de]
 - [[Tập vòng (circuit) và sức bền cơ]]: 5 đến 8 bài nối nhau, 20 đến 30 phút, 2 đến 3 buổi mỗi tuần
 - [[Tập với tạ đơn và tạ ấm (kettlebell)]]: một cặp tạ là tập được cả người; vung tạ ấm là gập hông
 - [[Tập luyện khi uống thuốc huyết áp, mỡ máu]]: vẫn nên tập; chẹn beta thì đo sức theo cảm giác, không tự bỏ thuốc
+- [[Leo tường, trượt patin và môn thể thao mới]]: học cách té trước, giữ ngón tay, đeo bảo vệ cổ tay và mũ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
