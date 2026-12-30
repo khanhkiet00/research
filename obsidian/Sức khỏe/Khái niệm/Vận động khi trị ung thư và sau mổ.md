@@ -71,6 +71,7 @@ Nhắm dần tới 90–150 phút mỗi tuần. Chưa tới được cũng khôn
 - **Vận động khi trị ung thư và sau mổ** bắt đầu từ [[Đi bộ và ngồi ít lại]]
 - **Vận động khi trị ung thư và sau mổ** tăng dần như trong [[Tập lại khi đang đau hoặc nghỉ lâu]]
 - **Vận động khi trị ung thư và sau mổ** cần đủ đạm, xem [[Nguồn đạm hợp túi tiền]]
+- **Vận động khi trị ung thư và sau mổ** đi cùng [[Ăn uống khi trị ung thư]]
 - **Vận động khi trị ung thư và sau mổ** liên quan [[Trầm cảm, lo âu và vận động]]
 
 ## Bài báo
