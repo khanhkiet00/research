@@ -47,4 +47,5 @@ tags: [chu-de]
 - [[Nghe nhạc, ca hát và chơi nhạc cụ]]: bớt căng, dễ ngủ, đỡ mệt khi tập; giữ âm lượng dưới 60%
 - [[Tiền bạc, lo tài chính và sức khỏe]]: lo nợ ảnh hưởng ra sao, lấy lại kiểm soát và giữ sức khỏe khi ít tiền
 - [[Cờ vua, trò chơi trí tuệ và bida]]: có ngừa lú lẫn, có thông minh hơn không, chơi sao cho lành
+- [[Nghỉ hưu khỏe, nếp sống, bạn bè và vận động]]: chuẩn bị trước, một ngày mẫu và bẫy hay gặp
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
