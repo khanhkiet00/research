@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Không dung nạp lactose và gluten
 2. Bệnh cơ tim phì đại, viêm cơ tim và tập luyện
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Trật khớp vai và khớp lỏng lẻo, tập luyện
+4. Tê chân và bệnh thần kinh ngoại biên
+5. Trẻ thừa cân, béo phì: ăn uống và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
