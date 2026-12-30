@@ -140,4 +140,5 @@ tags: [chu-de]
 - [[Tê chân và bệnh thần kinh ngoại biên]]: thử đường huyết và B12; đừng uống B6 liều cao kéo dài; tập thăng bằng, soi chân mỗi tối.
 - [[Tim đập nhanh khi đứng dậy (POTS)]]: loại thiếu máu và cường giáp trước; tập tư thế nằm, ngồi rồi mới đứng.
 - [[Tràn dịch khớp gối và nang hoạt dịch]]: gối nóng đỏ thì cấp cứu; sưng nhẹ thì giảm tải nhưng vẫn siết cơ đùi mỗi ngày.
+- [[Gai cột sống và thoái hóa cột sống lưng]]: gần như ai lớn tuổi cũng có trên phim, kể cả người không đau; đi bộ và tập cơ lõi đều là chính.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
