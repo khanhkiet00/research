@@ -21,6 +21,7 @@ tags: [chu-de]
 - [[Chân không yên và giật chân khi ngủ]]: Chân bứt rứt mỗi tối thì thử ferritin. Giật mình một cái lúc sắp ngủ thường vô hại.
 - [[Viêm xoang và nghẹt mũi kéo dài]]: phần lớn do virus; rửa mũi bằng nước đun sôi để nguội, xịt co mạch không quá vài ngày.
 - [[Tập buổi tối và giấc ngủ của người tập gym]]: buổi nặng xong trước giờ ngủ 3–4 tiếng; tránh pre-workout có caffeine
+- [[Phòng cảm lạnh và viêm họng khi đổi mùa]]: rửa tay, ngủ đủ, vận động, tiêm cúm; vitamin C không ngăn được cảm
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.
