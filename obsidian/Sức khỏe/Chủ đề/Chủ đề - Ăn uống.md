@@ -81,6 +81,7 @@ tags: [chu-de]
 - [[Sỏi mật và ăn uống sau cắt túi mật]]: Đừng giảm cân quá nhanh. Sau mổ ăn lại dần, không cần kiêng mỡ suốt đời.
 - [[Ăn uống khi thiếu men G6PD hoặc thalassemia]]: Thiếu G6PD tránh đậu tằm và vài thuốc. Thalassemia đừng tự uống sắt.
 - [[Ăn uống và vận động khi nằm viện hoặc sau mổ]]: Ăn đạm trước, đừng nhịn lâu hơn cần, ra khỏi giường mỗi ngày.
+- [[Ăn uống và vận động khi uống corticoid lâu ngày]]: Đừng tự ngưng đột ngột. Bớt mặn, đủ canxi và đạm, tập tạ nhẹ.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

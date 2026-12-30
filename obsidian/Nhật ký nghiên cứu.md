@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ăn uống và vận động khi bị lupus, bệnh tự miễn khác và uống corticoid lâu ngày
-2. Thực phẩm bổ sung bán trên mạng: cách nhận biết quảng cáo sai và hàng trộn thuốc
-3. Tập luyện và ăn uống cho người làm nghề đứng máy, công nhân nhà máy
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Thực phẩm bổ sung bán trên mạng: cách nhận biết quảng cáo sai và hàng trộn thuốc
+2. Tập luyện và ăn uống cho người làm nghề đứng máy, công nhân nhà máy
+3. Ăn uống và vận động cho người tự kỷ, tăng động giảm chú ý (ADHD)
+4. Tập luyện và ăn uống khi bị thoái hóa cột sống cổ, cứng cổ mạn
+5. Ăn uống và vận động cho người bị sa tạng, són tiểu và sau cắt tử cung
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -247,3 +249,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ăn uống và vận động khi nằm viện hoặc sau mổ]] (6 bài báo mới)
 - 31/12/2026: [[Vận động và ăn uống khi ngồi xe lăn]] (6 bài báo mới)
 - 31/12/2026: [[Nhịp thở và xóc hông khi chạy]] (6 bài báo mới)
+- 31/12/2026: [[Ăn uống và vận động khi uống corticoid lâu ngày]] (8 bài báo mới)
