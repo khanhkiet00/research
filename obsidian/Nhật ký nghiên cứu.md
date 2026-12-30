@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Loét dạ dày, vi khuẩn HP và ăn uống
-2. Bệnh trĩ và nứt hậu môn: ăn uống, sinh hoạt
-3. Parkinson và run tay: vận động giúp được gì
-4. Ăn uống và vận động khi bị vảy nến hoặc bệnh tự miễn
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bệnh trĩ và nứt hậu môn: ăn uống, sinh hoạt
+2. Parkinson và run tay: vận động giúp được gì
+3. Ăn uống và vận động khi bị vảy nến hoặc bệnh tự miễn
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -232,3 +231,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Đi làm bằng xe máy, xe đạp và đi bộ]] (9 bài báo mới)
 - 31/12/2026: [[Buồng trứng đa nang, ăn uống và vận động]] (5 bài báo mới)
 - 31/12/2026: [[Đau bụng kinh và tập theo chu kỳ]] (8 bài báo mới)
+- 31/12/2026: [[Loét dạ dày, vi khuẩn HP và ăn uống]] (8 bài báo mới)
