@@ -1,6 +1,6 @@
 # Bản đồ da và sức khỏe
 
-28 khái niệm và 71 bài nghiên cứu. Đây là kiến thức chung, không thay cho bác sĩ khám.
+28 khái niệm và 75 bài nghiên cứu. Đây là kiến thức chung, không thay cho bác sĩ khám.
 
 - Mở [[Sơ đồ sức khỏe.canvas|Sơ đồ sức khỏe]] để xem quan hệ có ghi chữ trên từng đường nối.
 
@@ -15,6 +15,7 @@
 
 ## Tổng kết
 
+- [[Da dầu mụn - kế hoạch 12 tuần]]
 - [[Việc nên làm cho da và sức khỏe]]
 - [[Điều gì chắc, điều gì chưa]]
 - [[Dấu hiệu nên đi khám]]

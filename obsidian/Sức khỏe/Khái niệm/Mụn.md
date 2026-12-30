@@ -22,5 +22,7 @@ Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 - [[Acne Treatments Network Meta-analysis (Mavranezouli 2022)]]: Mụn nhẹ tới vừa: retinoid bôi kết hợp benzoyl peroxide là thuốc bôi tốt nhất. Mụn nặng: isotretinoin uống mạnh nhất.
 - [[Epidemiology of Acne Vulgaris (Heng 2020)]]: Có cha mẹ từng bị mụn: khả năng bị mụn cao gấp 2,9 lần (tỷ số chênh). Thừa cân: 2,4 lần. Ăn uống và hút thuốc: chưa thống nhất.
 - [[Cosmetics and Acne Case-control (Choi 2025)]]: Dùng phấn phủ và sữa rửa mặt có chất dễ gây bít tắc đi cùng với nhiều mụn hơn.
+- [[NICE Acne Guidance for Primary Care (Wilcock 2021)]]: Khuyên rửa bằng syndet không kiềm hai lần mỗi ngày, bôi adapalene kết hợp benzoyl peroxide buổi tối trong 12 tuần. Hiệu quả thường thấy sau 6–8 tuần.
+- [[Benzoyl Peroxide 2.5% and 5% Trial (Kawashima 2017)]]: Nồng độ 2,5% giảm 72,7% mụn viêm, 5% giảm 75,0%, giả dược giảm 41,7%.
 
 ## Ghi chú của tôi
