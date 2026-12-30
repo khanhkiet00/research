@@ -13,6 +13,7 @@ Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 | Cách | Điểm mạnh | Điểm yếu |
 |---|---|---|
 | Lăn kim tại phòng khám | Giảm sẹo gần ngang laser CO₂, ít thâm hơn | Cần nhiều buổi |
+| Lột da hóa học | Giảm sẹo rõ (từ 50%) ở tỷ lệ gần bằng lăn kim | Rát, bong da |
 | Laser CO₂ vi điểm | Tỷ lệ thành công nhỉnh hơn một chút | Thâm sau thủ thuật nhiều hơn khoảng 3 lần |
 | Laser phối hợp cách khác | Xếp hạng cao nhất về giảm sẹo | Đắt hơn, phức tạp hơn |
 
@@ -40,5 +41,6 @@ Tôi chưa tìm thấy phân tích gộp nào làm riêng cho da châu Á. Lời
 
 - [[Acne Scar Treatments Network Meta-analysis (Wu 2025)]]
 - [[CO2 Laser vs Needling for Acne Scars (Batool 2026)]]
+- [[Microneedling vs Peels for Acne Scars (Agu-Jefferson 2026)]]
 
 ## Ghi chú của tôi

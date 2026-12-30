@@ -4,7 +4,7 @@ tags: [khai-niem, da]
 
 # Mụn và tâm trạng
 
-Buồn, ngại gặp người hay soi gương nhiều vì mụn là chuyện có thật và thường gặp. Mức buồn không phụ thuộc vào số nốt mụn: mụn nhẹ vẫn có thể ảnh hưởng nhiều.
+Buồn, ngại gặp người hay soi gương nhiều vì mụn là chuyện có thật và thường gặp. Mức buồn không phải lúc nào cũng đi theo độ nặng: mụn nhẹ vẫn có thể ảnh hưởng nhiều.
 
 Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 
