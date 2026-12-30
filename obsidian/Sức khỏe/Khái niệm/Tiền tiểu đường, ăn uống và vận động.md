@@ -55,7 +55,7 @@ Người tiền tiểu đường **ngủ ngắn dễ tiến thành tiểu đư�
 
 ## Thuốc
 
-**Metformin** chỉ dùng khi bác sĩ kê, thường cho người nguy cơ cao, trẻ hơn và thừa cân. Không thay cho ăn uống và vận động.
+**Metformin** chỉ dùng khi bác sĩ kê, thường cho người nguy cơ cao, trẻ hơn và thừa cân. Không thay cho ăn uống và vận động. Bản đồng thuận châu Á về metformin do một hãng thuốc tài trợ.
 
 ## Theo dõi
 
