@@ -14,7 +14,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Leo cầu thang và vận động ngắn trong ngày
 3. Nước tăng lực và đồ uống thể thao
 4. Ăn gì khi bị cảm, sốt, tiêu chảy
-5. Tập gym cho nữ: kinh nguyệt, mang thai
+5. Vận động khi mang thai và sau sinh
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
