@@ -103,4 +103,5 @@ tags: [chu-de]
 - [[Sống khỏe khi làm công nhân nhà máy]]: Giãn 1–2 phút mỗi 30–60 phút, đủ đạm ở bữa ca, tập dây 2 buổi mỗi tuần.
 - [[Thoái hóa cột sống cổ và cứng cổ lâu ngày]]: Tập cổ vai 3–4 lần mỗi tuần. Tay vụng, đi loạng choạng thì khám sớm.
 - [[Sa tạng, són tiểu và sau cắt tử cung]]: Tập sàn chậu đều 3 tháng. Sau mổ đi bộ sớm, nâng nặng theo lời dặn.
+- [[Đa xơ cứng, nhược cơ và bệnh cơ, ăn uống và vận động]]: Bệnh ổn định thì tập nhẹ, dưới sức, vào giờ khỏe nhất.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
