@@ -10,7 +10,8 @@ Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 
 ## Quan hệ
 
-- **Mụn** để lại [[Thâm và nám]]
+- **Mụn** để lại [[Thâm và nám]] và [[Sẹo mụn]]
+- Xem [[Mụn hình thành thế nào]] và [[Duy trì khi trị mụn]]
 - [[Hoạt chất bôi]] điều trị **Mụn**
 - [[Kem trộn, corticoid]] có thể gây **Mụn**
 - [[Insulin và androgen]] kích thích tuyến bã, gây **Mụn**
