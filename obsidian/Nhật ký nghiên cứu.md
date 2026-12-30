@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Viêm khớp vảy nến và viêm gân bám, ăn uống và vận động
 2. Ho gà, bạch hầu, viêm phổi và tiêm ngừa cho gia đình
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Chàm, viêm da cơ địa và da khô, sinh hoạt và ăn uống
+4. Tập khi trời lạnh và hạ thân nhiệt
+5. Xơ vữa động mạch và canxi mạch vành, ăn uống và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
