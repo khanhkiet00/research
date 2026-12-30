@@ -23,4 +23,5 @@ tags: [chu-de]
 - [[Yoga, giãn cơ và độ dẻo]]: Tập tạ đủ biên độ dẻo ngang giãn cơ. Yoga tốt cho thăng bằng và đau lưng.
 - [[Đau khớp gối và thoái hóa khớp]]: Gối đau vẫn nên tập, chọn môn làm được đều. Glucosamine lợi rất ít.
 - [[Đạp xe, bơi lội và nhảy dây]]: Chọn môn mình thích. Đạp xe và bơi nhẹ cho khớp, nhảy dây tốn ít thời gian.
+- [[Mỏi mắt khi dùng máy tính]]: Màn hình cách 50–70 cm, nghỉ thường xuyên, chớp mắt. Kính chống ánh sáng xanh không cần thiết.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
