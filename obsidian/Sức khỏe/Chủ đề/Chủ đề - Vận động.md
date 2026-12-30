@@ -24,4 +24,5 @@ tags: [chu-de]
 - [[Đau khớp gối và thoái hóa khớp]]: Gối đau vẫn nên tập, chọn môn làm được đều. Glucosamine lợi rất ít.
 - [[Đạp xe, bơi lội và nhảy dây]]: Chọn môn mình thích. Đạp xe và bơi nhẹ cho khớp, nhảy dây tốn ít thời gian.
 - [[Mỏi mắt khi dùng máy tính]]: Màn hình cách 50–70 cm, nghỉ thường xuyên, chớp mắt. Kính chống ánh sáng xanh không cần thiết.
+- [[Bỏ thuốc lá]]: Hỗ trợ cộng thuốc giúp bỏ dễ hơn nhiều. Thuốc lá điện tử không an toàn và đã bị cấm.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
