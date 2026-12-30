@@ -68,6 +68,7 @@ Trẻ em không có triệu chứng: **thường không cần xét nghiệm**. H
 
 - **Trào ngược** xem [[Trào ngược dạ dày]]
 - **Đồ cay** xem [[Ăn cay, đồ nướng và thịt chế biến]]
+- **Thuốc giảm đau** xem [[Dạ dày và thuốc giảm đau]]
 - **Thuốc** xem [[Uống thuốc an toàn]]
 - **Đồ muối** xem [[Muối]]
 - **Đồ lên men** xem [[Sữa chua và đồ lên men]]
