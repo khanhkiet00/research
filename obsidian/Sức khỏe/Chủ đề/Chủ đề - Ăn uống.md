@@ -84,6 +84,7 @@ tags: [chu-de]
 - [[Ăn uống và vận động khi uống corticoid lâu ngày]]: Đừng tự ngưng đột ngột. Bớt mặn, đủ canxi và đạm, tập tạ nhẹ.
 - [[Nhận biết thực phẩm bổ sung quảng cáo sai]]: Hàng giảm cân, sinh lý, tăng cơ hay bị trộn thuốc. Hiệu quả nhanh quá thì nghi.
 - [[Ăn uống và vận động cho trẻ tự kỷ và ADHD]]: Vận động đều có bằng chứng tốt nhất. Đừng tự bỏ gluten và sữa.
+- [[Hạ đường huyết và run tay khi đói]]: Còn tỉnh thì ăn 15 gam đường nhanh, xem lại sau 15 phút. Lơ mơ thì gọi 115.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
