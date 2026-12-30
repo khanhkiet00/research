@@ -10,11 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác.
 
-1. Thói quen sờ mặt, nặn mụn và cách bỏ
-2. Khi nào mụn cần đi khám gấp: các dạng nặng
-3. Hạt kê, mụn thịt, dày sừng nang lông: các nốt không phải mụn
-4. Mụn trán: tóc mái, dầu gội, sáp vuốt tóc
-5. Thuốc lá, thuốc lá điện tử, rượu bia và da
+1. Mụn trán: tóc mái, dầu gội, sáp vuốt tóc
+2. Thuốc lá, thuốc lá điện tử, rượu bia và da
+3. Mụn quanh miệng: viêm da quanh miệng và kem đánh răng
+4. Nước uống, giấc ngủ trưa, xông mặt: các lời đồn về da
+5. Vi khuẩn trên da và mụn: hệ vi sinh
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
@@ -52,3 +52,6 @@ Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác
 - 30/12/2026: [[Di truyền và mụn]] (3 bài báo)
 - 30/12/2026: [[Thời tiết và mụn]] (2 bài báo)
 - 30/12/2026: [[Mụn do thuốc và do tập gym]] (3 bài báo)
+- 30/12/2026: [[Bỏ thói quen nặn mụn]] (2 bài báo)
+- 30/12/2026: [[Khi nào mụn cần đi khám]] (3 bài báo)
+- 30/12/2026: [[Nốt giống mụn nhưng không phải mụn]] (2 bài báo)
