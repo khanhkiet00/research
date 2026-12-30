@@ -137,6 +137,7 @@ tags: [chu-de]
 - [[Nồi chiên không dầu, lò vi sóng và cách nấu giữ chất]]: bớt dầu, không để cháy xém, chín kỹ bên trong
 - [[Giấm, dưa chua và ăn chua sao cho lành]]: giấm là gia vị, không phải thuốc giảm cân; dưa ăn khi chua hẳn
 - [[Uống nước đá, ăn kem và đồ lạnh]]: lo đá bẩn và đường, không phải lo lạnh
+- [[Chuối, khoai lang và món ăn trước buổi tập]]: ăn gì, ăn lúc nào để tập khỏe mà không đau bụng
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
