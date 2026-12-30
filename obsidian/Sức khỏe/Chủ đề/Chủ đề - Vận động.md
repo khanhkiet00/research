@@ -92,4 +92,5 @@ tags: [chu-de]
 - [[Tập luyện sau tuổi 40]]: Bắt đầu lúc này vẫn kịp. Hai buổi tạ, 2–3 buổi tim phổi, khởi động kỹ và tăng chậm.
 - [[Rung nhĩ, hồi hộp tim và vận động]]: Mạch lộn xộn thì đo điện tim. Đã kiểm soát thì đi bộ đều, bớt rượu, giảm cân.
 - [[Đi làm bằng xe máy, xe đạp và đi bộ]]: Gần thì đi bộ, đạp xe. Xe máy thì mũ đạt chuẩn cài quai, khẩu trang lọc bụi, nghỉ giữa đường dài.
+- [[Đau bụng kinh và tập theo chu kỳ]]: Chườm ấm và tập đều giúp bớt đau. Tập theo cảm giác, không cần chia theo chu kỳ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
