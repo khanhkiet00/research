@@ -55,6 +55,7 @@ Trong một khảo sát trẻ đi học ở Việt Nam, cứ 10 em thì khoảng
 - Bỏ nước ngọt, trà sữa trước tiên. Để trái cây, sữa chua, bắp, khoai thay bánh kẹo.
 - Cả nhà cùng đổi, **không chê bai cân nặng, không bắt trẻ ăn kiêng**.
 - Thường mục tiêu là giữ cân trong lúc trẻ cao lên.
+- Đọc kỹ hơn: [[Trẻ thừa cân, béo phì, ăn uống và vận động]].
 
 ## Tránh hóc
 
