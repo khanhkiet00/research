@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Kiệt sức vì công việc và cách hồi phục
-2. Lăn foam, massage và súng massage
-3. Sữa bò, sữa đậu nành và sữa hạt, chọn loại nào
-4. Mì gói, bánh mì và bữa ăn nhanh
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Lăn foam, massage và súng massage
+2. Sữa bò, sữa đậu nành và sữa hạt, chọn loại nào
+3. Mì gói, bánh mì và bữa ăn nhanh
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -373,3 +372,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Quay lại tập sau phẫu thuật thẩm mỹ]] (12 bài báo mới)
 - 31/12/2026: [[Võ thuật, boxing và ép cân, tập an toàn]] (15 bài báo mới)
 - 31/12/2026: [[Khiêu vũ, aerobic và thái cực quyền]] (10 bài báo mới)
+- 31/12/2026: [[Kiệt sức vì công việc và cách hồi phục]] (14 bài báo mới)
