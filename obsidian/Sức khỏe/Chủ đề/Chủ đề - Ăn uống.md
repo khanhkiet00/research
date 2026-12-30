@@ -9,6 +9,7 @@ tags: [chu-de]
 - [[Rau giàu dinh dưỡng]]: Rau lá xanh đậm giàu chất nhất trên mỗi calo. Ăn đủ khoảng 240 g rau mỗi ngày và đổi nhiều màu.
 - [[Thực đơn một tuần kiểu Việt]]: Nửa đĩa rau, một phần tư đạm, một phần tư cơm, nêm nhạt.
 - [[Đạm cho người lớn tuổi]]: Khoảng 1,0–1,2 g mỗi kg cân nặng mỗi ngày, chia đều ba bữa. Bệnh thận phải hỏi bác sĩ.
+- [[Canxi, vitamin D và xương]]: Người Việt thường thiếu canxi. Ưu tiên thức ăn và tập tạ, viên uống chỉ khi cần.
 - [[Đường và sữa]]: Đồ ăn làm đường huyết tăng nhanh có thể góp phần gây mụn ở một số người, qua insulin và IGF-1. Bằng chứng về sữa còn trái ngược.
 - [[Chất xơ]]: Có trong rau, đậu, trái cây và ngũ cốc nguyên hạt. Người ăn nhiều hơn có tỷ lệ tử vong thấp hơn trong các nghiên cứu theo dõi.
 - [[Muối]]: Giảm muối làm giảm huyết áp. Người Việt đang ăn khoảng 8 g mỗi ngày, trong khi WHO khuyên dưới 5 g.
