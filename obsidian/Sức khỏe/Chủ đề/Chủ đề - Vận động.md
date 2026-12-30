@@ -30,4 +30,5 @@ tags: [chu-de]
 - [[Suy giãn tĩnh mạch chân]]: Đừng đứng hay ngồi yên lâu, nhón gót mỗi ngày. Một chân sưng đau đột ngột là cấp cứu.
 - [[Vận động ngắn trong ngày]]: Leo cầu thang, ngồi xổm 1–2 phút, vài lần mỗi ngày. Tăng thể lực, chưa thấy giảm cân rõ.
 - [[Vận động khi mang thai và sau sinh]]: Vận động vừa sức an toàn cho thai kỳ bình thường. Tập cơ sàn chậu phòng són tiểu.
+- [[Giữ trí nhớ khi lớn tuổi]]: Vận động, giữ huyết áp, ngủ đủ, chữa nghe kém, gặp gỡ mọi người. Chưa có món ăn nào chắc chắn phòng được.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
