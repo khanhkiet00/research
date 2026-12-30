@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Vận động khi mang thai và sau sinh
-2. Giữ trí nhớ và phòng sa sút trí tuệ: ăn, ngủ, vận động
-3. Hen suyễn và vận động
-4. Bệnh tuyến giáp: ăn uống và i-ốt
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Giữ trí nhớ và phòng sa sút trí tuệ: ăn, ngủ, vận động
+2. Hen suyễn và vận động
+3. Bệnh tuyến giáp: ăn uống và i-ốt
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -109,3 +108,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Vận động ngắn trong ngày]] (5 bài báo)
 - 30/12/2026: [[Nước tăng lực và nước thể thao]] (5 bài báo)
 - 30/12/2026: [[Ăn uống khi bị cảm, sốt, tiêu chảy]] (5 bài báo)
+- 30/12/2026: [[Vận động khi mang thai và sau sinh]] (5 bài báo)
