@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dọn nhà, ngăn nắp và chất tẩy rửa an toàn
-2. Chèo thuyền, máy chèo và đạp xe tại chỗ
-3. Tắm đêm, gội đầu và thói quen tắm rửa
-4. Giấm, dưa chua và ăn chua sao cho lành
-5. Lặn biển, chèo SUP và thể thao dưới nước
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Chèo thuyền, máy chèo và đạp xe tại chỗ
+2. Tắm đêm, gội đầu và thói quen tắm rửa
+3. Giấm, dưa chua và ăn chua sao cho lành
+4. Lặn biển, chèo SUP và thể thao dưới nước
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -397,3 +396,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Canh, súp và cháo trong bữa ăn Việt]] (12 bài báo mới)
 - 31/12/2026: [[Bóng rổ, bóng chuyền và tập bật nhảy]] (18 bài báo mới)
 - 31/12/2026: [[Nồi chiên không dầu, lò vi sóng và cách nấu giữ chất]] (9 bài báo mới)
+- 31/12/2026: [[Dọn nhà, ngăn nắp và chất tẩy rửa an toàn]] (10 bài báo mới)
