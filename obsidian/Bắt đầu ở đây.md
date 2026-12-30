@@ -7,3 +7,5 @@ Nhấn Ctrl/Cmd + G để mở đồ thị. Màu của từng nhóm:
 
 - Hồng đậm: chủ đề. Xanh lá: tổng kết. Xanh dương nhạt: bài báo.
 - Cam: da. Vàng: dinh dưỡng. Tím: giấc ngủ. Đỏ: căng thẳng và nội tiết. Nâu: token AI.
+
+- [[Nhật ký nghiên cứu]]: hàng chờ và những gì đã làm

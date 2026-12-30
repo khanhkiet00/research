@@ -12,6 +12,7 @@ Thuộc [[Chủ đề - Máy xử lý token]]
 
 - **KV cache** bị mất khi sửa phần đầu lúc [[Dọn ngữ cảnh]]
 - [[Attention]] cần **KV cache**
+- [[Giữ cache ấm]] kéo dài tuổi thọ của **KV cache** giữa các lượt
 - [[Nén prompt]] giúp lưu nhiều prompt hơn trong **KV cache**
 
 ## Bài báo

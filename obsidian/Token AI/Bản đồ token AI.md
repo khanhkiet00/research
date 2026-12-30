@@ -21,3 +21,7 @@
 ## Giới hạn
 
 Đây là tuyển chọn, chưa phải toàn bộ tài liệu về token. Phần được đọc của mỗi bài là tóm tắt, một phần mở đầu, kết luận, hạn chế và các số liệu liên quan. Các bài năm 2026 là bản thảo trên arXiv.
+
+## Bổ sung 30/12/2026
+
+- [[Tối ưu hạn mức sử dụng]]: cách dùng lâu hết hạn mức hơn, và khi nào nên giữ cache
