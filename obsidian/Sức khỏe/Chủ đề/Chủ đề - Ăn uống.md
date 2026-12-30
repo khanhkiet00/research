@@ -96,6 +96,7 @@ tags: [chu-de]
 - [[Rối loạn ăn uống và ám ảnh cân nặng, cơ bắp]]: Là bệnh và chữa được. Ăn đều, bỏ đếm calo, đi khám sớm. Ngất hoặc tim đập loạn thì cấp cứu.
 - [[Lupus, ăn uống, vận động và che nắng]]: Uống thuốc đều, che nắng mỗi ngày, bỏ thuốc lá, tập vừa sức. Chưa có món nào chữa được.
 - [[Viêm bàng quang và nhiễm trùng tiểu tái phát]]: Uống ít thì uống thêm nước, đừng nhịn tiểu, đừng tự mua kháng sinh. D-mannose không giúp.
+- [[Ăn uống và vận động khi chạy thận nhân tạo]]: Cần nhiều đạm hơn trước khi chạy thận, bớt mặn, không bao giờ ăn khế.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
