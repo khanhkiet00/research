@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Nhiễm giun sán và ăn uống an toàn
 2. Thủy đậu, sởi, tay chân miệng và chăm trẻ ốm
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tiểu đường thai kỳ và tiền sản giật, ăn uống và vận động
+4. Nấm da, nấm móng và hắc lào ở người tập
+5. Vitamin A, C, E, K: thiếu và thừa
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
