@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dậy thì sớm, ăn uống và sinh hoạt
-2. Khó tiêu và đau dạ dày cơ năng
-3. Tim đập nhanh khi đứng dậy (POTS)
-4. Tràn dịch khớp gối và nang hoạt dịch
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Khó tiêu và đau dạ dày cơ năng
+2. Tim đập nhanh khi đứng dậy (POTS)
+3. Tràn dịch khớp gối và nang hoạt dịch
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -319,3 +318,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Trẻ thừa cân, béo phì, ăn uống và vận động]] (10 bài báo mới)
 - 31/12/2026: [[Dị ứng thức ăn]] (11 bài báo mới)
 - 31/12/2026: [[Liệt mặt và phục hồi]] (10 bài báo mới)
+- 31/12/2026: [[Dậy thì sớm, ăn uống và sinh hoạt]] (11 bài báo mới)
