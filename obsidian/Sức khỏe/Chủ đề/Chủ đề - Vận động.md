@@ -161,4 +161,5 @@ tags: [chu-de]
 - [[Ngồi xổm, ngồi bệt và độ linh hoạt của khớp]]: ngồi xổm vài phút thì ổn, ngồi xổm làm việc nhiều giờ mới đáng lo
 - [[Đi chân trần và giày đế mỏng]]: chân trần trong nhà sạch thì tốt, đổi giày đế mỏng phải thật chậm
 - [[Hít đất và hít xà cho người mới]]: hít đất kê tay cao, hít xà tập hạ chậm, lịch 8 tuần
+- [[Tập vòng (circuit) và sức bền cơ]]: 5 đến 8 bài nối nhau, 20 đến 30 phút, 2 đến 3 buổi mỗi tuần
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
