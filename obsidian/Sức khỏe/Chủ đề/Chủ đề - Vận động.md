@@ -113,4 +113,5 @@ tags: [chu-de]
 - [[Lạnh tay chân và tuần hoàn kém]]: Ấm thân trước, tập đều. Mệt thì kiểm tra sắt và tuyến giáp. Đau bắp chân khi đi thì đo ABI.
 - [[Cong vẹo cột sống, tập luyện và sinh hoạt]]: Vẫn chơi thể thao được. Trẻ đang lớn cần đo góc và theo dõi đúng hẹn, cong nhiều thì đeo nẹp.
 - [[Sức khỏe cho nông dân và người làm ruộng]]: Mang ủng, che vết thương, bảo hộ khi phun thuốc, tránh nắng gắt, đổi tư thế mỗi 30 phút.
+- [[Bàn chân bẹt và chân vòng kiềng]]: Không đau thì thường không cần chữa. Tập bàn chân kèm cơ mông, lót giày khi đau. Trẻ lệch một bên thì khám.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

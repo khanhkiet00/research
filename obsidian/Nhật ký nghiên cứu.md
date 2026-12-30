@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập luyện và sinh hoạt khi bị bàn chân bẹt, chân vòng kiềng
-2. Sức khỏe cho sinh viên sống xa nhà
-3. Ăn uống và vận động khi bị bệnh lao hoặc sau viêm phổi
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Sức khỏe cho sinh viên sống xa nhà
+2. Ăn uống và vận động khi bị bệnh lao hoặc sau viêm phổi
+3. Ăn uống và vận động cho người cao tuổi ăn kém, sụt cân
+4. Sức khỏe cho thợ xây và người làm việc trên cao
+5. Ăn uống và sinh hoạt khi bị polyp đại tràng, phòng ung thư đại tràng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -271,3 +273,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Cong vẹo cột sống, tập luyện và sinh hoạt]] (8 bài báo mới)
 - 31/12/2026: [[Sức khỏe cho nông dân và người làm ruộng]] (8 bài báo mới)
 - 31/12/2026: [[Ăn uống và vận động khi viêm loét đại tràng, Crohn]] (8 bài báo mới)
+- 31/12/2026: [[Bàn chân bẹt và chân vòng kiềng]] (7 bài báo mới)
