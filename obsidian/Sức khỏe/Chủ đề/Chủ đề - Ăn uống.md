@@ -25,6 +25,7 @@ tags: [chu-de]
 - [[Trứng, sữa và thịt đỏ]]: Trứng khoảng 1 quả mỗi ngày, thịt đỏ vài bữa mỗi tuần, thịt chế biến càng ít càng tốt.
 - [[Trào ngược dạ dày]]: Ăn tối cách giờ ngủ 3 giờ, kê cao đầu giường, nằm nghiêng trái, giảm cân nếu thừa.
 - [[Sỏi thận]]: Uống đủ để nước tiểu vàng nhạt, ăn nhạt, bớt thịt, đừng kiêng canxi từ thức ăn.
+- [[Đường ăn kiêng và chất tạo ngọt]]: Tốt hơn nước ngọt có đường, nhưng nước lọc vẫn tốt nhất. Mật ong vẫn là đường.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
