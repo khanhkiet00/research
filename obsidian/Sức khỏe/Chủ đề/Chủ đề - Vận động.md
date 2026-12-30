@@ -73,4 +73,5 @@ tags: [chu-de]
 - [[Tập giờ nào trong ngày]]: Giờ giữ được đều là giờ tốt nhất. Sáng, chiều, tối chưa thấy hơn kém rõ.
 - [[Tư thế và gù lưng]]: Không có tư thế hoàn hảo. Tập mạnh lưng trên giúp thẳng hơn, chỉ giãn cơ thì không.
 - [[Tự kiểm tra thể lực tại nhà]]: Năm bài đo trong 15 phút, mỗi 6–8 tuần, so với chính mình.
+- [[Tập hay nghỉ khi ốm, mất ngủ, say rượu]]: Sốt thì nghỉ, sổ mũi nhẹ thì tập nhẹ, ngủ ít thì giảm tạ, còn say thì nghỉ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
