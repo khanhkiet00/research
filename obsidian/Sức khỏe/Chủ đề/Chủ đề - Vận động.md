@@ -7,6 +7,7 @@ tags: [chu-de]
 - [[Vận động]]: Giảm triệu chứng trầm cảm, lo âu và giúp ngủ ngon hơn.
 - [[Kháng lực và tăng cơ]]: Kháng lực là lực cản cơ phải thắng. Tăng cơ cần tập đủ gắng sức, đủ đạm và nghỉ.
 - [[Tập gym cho người mới]]: Ba buổi toàn thân mỗi tuần, tăng dần, không cần tập tới kiệt sức.
+- [[Kỹ thuật các động tác gym]]: Squat, deadlift, đẩy ngực, kéo lưng, đẩy vai. Học với tạ nhẹ trước.
 - [[Ăn uống khi tập gym]]: Khoảng 1,6 g đạm cho mỗi kg cân nặng. Creatine an toàn với người khỏe mạnh.
 - [[Giảm mỡ và tránh chấn thương khi tập gym]]: Kết hợp tạ và cardio, tăng từ từ, nghỉ đủ.
 - [[Tập sức mạnh sau 60 tuổi]]: Tập được và nên tập. Bắt đầu nhẹ, 2 buổi mỗi tuần, tăng từ từ.

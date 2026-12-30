@@ -10,20 +10,19 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Kỹ thuật các động tác chính: squat, deadlift, đẩy ngực, kéo lưng
-2. Khởi động, giãn cơ, đau cơ và hồi phục
-3. Phụ nữ tập gym
-4. Tập ở nhà so với phòng gym
-5. Đạm cho người lớn tuổi: ăn bao nhiêu, lấy từ đâu
-6. Thực đơn một tuần kiểu Việt đủ chất
-7. Lịch sinh hoạt một ngày: ngủ, ăn, tập
-8. Canxi, vitamin D và xương
-9. Đậu, đậu phụ và các loại hạt
-10. Thăng bằng và ngừa té ngã
-11. Cá và omega-3 cho tim mạch
-12. Ăn uống và vận động khi huyết áp cao
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-14. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Khởi động, giãn cơ, đau cơ và hồi phục
+2. Phụ nữ tập gym
+3. Tập ở nhà so với phòng gym
+4. Đạm cho người lớn tuổi: ăn bao nhiêu, lấy từ đâu
+5. Thực đơn một tuần kiểu Việt đủ chất
+6. Lịch sinh hoạt một ngày: ngủ, ăn, tập
+7. Canxi, vitamin D và xương
+8. Đậu, đậu phụ và các loại hạt
+9. Thăng bằng và ngừa té ngã
+10. Cá và omega-3 cho tim mạch
+11. Ăn uống và vận động khi huyết áp cao
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+13. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -68,3 +67,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tập gym cho người mới]] (4 bài báo)
 - 30/12/2026: [[Ăn uống khi tập gym]] (3 bài báo)
 - 30/12/2026: [[Giảm mỡ và tránh chấn thương khi tập gym]] (4 bài báo)
+- 30/12/2026: [[Kỹ thuật các động tác gym]] (5 bài báo)
