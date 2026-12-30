@@ -37,4 +37,5 @@ tags: [chu-de]
 - [[Vận động cho trẻ em và thiếu niên]]: 60 phút mỗi ngày, nhiều giờ ngoài trời để phòng cận thị. Tập tạ đúng cách không làm lùn.
 - [[Xông hơi và tắm nước lạnh]]: Dễ chịu nhưng chưa chứng minh sống lâu hơn. Ngâm lạnh sau tập tạ có thể làm cơ tăng chậm.
 - [[Ăn uống và vận động khi mãn kinh]]: Tập kháng lực và ăn đủ đạm để giữ cơ, xương. Ra máu sau mãn kinh thì phải đi khám.
+- [[Cầu lông, bóng đá, pickleball]]: Vui và tốt cho tim, xương. Khởi động kỹ kiểu FIFA 11+ giảm nhiều chấn thương.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
