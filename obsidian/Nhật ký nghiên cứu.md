@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ăn chậm, ăn chánh niệm và ăn theo cảm xúc
-2. Tập nâng cao: chững lại, tuần nhẹ và tập quá sức
-3. Ánh nắng, thiên nhiên và hoạt động ngoài trời
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập nâng cao: chững lại, tuần nhẹ và tập quá sức
+2. Ánh nắng, thiên nhiên và hoạt động ngoài trời
+3. Dùng điện thoại và mạng xã hội: giấc ngủ, tâm trạng, cách giảm
+4. Magie, kali và chuột rút
+5. Sữa chua, kim chi, dưa muối và đồ lên men
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -130,3 +132,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tập bụng và cơ lõi]] (4 bài báo)
 - 30/12/2026: [[Vitamin tổng hợp và vitamin B12]] (3 bài báo)
 - 30/12/2026: [[Xây thói quen tốt]] (5 bài báo)
+- 30/12/2026: [[Ăn chậm và ăn theo cảm xúc]] (5 bài báo)
