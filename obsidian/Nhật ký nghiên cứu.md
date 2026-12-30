@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Liệt mặt và phục hồi
 2. Dậy thì sớm, ăn uống và sinh hoạt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Khó tiêu và đau dạ dày cơ năng
+4. Tim đập nhanh khi đứng dậy (POTS)
+5. Tràn dịch khớp gối và nang hoạt dịch
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
