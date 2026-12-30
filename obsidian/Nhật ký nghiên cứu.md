@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau bắp chân khi đi bộ, bệnh động mạch chân và hẹp ống sống
-2. Ăn uống sau viêm tụy
-3. Đau thành ngực, xương sườn và cách phân biệt với đau tim
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn uống sau viêm tụy
+2. Đau thành ngực, xương sườn và cách phân biệt với đau tim
+3. Khớp kêu lục cục và cứng khớp buổi sáng
+4. Thoát vị bẹn, thoát vị rốn, tập luyện và sinh hoạt
+5. Bệnh van tim, tim bẩm sinh và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -301,3 +303,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Giữ mắt khỏe khi lớn tuổi]] (10 bài báo mới)
 - 31/12/2026: [[U xơ tử cung và lạc nội mạc tử cung]] (8 bài báo mới)
 - 31/12/2026: [[Zona thần kinh và đau sau zona]] (8 bài báo mới)
+- 31/12/2026: [[Đau bắp chân khi đi bộ]] (8 bài báo mới)
