@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Niềng răng, nhổ răng khôn và ăn uống
 2. Tập lệch hai bên, bên mạnh bên yếu
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Xả cơ, siết cơ và ngày ăn thả
+4. Tinh bột quanh buổi tập và tập khi ăn keto
+5. Ăn uống và vận động sau ghép thận, ghép gan
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
