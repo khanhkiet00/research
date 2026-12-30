@@ -38,4 +38,5 @@ tags: [chu-de]
 - [[Xông hơi và tắm nước lạnh]]: Dễ chịu nhưng chưa chứng minh sống lâu hơn. Ngâm lạnh sau tập tạ có thể làm cơ tăng chậm.
 - [[Ăn uống và vận động khi mãn kinh]]: Tập kháng lực và ăn đủ đạm để giữ cơ, xương. Ra máu sau mãn kinh thì phải đi khám.
 - [[Cầu lông, bóng đá, pickleball]]: Vui và tốt cho tim, xương. Khởi động kỹ kiểu FIFA 11+ giảm nhiều chấn thương.
+- [[Chọn giày và chăm sóc bàn chân]]: Chọn giày vừa và dễ chịu. Đau gót thì giãn cân gan chân. Tiểu đường thì nhìn chân mỗi ngày.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

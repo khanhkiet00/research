@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chọn giày và chăm sóc bàn chân khi vận động
-2. Nấu ăn và bảo quản thức ăn an toàn
-3. Tập luyện khi bận rộn: buổi tập ngắn và tập dồn cuối tuần
-4. Sức khỏe nam giới sau 40 tuổi: ăn uống và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nấu ăn và bảo quản thức ăn an toàn
+2. Tập luyện khi bận rộn: buổi tập ngắn và tập dồn cuối tuần
+3. Sức khỏe nam giới sau 40 tuổi: ăn uống và vận động
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -121,3 +120,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Nghệ, gừng, tỏi]] (6 bài báo)
 - 30/12/2026: [[Ăn uống và vận động khi mãn kinh]] (6 bài báo)
 - 30/12/2026: [[Cầu lông, bóng đá, pickleball]] (7 bài báo)
+- 30/12/2026: [[Chọn giày và chăm sóc bàn chân]] (5 bài báo)
