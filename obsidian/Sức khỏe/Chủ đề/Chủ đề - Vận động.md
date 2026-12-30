@@ -85,4 +85,5 @@ tags: [chu-de]
 - [[Viêm khớp dạng thấp và đau nhiều khớp]]: Thuốc là chính, tập an toàn và bớt đau. Cứng sáng trên 30–60 phút, sưng nhiều khớp thì khám sớm.
 - [[Sống khỏe sau đột quỵ và nhồi máu cơ tim]]: Không tự ngưng thuốc, tập phục hồi, ăn nhiều rau cá, bỏ thuốc lá.
 - [[Làm vườn và việc nhà có tính là vận động]]: Có tính khi thở nhanh hơn. Rửa chén, gấp đồ thì chỉ giúp bớt ngồi.
+- [[Tập luyện khi loãng xương và sau gãy xương]]: Vẫn nên tập cơ và thăng bằng, giữ lưng thẳng khi cúi. Gãy đốt sống thì không nhảy.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
