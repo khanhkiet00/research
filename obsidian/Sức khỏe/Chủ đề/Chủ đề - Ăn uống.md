@@ -107,6 +107,7 @@ tags: [chu-de]
 - [[Nhiệt miệng và loét miệng]]: loại nhỏ tự khỏi trong 1 đến 2 tuần; hay tái phát thì thử máu B12, sắt; quá 2 tuần chưa lành phải khám.
 - [[Tiền tiểu đường, ăn uống và vận động]]: giảm 5 đến 7% cân nếu thừa, 150 phút mỗi tuần kèm 2 buổi tạ, thử máu mỗi năm.
 - [[Viêm họng, amidan và ăn uống]]: phần lớn do siêu vi, không cần kháng sinh; ăn mềm, uống đủ, giảm đau.
+- [[Hôi miệng, nấc cụt và ợ hơi]]: hơn 8 trên 10 ca hôi miệng bắt nguồn trong miệng; ợ liên tục thì ăn chậm, tập thở bụng; nấc trên 48 giờ phải khám.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
