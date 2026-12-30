@@ -8,15 +8,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 ## Hàng chờ
 
-Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác.
+Trục chính: **dinh dưỡng, sinh hoạt và vận động** (đổi ngày 30/12/2026, đã dừng chủ đề mụn).
 
-1. Mụn trán: tóc mái, dầu gội, sáp vuốt tóc
-2. Thuốc lá, thuốc lá điện tử, rượu bia và da
-3. Mụn quanh miệng: viêm da quanh miệng và kem đánh răng
-4. Nước uống, giấc ngủ trưa, xông mặt: các lời đồn về da
-5. Vi khuẩn trên da và mụn: hệ vi sinh
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đạm cho người lớn tuổi: ăn bao nhiêu, lấy từ đâu
+2. Thực đơn một tuần kiểu Việt đủ chất
+3. Lịch sinh hoạt một ngày: ngủ, ăn, tập
+4. Canxi, vitamin D và xương
+5. Đậu, đậu phụ và các loại hạt
+6. Thăng bằng và ngừa té ngã
+7. Cá và omega-3 cho tim mạch
+8. Ăn uống và vận động khi huyết áp cao
+9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+10. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -55,3 +58,6 @@ Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác
 - 30/12/2026: [[Bỏ thói quen nặn mụn]] (2 bài báo)
 - 30/12/2026: [[Khi nào mụn cần đi khám]] (3 bài báo)
 - 30/12/2026: [[Nốt giống mụn nhưng không phải mụn]] (2 bài báo)
+- 30/12/2026: [[Rau giàu dinh dưỡng]] (5 bài báo)
+- 30/12/2026: [[Tập sức mạnh sau 60 tuổi]] (5 bài báo)
+- 30/12/2026: [[Đi bộ và ngồi ít lại]] (3 bài báo)
