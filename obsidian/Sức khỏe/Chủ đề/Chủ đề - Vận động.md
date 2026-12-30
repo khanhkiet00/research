@@ -77,4 +77,5 @@ tags: [chu-de]
 - [[Mồ hôi, mùi cơ thể và vệ sinh khi tập]]: Mùi do vi khuẩn. Tắm, thay áo sớm, lau máy, không dùng chung khăn.
 - [[Nhịp tim khi tập và zone 2]]: Zone 2 là mức còn nói được cả câu. Tốt, dễ giữ, nhưng không hơn hẳn tập mạnh.
 - [[Đau cổ tay và đau trước gối khi tập gym]]: Giữ cổ tay thẳng, bớt độ sâu, đổi bài, tập thêm mông và đùi.
+- [[Hiểu lầm hay gặp về tập gym]]: Tập tạ đúng cách không làm lùn, không làm cứng người, không hại tim người khỏe.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập gym có làm lùn, cứng người, hại tim không: các hiểu lầm hay gặp
-2. Đọc kết quả xét nghiệm máu và số đo thường gặp cho người mới
-3. Thói quen buổi tối: ăn, tắm, thư giãn trước khi ngủ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đọc kết quả xét nghiệm máu và số đo thường gặp cho người mới
+2. Thói quen buổi tối: ăn, tắm, thư giãn trước khi ngủ
+3. Mất nước và bù nước: dấu hiệu, nước tiểu, oresol
+4. Sức bền cơ và sức mạnh: tập mấy lần, nghỉ bao lâu giữa hiệp
+5. Ăn uống khi làm việc nặng và làm ngoài trời
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -196,3 +198,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Nhịp tim khi tập và zone 2]] (4 bài báo)
 - 30/12/2026: [[Ăn uống ngày Tết]] (6 bài báo)
 - 30/12/2026: [[Đau cổ tay và đau trước gối khi tập gym]] (6 bài báo mới)
+- 30/12/2026: [[Hiểu lầm hay gặp về tập gym]] (6 bài báo mới)
