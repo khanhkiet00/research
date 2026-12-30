@@ -37,4 +37,5 @@ tags: [chu-de]
 - [[Viêm tai, ráy tai và ù tai khi bơi]]: đừng ngoáy tai; đau khi kéo vành tai thì cần thuốc nhỏ tai; điếc đột ngột phải khám ngay hôm đó.
 - [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]]: xả nước mát 20 phút, trễ tới 3 giờ vẫn ích; không kem đánh răng, không đá.
 - [[Thủy đậu, sởi, tay chân miệng và chăm trẻ ốm]]: trẻ giật mình, ngủ gà, thở nhanh thì đi cấp cứu; thủy đậu không dùng ibuprofen; vẫn tắm rửa và ăn đủ.
+- [[Ho gà, bạch hầu, viêm phổi và tiêm ngừa cho gia đình]]: mẹ tiêm lúc mang thai che cho bé, người lớn nhắc lại mỗi 10 năm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
