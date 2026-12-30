@@ -168,4 +168,5 @@ tags: [chu-de]
 - [[Bóng rổ, bóng chuyền và tập bật nhảy]]: 2 buổi mỗi tuần, tiếp đất êm, giữ cổ chân và gân bánh chè
 - [[Chèo thuyền, máy chèo và đạp xe tại chỗ]]: ít nện khớp, chèo bằng chân, giữ lưng thẳng, yên đừng quá thấp
 - [[Lặn biển, chèo SUP và thể thao dưới nước]]: áo phao khi chèo, đi có bạn, không thở gấp trước khi lặn
+- [[Tennis, bóng bàn và golf cho người mới]]: bóng bàn dễ vào nhất, tennis giữ khuỷu, golf nên đi bộ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
