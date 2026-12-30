@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Gai cột sống và thoái hóa cột sống lưng
 2. Cận thị, thời gian ngoài trời và màn hình
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Hôi miệng, nấc cụt và ợ hơi
+4. Đau mắt đỏ, chắp lẹo và kính áp tròng
+5. Huyết áp thấp, ăn uống và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
