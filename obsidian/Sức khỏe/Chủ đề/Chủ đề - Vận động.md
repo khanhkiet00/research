@@ -148,4 +148,5 @@ tags: [chu-de]
 - [[Tập khi trời lạnh và hạ thân nhiệt]]: mặc nhiều lớp, khởi động lâu, thay đồ ướt ngay, không đốt than trong phòng kín
 - [[Phì đại tuyến tiền liệt và tiểu khó, sinh hoạt và vận động]]: chỉnh nước uống, tập cơ sàn chậu, coi chừng thuốc cảm, bí tiểu là cấp cứu
 - [[Kết hợp chạy bộ và tập tạ, có mất cơ không]]: không mất cơ nếu ăn đủ; chung buổi thì tạ trước, chạy sau
+- [[Testosterone, tập tạ và lối sống của nam giới]]: mức bình thường thì không quyết định lên cơ; đừng mua viên "tăng testosterone", đừng tự tiêm
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
