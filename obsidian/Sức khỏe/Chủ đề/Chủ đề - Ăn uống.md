@@ -29,6 +29,7 @@ tags: [chu-de]
 - [[Rượu bia]]: Không có mức uống có lợi. Đỏ mặt khi uống là dấu hiệu nguy cơ, không phải uống tốt.
 - [[Ăn chay đủ chất]]: Thuần chay phải bổ sung B12. Đủ đạm thì vẫn tăng cơ được.
 - [[Răng miệng và ăn uống]]: Kem có fluor, nhổ ra không súc lại, làm sạch kẽ răng mỗi tối.
+- [[Nước tăng lực và nước thể thao]]: Tập dưới 1 giờ thì nước lọc là đủ. Trẻ em không uống nước tăng lực.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
