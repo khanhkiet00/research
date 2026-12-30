@@ -10,7 +10,7 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Vitamin D, canxi và loãng xương
+1. Thiếu máu và thiếu sắt: ăn gì
 2. Gút và acid uric: ăn gì, uống gì
 3. Táo bón, đầy hơi và sức khỏe đường ruột
 4. Đạp xe, bơi lội và nhảy dây
