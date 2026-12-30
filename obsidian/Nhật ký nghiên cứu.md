@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hen suyễn và vận động
-2. Bệnh tuyến giáp: ăn uống và i-ốt
-3. Trầm cảm, lo âu và vận động
-4. Ăn ngoài, đi chợ và đọc nhãn thực phẩm
-5. Bê đồ nặng đúng cách và đau lưng cấp
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bệnh tuyến giáp: ăn uống và i-ốt
+2. Trầm cảm, lo âu và vận động
+3. Ăn ngoài, đi chợ và đọc nhãn thực phẩm
+4. Bê đồ nặng đúng cách và đau lưng cấp
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -112,3 +111,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Ăn uống khi bị cảm, sốt, tiêu chảy]] (5 bài báo)
 - 30/12/2026: [[Vận động khi mang thai và sau sinh]] (5 bài báo)
 - 30/12/2026: [[Giữ trí nhớ khi lớn tuổi]] (5 bài báo)
+- 30/12/2026: [[Hen suyễn và vận động]] (4 bài báo)
