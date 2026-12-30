@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Canh, súp và cháo trong bữa ăn Việt
 2. Bóng rổ, bóng chuyền và tập bật nhảy
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Nồi chiên không dầu, lò vi sóng và cách nấu giữ chất
+4. Dọn nhà, ngăn nắp và chất tẩy rửa an toàn
+5. Chèo thuyền, máy chèo và đạp xe tại chỗ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
