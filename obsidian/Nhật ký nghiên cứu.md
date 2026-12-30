@@ -11,8 +11,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Căng thẳng, thư giãn và tập thở
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+2. Mỡ máu cao: ăn gì, tập gì
+3. Gan nhiễm mỡ: ăn uống và vận động
+4. Đau khớp gối và thoái hóa khớp: tập thế nào
+5. Dầu ăn, mỡ và chất béo
+6. Ngủ trưa và làm việc ca đêm
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+8. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
