@@ -105,6 +105,7 @@ tags: [chu-de]
 - [[Dị ứng thức ăn]]: khó thở sau ăn thì gọi 115, tiêm adrenaline; đừng tin xét nghiệm IgG.
 - [[Khó tiêu và đau dạ dày cơ năng]]: thử HP, bớt đồ béo, chia nhỏ bữa, vận động 5 buổi mỗi tuần; đừng kiêng tràn lan.
 - [[Nhiệt miệng và loét miệng]]: loại nhỏ tự khỏi trong 1 đến 2 tuần; hay tái phát thì thử máu B12, sắt; quá 2 tuần chưa lành phải khám.
+- [[Tiền tiểu đường, ăn uống và vận động]]: giảm 5 đến 7% cân nếu thừa, 150 phút mỗi tuần kèm 2 buổi tạ, thử máu mỗi năm.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

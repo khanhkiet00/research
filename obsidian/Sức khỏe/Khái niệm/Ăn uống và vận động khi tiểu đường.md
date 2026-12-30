@@ -8,6 +8,8 @@ tags: [khai-niem, dinh-duong, van-dong]
 
 Thuộc [[Chủ đề - Ăn uống]]
 
+Đang ở mức tiền tiểu đường: xem [[Tiền tiểu đường, ăn uống và vận động]].
+
 ## Các mốc cần biết
 
 | | Bình thường | Tiền tiểu đường | Tiểu đường |
