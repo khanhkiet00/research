@@ -17,6 +17,7 @@ tags: [chu-de]
 - [[Thói quen buổi tối trước khi ngủ]]: Ăn tối trước 3 giờ, tắm ấm trước 1–2 giờ, bớt đèn, làm đều cùng thứ tự.
 - [[Dậy sớm hay dậy muộn]]: Không cần dậy 5 giờ. Ngủ đủ, đều giờ. Muốn sớm hơn thì dời từng chút, ra sáng buổi sáng.
 - [[Ngủ khi có con nhỏ và ngủ chung giường]]: Bé nằm ngửa, nôi riêng, cùng phòng. Cha mẹ chia ca đêm.
+- [[Sức khỏe khi làm đêm lâu năm, bảo vệ và y tá]]: Giữ một kiểu ngủ, ăn chính trước ca, chợp mắt có lịch, đo huyết áp và đường huyết mỗi năm.
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.
