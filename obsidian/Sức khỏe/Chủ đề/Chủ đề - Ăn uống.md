@@ -12,6 +12,7 @@ tags: [chu-de]
 - [[Canxi, vitamin D và xương]]: Người Việt thường thiếu canxi. Ưu tiên thức ăn và tập tạ, viên uống chỉ khi cần.
 - [[Cá và omega-3]]: Cá 2–3 bữa mỗi tuần, ưu tiên cá béo nhỏ. Dầu cá liều cao có thể gây rung nhĩ.
 - [[Đậu, đậu phụ và các loại hạt]]: Một nắm hạt và một món đậu mỗi ngày. Đậu phộng tốt như hạt đắt tiền.
+- [[Uống gì mỗi ngày]]: Nước lọc là chính, trà và cà phê vừa phải, bớt nước ngọt và rượu bia.
 - [[Đường và sữa]]: Đồ ăn làm đường huyết tăng nhanh có thể góp phần gây mụn ở một số người, qua insulin và IGF-1. Bằng chứng về sữa còn trái ngược.
 - [[Chất xơ]]: Có trong rau, đậu, trái cây và ngũ cốc nguyên hạt. Người ăn nhiều hơn có tỷ lệ tử vong thấp hơn trong các nghiên cứu theo dõi.
 - [[Ăn uống và vận động khi huyết áp cao]]: Bớt mặn, nhiều rau quả, đi nhanh, ngồi dựa tường. Không thay thuốc.

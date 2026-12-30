@@ -10,15 +10,14 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Uống gì mỗi ngày: nước, trà, cà phê, rượu bia
-2. Trái cây: ăn bao nhiêu, có sợ đường không
-3. Ăn uống và vận động khi tiểu đường hoặc tiền tiểu đường
-4. Bữa sáng, ăn khuya và nhịn ăn gián đoạn
-5. Creatine và thực phẩm bổ sung khi tập gym
-6. Yoga, giãn cơ và độ dẻo
-7. Căng thẳng, thư giãn và tập thở
-8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-9. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Trái cây: ăn bao nhiêu, có sợ đường không
+2. Ăn uống và vận động khi tiểu đường hoặc tiền tiểu đường
+3. Bữa sáng, ăn khuya và nhịn ăn gián đoạn
+4. Creatine và thực phẩm bổ sung khi tập gym
+5. Yoga, giãn cơ và độ dẻo
+6. Căng thẳng, thư giãn và tập thở
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+8. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -78,3 +77,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Giảm cân bền và giữ cân]] (5 bài báo)
 - 30/12/2026: [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]] (4 bài báo)
 - 30/12/2026: [[Chạy bộ cho người mới]] (4 bài báo)
+- 30/12/2026: [[Uống gì mỗi ngày]] (5 bài báo)
