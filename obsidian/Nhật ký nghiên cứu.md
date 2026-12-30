@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trào ngược dạ dày: ăn uống và sinh hoạt
-2. Sỏi thận: uống gì, ăn gì
-3. Đồ ngọt nhân tạo và đường ăn kiêng
-4. Mỏi mắt và ngồi máy tính cả ngày
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Sỏi thận: uống gì, ăn gì
+2. Đồ ngọt nhân tạo và đường ăn kiêng
+3. Mỏi mắt và ngồi máy tính cả ngày
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -92,3 +91,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Táo bón, đầy hơi và đường ruột]] (5 bài báo)
 - 30/12/2026: [[Đạp xe, bơi lội và nhảy dây]] (4 bài báo)
 - 30/12/2026: [[Trứng, sữa và thịt đỏ]] (6 bài báo)
+- 30/12/2026: [[Trào ngược dạ dày]] (6 bài báo)
