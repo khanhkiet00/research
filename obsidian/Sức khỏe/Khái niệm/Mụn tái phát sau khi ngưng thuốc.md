@@ -22,7 +22,7 @@ Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 1. **Không bôi duy trì** sau khi hết mụn. Đây là chỗ dễ sửa nhất.
 2. **Ngưng isotretinoin sớm** hoặc tổng liều thấp.
 3. **Nguyên nhân nền còn đó**, như nội tiết ở nữ, corticoid, hoặc di truyền.
-4. **Chẩn đoán chưa đúng**, ví dụ viêm nang lông do nấm, trông giống mụn (tôi sẽ nghiên cứu kỹ ở vòng sau).
+4. **Chẩn đoán chưa đúng**, ví dụ [[Viêm nang lông do nấm]], trông giống mụn.
 
 ## Làm gì
 

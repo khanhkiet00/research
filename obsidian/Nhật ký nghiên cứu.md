@@ -10,11 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác.
 
-1. Viêm nang lông do nấm, viêm da dầu: phân biệt với mụn
-2. Lăn kim, laser, lột da: bằng chứng ở da châu Á
-3. Mụn và sức khỏe tinh thần
-4. Mụn lưng, mụn ngực
-5. Mụn đầu đen và lỗ chân lông to
+1. Mụn lưng, mụn ngực
+2. Mụn đầu đen và lỗ chân lông to
+3. Viêm da dầu ở mặt và gàu
+4. Trứng cá đỏ (rosacea): phân biệt với mụn
+5. Miếng dán mụn và chăm nốt mụn tại nhà
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
@@ -31,3 +31,6 @@ Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác
 - 30/12/2026: [[Đường và sữa]] (1 bài báo mới)
 - 30/12/2026: [[Sinh hoạt và mụn]] (4 bài báo mới)
 - 30/12/2026: [[Mụn tái phát sau khi ngưng thuốc]] (3 bài báo mới)
+- 30/12/2026: [[Viêm nang lông do nấm]] (2 bài báo)
+- 30/12/2026: [[Thủ thuật trị sẹo mụn]] (2 bài báo)
+- 30/12/2026: [[Mụn và tâm trạng]] (3 bài báo)
