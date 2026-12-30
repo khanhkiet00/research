@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau cổ vai gáy, đau lưng khi ngồi nhiều
-2. Đi bộ nhanh, chạy bộ cho người mới
-3. Uống gì mỗi ngày: nước, trà, cà phê, rượu bia
-4. Trái cây: ăn bao nhiêu, có sợ đường không
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đi bộ nhanh, chạy bộ cho người mới
+2. Uống gì mỗi ngày: nước, trà, cà phê, rượu bia
+3. Trái cây: ăn bao nhiêu, có sợ đường không
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -73,3 +72,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Cá và omega-3]] (4 bài báo)
 - 30/12/2026: [[Ăn uống và vận động khi huyết áp cao]] (7 bài báo)
 - 30/12/2026: [[Giảm cân bền và giữ cân]] (5 bài báo)
+- 30/12/2026: [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]] (4 bài báo)
