@@ -27,4 +27,5 @@ tags: [chu-de]
 - [[Hội chứng tiền kinh nguyệt, ăn uống và vận động]]: Vận động từ 3 buổi mỗi tuần cả tháng, bớt cà phê và đồ ngọt trước kỳ. Thể nặng có thuốc chữa.
 - [[U xơ tử cung và lạc nội mạc tử cung]]: Đau tới mức nghỉ làm hoặc kinh quá nhiều thì đi khám. Ăn, tập giúp dễ chịu hơn chứ không làm tan u.
 - [[Zona thần kinh và đau sau zona]]: Uống thuốc kháng virus trong 72 giờ, không đắp lá. Vắc xin giảm khoảng 95% nguy cơ trong thử nghiệm.
+- [[Liệt mặt và phục hồi]]: méo miệng thì gọi 115; liệt Bell cần thuốc trong 72 giờ và giữ ẩm mắt.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
