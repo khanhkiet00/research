@@ -15,4 +15,5 @@ tags: [chu-de]
 - [[Tập ở nhà hay phòng gym]]: Cả hai đều lên cơ được. Dây kháng lực cho sức mạnh ngang tạ.
 - [[Phụ nữ tập gym]]: Tập giống nam, không cần chia lịch theo chu kỳ, đừng ăn quá ít.
 - [[Tập sức mạnh sau 60 tuổi]]: Tập được và nên tập. Bắt đầu nhẹ, 2 buổi mỗi tuần, tăng từ từ.
+- [[Thăng bằng và ngừa té ngã]]: Tập đứng một chân, tập chân, thái cực quyền và dọn nhà an toàn.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
