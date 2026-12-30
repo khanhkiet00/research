@@ -83,4 +83,5 @@ tags: [chu-de]
 - [[Leo núi, đi bộ đường dài và cắm trại]]: Tập trước 6–8 tuần, chậm lúc xuống dốc, đi có nhóm, không đốt lửa trong lều.
 - [[Chân khỏe để leo cầu thang và đứng lâu]]: Đứng lên ngồi xuống, bước bậc, nhón gót. Khi đứng lâu thì đổi tư thế, đừng đứng yên.
 - [[Viêm khớp dạng thấp và đau nhiều khớp]]: Thuốc là chính, tập an toàn và bớt đau. Cứng sáng trên 30–60 phút, sưng nhiều khớp thì khám sớm.
+- [[Sống khỏe sau đột quỵ và nhồi máu cơ tim]]: Không tự ngưng thuốc, tập phục hồi, ăn nhiều rau cá, bỏ thuốc lá.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
