@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đau mắt đỏ, chắp lẹo và kính áp tròng
 2. Huyết áp thấp, ăn uống và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Viêm tai, ráy tai và ù tai khi bơi
+4. Ngộ độc thực phẩm và ăn uống khi hồi phục
+5. Phù chân và giữ nước
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
