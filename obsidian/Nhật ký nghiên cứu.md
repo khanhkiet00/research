@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ngồi xổm, ngồi bệt và độ linh hoạt của khớp
 2. Đi chân trần và giày đế mỏng
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Hít đất và hít xà cho người mới
+4. Gạo lứt, yến mạch và ngũ cốc nguyên hạt
+5. Tập vòng (circuit) và sức bền cơ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
