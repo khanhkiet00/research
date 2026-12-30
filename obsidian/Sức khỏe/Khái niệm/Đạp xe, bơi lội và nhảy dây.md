@@ -48,7 +48,7 @@ Khoảng 150–300 phút vận động mức vừa, hoặc 75–150 phút mức 
 
 ## Bài báo
 
-- [[Health Benefits of Sports (Oja 2024)]]
+- [[Health Benefits of Different Sports (Oja 2024)]]
 - [[Cycling to Work in England and Wales (Patterson 2020)]]
 - [[Active Commuting in Scotland (Friel 2024)]]
 - [[Interval Jump Rope in Teens (Shao 2025)]]

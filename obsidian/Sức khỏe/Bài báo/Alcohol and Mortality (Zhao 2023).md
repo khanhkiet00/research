@@ -10,9 +10,9 @@ da_doc: false
 
 **Phát hiện chính:** Uống ít rượu bia không giúp sống lâu hơn. Nguy cơ tử vong tăng rõ từ 25 g cồn mỗi ngày ở nữ và 45 g ở nam.
 
-**Loại bằng chứng và giới hạn:** Gộp 107 nghiên cứu theo dõi, hơn 4,8 triệu người.
+**Loại bằng chứng và giới hạn:** Gộp 107 nghiên cứu theo dõi, hơn 4,8 triệu người. Lượng uống do người tham gia tự khai.
 
-Khái niệm: [[Uống gì mỗi ngày]]
+Khái niệm: [[Uống gì mỗi ngày]], [[Rượu bia]]
 
 [Đọc toàn văn](https://pmc.ncbi.nlm.nih.gov/articles/PMC10066463/)
 

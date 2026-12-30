@@ -48,7 +48,7 @@ Chỉ **30–60 phút tập sức mạnh mỗi tuần** đã đi cùng với ngu
 - [[Aerobic Versus Resistance Training for Fat Loss (Lafontant 2025)]]
 - [[Muscle-Strengthening Activity and Mortality (Momma 2022)]]
 - [[Weight Training Injuries 9-Month Cohort (Naderi 2026)]]
-- [[Common Resistance Training Injuries (Kawa 2025)]]
+- [[Common Gym Injuries (Kawa 2025)]]
 
 Tuần mẫu, năm quy tắc và dấu hiệu tiêu cơ vân là lời khuyên chung.
 

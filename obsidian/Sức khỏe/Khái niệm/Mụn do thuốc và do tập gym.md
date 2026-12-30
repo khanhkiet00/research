@@ -48,6 +48,6 @@ Cách thử này là gợi ý thực hành, chưa có thử nghiệm chứng min
 
 - [[Acneiform Drug Eruptions Review (Ulrich 2026)]]
 - [[Skin Effects of Gym Supplements (Haddad 2026)]]
-- [[Diet and Acne Systematic Review with Whey Trial (Kelman 2026)]]
+- [[Dietary Factors and Acne Systematic Review (Kelman 2026)]]
 
 ## Ghi chú của tôi

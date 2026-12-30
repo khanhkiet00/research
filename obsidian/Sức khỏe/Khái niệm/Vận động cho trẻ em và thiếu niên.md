@@ -66,7 +66,7 @@ Nên thử nhiều môn thay vì tập một môn quanh năm quá sớm. Mỗi t
 - [[Youth Strength Training Safety (Faigenbaum 2009)]]
 - [[Youth Strength Training Umbrella Review (Lesinski 2020)]]
 - [[Outdoor Time and Myopia Trials (Mei 2024)]]
-- [[Outdoor Time and Myopia Overview (Dhakal 2022)]]
+- [[Outdoor Time and Childhood Myopia (Dhakal 2022)]]
 - [[Jumping and Bone in Children (Miao 2025)]]
 
 Bảng theo tuổi, số hiệp, mốc 2 giờ ngoài trời, mẹo cho cha mẹ và phần đi khám là kiến thức chung.

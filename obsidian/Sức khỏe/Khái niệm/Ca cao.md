@@ -49,7 +49,7 @@ Một nghiên cứu cũ trên 65 người từng kết luận sô-cô-la không 
 ## Bài báo
 
 - [[Dark Chocolate Health Effects Review (Muth 2025)]]
-- [[Diet and Acne Response to Treatment Review (Baldwin 2021)]]
+- [[Effects of Diet on Acne (Baldwin 2020)]]
 - [[Diet Lifestyle and Acne Severity in Thailand (Roengritthidet 2021)]]
 - [[Chocolate Flavanols and Photoprotection Trial (Mogollon 2014)]]
 - [[Cocoa and Cardiometabolic Markers Meta-analysis (Arisi 2024)]]

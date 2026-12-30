@@ -61,7 +61,7 @@ Không có tư thế nào hoàn hảo. **Đổi tư thế thường xuyên** qua
 - [[Exercise for Office Neck Pain (Louw 2017)]]
 - [[Micro-Exercises for Neck and Shoulder Pain (Yaghoubitajani 2026)]]
 - [[Walking and Chronic Back Pain (Haddadj 2025)]]
-- [[Back Pain Guidelines Comparison (Zhou 2024)]]
+- [[Back Pain Guidelines Compared (Zhou 2024)]]
 
 Lịch tập, cách chỉnh chỗ ngồi và dấu hiệu đi khám là lời khuyên chung. Bảng bài tập có dựa một phần vào các bài đã dùng trong nghiên cứu.
 

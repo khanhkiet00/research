@@ -52,7 +52,7 @@ Người làm ca lâu năm nên đo huyết áp, đường huyết và mỡ máu
 ## Bài báo
 
 - [[Short Nap and Thinking (Dutheil 2021)]]
-- [[Napping Umbrella Review (Du 2026)]]
+- [[Daytime Napping Umbrella Review (Du 2026)]]
 - [[Nap Length and Diabetes (Yamada 2016)]]
 - [[Daytime Eating During Night Work (Chellappa 2021)]]
 - [[Light for Shift Workers (Zhao 2025)]]

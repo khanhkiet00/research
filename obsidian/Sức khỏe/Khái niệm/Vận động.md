@@ -16,7 +16,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 ## Bài báo
 
 - [[Physical Activity for Depression and Anxiety (Singh 2023)]]: Vận động giảm triệu chứng trầm cảm, lo âu ở mức vừa so với chăm sóc thông thường.
-- [[Exercise in Depressive and Anxiety Disorders (Gao 2026)]]: Có lợi rõ hơn cho trầm cảm. Với rối loạn lo âu thì chưa chắc.
+- [[Exercise for Diagnosed Anxiety and Depression (Gao 2026)]]: Có lợi rõ hơn cho trầm cảm. Với rối loạn lo âu thì chưa chắc.
 - [[Exercise Doses for Sleep Quality (Wang 2025)]]: Sáu kiểu tập được thử đều giúp ngủ ngon hơn. Mức tốt nhất khoảng 920 MET-phút mỗi tuần, tập quá nhiều thì lợi giảm.
 
 ## Ghi chú của tôi

@@ -60,7 +60,7 @@ Do thiếu men ALDH2, hay gặp ở người châu Á. Chất độc acetaldehyd
 
 ## Bài báo
 
-- [[Daily Alcohol and Mortality (Zhao 2023)]]
+- [[Alcohol and Mortality (Zhao 2023)]]
 - [[Alcohol and Cancer in Chinese Men (Im 2021)]]
 - [[ALDH2 and Alcohol-Related Cancer (Chang 2017)]]
 - [[Low-Level Alcohol and Liver Cancer (Park 2020)]]

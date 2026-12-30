@@ -53,7 +53,7 @@ Khát nhiều, tiểu nhiều, nôn, thở nhanh: đi cấp cứu.
 
 - [[Lifestyle Changes Prevent Diabetes (Uusitupa 2019)]]
 - [[Exercise Types and HbA1c (Michielsen 2025)]]
-- [[Walking After Meals (DiPietro 2013)]]
+- [[Post-Meal Walking in Older Adults (DiPietro 2013)]]
 - [[Eating Carbs Last (Shukla 2017)]]
 - [[Eating Carbs Last Meta-analysis (Okami 2022)]]: gộp 8 thử nghiệm thì chưa thấy lợi ích rõ về lâu dài
 - [[Fruit Restriction in Diabetes Trial (Christensen 2013)]]
