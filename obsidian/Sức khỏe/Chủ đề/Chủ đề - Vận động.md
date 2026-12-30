@@ -35,4 +35,5 @@ tags: [chu-de]
 - [[Trầm cảm, lo âu và vận động]]: Đi bộ, yoga, tập tạ giúp tâm trạng khá hơn. Không thay cho bác sĩ và thuốc.
 - [[Bê đồ nặng và đau lưng cấp]]: Tập kháng lực phòng đau lưng tốt hơn đai lưng. Đau cấp thì đi lại nhẹ, đừng nằm cả ngày.
 - [[Vận động cho trẻ em và thiếu niên]]: 60 phút mỗi ngày, nhiều giờ ngoài trời để phòng cận thị. Tập tạ đúng cách không làm lùn.
+- [[Xông hơi và tắm nước lạnh]]: Dễ chịu nhưng chưa chứng minh sống lâu hơn. Ngâm lạnh sau tập tạ có thể làm cơ tăng chậm.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
