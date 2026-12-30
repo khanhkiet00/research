@@ -109,6 +109,7 @@ tags: [chu-de]
 - [[Viêm họng, amidan và ăn uống]]: phần lớn do siêu vi, không cần kháng sinh; ăn mềm, uống đủ, giảm đau.
 - [[Hôi miệng, nấc cụt và ợ hơi]]: hơn 8 trên 10 ca hôi miệng bắt nguồn trong miệng; ợ liên tục thì ăn chậm, tập thở bụng; nấc trên 48 giờ phải khám.
 - [[Huyết áp thấp, ăn uống và vận động]]: khỏe thì thường không cần chữa; hay lả sau ăn thì bữa nhỏ, uống nước trước ăn, đi bộ nhẹ; không tự ăn mặn.
+- [[Ngộ độc thực phẩm và ăn uống khi hồi phục]]: bù oresol, ăn lại sớm; mờ mắt, khó nuốt, yếu tay chân sau khi ăn đồ hộp thì đi cấp cứu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
