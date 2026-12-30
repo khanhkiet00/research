@@ -133,6 +133,7 @@ tags: [chu-de]
 - [[Gạo lứt, yến mạch và ngũ cốc nguyên hạt]]: đổi một phần là đủ; yến mạch giảm nhẹ mỡ máu, gạo lứt vẫn phải đong chén
 - [[Trà xanh, trà thảo mộc và cà phê, uống sao cho lành]]: để nguội bớt, ít đường, tránh viên chiết xuất trà xanh liều cao
 - [[Rau đông lạnh, đồ hộp và thực phẩm để lâu]]: rau đông lạnh vẫn tốt; đồ hộp thì xả nước, không tự đóng hũ kín
+- [[Canh, súp và cháo trong bữa ăn Việt]]: canh rau đầu bữa, nêm nhạt, cháo thêm đạm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
