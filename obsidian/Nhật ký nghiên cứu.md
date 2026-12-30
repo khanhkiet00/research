@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập khi trời lạnh và hạ thân nhiệt
 2. Xơ vữa động mạch và canxi mạch vành, ăn uống và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Mật ong, rong biển và nấm ăn, có gì đáng ăn
+4. Viêm nha chu, tiểu đường và tim mạch
+5. Phì đại tuyến tiền liệt và tiểu khó, sinh hoạt và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
