@@ -20,6 +20,7 @@ tags: [chu-de]
 - [[Ăn uống và vận động khi huyết áp cao]]: Bớt mặn, nhiều rau quả, đi nhanh, ngồi dựa tường. Không thay thuốc.
 - [[Ăn uống và vận động khi tiểu đường]]: Rau và đạm trước cơm, đi bộ sau bữa, tập tạ. Tiền tiểu đường có thể quay lại bình thường.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
+- [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
 - [[Giảm cân bền và giữ cân]]: Bớt đồ ngọt, đủ đạm, tập tạ và đi bộ. Giữ cân khó hơn giảm cân.
 - [[Muối]]: Giảm muối làm giảm huyết áp. Người Việt đang ăn khoảng 8 g mỗi ngày, trong khi WHO khuyên dưới 5 g.
 - [[Đồ siêu chế biến]]: Nước ngọt, mì gói, bánh kẹo đóng gói, thịt chế biến. Ăn nhiều đi cùng với nhiều bệnh hơn, nhưng chưa tách được đâu là nguyên nhân.
