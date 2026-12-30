@@ -87,4 +87,5 @@ tags: [chu-de]
 - [[Làm vườn và việc nhà có tính là vận động]]: Có tính khi thở nhanh hơn. Rửa chén, gấp đồ thì chỉ giúp bớt ngồi.
 - [[Tập luyện khi loãng xương và sau gãy xương]]: Vẫn nên tập cơ và thăng bằng, giữ lưng thẳng khi cúi. Gãy đốt sống thì không nhảy.
 - [[Phổi khỏe khi bị COPD và hậu COVID]]: Đi bộ và tập chân đều giúp nhiều hơn chỉ tập thở. Kiệt sức sau gắng sức thì không ép tập.
+- [[Chăm sóc người già ở nhà]]: Ăn đủ đạm, uống đủ, vận động, xem da mỗi ngày, và người chăm cũng phải nghỉ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
