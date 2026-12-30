@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Người bị mụn ngủ trung bình 7,6 giờ, người không mụn 8,4 giờ. 79,2% người bị mụn không tập thể dục, so với 63,8%. Uống sữa nguyên kem từ 3 ngày mỗi tuần: tỷ số chênh 2,36. Hút thuốc không khác nhau.
 
-**Loại bằng chứng và giới hạn:** Nghiên cứu bệnh chứng, 279 người mỗi nhóm, ăn uống do người tham gia tự kể. Khác biệt về giờ ngủ chưa được đưa vào mô hình cuối.
+**Loại bằng chứng và giới hạn:** Nghiên cứu bệnh chứng, 279 người mỗi nhóm, nhóm bệnh là mụn vừa tới nặng, ăn uống do người tham gia tự kể. Khác biệt về giờ ngủ chưa được đưa vào mô hình cuối.
 
 Khái niệm: [[Lối sống của người bị mụn]], [[Sinh hoạt và mụn]], [[Đường và sữa]]
 

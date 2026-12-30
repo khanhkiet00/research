@@ -10,7 +10,6 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác.
 
-0. Lối sống của người bị mụn
 1. Mụn lưng, mụn ngực
 2. Mụn đầu đen và lỗ chân lông to
 3. Viêm da dầu ở mặt và gàu

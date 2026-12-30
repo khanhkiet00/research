@@ -12,9 +12,9 @@ Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 
 | Thói quen | Người bị mụn hoặc mụn nặng hơn | Các nghiên cứu có khớp nhau không |
 |---|---|---|
-| Ngủ | 7,6 giờ so với 8,4 giờ (Kabul). Ngủ dưới 6 giờ: mụn nặng hơn (Thái Lan) | Khá khớp, nhưng ở trẻ em Seoul thì không thấy liên quan |
+| Ngủ | 7,6 giờ so với 8,4 giờ (Kabul). Ngủ dưới 6 giờ: mụn nặng hơn (Thái Lan) | Khá khớp, thêm cả sinh viên Thẩm Dương và học sinh Quảng Đông; ở trẻ em Seoul thì không thấy liên quan |
 | Vận động | 79% không tập, so với 64% ở người không mụn (Kabul) | Khớp ở Kabul và Ả Rập Xê Út |
-| Đồ chiên, đồ ăn nhanh | Ăn thường xuyên hơn | Khớp ở Thái Lan, Trung Quốc, Ả Rập Xê Út |
+| Đồ chiên, đồ ăn nhanh | Ăn thường xuyên hơn | Khớp ở Thái Lan, Thẩm Dương (Trung Quốc) và Ả Rập Xê Út; ở Quảng Đông thì đồ nhiều béo không thấy liên quan |
 | Rau, trái cây | Ăn ít hơn | Khá khớp |
 | Căng thẳng, áp lực học | Nhiều hơn (sinh viên Thẩm Dương, Trung Quốc) | Khá khớp |
 | Cơm trắng | Ăn có liên quan tới mụn nặng hơn (Thái Lan) | Mới thấy ở một nghiên cứu |
