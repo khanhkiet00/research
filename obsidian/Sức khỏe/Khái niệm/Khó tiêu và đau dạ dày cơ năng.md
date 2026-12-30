@@ -14,7 +14,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 ## Cơ năng là sao?
 
-Dạ dày không có vết loét, nhưng **giãn kém, nhạy quá mức hoặc co bóp chậm**. Căng thẳng, mất ngủ làm nặng thêm. **Không phải tưởng tượng**, cũng không biến thành ung thư.
+Dạ dày không có vết loét, nhưng **giãn kém, nhạy quá mức hoặc co bóp chậm**. Căng thẳng, mất ngủ làm nặng thêm. **Không phải tưởng tượng.** Khả năng có bệnh nặng như ung thư phía sau là thấp khi không có dấu hiệu báo động.
 
 | Kiểu | Cảm giác | Hợp với |
 |---|---|---|

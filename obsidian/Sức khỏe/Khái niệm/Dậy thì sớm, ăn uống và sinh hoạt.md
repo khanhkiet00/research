@@ -83,6 +83,6 @@ Bác sĩ thường đo chiều cao, chụp **tuổi xương** ở bàn tay, th�
 - [[Precocious Puberty during the Pandemic (Fanaki 2024)]]
 - [[Lifestyle and Bone Age in Precocious Puberty (Zhang 2026)]]
 
-Dấu hiệu khám gấp, mốc có kinh trước 10 tuổi, giờ ngủ, phần thuốc bổ, mỹ phẩm và cách nói với con là lời khuyên chung. Chưa tìm được nghiên cứu ở trẻ Việt Nam. Mỗi bài chỉ đọc các đoạn chính.
+Dấu hiệu khám gấp, mốc có kinh trước 10 tuổi, giờ ngủ, câu về tập luyện và chiều cao, phần thuốc bổ, mỹ phẩm và cách nói với con là lời khuyên chung. Chưa tìm được nghiên cứu ở trẻ Việt Nam. Mỗi bài chỉ đọc các đoạn chính.
 
 ## Ghi chú của tôi
