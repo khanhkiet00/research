@@ -101,4 +101,5 @@ tags: [chu-de]
 - [[Vận động và ăn uống khi ngồi xe lăn]]: Khởi đầu 20 phút × 2 buổi, tập kéo nhiều hơn đẩy, nhấc mông mỗi 15–30 phút.
 - [[Nhịp thở và xóc hông khi chạy]]: Hụt hơi thì chậm lại. Không ăn no trong 2 giờ trước khi chạy.
 - [[Sống khỏe khi làm công nhân nhà máy]]: Giãn 1–2 phút mỗi 30–60 phút, đủ đạm ở bữa ca, tập dây 2 buổi mỗi tuần.
+- [[Thoái hóa cột sống cổ và cứng cổ lâu ngày]]: Tập cổ vai 3–4 lần mỗi tuần. Tay vụng, đi loạng choạng thì khám sớm.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
