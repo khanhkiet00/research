@@ -67,4 +67,5 @@ tags: [chu-de]
 - [[Thở khi nâng tạ, đai lưng và phụ kiện gym]]: Thở ra lúc nặng nhất. Mua giày đế phẳng trước, đai lưng tính sau.
 - [[Tiêu cơ vân, thoát vị và chấn thương nặng khi tập]]: Nước tiểu màu trà sau buổi tập là cấp cứu. Ngã gục không đáp lại thì ép tim ngay.
 - [[Tập bằng dây kháng lực và trọng lượng cơ thể]]: Vẫn lên cơ nếu khó dần. Có bậc thang cho từng động tác, đừng bỏ phần kéo.
+- [[Đi bộ nhanh, leo dốc và đi bộ có tải]]: Xen kẽ 3 phút nhanh, 3 phút chậm. Áo tạ không thấy giữ được xương.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

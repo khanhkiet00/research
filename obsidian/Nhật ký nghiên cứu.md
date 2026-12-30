@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Leo cầu thang, đi bộ nhanh và đi bộ có tải: đi bộ sao cho lợi nhất
-2. Tập sức mạnh giúp gì cho sức khỏe ngoài cơ bắp: tuổi thọ, đường huyết, xương
-3. Ăn đủ màu: chất chống oxy hóa từ thức ăn so với viên uống
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập sức mạnh giúp gì cho sức khỏe ngoài cơ bắp: tuổi thọ, đường huyết, xương
+2. Ăn đủ màu: chất chống oxy hóa từ thức ăn so với viên uống
+3. Khô mắt, khô miệng và chăm mắt hằng ngày qua ăn uống, sinh hoạt
+4. Mỡ bụng: đo vòng eo, nguyên nhân và cách giảm
+5. Ăn uống và vận động cho người bận làm văn phòng: ví dụ một tuần thật
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -178,3 +180,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tiếng ồn, tai nghe và giữ thính lực]] (6 bài báo)
 - 30/12/2026: [[Tập bằng dây kháng lực và trọng lượng cơ thể]] (5 bài báo)
 - 30/12/2026: [[Collagen và dinh dưỡng cho gân, khớp]] (7 bài báo)
+- 30/12/2026: [[Đi bộ nhanh, leo dốc và đi bộ có tải]] (8 bài báo)
