@@ -166,4 +166,5 @@ tags: [chu-de]
 - [[Tập luyện khi uống thuốc huyết áp, mỡ máu]]: vẫn nên tập; chẹn beta thì đo sức theo cảm giác, không tự bỏ thuốc
 - [[Leo tường, trượt patin và môn thể thao mới]]: học cách té trước, giữ ngón tay, đeo bảo vệ cổ tay và mũ
 - [[Bóng rổ, bóng chuyền và tập bật nhảy]]: 2 buổi mỗi tuần, tiếp đất êm, giữ cổ chân và gân bánh chè
+- [[Chèo thuyền, máy chèo và đạp xe tại chỗ]]: ít nện khớp, chèo bằng chân, giữ lưng thẳng, yên đừng quá thấp
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
