@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập đôi chân khỏe để leo cầu thang và đứng lâu
-2. Đọc sách, sở thích và nghỉ ngơi chủ động
-3. Ăn uống và vận động khi bị viêm gan B hoặc gan yếu
-4. Vận động và ăn uống cho người viêm khớp dạng thấp, đau nhiều khớp
-5. Dậy sớm hay dậy muộn: kiểu ngủ và cách dời giờ ngủ
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đọc sách, sở thích và nghỉ ngơi chủ động
+2. Ăn uống và vận động khi bị viêm gan B hoặc gan yếu
+3. Vận động và ăn uống cho người viêm khớp dạng thấp, đau nhiều khớp
+4. Dậy sớm hay dậy muộn: kiểu ngủ và cách dời giờ ngủ
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -208,3 +207,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Nấu ăn cho một người]] (3 bài báo mới)
 - 30/12/2026: [[Leo núi, đi bộ đường dài và cắm trại]] (5 bài báo)
 - 30/12/2026: [[Ăn uống và vận động khi bệnh thận giai đoạn sớm]] (7 bài báo mới)
+- 30/12/2026: [[Chân khỏe để leo cầu thang và đứng lâu]] (5 bài báo mới)

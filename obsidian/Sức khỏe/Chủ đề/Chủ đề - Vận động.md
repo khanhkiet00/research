@@ -81,4 +81,5 @@ tags: [chu-de]
 - [[Số lần, số hiệp và nghỉ giữa hiệp]]: Cơ to thì 6–15 lần, gần mỏi, nghỉ 1,5–2 phút. Sức mạnh thì nặng hơn, ít lần hơn.
 - [[Kiểm tra trước khi tập khi có bệnh nền]]: Đa số vẫn nên tập, bắt đầu nhẹ. Có triệu chứng tim mạch thì khám trước.
 - [[Leo núi, đi bộ đường dài và cắm trại]]: Tập trước 6–8 tuần, chậm lúc xuống dốc, đi có nhóm, không đốt lửa trong lều.
+- [[Chân khỏe để leo cầu thang và đứng lâu]]: Đứng lên ngồi xuống, bước bậc, nhón gót. Khi đứng lâu thì đổi tư thế, đừng đứng yên.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
