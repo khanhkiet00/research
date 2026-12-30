@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Phình động mạch và suy tĩnh mạch sâu, vận động an toàn
-2. Cường giáp và nhân tuyến giáp, ăn uống và vận động
-3. Tập buổi tối và giấc ngủ của người tập gym
-4. Niềng răng, nhổ răng khôn và ăn uống
-5. Tập lệch hai bên, bên mạnh bên yếu
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Cường giáp và nhân tuyến giáp, ăn uống và vận động
+2. Tập buổi tối và giấc ngủ của người tập gym
+3. Niềng răng, nhổ răng khôn và ăn uống
+4. Tập lệch hai bên, bên mạnh bên yếu
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -361,3 +360,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Túi thừa đại tràng, ăn uống và vận động]] (10 bài báo mới)
 - 31/12/2026: [[Chấn động não khi chơi thể thao và quay lại tập]] (10 bài báo mới)
 - 31/12/2026: [[Tốc độ nâng, biên độ và tập tới kiệt sức]] (11 bài báo mới)
+- 31/12/2026: [[Phình động mạch và suy tĩnh mạch sâu, vận động an toàn]] (9 bài báo mới)
