@@ -131,4 +131,5 @@ tags: [chu-de]
 - [[Đau ngực, đau thành ngực hay đau tim]]: Ấn vào thấy đau không loại trừ được bệnh tim. Đau trên 10 phút, lan, vã mồ hôi thì gọi 115.
 - [[Khớp kêu và cứng khớp buổi sáng]]: Kêu mà không đau, không sưng thì cứ tập. Cứng trên 30 phút kèm sưng thì khám khớp.
 - [[Thoát vị bẹn, thoát vị rốn, tập luyện và sinh hoạt]]: Ít đau thì vẫn vận động, thở ra khi gắng sức. Khối cứng, đau, nôn thì cấp cứu.
+- [[Bệnh van tim, tim bẩm sinh và vận động]]: Bệnh nhẹ vẫn tập gần như bình thường. Choáng, tức ngực khi gắng sức thì ngưng và đi khám.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

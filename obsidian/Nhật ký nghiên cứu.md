@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bệnh van tim, tim bẩm sinh và vận động
-2. Thoái hóa khớp bàn tay và đau ngón tay
-3. Ngón chân cái vẹo, móng quặp và chai chân
-4. Ăn uống và vận động khi sống chung với HIV
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Thoái hóa khớp bàn tay và đau ngón tay
+2. Ngón chân cái vẹo, móng quặp và chai chân
+3. Ăn uống và vận động khi sống chung với HIV
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -307,3 +306,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Đau ngực, đau thành ngực hay đau tim]] (9 bài báo mới)
 - 31/12/2026: [[Khớp kêu và cứng khớp buổi sáng]] (7 bài báo mới)
 - 31/12/2026: [[Thoát vị bẹn, thoát vị rốn, tập luyện và sinh hoạt]] (8 bài báo mới)
+- 31/12/2026: [[Bệnh van tim, tim bẩm sinh và vận động]] (13 bài báo mới)
