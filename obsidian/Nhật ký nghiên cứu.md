@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nấm da, nấm móng và hắc lào ở người tập
-2. Vitamin A, C, E, K: thiếu và thừa
-3. Say nắng, kiệt sức vì nóng và làm việc trời nóng
-4. Viêm khớp vảy nến và viêm gân bám, ăn uống và vận động
-5. Ho gà, bạch hầu, viêm phổi và tiêm ngừa cho gia đình
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Vitamin A, C, E, K: thiếu và thừa
+2. Say nắng, kiệt sức vì nóng và làm việc trời nóng
+3. Viêm khớp vảy nến và viêm gân bám, ăn uống và vận động
+4. Ho gà, bạch hầu, viêm phổi và tiêm ngừa cho gia đình
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -343,3 +342,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Nhiễm giun sán và ăn uống an toàn]] (8 bài báo mới)
 - 31/12/2026: [[Thủy đậu, sởi, tay chân miệng và chăm trẻ ốm]] (7 bài báo mới)
 - 31/12/2026: [[Tiểu đường thai kỳ và tiền sản giật, ăn uống và vận động]] (10 bài báo mới)
+- 31/12/2026: [[Nấm da, nấm móng và hắc lào ở người tập]] (7 bài báo mới)
