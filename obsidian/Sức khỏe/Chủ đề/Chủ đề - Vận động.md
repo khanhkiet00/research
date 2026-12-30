@@ -155,4 +155,5 @@ tags: [chu-de]
 - [[Tập lệch hai bên, bên mạnh bên yếu]]: lệch vài phần trăm là thường; tập từng bên, bên yếu trước
 - [[Trí nhớ cơ, nghỉ tập bao lâu thì mất cơ]]: nghỉ 1 đến 2 tuần gần như không mất; bận thì giữ một buổi mỗi tuần, tạ vẫn nặng
 - [[Quay lại tập sau phẫu thuật thẩm mỹ]]: đi bộ từ ngày đầu, chưa nâng nặng 4 đến 6 tuần, theo mốc bác sĩ mổ
+- [[Võ thuật, boxing và ép cân, tập an toàn]]: đấm bao, đi quyền thì khỏe và khá an toàn; tránh đòn vào đầu và ép cân bằng mất nước
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

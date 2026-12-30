@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Võ thuật, boxing và ép cân, tập an toàn
-2. Khiêu vũ, aerobic và thái cực quyền
-3. Kiệt sức vì công việc và cách hồi phục
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Khiêu vũ, aerobic và thái cực quyền
+2. Kiệt sức vì công việc và cách hồi phục
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -370,3 +369,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Trí nhớ cơ, nghỉ tập bao lâu thì mất cơ]] (8 bài báo mới)
 - 31/12/2026: [[Bột whey và cách chọn đạm bổ sung]] (6 bài báo mới)
 - 31/12/2026: [[Quay lại tập sau phẫu thuật thẩm mỹ]] (12 bài báo mới)
+- 31/12/2026: [[Võ thuật, boxing và ép cân, tập an toàn]] (15 bài báo mới)
