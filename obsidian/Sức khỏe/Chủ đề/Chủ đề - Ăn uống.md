@@ -34,6 +34,7 @@ tags: [chu-de]
 - [[Tuyến giáp, i-ốt và ăn uống]]: Nấu bằng muối i-ốt, không lạm dụng rong biển. Thuốc giáp uống lúc đói, cách xa cà phê.
 - [[Ăn ngoài, đi chợ và đọc nhãn thực phẩm]]: Bớt nước dùng, thêm rau, so sánh đường và natri theo 100 g.
 - [[Nghệ, gừng, tỏi]]: Làm gia vị thì tốt. Viên nghệ liều cao hiếm khi gây hại gan, viên tỏi cẩn thận với thuốc chống đông.
+- [[Nấu ăn và bảo quản thức ăn an toàn]]: Tách sống và chín, nấu kỹ, cất lạnh trong 2 giờ. Cơm để ngoài qua đêm thì bỏ.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
