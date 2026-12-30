@@ -10,6 +10,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 ## Say tàu xe
 
+Xem đầy đủ: [[Say tàu xe và buồn nôn]].
+
 1. Ngồi **ghế trước**. Trên tàu thuyền thì ngồi giữa, tầng thấp. Trên máy bay thì ngồi gần cánh.
 2. **Nhìn ra xa**, về hướng xe chạy. Không đọc sách, không nhìn điện thoại.
 3. Mở cửa cho thoáng, tránh mùi xăng, thuốc lá.

@@ -29,4 +29,5 @@ tags: [chu-de]
 - [[Zona thần kinh và đau sau zona]]: Uống thuốc kháng virus trong 72 giờ, không đắp lá. Vắc xin giảm khoảng 95% nguy cơ trong thử nghiệm.
 - [[Liệt mặt và phục hồi]]: méo miệng thì gọi 115; liệt Bell cần thuốc trong 72 giờ và giữ ẩm mắt.
 - [[Dậy thì sớm, ăn uống và sinh hoạt]]: bé gái trước 8 tuổi, bé trai trước 9 tuổi thì đi khám; giữ cân, bớt nước ngọt, không cần cấm đậu nành.
+- [[Say tàu xe và buồn nôn]]: ngồi trước, nhìn xa, cất điện thoại; thuốc uống trước khi đi và không lái xe.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
