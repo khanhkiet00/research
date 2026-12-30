@@ -61,6 +61,6 @@ Dây thun kháng lực, chai nước, balo sách: cuốn tay, duỗi qua đầu,
 - [[Grip Strength and Mortality in 28 Countries (Lopez-Bueno 2022)]]
 - [[Handgrip Training and Blood Pressure (Liu RuiQi 2026)]]
 
-Bảng bài tập, cách làm đúng, số hiệp cho người mới, dấu hiệu nên để ý và phần cẩn thận là kiến thức chung.
+Bảng bài tập, cách làm đúng, cách bóp tay (30% sức, 2 phút, 4 lần), số hiệp cho người mới, dấu hiệu nên để ý và phần cẩn thận là kiến thức chung.
 
 ## Ghi chú của tôi
