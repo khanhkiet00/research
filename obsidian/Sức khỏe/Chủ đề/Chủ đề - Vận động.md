@@ -153,4 +153,5 @@ tags: [chu-de]
 - [[Tốc độ nâng, biên độ và tập tới kiệt sức]]: hạ 2–3 giây, đủ biên độ, chừa 1–3 lần; không cần kiệt sức
 - [[Phình động mạch và suy tĩnh mạch sâu, vận động an toàn]]: vẫn đi bộ, tập nhẹ; tránh nín thở gồng tạ nặng, giữ huyết áp
 - [[Tập lệch hai bên, bên mạnh bên yếu]]: lệch vài phần trăm là thường; tập từng bên, bên yếu trước
+- [[Trí nhớ cơ, nghỉ tập bao lâu thì mất cơ]]: nghỉ 1 đến 2 tuần gần như không mất; bận thì giữ một buổi mỗi tuần, tạ vẫn nặng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
