@@ -84,4 +84,5 @@ tags: [chu-de]
 - [[Chân khỏe để leo cầu thang và đứng lâu]]: Đứng lên ngồi xuống, bước bậc, nhón gót. Khi đứng lâu thì đổi tư thế, đừng đứng yên.
 - [[Viêm khớp dạng thấp và đau nhiều khớp]]: Thuốc là chính, tập an toàn và bớt đau. Cứng sáng trên 30–60 phút, sưng nhiều khớp thì khám sớm.
 - [[Sống khỏe sau đột quỵ và nhồi máu cơ tim]]: Không tự ngưng thuốc, tập phục hồi, ăn nhiều rau cá, bỏ thuốc lá.
+- [[Làm vườn và việc nhà có tính là vận động]]: Có tính khi thở nhanh hơn. Rửa chén, gấp đồ thì chỉ giúp bớt ngồi.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
