@@ -13,4 +13,5 @@ tags: [chu-de]
 - [[Chuẩn bị trước xét nghiệm máu và tiêm ngừa]]: Nghỉ tập nặng vài ngày trước khi xét nghiệm, vì men gan có thể cao giả. Trước khi tiêm thì ăn uống như thường.
 - [[Bạn bè, cô đơn và sức khỏe]]: Vài người gặp đều và một việc làm chung mỗi tuần. Ít gặp gỡ đi cùng nguy cơ tử vong cao hơn.
 - [[Tiếng ồn, tai nghe và giữ thính lực]]: Nghe không quá 60% âm lượng, 60 phút mỗi lần. Mất nghe đột ngột thì đi khám ngay trong ngày.
+- [[Khô mắt và khô miệng]]: Chớp mắt đủ, chườm ấm. Khô miệng thì xem lại thuốc đang uống. Khô cả hai trên 3 tháng nên đi khám.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Khô mắt, khô miệng và chăm mắt hằng ngày qua ăn uống, sinh hoạt
-2. Mỡ bụng: đo vòng eo, nguyên nhân và cách giảm
-3. Ăn uống và vận động cho người bận làm văn phòng: ví dụ một tuần thật
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Mỡ bụng: đo vòng eo, nguyên nhân và cách giảm
+2. Ăn uống và vận động cho người bận làm văn phòng: ví dụ một tuần thật
+3. Tập thể dục giờ nào trong ngày: sáng, chiều hay tối
+4. Cảm giác no, cơn thèm ngọt và cách giảm đường mà không khổ
+5. Mệt mỏi kéo dài: ngủ, ăn, vận động và khi nào cần đi khám
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -181,3 +183,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Đi bộ nhanh, leo dốc và đi bộ có tải]] (8 bài báo)
 - 30/12/2026: [[Lợi ích của tập sức mạnh ngoài cơ bắp]] (8 bài báo)
 - 30/12/2026: [[Ăn đủ màu và viên chống oxy hóa]] (4 bài báo)
+- 30/12/2026: [[Khô mắt và khô miệng]] (8 bài báo)
