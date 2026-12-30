@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Thoát vị bẹn, thoát vị rốn, tập luyện và sinh hoạt
 2. Bệnh van tim, tim bẩm sinh và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Thoái hóa khớp bàn tay và đau ngón tay
+4. Ngón chân cái vẹo, móng quặp và chai chân
+5. Ăn uống và vận động khi sống chung với HIV
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
