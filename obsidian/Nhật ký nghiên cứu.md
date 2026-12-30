@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Nổi mề đay kéo dài và sinh hoạt
 2. Chảy máu cam và khô mũi
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Viêm họng, amidan và ăn uống
+4. Gai cột sống và thoái hóa cột sống lưng
+5. Cận thị, thời gian ngoài trời và màn hình
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
