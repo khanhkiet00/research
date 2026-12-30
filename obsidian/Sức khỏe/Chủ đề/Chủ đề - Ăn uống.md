@@ -91,6 +91,7 @@ tags: [chu-de]
 - [[Dạ dày và thuốc giảm đau]]: Uống sau ăn không chặn được loét. Thử gel bôi hoặc paracetamol trước.
 - [[Ăn uống và vận động khi viêm loét đại tràng, Crohn]]: Khi ổn thì ăn đa dạng, ít đồ siêu chế biến. Bùng phát thì ăn mềm tạm thời. Đừng tự ngưng thuốc.
 - [[Ăn uống và vận động khi bị lao hoặc sau viêm phổi]]: Uống thuốc đủ ngày, ăn đủ để tăng cân lại, đi bộ tăng dần. Ho trên 2 tuần thì xét nghiệm lao.
+- [[Người cao tuổi ăn kém và sụt cân]]: Sụt trên 5% trong 6–12 tháng thì đi khám. Ăn 5–6 bữa nhỏ, làm đậm món quen, tập nhẹ để giữ cơ.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
