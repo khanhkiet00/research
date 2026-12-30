@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ngón chân cái vẹo, móng quặp và chai chân
-2. Ăn uống và vận động khi sống chung với HIV
-3. Hẹp ống sống thắt lưng, đi bộ và tập luyện
-4. Không dung nạp lactose và gluten
-5. Bệnh cơ tim phì đại, viêm cơ tim và tập luyện
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn uống và vận động khi sống chung với HIV
+2. Hẹp ống sống thắt lưng, đi bộ và tập luyện
+3. Không dung nạp lactose và gluten
+4. Bệnh cơ tim phì đại, viêm cơ tim và tập luyện
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -310,3 +309,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Thoát vị bẹn, thoát vị rốn, tập luyện và sinh hoạt]] (8 bài báo mới)
 - 31/12/2026: [[Bệnh van tim, tim bẩm sinh và vận động]] (13 bài báo mới)
 - 31/12/2026: [[Thoái hóa khớp bàn tay và đau ngón tay]] (12 bài báo mới)
+- 31/12/2026: [[Ngón chân cái vẹo, móng quặp và chai chân]] (9 bài báo mới)

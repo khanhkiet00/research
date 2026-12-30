@@ -45,7 +45,7 @@ Thường đỡ dần trong vài tháng. Chưa đỡ sau 6–8 tuần thì đi k
 - **Phồng rộp:** vớ khô, vừa chân, dán băng chỗ hay cọ. Bóng nước nhỏ thì để nguyên, che lại.
 - **Móng chân:** cắt ngang, không cắt sâu vào khóe.
 - **Nấm kẽ chân:** rửa, lau khô kẽ ngón, thay vớ mỗi ngày, bôi thuốc kháng nấm đủ thời gian ghi trên hộp.
-- **Chai chân:** ngâm ấm rồi chà nhẹ. Không tự cắt bằng dao lam.
+- **Chai chân:** ngâm ấm rồi chà nhẹ. Không tự cắt bằng dao lam. Xem thêm [[Ngón chân cái vẹo, móng quặp và chai chân]].
 
 ## Nếu bị tiểu đường
 
