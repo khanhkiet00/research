@@ -16,4 +16,5 @@ tags: [chu-de]
 - [[Khô mắt và khô miệng]]: Chớp mắt đủ, chườm ấm. Khô miệng thì xem lại thuốc đang uống. Khô cả hai trên 3 tháng nên đi khám.
 - [[Mệt mỏi kéo dài]]: Thường do ngủ, căng thẳng, tâm trạng. Sửa cơ bản 2–4 tuần, có dấu hiệu báo động thì đi khám.
 - [[Đọc kết quả xét nghiệm máu]]: Một số lệch nhẹ chưa phải bệnh. Xem lệch bao nhiêu, có lặp lại không, so với kết quả cũ.
+- [[Đọc sách, sở thích và nghỉ ngơi]]: 20–30 phút mỗi ngày cho việc mình thích, để điện thoại ở phòng khác.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
