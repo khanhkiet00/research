@@ -21,7 +21,7 @@ Thuộc [[Chủ đề - Vận động]]
 | **Nâng ngực** | Ngày 1 | Tuần 2 đến 5 | Chân: tuần 3 đến 4. **Ngực, đẩy, xà: từ tuần 6** |
 | **Căng da bụng** | Ngày 1, hơi khom | Tuần 4 | Sau 6 đến 8 tuần, cơ bụng tập sau cùng |
 
-Các nhóm bác sĩ cho mốc rất khác nhau. Sau nâng ngực, có nơi cho tập nhẹ từ ngày 10, có nơi đợi tới tuần 5. Sau căng da bụng, trung bình **5 đến 6 tuần** mới đi được số bước như cũ.
+Các nhóm bác sĩ cho mốc rất khác nhau, và hai bài cho mốc sớm sau nâng ngực có liên quan tiền bạc với hãng làm túi. Sau nâng ngực, có nơi cho tập nhẹ từ ngày 10, có nơi đợi tới tuần 5. Sau căng da bụng, trung bình **5 đến 6 tuần** mới đi được số bước như cũ.
 
 ## Tập lại thế nào
 
@@ -66,7 +66,7 @@ Mổ không thay được tập luyện. Hút mỡ không chữa béo phì, và 
 - [[Steps After Tummy Tuck (Abbott 2025)]]
 - [[Fast Recovery After Breast Surgery (Stahl 2023)]]
 - [[Breast Implant Case Series (Pittman 2026)]]
-- [[Breast Surgery After Weight-Loss Drugs (Deva 2026)]]
+- [[Breast Surgery After Weight-Loss Drugs (Nahabedian 2026)]]
 - [[Core Exercise After Belly Surgery (Perrodin 2023)]]
 - [[Activity After Belly Surgery (Schaaf 2021)]]
 - [[Getting Ready for Cosmetic Surgery (Malek 2026)]]

@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Với kỹ thuật ít xâm lấn, nhóm này cho tập nhẹ sau 10 ngày và sinh hoạt bình thường sau 3 tuần.
 
-**Loại bằng chứng và giới hạn:** Kinh nghiệm của vài bác sĩ với một loại túi, không áp dụng cho mọi ca.
+**Loại bằng chứng và giới hạn:** Kinh nghiệm của vài bác sĩ với một loại túi, không áp dụng cho mọi ca. Nhiều tác giả nhận tiền hoặc có cổ phần của hãng làm túi này.
 
 Khái niệm: [[Quay lại tập sau phẫu thuật thẩm mỹ]]
 
