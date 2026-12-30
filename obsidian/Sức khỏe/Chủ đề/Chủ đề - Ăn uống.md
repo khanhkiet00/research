@@ -123,6 +123,7 @@ tags: [chu-de]
 - [[Xả cơ, siết cơ và ngày ăn thả]]: dư ít, siết chậm, đủ đạm, vẫn nâng tạ; ngày ăn thả không "đánh thức trao đổi chất"
 - [[Tinh bột quanh buổi tập và tập khi ăn keto]]: tập dưới một tiếng thì không cần canh; keto vẫn nâng được nhưng LDL hay tăng
 - [[Ăn uống và vận động sau ghép thận, ghép gan]]: ăn chín, tránh bưởi và thuốc nam, giữ cân, đi bộ sớm
+- [[Bột whey và cách chọn đạm bổ sung]]: chỉ cần khi ăn chưa đủ đạm; chọn loại ít nhất 20 g đạm mỗi 30 g bột, có kiểm nghiệm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

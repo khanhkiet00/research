@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bột whey và cách chọn đạm bổ sung
-2. Quay lại tập sau phẫu thuật thẩm mỹ
-3. Võ thuật, boxing và ép cân, tập an toàn
-4. Khiêu vũ, aerobic và thái cực quyền
-5. Kiệt sức vì công việc và cách hồi phục
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Quay lại tập sau phẫu thuật thẩm mỹ
+2. Võ thuật, boxing và ép cân, tập an toàn
+3. Khiêu vũ, aerobic và thái cực quyền
+4. Kiệt sức vì công việc và cách hồi phục
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -370,3 +369,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tinh bột quanh buổi tập và tập khi ăn keto]] (12 bài báo mới)
 - 31/12/2026: [[Ăn uống và vận động sau ghép thận, ghép gan]] (13 bài báo mới)
 - 31/12/2026: [[Trí nhớ cơ, nghỉ tập bao lâu thì mất cơ]] (8 bài báo mới)
+- 31/12/2026: [[Bột whey và cách chọn đạm bổ sung]] (6 bài báo mới)
