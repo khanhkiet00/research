@@ -134,4 +134,5 @@ tags: [chu-de]
 - [[Bệnh van tim, tim bẩm sinh và vận động]]: Bệnh nhẹ vẫn tập gần như bình thường. Choáng, tức ngực khi gắng sức thì ngưng và đi khám.
 - [[Thoái hóa khớp bàn tay và đau ngón tay]]: Tập tay nhẹ, nẹp gốc ngón cái đủ lâu, chườm nóng, dùng đồ mở nắp.
 - [[Ngón chân cái vẹo, móng quặp và chai chân]]: Giày mũi rộng trước đã, rồi miếng tách ngón và tập chân. Tiểu đường thì đừng tự cắt.
+- [[Hẹp ống sống thắt lưng, đi bộ và tập luyện]]: Đi thì tê chân, cúi thì đỡ. Tập có hướng dẫn 3 tháng, bí tiểu hoặc tê vùng yên ngựa thì cấp cứu.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

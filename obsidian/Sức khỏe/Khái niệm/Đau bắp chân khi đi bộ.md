@@ -47,6 +47,7 @@ Có người bị cả hai. Chuột rút ban đêm, đau sau tập lạ là chuy
 
 ## Hẹp ống sống
 
+- Lịch tập đầy đủ ở [[Hẹp ống sống thắt lưng, đi bộ và tập luyện]].
 - **Đạp xe tại chỗ** hơi cúi người 10–30 phút, đi bộ **từng đoạn ngắn**, ngồi nghỉ trước khi đau nhiều.
 - **Mỗi ngày:** nằm kéo gối về ngực 5 × 20 giây, gập người khi ngồi 10 lần, cầu mông 3 × 10, tập bụng nhẹ.
 - Tránh ưỡn lưng lâu, đứng lâu. Bậc kê chân khi đứng nấu ăn.
