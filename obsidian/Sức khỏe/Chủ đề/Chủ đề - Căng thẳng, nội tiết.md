@@ -22,4 +22,5 @@ tags: [chu-de]
 - [[Đau khớp hàm và nghiến răng]]: Môi khép, răng hở. Ăn mềm vài ngày, chườm ấm, bỏ nhai kẹo cao su.
 - [[Sống khỏe khi làm việc tại nhà]]: Giờ bắt đầu và giờ tắt máy cố định, đi bộ trước khi làm, ăn trưa rời bàn, kê cao laptop.
 - [[Sức khỏe cho sinh viên sống xa nhà]]: Nồi cơm điện và 5 món tủ, ngủ đều giờ, vận động miễn phí, có vài người để dựa vào.
+- [[Sa sút trí tuệ, vận động, ăn uống và người chăm]]: Nếp ngày đều đặn, tập nhẹ, ăn cùng nhau. Lú lẫn tăng nhanh thì khám trong ngày. Người chăm phải được nghỉ.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

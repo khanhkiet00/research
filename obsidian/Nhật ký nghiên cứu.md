@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Vận động và ăn uống khi bị sa sút trí tuệ, cho người chăm
-2. Ăn uống và tập luyện cho người chạy đường dài, half marathon
-3. Đau vùng xương cụt và ngồi lâu khó chịu
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn uống và tập luyện cho người chạy đường dài, half marathon
+2. Đau vùng xương cụt và ngồi lâu khó chịu
+3. Sức khỏe cho giáo viên và người đứng lớp
+4. Ăn uống và vận động khi bị rối loạn ăn uống, ám ảnh cân nặng
+5. Sức khỏe cho người làm đêm lâu năm: bảo vệ, y tá
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -277,3 +279,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Người cao tuổi ăn kém và sụt cân]] (7 bài báo mới)
 - 31/12/2026: [[Sức khỏe cho thợ xây và người làm việc trên cao]] (8 bài báo mới)
 - 31/12/2026: [[Polyp và phòng ung thư đại tràng]] (9 bài báo mới)
+- 31/12/2026: [[Sa sút trí tuệ, vận động, ăn uống và người chăm]] (8 bài báo mới)
