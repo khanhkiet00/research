@@ -109,4 +109,5 @@ tags: [chu-de]
 - [[Tập luyện khi khiếm thị hoặc khiếm thính]]: Chỗ quen, đường trống, chỉ dẫn bằng giọng hoặc bằng hình. Đừng quên tập thăng bằng.
 - [[Đông cứng khớp vai]]: Đang đau nhiều thì tập nhẹ, bớt đau mới kéo giãn mạnh. Nên kiểm tra đường huyết và tuyến giáp.
 - [[Tập lại sau bó bột và teo cơ]]: Còn bột thì cử động ngón và tập bên lành. Tháo bột thì cử động trước, sức mạnh sau.
+- [[Sức khỏe cho người làm bếp, bán hàng và phục vụ]]: Bật hút khói trước khi nấu, uống nước đều, ăn trước ca, đổi chân mỗi 30 phút.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
