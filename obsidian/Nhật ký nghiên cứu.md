@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Viêm họng, amidan và ăn uống
-2. Gai cột sống và thoái hóa cột sống lưng
-3. Cận thị, thời gian ngoài trời và màn hình
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Gai cột sống và thoái hóa cột sống lưng
+2. Cận thị, thời gian ngoài trời và màn hình
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -328,3 +327,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tiền tiểu đường, ăn uống và vận động]] (10 bài báo mới)
 - 31/12/2026: [[Nổi mề đay kéo dài và sinh hoạt]] (8 bài báo mới)
 - 31/12/2026: [[Chảy máu cam và khô mũi]] (9 bài báo mới)
+- 31/12/2026: [[Viêm họng, amidan và ăn uống]] (8 bài báo mới)
