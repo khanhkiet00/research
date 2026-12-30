@@ -10,11 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác.
 
-1. Chi phí và cách mua thuốc trị mụn an toàn ở Việt Nam
-2. Ánh sáng xanh, laser và quang động trị mụn
-3. Mụn ở người lớn: vì sao sau 25 tuổi vẫn bị
-4. Di truyền và mụn: phần nào không đổi được
-5. Thời tiết nóng ẩm và mụn
+1. Di truyền và mụn: phần nào không đổi được
+2. Thời tiết nóng ẩm và mụn
+3. Mụn do thuốc và do tập gym: whey, creatine, steroid
+4. Thói quen sờ mặt, nặn mụn và cách bỏ
+5. Khi nào mụn cần đi khám gấp: các dạng nặng
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
@@ -46,3 +46,6 @@ Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác
 - 30/12/2026: [[Phối hoạt chất trị mụn]] (3 bài báo)
 - 30/12/2026: [[Kẽm, omega-3, probiotic]] (3 bài báo)
 - 30/12/2026: [[Nhãn non-comedogenic]] (2 bài báo)
+- 30/12/2026: [[Mua thuốc trị mụn an toàn]] (2 bài báo)
+- 30/12/2026: [[Ánh sáng và laser trị mụn]] (3 bài báo)
+- 30/12/2026: [[Mụn ở người lớn]] (3 bài báo)
