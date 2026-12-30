@@ -25,4 +25,5 @@ tags: [chu-de]
 - [[Đạp xe, bơi lội và nhảy dây]]: Chọn môn mình thích. Đạp xe và bơi nhẹ cho khớp, nhảy dây tốn ít thời gian.
 - [[Mỏi mắt khi dùng máy tính]]: Màn hình cách 50–70 cm, nghỉ thường xuyên, chớp mắt. Kính chống ánh sáng xanh không cần thiết.
 - [[Bỏ thuốc lá]]: Hỗ trợ cộng thuốc giúp bỏ dễ hơn nhiều. Thuốc lá điện tử không an toàn và đã bị cấm.
+- [[Tập khi trời nóng]]: Tập lúc mát, tăng dần 1–2 tuần, uống theo cơn khát. Sốc nhiệt thì làm mát ngay rồi gọi 115.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
