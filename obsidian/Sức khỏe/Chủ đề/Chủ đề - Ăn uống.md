@@ -117,6 +117,7 @@ tags: [chu-de]
 - [[Xơ vữa động mạch và canxi mạch vành, ăn uống và vận động]]: hạ LDL, huyết áp, bỏ thuốc lá; điểm canxi 0 không loại hẳn bệnh
 - [[Mật ong, rong biển và nấm ăn, có gì đáng ăn]]: nấm chợ ăn thường được, tảo bẹ rất nhiều i-ốt, mật ong vẫn là đường
 - [[Viêm nha chu, tiểu đường và tim mạch]]: chữa nướu giúp đường huyết tốt hơn một chút, chưa chắc giảm nhồi máu
+- [[Đau bụng cấp, viêm ruột thừa và viêm gan A]]: đau chuyển xuống bụng dưới bên phải thì đi viện trong ngày; sò ốc phải chín hẳn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
