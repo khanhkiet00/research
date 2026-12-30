@@ -55,4 +55,5 @@ tags: [chu-de]
 - [[Tập tay, vai và cầm nắm]]: Thêm 2–3 bài nhỏ cuối buổi. Xách tạ đi bộ để nắm chắc hơn.
 - [[Đau thần kinh tọa và thoát vị đĩa đệm]]: Phần lớn không cần mổ. Bí tiểu, tê vùng yên ngựa, yếu chân thì đi cấp cứu.
 - [[Lịch tập gym 12 tuần]]: Ba buổi toàn thân mỗi tuần, ghi sổ, tăng tạ dần. Tuần 12 tập nhẹ.
+- [[Ngày nghỉ và hồi phục cơ]]: Ngủ đủ, ăn đủ, 1–2 ngày không tập nặng. Bận thì tập hai ngày liền cũng được.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
