@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Sữa bò, sữa đậu nành và sữa hạt, chọn loại nào
 2. Mì gói, bánh mì và bữa ăn nhanh
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Detox, thải độc và nhịn ăn thanh lọc
+4. BMI, cân điện tử và cách đo mỡ cơ thể
+5. Nước ép, sinh tố và nước dừa
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
