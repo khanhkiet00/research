@@ -7,6 +7,7 @@ tags: [chu-de]
 - [[Sống khỏe]]: Vài thói quen cơ bản cộng lại có tác dụng lớn hơn mọi thực phẩm bổ sung.
 - [[Kiểu ăn]]: Cả bữa ăn quan trọng hơn từng món. Kiểu Địa Trung Hải gồm nhiều rau, đậu, cá, ngũ cốc nguyên hạt và dầu ô liu, là kiểu được nghiên cứu kỹ nhất cho tim mạch.
 - [[Rau giàu dinh dưỡng]]: Rau lá xanh đậm giàu chất nhất trên mỗi calo. Ăn đủ khoảng 240 g rau mỗi ngày và đổi nhiều màu.
+- [[Thực đơn một tuần kiểu Việt]]: Nửa đĩa rau, một phần tư đạm, một phần tư cơm, nêm nhạt.
 - [[Đạm cho người lớn tuổi]]: Khoảng 1,0–1,2 g mỗi kg cân nặng mỗi ngày, chia đều ba bữa. Bệnh thận phải hỏi bác sĩ.
 - [[Đường và sữa]]: Đồ ăn làm đường huyết tăng nhanh có thể góp phần gây mụn ở một số người, qua insulin và IGF-1. Bằng chứng về sữa còn trái ngược.
 - [[Chất xơ]]: Có trong rau, đậu, trái cây và ngũ cốc nguyên hạt. Người ăn nhiều hơn có tỷ lệ tử vong thấp hơn trong các nghiên cứu theo dõi.
