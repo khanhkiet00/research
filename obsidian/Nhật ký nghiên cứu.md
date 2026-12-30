@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nội tạng, hải sản và đồ sống: bổ gì, rủi ro gì
-2. Tập theo nhóm, bạn tập và đồng hồ đếm bước có giúp đi đều không
-3. Tê tay, hội chứng ống cổ tay và đau ngón tay khi gõ máy
-4. Ăn uống cho trẻ em: biếng ăn, sữa và chiều cao
-5. Món Việt quen thuộc nấu lành hơn: kho, chiên, nướng, lẩu
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập theo nhóm, bạn tập và đồng hồ đếm bước có giúp đi đều không
+2. Tê tay, hội chứng ống cổ tay và đau ngón tay khi gõ máy
+3. Ăn uống cho trẻ em: biếng ăn, sữa và chiều cao
+4. Món Việt quen thuộc nấu lành hơn: kho, chiên, nướng, lẩu
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -160,3 +159,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tính calo và đạm cho bản thân]] (6 bài báo)
 - 30/12/2026: [[Đau gót chân, gân gót và cổ chân]] (6 bài báo)
 - 30/12/2026: [[Nước mắm, nước chấm và gia vị Việt]] (7 bài báo)
+- 30/12/2026: [[Nội tạng, hải sản và đồ sống]] (6 bài báo)

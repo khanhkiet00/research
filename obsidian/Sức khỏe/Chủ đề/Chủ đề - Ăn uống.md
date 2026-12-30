@@ -47,6 +47,7 @@ tags: [chu-de]
 - [[Nguồn đạm hợp túi tiền]]: Trứng, đậu phụ, ức gà, cá nhỏ là đủ. Đậu nành không thua đạm sữa.
 - [[Tính calo và đạm cho bản thân]]: Đoán một con số, đong bằng bàn tay, rồi sửa theo cân nặng sau 2–3 tuần.
 - [[Nước mắm, nước chấm và gia vị Việt]]: Một muỗng canh nước mắm đã khoảng 3,5–4 g muối. Pha loãng, chấm nhẹ tay.
+- [[Nội tạng, hải sản và đồ sống]]: Bỏ hẳn tiết canh, gỏi cá nước ngọt và hàu sống. Rượu và chanh không diệt được sán.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
