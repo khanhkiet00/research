@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hội chứng ruột kích thích và ăn ít FODMAP
-2. Đi xe máy, kẹt xe và đi làm bằng xe đạp hoặc đi bộ
-3. Hội chứng buồng trứng đa nang: ăn uống và vận động
-4. Đau bụng kinh và tập luyện theo chu kỳ kinh nguyệt
-5. Loét dạ dày, vi khuẩn HP và ăn uống
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đi xe máy, kẹt xe và đi làm bằng xe đạp hoặc đi bộ
+2. Hội chứng buồng trứng đa nang: ăn uống và vận động
+3. Đau bụng kinh và tập luyện theo chu kỳ kinh nguyệt
+4. Loét dạ dày, vi khuẩn HP và ăn uống
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -229,3 +228,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ăn dặm cho bé 6 đến 12 tháng]] (7 bài báo mới)
 - 31/12/2026: [[Rung nhĩ, hồi hộp tim và vận động]] (7 bài báo mới)
 - 31/12/2026: [[Ăn uống khi mang thai]] (8 bài báo mới)
+- 31/12/2026: [[Hội chứng ruột kích thích]] (6 bài báo mới)
