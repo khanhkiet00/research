@@ -42,6 +42,7 @@ tags: [chu-de]
 - [[Magie, kali và chuột rút]]: Bị chuột rút thì kéo giãn ngay. Viên magie chưa chắc giúp. Bệnh thận thì không tự uống.
 - [[Sữa chua và đồ lên men]]: Sữa chua không đường mỗi ngày. Dưa muối, kim chi, mắm thì ăn ít vì mặn.
 - [[Cơm, bún, phở và khoai]]: Không cần bỏ cơm. Bớt lượng, thêm rau và đạm, bớt khoai tây chiên.
+- [[Hộp cơm và nấu sẵn cho cả tuần]]: Nấu 2 lần mỗi tuần. Nửa hộp rau, một phần tư đạm, một phần tư tinh bột.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
