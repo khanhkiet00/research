@@ -113,6 +113,7 @@ tags: [chu-de]
 - [[Nhiễm giun sán và ăn uống an toàn]]: nấu chín, rửa tay, mang dép; chanh và rượu không giết được sán; giun kim thì cả nhà uống hai liều cách 14 ngày.
 - [[Tiểu đường thai kỳ và tiền sản giật, ăn uống và vận động]]: chia nhỏ tinh bột, đi bộ sau bữa ăn; đau đầu, mờ mắt, huyết áp cao thì đi viện ngay.
 - [[Vitamin A, C, E, K, thiếu và thừa]]: ăn đủ rau quả là đủ, viên A và E liều cao có thể hại
+- [[Chàm, viêm da cơ địa và da khô, sinh hoạt và ăn uống]]: bôi dưỡng ẩm mỗi ngày, đa số không cần kiêng ăn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
