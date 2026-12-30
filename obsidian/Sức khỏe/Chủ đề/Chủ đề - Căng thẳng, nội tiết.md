@@ -32,4 +32,5 @@ tags: [chu-de]
 - [[Say tàu xe và buồn nôn]]: ngồi trước, nhìn xa, cất điện thoại; thuốc uống trước khi đi và không lái xe.
 - [[Nổi mề đay kéo dài và sinh hoạt]]: phần lớn không do món ăn; uống thuốc không gây ngủ đều mỗi ngày, tránh NSAID; mề đay do lạnh không bơi một mình.
 - [[Chảy máu cam và khô mũi]]: cúi ra trước, bóp phần mềm của mũi đủ 10 đến 15 phút; hay bị thì giữ mũi ẩm, đừng ngoáy.
+- [[Cận thị, thời gian ngoài trời và màn hình]]: trẻ ra ngoài khoảng 2 giờ mỗi ngày để phòng cận; đã cận thì đeo kính đúng độ; chớp sáng, màn che phải khám gấp.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

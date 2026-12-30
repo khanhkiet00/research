@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cận thị, thời gian ngoài trời và màn hình
-2. Hôi miệng, nấc cụt và ợ hơi
-3. Đau mắt đỏ, chắp lẹo và kính áp tròng
-4. Huyết áp thấp, ăn uống và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hôi miệng, nấc cụt và ợ hơi
+2. Đau mắt đỏ, chắp lẹo và kính áp tròng
+3. Huyết áp thấp, ăn uống và vận động
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -331,3 +330,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Chảy máu cam và khô mũi]] (9 bài báo mới)
 - 31/12/2026: [[Viêm họng, amidan và ăn uống]] (8 bài báo mới)
 - 31/12/2026: [[Gai cột sống và thoái hóa cột sống lưng]] (7 bài báo mới)
+- 31/12/2026: [[Cận thị, thời gian ngoài trời và màn hình]] (12 bài báo mới)
