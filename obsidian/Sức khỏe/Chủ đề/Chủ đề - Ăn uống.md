@@ -32,6 +32,7 @@ tags: [chu-de]
 - [[Nước tăng lực và nước thể thao]]: Tập dưới 1 giờ thì nước lọc là đủ. Trẻ em không uống nước tăng lực.
 - [[Ăn uống khi bị cảm, sốt, tiêu chảy]]: Bù nước là chính, oresol pha đúng gói. Mật ong không cho trẻ dưới 1 tuổi.
 - [[Tuyến giáp, i-ốt và ăn uống]]: Nấu bằng muối i-ốt, không lạm dụng rong biển. Thuốc giáp uống lúc đói, cách xa cà phê.
+- [[Ăn ngoài, đi chợ và đọc nhãn thực phẩm]]: Bớt nước dùng, thêm rau, so sánh đường và natri theo 100 g.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
