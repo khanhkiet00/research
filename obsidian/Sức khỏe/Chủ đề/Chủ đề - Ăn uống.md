@@ -121,6 +121,7 @@ tags: [chu-de]
 - [[Túi thừa đại tràng, ăn uống và vận động]]: không cần kiêng hạt hay bắp; ăn đủ xơ, vận động, tránh thuốc giảm đau NSAID thường xuyên
 - [[Niềng răng, nhổ răng khôn và ăn uống]]: ăn mềm và nguội, không ống hút, không hút thuốc; niềng thì ít đường, chải sau mỗi bữa
 - [[Xả cơ, siết cơ và ngày ăn thả]]: dư ít, siết chậm, đủ đạm, vẫn nâng tạ; ngày ăn thả không "đánh thức trao đổi chất"
+- [[Tinh bột quanh buổi tập và tập khi ăn keto]]: tập dưới một tiếng thì không cần canh; keto vẫn nâng được nhưng LDL hay tăng
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
