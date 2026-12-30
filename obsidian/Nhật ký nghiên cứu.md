@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thói quen buổi tối: ăn, tắm, thư giãn trước khi ngủ
-2. Mất nước và bù nước: dấu hiệu, nước tiểu, oresol
-3. Sức bền cơ và sức mạnh: tập mấy lần, nghỉ bao lâu giữa hiệp
-4. Ăn uống khi làm việc nặng và làm ngoài trời
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Mất nước và bù nước: dấu hiệu, nước tiểu, oresol
+2. Sức bền cơ và sức mạnh: tập mấy lần, nghỉ bao lâu giữa hiệp
+3. Ăn uống khi làm việc nặng và làm ngoài trời
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -199,3 +198,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Đau cổ tay và đau trước gối khi tập gym]] (6 bài báo mới)
 - 30/12/2026: [[Hiểu lầm hay gặp về tập gym]] (6 bài báo mới)
 - 30/12/2026: [[Đọc kết quả xét nghiệm máu]] (5 bài báo mới)
+- 30/12/2026: [[Thói quen buổi tối trước khi ngủ]] (6 bài báo mới)
