@@ -137,4 +137,5 @@ tags: [chu-de]
 - [[Hẹp ống sống thắt lưng, đi bộ và tập luyện]]: Đi thì tê chân, cúi thì đỡ. Tập có hướng dẫn 3 tháng, bí tiểu hoặc tê vùng yên ngựa thì cấp cứu.
 - [[Bệnh cơ tim phì đại, viêm cơ tim và tập luyện]]: phì đại thì tập nhẹ đến vừa sau khi khám; viêm cơ tim thì nghỉ 3 đến 6 tháng.
 - [[Trật khớp vai và khớp lỏng lẻo, tập luyện]]: không tự nắn; người trẻ dễ trật lại; khớp lỏng thì tập mạnh, đừng ép dẻo.
+- [[Tê chân và bệnh thần kinh ngoại biên]]: thử đường huyết và B12; đừng uống B6 liều cao kéo dài; tập thăng bằng, soi chân mỗi tối.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

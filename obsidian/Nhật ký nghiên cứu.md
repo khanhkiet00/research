@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tê chân và bệnh thần kinh ngoại biên
-2. Trẻ thừa cân, béo phì: ăn uống và vận động
-3. Dị ứng thức ăn
-4. Liệt mặt và phục hồi
-5. Dậy thì sớm, ăn uống và sinh hoạt
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Trẻ thừa cân, béo phì: ăn uống và vận động
+2. Dị ứng thức ăn
+3. Liệt mặt và phục hồi
+4. Dậy thì sớm, ăn uống và sinh hoạt
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -316,3 +315,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Không dung nạp lactose và gluten]] (12 bài báo mới)
 - 31/12/2026: [[Bệnh cơ tim phì đại, viêm cơ tim và tập luyện]] (8 bài báo mới)
 - 31/12/2026: [[Trật khớp vai và khớp lỏng lẻo, tập luyện]] (11 bài báo mới)
+- 31/12/2026: [[Tê chân và bệnh thần kinh ngoại biên]] (11 bài báo mới)
