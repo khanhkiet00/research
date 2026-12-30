@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập thể dục giờ nào trong ngày: sáng, chiều hay tối
-2. Cảm giác no, cơn thèm ngọt và cách giảm đường mà không khổ
-3. Mệt mỏi kéo dài: ngủ, ăn, vận động và khi nào cần đi khám
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Cảm giác no, cơn thèm ngọt và cách giảm đường mà không khổ
+2. Mệt mỏi kéo dài: ngủ, ăn, vận động và khi nào cần đi khám
+3. Tư thế đứng, ngồi và gù lưng: có cần sửa không, tập gì
+4. Ăn cay, đồ nướng, đồ chiên và thịt chế biến: hại tới đâu, nấu sao cho đỡ
+5. Kiểm tra thể lực tại nhà: tự đo sức mạnh, sức bền, độ dẻo
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -184,3 +186,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Khô mắt và khô miệng]] (8 bài báo)
 - 30/12/2026: [[Mỡ bụng và vòng eo]] (5 bài báo)
 - 30/12/2026: [[Một tuần khỏe cho người làm văn phòng]] (5 bài báo)
+- 30/12/2026: [[Tập giờ nào trong ngày]] (8 bài báo)

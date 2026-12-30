@@ -70,4 +70,5 @@ tags: [chu-de]
 - [[Đi bộ nhanh, leo dốc và đi bộ có tải]]: Xen kẽ 3 phút nhanh, 3 phút chậm. Áo tạ không thấy giữ được xương.
 - [[Lợi ích của tập sức mạnh ngoài cơ bắp]]: Một tới hai giờ mỗi tuần là đủ cho sức khỏe. Giúp đường huyết, tâm trạng và xương.
 - [[Một tuần khỏe cho người làm văn phòng]]: Hai buổi tạ ngắn, đứng dậy mỗi giờ, nấu sẵn bữa trưa. Bàn đứng cần đi kèm nhắc nhở.
+- [[Tập giờ nào trong ngày]]: Giờ giữ được đều là giờ tốt nhất. Sáng, chiều, tối chưa thấy hơn kém rõ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
