@@ -57,4 +57,5 @@ tags: [chu-de]
 - [[Lịch tập gym 12 tuần]]: Ba buổi toàn thân mỗi tuần, ghi sổ, tăng tạ dần. Tuần 12 tập nhẹ.
 - [[Ngày nghỉ và hồi phục cơ]]: Ngủ đủ, ăn đủ, 1–2 ngày không tập nặng. Bận thì tập hai ngày liền cũng được.
 - [[Tập lại khi đang đau hoặc nghỉ lâu]]: Nghỉ 1–3 tháng thì bắt đầu khoảng một nửa tạ cũ. Đau 0–3 điểm và hết trong 24 giờ thì tập tiếp.
+- [[Đau gót chân, gân gót và cổ chân]]: Chữa chủ yếu bằng tập khoảng 3 tháng. Nghe "bụp" sau gót thì đi khám ngay.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

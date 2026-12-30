@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau bàn chân, gót chân và cổ chân khi đi lại nhiều
-2. Nước mắm, nước chấm và gia vị Việt: muối, đường và cách bớt
-3. Nội tạng, hải sản và đồ sống: bổ gì, rủi ro gì
-4. Tập theo nhóm, bạn tập và đồng hồ đếm bước có giúp đi đều không
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nước mắm, nước chấm và gia vị Việt: muối, đường và cách bớt
+2. Nội tạng, hải sản và đồ sống: bổ gì, rủi ro gì
+3. Tập theo nhóm, bạn tập và đồng hồ đếm bước có giúp đi đều không
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -157,3 +156,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Phòng ngủ, nệm và gối]] (6 bài báo)
 - 30/12/2026: [[Tập lại khi đang đau hoặc nghỉ lâu]] (4 bài báo)
 - 30/12/2026: [[Tính calo và đạm cho bản thân]] (6 bài báo)
+- 30/12/2026: [[Đau gót chân, gân gót và cổ chân]] (6 bài báo)
