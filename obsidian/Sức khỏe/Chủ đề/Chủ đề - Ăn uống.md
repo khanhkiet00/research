@@ -14,6 +14,7 @@ tags: [chu-de]
 - [[Đậu, đậu phụ và các loại hạt]]: Một nắm hạt và một món đậu mỗi ngày. Đậu phộng tốt như hạt đắt tiền.
 - [[Đường và sữa]]: Đồ ăn làm đường huyết tăng nhanh có thể góp phần gây mụn ở một số người, qua insulin và IGF-1. Bằng chứng về sữa còn trái ngược.
 - [[Chất xơ]]: Có trong rau, đậu, trái cây và ngũ cốc nguyên hạt. Người ăn nhiều hơn có tỷ lệ tử vong thấp hơn trong các nghiên cứu theo dõi.
+- [[Ăn uống và vận động khi huyết áp cao]]: Bớt mặn, nhiều rau quả, đi nhanh, ngồi dựa tường. Không thay thuốc.
 - [[Muối]]: Giảm muối làm giảm huyết áp. Người Việt đang ăn khoảng 8 g mỗi ngày, trong khi WHO khuyên dưới 5 g.
 - [[Đồ siêu chế biến]]: Nước ngọt, mì gói, bánh kẹo đóng gói, thịt chế biến. Ăn nhiều đi cùng với nhiều bệnh hơn, nhưng chưa tách được đâu là nguyên nhân.
 - [[Collagen, nước uống]]: Collagen uống cho kết quả tốt trong nhiều thử nghiệm nhỏ, nhưng có tranh cãi về tài trợ. Uống thêm nước giúp da ít hơn bôi kem dưỡng.
