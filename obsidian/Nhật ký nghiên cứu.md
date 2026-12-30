@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hội chứng buồng trứng đa nang: ăn uống và vận động
-2. Đau bụng kinh và tập luyện theo chu kỳ kinh nguyệt
-3. Loét dạ dày, vi khuẩn HP và ăn uống
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đau bụng kinh và tập luyện theo chu kỳ kinh nguyệt
+2. Loét dạ dày, vi khuẩn HP và ăn uống
+3. Bệnh trĩ và nứt hậu môn: ăn uống, sinh hoạt
+4. Parkinson và run tay: vận động giúp được gì
+5. Ăn uống và vận động khi bị vảy nến hoặc bệnh tự miễn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -229,3 +231,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ăn uống khi mang thai]] (8 bài báo mới)
 - 31/12/2026: [[Hội chứng ruột kích thích]] (6 bài báo mới)
 - 31/12/2026: [[Đi làm bằng xe máy, xe đạp và đi bộ]] (9 bài báo mới)
+- 31/12/2026: [[Buồng trứng đa nang, ăn uống và vận động]] (5 bài báo mới)

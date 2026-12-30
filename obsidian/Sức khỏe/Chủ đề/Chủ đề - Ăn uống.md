@@ -73,6 +73,7 @@ tags: [chu-de]
 - [[Ăn dặm cho bé 6 đến 12 tháng]]: Bắt đầu khoảng 6 tháng, món đầu có sắt, cho trứng và đậu phộng mịn sớm, không muối, không mật ong.
 - [[Ăn uống khi mang thai]]: Axit folic từ trước khi có thai, ăn chín, không rượu, cà phê dưới 200 mg. Ăn thêm ít, không ăn cho hai người.
 - [[Hội chứng ruột kích thích]]: Khám trước nếu có máu, sụt cân. Ăn đều, đi bộ, bớt cà phê. Ít FODMAP chỉ vài tuần rồi thử lại từng món.
+- [[Buồng trứng đa nang, ăn uống và vận động]]: Vận động đều và ăn lành là nền tảng, chưa kiểu ăn nào hơn hẳn. Mất kinh trên 3 tháng thì khám.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
