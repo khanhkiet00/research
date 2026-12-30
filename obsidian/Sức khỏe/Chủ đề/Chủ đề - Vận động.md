@@ -157,4 +157,5 @@ tags: [chu-de]
 - [[Quay lại tập sau phẫu thuật thẩm mỹ]]: đi bộ từ ngày đầu, chưa nâng nặng 4 đến 6 tuần, theo mốc bác sĩ mổ
 - [[Võ thuật, boxing và ép cân, tập an toàn]]: đấm bao, đi quyền thì khỏe và khá an toàn; tránh đòn vào đầu và ép cân bằng mất nước
 - [[Khiêu vũ, aerobic và thái cực quyền]]: nhảy là tập thật; thái cực quyền giúp ngừa té và hạ huyết áp
+- [[Lăn foam, massage và súng massage]]: đỡ đau cơ và dẻo hơn một ít, không giúp lên cơ; không dùng súng lên cổ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
