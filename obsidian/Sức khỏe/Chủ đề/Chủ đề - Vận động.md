@@ -27,4 +27,5 @@ tags: [chu-de]
 - [[Bỏ thuốc lá]]: Hỗ trợ cộng thuốc giúp bỏ dễ hơn nhiều. Thuốc lá điện tử không an toàn và đã bị cấm.
 - [[Tập khi trời nóng]]: Tập lúc mát, tăng dần 1–2 tuần, uống theo cơn khát. Sốc nhiệt thì làm mát ngay rồi gọi 115.
 - [[Bong gân và căng cơ]]: Nghỉ 1–2 ngày rồi cử động sớm. Tập đứng một chân để không bị lại.
+- [[Suy giãn tĩnh mạch chân]]: Đừng đứng hay ngồi yên lâu, nhón gót mỗi ngày. Một chân sưng đau đột ngột là cấp cứu.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
