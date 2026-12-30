@@ -154,4 +154,5 @@ tags: [chu-de]
 - [[Phình động mạch và suy tĩnh mạch sâu, vận động an toàn]]: vẫn đi bộ, tập nhẹ; tránh nín thở gồng tạ nặng, giữ huyết áp
 - [[Tập lệch hai bên, bên mạnh bên yếu]]: lệch vài phần trăm là thường; tập từng bên, bên yếu trước
 - [[Trí nhớ cơ, nghỉ tập bao lâu thì mất cơ]]: nghỉ 1 đến 2 tuần gần như không mất; bận thì giữ một buổi mỗi tuần, tạ vẫn nặng
+- [[Quay lại tập sau phẫu thuật thẩm mỹ]]: đi bộ từ ngày đầu, chưa nâng nặng 4 đến 6 tuần, theo mốc bác sĩ mổ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
