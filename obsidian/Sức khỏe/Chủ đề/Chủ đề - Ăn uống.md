@@ -119,6 +119,7 @@ tags: [chu-de]
 - [[Viêm nha chu, tiểu đường và tim mạch]]: chữa nướu giúp đường huyết tốt hơn một chút, chưa chắc giảm nhồi máu
 - [[Đau bụng cấp, viêm ruột thừa và viêm gan A]]: đau chuyển xuống bụng dưới bên phải thì đi viện trong ngày; sò ốc phải chín hẳn
 - [[Túi thừa đại tràng, ăn uống và vận động]]: không cần kiêng hạt hay bắp; ăn đủ xơ, vận động, tránh thuốc giảm đau NSAID thường xuyên
+- [[Niềng răng, nhổ răng khôn và ăn uống]]: ăn mềm và nguội, không ống hút, không hút thuốc; niềng thì ít đường, chải sau mỗi bữa
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
