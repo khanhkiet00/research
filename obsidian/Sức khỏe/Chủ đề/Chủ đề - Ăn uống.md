@@ -128,6 +128,7 @@ tags: [chu-de]
 - [[Mì gói, bánh mì và bữa ăn nhanh]]: bỏ nửa gói gia vị, chừa nước, thêm trứng và rau; coi chừng pate để lâu
 - [[Detox, thải độc và nhịn ăn thanh lọc]]: gan thận tự lọc; trà detox chưa có bằng chứng và từng gây suy gan, hạ natri
 - [[BMI, cân điện tử và cách đo mỡ cơ thể]]: thước dây và cân thường là đủ; phần trăm mỡ trên cân chỉ để xem xu hướng
+- [[Nước ép, sinh tố và nước dừa]]: trái nguyên trước, sinh tố không đường thứ hai, nước ép tối đa một ly nhỏ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
