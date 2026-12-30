@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. BMI, cân điện tử và cách đo mỡ cơ thể
 2. Nước ép, sinh tố và nước dừa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Ăn vặt lành mạnh
+4. Ngồi xổm, ngồi bệt và độ linh hoạt của khớp
+5. Đi chân trần và giày đế mỏng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
