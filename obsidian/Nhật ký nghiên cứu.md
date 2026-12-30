@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ngáy và ngưng thở khi ngủ
-2. Vệ sinh răng miệng và ăn uống
-3. Đau đầu và đau nửa đầu: sinh hoạt thế nào
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Vệ sinh răng miệng và ăn uống
+2. Đau đầu và đau nửa đầu: sinh hoạt thế nào
+3. Suy giãn tĩnh mạch và đứng nhiều
+4. Dị ứng và viêm mũi: sinh hoạt thế nào
+5. Tập yoga và pilates: được gì
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -100,3 +102,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tập khi trời nóng]] (5 bài báo)
 - 30/12/2026: [[Ăn chay đủ chất]] (5 bài báo)
 - 30/12/2026: [[Bong gân và căng cơ]] (4 bài báo)
+- 30/12/2026: [[Ngáy và ngưng thở khi ngủ]] (5 bài báo)
