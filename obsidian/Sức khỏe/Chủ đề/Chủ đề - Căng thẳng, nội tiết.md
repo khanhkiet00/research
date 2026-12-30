@@ -18,4 +18,5 @@ tags: [chu-de]
 - [[Đọc kết quả xét nghiệm máu]]: Một số lệch nhẹ chưa phải bệnh. Xem lệch bao nhiêu, có lặp lại không, so với kết quả cũ.
 - [[Đọc sách, sở thích và nghỉ ngơi]]: 20–30 phút mỗi ngày cho việc mình thích, để điện thoại ở phòng khác.
 - [[Giữ giọng nói và ho kéo dài]]: Ho quá 8 tuần hoặc khàn quá 3–4 tuần thì khám. Bớt nói to, nghỉ giọng.
+- [[Ù tai và bệnh tai trong]]: Đo thính lực, đừng mua viên bổ tai. Điếc đột ngột một tai phải khám trong ngày.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

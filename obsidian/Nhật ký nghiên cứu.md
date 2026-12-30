@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ù tai, chóng mặt do tai và thăng bằng
-2. Suy dinh dưỡng và ăn uống khi nằm viện, sau mổ
-3. Vận động cho người khuyết tật và người ngồi xe lăn
-4. Tập thở, sức bền và nhịp thở khi chạy
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Suy dinh dưỡng và ăn uống khi nằm viện, sau mổ
+2. Vận động cho người khuyết tật và người ngồi xe lăn
+3. Tập thở, sức bền và nhịp thở khi chạy
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -244,3 +243,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Các kiểu tập đang nổi, có đáng thử không]] (10 bài báo mới)
 - 31/12/2026: [[Chăm sóc da tay và chai tay]] (5 bài báo mới)
 - 31/12/2026: [[Ăn uống khi thiếu men G6PD hoặc thalassemia]] (8 bài báo mới)
+- 31/12/2026: [[Ù tai và bệnh tai trong]] (6 bài báo mới)
