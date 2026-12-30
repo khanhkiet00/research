@@ -120,4 +120,5 @@ tags: [chu-de]
 - [[Sức khỏe cho thợ tóc, thợ móng và spa]]: Thoáng gió, găng nitrile thay thường xuyên, không để gel dính da, giữ cổ tay thẳng.
 - [[Đứt dây chằng chéo và rách sụn chêm gối]]: Không phải ai cũng cần mổ. Ai cũng cần tập. Sau mổ dây chằng chờ ít nhất 9 tháng mới chơi lại.
 - [[Viêm cột sống dính khớp, vận động và ăn uống]]: Lưng cứng sáng trên 30 phút, đỡ khi cử động, dưới 45 tuổi thì đi khám. Tập mỗi ngày, bỏ thuốc lá.
+- [[Sức khỏe cho người chơi game và thể thao điện tử]]: Đứng dậy giữa các trận, tập 3 buổi mỗi tuần, dừng trước giờ ngủ 60 phút.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

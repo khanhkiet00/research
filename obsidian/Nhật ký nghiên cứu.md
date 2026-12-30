@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sức khỏe cho người chơi game và thể thao điện tử
-2. Ăn uống và sinh hoạt khi bị viêm bàng quang, nhiễm trùng tiểu tái phát
-3. Ngón tay cò súng và viêm gân gốc ngón cái
-4. Ăn uống và vận động khi bị suy tĩnh mạch sâu, sau cục máu đông
-5. Sống khỏe khi trực tổng đài và làm thu ngân
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn uống và sinh hoạt khi bị viêm bàng quang, nhiễm trùng tiểu tái phát
+2. Ngón tay cò súng và viêm gân gốc ngón cái
+3. Ăn uống và vận động khi bị suy tĩnh mạch sâu, sau cục máu đông
+4. Sống khỏe khi trực tổng đài và làm thu ngân
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -289,3 +288,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Sức khỏe cho thợ tóc, thợ móng và spa]] (9 bài báo mới)
 - 31/12/2026: [[Đứt dây chằng chéo và rách sụn chêm gối]] (10 bài báo mới)
 - 31/12/2026: [[Viêm cột sống dính khớp, vận động và ăn uống]] (9 bài báo mới)
+- 31/12/2026: [[Sức khỏe cho người chơi game và thể thao điện tử]] (10 bài báo mới)
