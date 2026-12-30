@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập luyện khi uống thuốc huyết áp, mỡ máu
 2. Leo tường, trượt patin và môn thể thao mới
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bữa cơm gia đình và ăn cùng nhau
+4. Canh, súp và cháo trong bữa ăn Việt
+5. Bóng rổ, bóng chuyền và tập bật nhảy
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
