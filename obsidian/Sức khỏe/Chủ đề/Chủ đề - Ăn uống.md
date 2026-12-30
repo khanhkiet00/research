@@ -75,6 +75,7 @@ tags: [chu-de]
 - [[Hội chứng ruột kích thích]]: Khám trước nếu có máu, sụt cân. Ăn đều, đi bộ, bớt cà phê. Ít FODMAP chỉ vài tuần rồi thử lại từng món.
 - [[Buồng trứng đa nang, ăn uống và vận động]]: Vận động đều và ăn lành là nền tảng, chưa kiểu ăn nào hơn hẳn. Mất kinh trên 3 tháng thì khám.
 - [[Loét dạ dày, vi khuẩn HP và ăn uống]]: HP và thuốc giảm đau là nguyên nhân chính. Uống đủ thuốc theo đơn rồi test lại. Phân đen thì đi cấp cứu.
+- [[Bệnh trĩ và nứt hậu môn]]: Đi vệ sinh dưới 5 phút, không điện thoại, thêm chất xơ, ngâm ấm. Ra máu lần đầu thì khám.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
