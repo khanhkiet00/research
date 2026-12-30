@@ -17,4 +17,5 @@ tags: [chu-de]
 - [[Tập sức mạnh sau 60 tuổi]]: Tập được và nên tập. Bắt đầu nhẹ, 2 buổi mỗi tuần, tăng từ từ.
 - [[Thăng bằng và ngừa té ngã]]: Tập đứng một chân, tập chân, thái cực quyền và dọn nhà an toàn.
 - [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]]: Tập cổ vai khoảng 1 giờ mỗi tuần, đứng dậy thường xuyên, đi bộ.
+- [[Chạy bộ cho người mới]]: Đi xen chạy, 3 buổi mỗi tuần, tăng từ từ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
