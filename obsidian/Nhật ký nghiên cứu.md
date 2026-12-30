@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đổ mồ hôi, mùi cơ thể và vệ sinh khi tập gym
-2. Nhịp tim khi tập: vùng nhịp tim, zone 2 và cách đo mức gắng sức
-3. Ăn uống theo mùa và ngày Tết: giữ sức khỏe mà vẫn vui
-4. Đau cổ tay, đau gối khi tập gym: sửa bài và bài thay thế
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nhịp tim khi tập: vùng nhịp tim, zone 2 và cách đo mức gắng sức
+2. Ăn uống theo mùa và ngày Tết: giữ sức khỏe mà vẫn vui
+3. Đau cổ tay, đau gối khi tập gym: sửa bài và bài thay thế
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -193,3 +192,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tự kiểm tra thể lực tại nhà]] (6 bài báo)
 - 30/12/2026: [[So sánh các kiểu ăn]] (7 bài báo)
 - 30/12/2026: [[Tập hay nghỉ khi ốm, mất ngủ, say rượu]] (4 bài báo)
+- 30/12/2026: [[Mồ hôi, mùi cơ thể và vệ sinh khi tập]] (5 bài báo)
