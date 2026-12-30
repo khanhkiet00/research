@@ -1,0 +1,10 @@
+---
+tags: [chu-de]
+---
+
+# Hàng rào da
+
+- [[Hàng rào da]]: Lớp sừng ngoài cùng giữ nước và chặn chất kích ứng. Nó cần ba thứ: chất béo, yếu tố giữ ẩm tự nhiên và độ pH hơi axit, khoảng 4,5–5,5. Khi hàng rào yếu, da khô, rát và dễ phản ứng.
+- [[Rửa mặt]]: Xà phòng bánh truyền thống có tính kiềm nên lệch xa pH của da. Sữa rửa dạng syndet chỉnh được pH gần với da hơn. Vi khuẩn C. acnes vốn sống trên da khỏe, nên mục tiêu là rửa sạch nhẹ nhàng, không phải diệt khuẩn.
+- [[Dưỡng ẩm]]: Kem dưỡng bổ sung nước và chất béo cho lớp sừng. Chỉ một quy trình nền đơn giản cũng đã giúp da khá hơn trong nhiều thử nghiệm.
+- [[Loại da]]: “Da dầu”, “da khô”, “da nhạy cảm” phần lớn là tự cảm nhận, và chỉ khớp yếu tới vừa với số đo bằng máy. Nên dựa vào phản ứng thật của da hơn là nhãn.

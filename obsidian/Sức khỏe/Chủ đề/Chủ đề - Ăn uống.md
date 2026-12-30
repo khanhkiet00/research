@@ -1,0 +1,12 @@
+---
+tags: [chu-de]
+---
+
+# Ăn uống
+
+- [[Kiểu ăn]]: Cả bữa ăn quan trọng hơn từng món. Kiểu Địa Trung Hải gồm nhiều rau, đậu, cá, ngũ cốc nguyên hạt và dầu ô liu, là kiểu được nghiên cứu kỹ nhất cho tim mạch.
+- [[Đường và sữa]]: Đồ ăn làm đường huyết tăng nhanh có thể góp phần gây mụn ở một số người, qua insulin và IGF-1. Bằng chứng về sữa còn trái ngược.
+- [[Chất xơ]]: Có trong rau, đậu, trái cây và ngũ cốc nguyên hạt. Người ăn nhiều hơn có tỷ lệ tử vong thấp hơn trong các nghiên cứu theo dõi.
+- [[Muối]]: Giảm muối làm giảm huyết áp. Người Việt đang ăn khoảng 8 g mỗi ngày, trong khi WHO khuyên dưới 5 g.
+- [[Đồ siêu chế biến]]: Nước ngọt, mì gói, bánh kẹo đóng gói, thịt chế biến. Ăn nhiều đi cùng với nhiều bệnh hơn, nhưng chưa tách được đâu là nguyên nhân.
+- [[Collagen, nước uống]]: Collagen uống cho kết quả tốt trong nhiều thử nghiệm nhỏ, nhưng có tranh cãi về tài trợ. Uống thêm nước giúp da ít hơn bôi kem dưỡng.

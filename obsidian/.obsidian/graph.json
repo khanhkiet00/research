@@ -15,24 +15,52 @@
       }
     },
     {
+      "query": "tag:#tong-ket",
+      "color": {
+        "a": 1,
+        "rgb": 6269018
+      }
+    },
+    {
+      "query": "tag:#da",
+      "color": {
+        "a": 1,
+        "rgb": 15633197
+      }
+    },
+    {
+      "query": "tag:#dinh-duong",
+      "color": {
+        "a": 1,
+        "rgb": 14926383
+      }
+    },
+    {
+      "query": "tag:#giac-ngu",
+      "color": {
+        "a": 1,
+        "rgb": 9072593
+      }
+    },
+    {
+      "query": "tag:#cang-thang",
+      "color": {
+        "a": 1,
+        "rgb": 14174270
+      }
+    },
+    {
       "query": "tag:#khai-niem",
       "color": {
         "a": 1,
-        "rgb": 14715452
+        "rgb": 11036988
       }
     },
     {
       "query": "tag:#bai-bao",
       "color": {
         "a": 1,
-        "rgb": 4169664
-      }
-    },
-    {
-      "query": "tag:#tong-ket",
-      "color": {
-        "a": 1,
-        "rgb": 6269018
+        "rgb": 7321558
       }
     }
   ],
