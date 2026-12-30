@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Lặn biển, chèo SUP và thể thao dưới nước
-2. Tennis, bóng bàn và golf cho người mới
-3. Uống nước đá, ăn kem và đồ lạnh
-4. Tức giận, trì hoãn và cách quản lý cảm xúc
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tennis, bóng bàn và golf cho người mới
+2. Uống nước đá, ăn kem và đồ lạnh
+3. Tức giận, trì hoãn và cách quản lý cảm xúc
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -400,3 +399,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Chèo thuyền, máy chèo và đạp xe tại chỗ]] (11 bài báo mới)
 - 31/12/2026: [[Tắm đêm, gội đầu và thói quen tắm rửa]] (14 bài báo mới)
 - 31/12/2026: [[Giấm, dưa chua và ăn chua sao cho lành]] (10 bài báo mới)
+- 31/12/2026: [[Lặn biển, chèo SUP và thể thao dưới nước]] (8 bài báo mới)

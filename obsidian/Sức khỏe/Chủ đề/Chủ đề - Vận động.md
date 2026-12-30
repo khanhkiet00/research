@@ -167,4 +167,5 @@ tags: [chu-de]
 - [[Leo tường, trượt patin và môn thể thao mới]]: học cách té trước, giữ ngón tay, đeo bảo vệ cổ tay và mũ
 - [[Bóng rổ, bóng chuyền và tập bật nhảy]]: 2 buổi mỗi tuần, tiếp đất êm, giữ cổ chân và gân bánh chè
 - [[Chèo thuyền, máy chèo và đạp xe tại chỗ]]: ít nện khớp, chèo bằng chân, giữ lưng thẳng, yên đừng quá thấp
+- [[Lặn biển, chèo SUP và thể thao dưới nước]]: áo phao khi chèo, đi có bạn, không thở gấp trước khi lặn
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
