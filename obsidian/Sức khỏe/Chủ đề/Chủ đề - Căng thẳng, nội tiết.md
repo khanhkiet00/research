@@ -41,4 +41,5 @@ tags: [chu-de]
 - [[Suy tuyến thượng thận, ăn uống và vận động]]: không ngưng corticoid đột ngột, có giấy dặn khi ốm; "mệt tuyến thượng thận" không phải bệnh
 - [[Cường giáp và nhân tuyến giáp, ăn uống và vận động]]: tim ổn mới tập nặng, tránh rong biển và nước tăng lực; nhân giáp khoảng 95% lành
 - [[Kiệt sức vì công việc và cách hồi phục]]: nghỉ vài ngày không đủ, phải bớt tải công việc, ngủ đều, ngắt việc buổi tối
+- [[Bữa cơm gia đình và ăn cùng nhau]]: vài bữa mỗi tuần, cất điện thoại, ngồi thêm 10 phút
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
