@@ -43,4 +43,5 @@ tags: [chu-de]
 - [[Kiệt sức vì công việc và cách hồi phục]]: nghỉ vài ngày không đủ, phải bớt tải công việc, ngủ đều, ngắt việc buổi tối
 - [[Bữa cơm gia đình và ăn cùng nhau]]: vài bữa mỗi tuần, cất điện thoại, ngồi thêm 10 phút
 - [[Dọn nhà, ngăn nắp và chất tẩy rửa an toàn]]: 10 phút mỗi ngày, không trộn chất tẩy, mở cửa khi lau
+- [[Tức giận, trì hoãn và cách quản lý cảm xúc]]: hạ nhiệt trước, nói sau; việc khó thì bắt đầu 5 phút
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
