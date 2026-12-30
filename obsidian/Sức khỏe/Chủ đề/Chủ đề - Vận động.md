@@ -39,4 +39,5 @@ tags: [chu-de]
 - [[Ăn uống và vận động khi mãn kinh]]: Tập kháng lực và ăn đủ đạm để giữ cơ, xương. Ra máu sau mãn kinh thì phải đi khám.
 - [[Cầu lông, bóng đá, pickleball]]: Vui và tốt cho tim, xương. Khởi động kỹ kiểu FIFA 11+ giảm nhiều chấn thương.
 - [[Chọn giày và chăm sóc bàn chân]]: Chọn giày vừa và dễ chịu. Đau gót thì giãn cân gan chân. Tiểu đường thì nhìn chân mỗi ngày.
+- [[Tập luyện khi bận rộn]]: Hai buổi 30 phút mỗi tuần vẫn đáng tập. Dồn cuối tuần tốt hơn nhiều so với không tập.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

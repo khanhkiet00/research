@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập luyện khi bận rộn: buổi tập ngắn và tập dồn cuối tuần
-2. Sức khỏe nam giới sau 40 tuổi: ăn uống và vận động
-3. Người gầy muốn tăng cân khỏe mạnh
-4. Đau vai và đau khuỷu tay khi tập
-5. Đi du lịch: say tàu xe, lệch múi giờ, ăn uống
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Sức khỏe nam giới sau 40 tuổi: ăn uống và vận động
+2. Người gầy muốn tăng cân khỏe mạnh
+3. Đau vai và đau khuỷu tay khi tập
+4. Đi du lịch: say tàu xe, lệch múi giờ, ăn uống
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -124,3 +123,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Cầu lông, bóng đá, pickleball]] (7 bài báo)
 - 30/12/2026: [[Chọn giày và chăm sóc bàn chân]] (5 bài báo)
 - 30/12/2026: [[Nấu ăn và bảo quản thức ăn an toàn]] (4 bài báo)
+- 30/12/2026: [[Tập luyện khi bận rộn]] (5 bài báo)
