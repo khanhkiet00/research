@@ -65,4 +65,5 @@ tags: [chu-de]
 - [[Vận động khi trị ung thư và sau mổ]]: Đi bộ nhẹ mỗi ngày thường tốt hơn nằm nghỉ hoàn toàn. Hỏi bác sĩ điều trị trước.
 - [[Bơi, tắm biển và an toàn dưới nước]]: Gặp nạn thì nằm ngửa thả nổi. Cứu người thì ném phao, đừng nhảy theo, đừng dốc ngược.
 - [[Thở khi nâng tạ, đai lưng và phụ kiện gym]]: Thở ra lúc nặng nhất. Mua giày đế phẳng trước, đai lưng tính sau.
+- [[Tiêu cơ vân, thoát vị và chấn thương nặng khi tập]]: Nước tiểu màu trà sau buổi tập là cấp cứu. Ngã gục không đáp lại thì ép tim ngay.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tiêu cơ vân, thoát vị và chấn thương nặng khi tập: nhận biết sớm
-2. Ăn rau quả an toàn: thuốc trừ sâu, rửa rau và đồ hữu cơ
-3. Nhựa, hộp đựng nóng và chảo chống dính có đáng lo không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn rau quả an toàn: thuốc trừ sâu, rửa rau và đồ hữu cơ
+2. Nhựa, hộp đựng nóng và chảo chống dính có đáng lo không
+3. Tiếng ồn, tai nghe và giữ thính lực
+4. Tập sức mạnh bằng dây kháng lực và trọng lượng cơ thể: có lên cơ bằng tạ không
+5. Collagen, thực phẩm cho gân, khớp và sụn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -172,3 +174,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Bạn bè, cô đơn và sức khỏe]] (5 bài báo)
 - 30/12/2026: [[Thở khi nâng tạ, đai lưng và phụ kiện gym]] (4 bài báo)
 - 30/12/2026: [[Ăn uống khi stress, mùa thi và làm việc trí óc]] (7 bài báo)
+- 30/12/2026: [[Tiêu cơ vân, thoát vị và chấn thương nặng khi tập]] (8 bài báo)
