@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ăn mặn, ăn ngọt và cách tập lại vị giác
-2. Tập thở và phổi khỏe cho người COPD, hậu COVID
-3. Chăm sóc người già ở nhà: ăn, uống, đi lại, ngừa loét
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập thở và phổi khỏe cho người COPD, hậu COVID
+2. Chăm sóc người già ở nhà: ăn, uống, đi lại, ngừa loét
+3. Ăn uống và vận động cho tuổi dậy thì và học sinh cấp 3
+4. Tập gym giữ dáng khi giảm cân bằng thuốc hoặc sau mổ dạ dày
+5. Ngủ chung giường, ngủ với con nhỏ và cha mẹ thiếu ngủ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -214,3 +216,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Sống khỏe sau đột quỵ và nhồi máu cơ tim]] (5 bài báo mới)
 - 30/12/2026: [[Làm vườn và việc nhà có tính là vận động]] (5 bài báo mới)
 - 30/12/2026: [[Tập luyện khi loãng xương và sau gãy xương]] (5 bài báo mới)
+- 30/12/2026: [[Tập lại vị giác để ăn bớt mặn, bớt ngọt]] (5 bài báo mới)

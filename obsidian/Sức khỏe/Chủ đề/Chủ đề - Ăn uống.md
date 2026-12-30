@@ -65,6 +65,7 @@ tags: [chu-de]
 - [[Nấu ăn cho một người]]: Một tinh bột, một đạm, một rau. Nấu một ăn hai, trữ trứng, đậu hũ, rau đông lạnh.
 - [[Ăn uống và vận động khi bệnh thận giai đoạn sớm]]: Ăn nhạt, đạm vừa đủ, đi bộ đều, tránh thuốc giảm đau kháng viêm. Đừng tự kiêng quá mức.
 - [[Ăn uống và vận động khi viêm gan B hoặc xơ gan]]: Bỏ rượu, khám 6 tháng một lần. Xơ gan thì đừng kiêng đạm, thêm bữa nhẹ tối.
+- [[Tập lại vị giác để ăn bớt mặn, bớt ngọt]]: Nhạt dần trong 4–12 tuần. Với đồ ngọt thì đổi nước uống trước.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
