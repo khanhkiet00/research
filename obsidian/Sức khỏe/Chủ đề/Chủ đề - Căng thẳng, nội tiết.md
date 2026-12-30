@@ -8,4 +8,5 @@ tags: [chu-de]
 - [[Cortisol]]: Hormone tăng khi căng thẳng. Nó tác động lên tuyến bã và hàng rào da, là một đường nối có thể có giữa đầu óc và làn da.
 - [[Insulin và androgen]]: Insulin cao và androgen kích thích tuyến bã. Mụn kéo dài kèm kinh nguyệt không đều hoặc rậm lông là lý do nên kiểm tra hội chứng buồng trứng đa nang.
 - [[Vận động]]: Giảm triệu chứng trầm cảm, lo âu và giúp ngủ ngon hơn. Đây là việc có lợi cho nhiều nhánh nhất trên bản đồ này.
+- [[Xây thói quen tốt]]: Bắt đầu thật nhỏ, gắn vào việc đã làm mỗi ngày, làm ít nhất 2 tháng.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
