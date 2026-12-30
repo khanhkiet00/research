@@ -134,6 +134,7 @@ tags: [chu-de]
 - [[Trà xanh, trà thảo mộc và cà phê, uống sao cho lành]]: để nguội bớt, ít đường, tránh viên chiết xuất trà xanh liều cao
 - [[Rau đông lạnh, đồ hộp và thực phẩm để lâu]]: rau đông lạnh vẫn tốt; đồ hộp thì xả nước, không tự đóng hũ kín
 - [[Canh, súp và cháo trong bữa ăn Việt]]: canh rau đầu bữa, nêm nhạt, cháo thêm đạm
+- [[Nồi chiên không dầu, lò vi sóng và cách nấu giữ chất]]: bớt dầu, không để cháy xém, chín kỹ bên trong
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
