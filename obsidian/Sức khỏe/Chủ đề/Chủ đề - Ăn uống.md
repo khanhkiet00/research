@@ -59,6 +59,7 @@ tags: [chu-de]
 - [[Thèm ngọt và ăn no lâu]]: Ngủ đủ, bữa có đạm và rau, giảm độ ngọt từ từ. Không cần cấm hẳn.
 - [[Ăn cay, đồ nướng và thịt chế biến]]: Thịt chế biến đáng bớt nhất. Đồ nướng bỏ chỗ cháy. Ăn cay vừa phải thì không sao.
 - [[So sánh các kiểu ăn]]: Low-carb, keto, ít béo sau 1–2 năm gần như ngang nhau. Địa Trung Hải tốt cho tim nhất.
+- [[Ăn uống ngày Tết]]: Rau mỗi bữa, nước lọc, đi bộ. Bánh chưng tính như cơm. Không nhịn ăn sau Tết.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
