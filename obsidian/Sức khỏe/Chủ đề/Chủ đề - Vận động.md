@@ -145,4 +145,5 @@ tags: [chu-de]
 - [[Nấm da, nấm móng và hắc lào ở người tập]]: bôi đúng thuốc đủ ngày, tránh kem có corticoid, lau khô kẽ chân
 - [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]]: đang nóng mà lú lẫn là cấp cứu, làm mát ngay tại chỗ
 - [[Viêm khớp vảy nến và viêm gân bám, ăn uống và vận động]]: khám khớp sớm, giảm cân nếu thừa, đạp xe và tập tạ vừa sức
+- [[Tập khi trời lạnh và hạ thân nhiệt]]: mặc nhiều lớp, khởi động lâu, thay đồ ướt ngay, không đốt than trong phòng kín
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
