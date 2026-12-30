@@ -77,6 +77,7 @@ tags: [chu-de]
 - [[Loét dạ dày, vi khuẩn HP và ăn uống]]: HP và thuốc giảm đau là nguyên nhân chính. Uống đủ thuốc theo đơn rồi test lại. Phân đen thì đi cấp cứu.
 - [[Bệnh trĩ và nứt hậu môn]]: Đi vệ sinh dưới 5 phút, không điện thoại, thêm chất xơ, ngâm ấm. Ra máu lần đầu thì khám.
 - [[Vảy nến, bệnh tự miễn, ăn uống và vận động]]: Không có món chữa khỏi. Giảm cân khi thừa cân giúp vảy nến nhẹ hơn, vận động giúp bớt mệt.
+- [[Chuẩn bị có con và hiếm muộn, ăn uống và vận động]]: Axit folic trước khi có thai, cả hai bỏ thuốc lá và cùng đi khám.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
