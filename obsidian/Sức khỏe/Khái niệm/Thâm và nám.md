@@ -21,9 +21,9 @@ Thuộc [[Chủ đề - Nắng và sắc tố]]
 - [[Update on Melasma Treatment (Cassiano 2022)]]: Nền tảng là chống nắng nghiêm ngặt, ưu tiên kem có màu, cộng thuốc bôi giảm sắc tố. Đa số không sạch hẳn và hay tái phát.
 - [[Post-inflammatory Hyperpigmentation in Skin of Color (Persson 2026)]]: Thâm có thể kéo dài nhiều tháng tới nhiều năm. Hydroquinone tác dụng nhanh nhất, nhưng tự dùng quá 4–6 tháng có thể gây sạm xanh đen.
 
-- [[Acne-induced Pigmentation Systematic Review (2026)]]: Retinoid bôi và azelaic acid đỡ một phần đều đặn nhất.
+- [[Acne-induced Pigmentation Systematic Review (Chow 2026)]]: Retinoid bôi và azelaic acid đỡ một phần đều đặn nhất.
 - [[Azelaic Acid 15% for Acne Marks (Shucheng 2024)]]: Rõ với vết đỏ, kém rõ với vết nâu.
-- [[Acne-induced PIH From Grading to Treatment (2025)]]: Hơn nửa số người bị thâm sau mụn còn thâm sau một năm.
+- [[Acne-induced PIH From Grading to Treatment (Auffret 2025)]]: Hơn nửa số người bị thâm sau mụn còn thâm sau một năm.
 
 ## Phân biệt
 

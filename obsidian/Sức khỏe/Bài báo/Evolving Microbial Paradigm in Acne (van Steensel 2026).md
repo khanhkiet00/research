@@ -12,7 +12,7 @@ da_doc: false
 
 **Loại bằng chứng và giới hạn:** Tổng quan của một tác giả, nêu giả thuyết chưa được thử nghiệm trên người. Vai trò của di truyền chắc hơn vai trò của vi khuẩn.
 
-Khái niệm: [[Mụn hình thành thế nào]], [[Hệ vi sinh da]]
+Khái niệm: [[Mụn hình thành thế nào]]
 
 [Đọc toàn văn](https://pmc.ncbi.nlm.nih.gov/articles/PMC13023635/)
 

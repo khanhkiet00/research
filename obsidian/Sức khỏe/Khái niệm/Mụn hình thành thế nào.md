@@ -25,7 +25,7 @@ Thứ tự các mắt xích còn tranh cãi. Giả thuyết mới cho rằng nh�
 
 - **Mụn hình thành thế nào** giải thích [[Mụn]]
 - [[Insulin và androgen]] làm tăng dầu
-- [[Hệ vi sinh da]] có mặt trong **Mụn hình thành thế nào**
+- [[Cutibacterium acnes and Skin Homeostasis (Rozas 2021)]] nói thêm về vi khuẩn trong **Mụn hình thành thế nào**
 
 ## Bài báo
 
