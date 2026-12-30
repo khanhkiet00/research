@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ngộ độc thực phẩm và ăn uống khi hồi phục
 2. Phù chân và giữ nước
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà
+4. Nhiễm giun sán và ăn uống an toàn
+5. Thủy đậu, sởi, tay chân miệng và chăm trẻ ốm
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
