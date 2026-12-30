@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đi bộ lùi, đi chân trần và các kiểu tập đang nổi
-2. Chăm sóc da tay, chai tay và nứt nẻ khi làm việc và tập tạ
-3. Ăn uống và vận động cho người bị thiếu men G6PD hoặc thalassemia
-4. Ù tai, chóng mặt do tai và thăng bằng
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Chăm sóc da tay, chai tay và nứt nẻ khi làm việc và tập tạ
+2. Ăn uống và vận động cho người bị thiếu men G6PD hoặc thalassemia
+3. Ù tai, chóng mặt do tai và thăng bằng
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -241,3 +240,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Sỏi mật và ăn uống sau cắt túi mật]] (6 bài báo mới)
 - 31/12/2026: [[Động kinh và hay ngất, ăn uống và vận động]] (9 bài báo mới)
 - 31/12/2026: [[Giữ giọng nói và ho kéo dài]] (4 bài báo mới)
+- 31/12/2026: [[Các kiểu tập đang nổi, có đáng thử không]] (10 bài báo mới)
