@@ -45,7 +45,7 @@ BMI = cân nặng (kg) chia cho chiều cao (m) hai lần. Đo thêm vòng eo: t
 ## Quan hệ
 
 - **Giảm cân bền và giữ cân** đi cùng [[Giảm mỡ và tránh chấn thương khi tập gym]]
-- **Giảm cân bền và giữ cân** dựa vào [[Kiểu ăn]] và [[Chữa mất ngủ]]
+- **Giảm cân bền và giữ cân** dựa vào [[Kiểu ăn]] và [[Ngủ đủ]]
 - **Giảm cân bền và giữ cân** giúp [[Ăn uống và vận động khi huyết áp cao]]
 
 ## Bài báo

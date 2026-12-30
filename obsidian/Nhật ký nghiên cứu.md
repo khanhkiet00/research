@@ -12,8 +12,13 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Uống gì mỗi ngày: nước, trà, cà phê, rượu bia
 2. Trái cây: ăn bao nhiêu, có sợ đường không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Ăn uống và vận động khi tiểu đường hoặc tiền tiểu đường
+4. Bữa sáng, ăn khuya và nhịn ăn gián đoạn
+5. Creatine và thực phẩm bổ sung khi tập gym
+6. Yoga, giãn cơ và độ dẻo
+7. Căng thẳng, thư giãn và tập thở
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+9. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
