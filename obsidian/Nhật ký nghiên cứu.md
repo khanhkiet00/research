@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập lệch hai bên, bên mạnh bên yếu
-2. Xả cơ, siết cơ và ngày ăn thả
-3. Tinh bột quanh buổi tập và tập khi ăn keto
-4. Ăn uống và vận động sau ghép thận, ghép gan
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Xả cơ, siết cơ và ngày ăn thả
+2. Tinh bột quanh buổi tập và tập khi ăn keto
+3. Ăn uống và vận động sau ghép thận, ghép gan
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -364,3 +363,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Cường giáp và nhân tuyến giáp, ăn uống và vận động]] (11 bài báo mới)
 - 31/12/2026: [[Tập buổi tối và giấc ngủ của người tập gym]] (9 bài báo mới)
 - 31/12/2026: [[Niềng răng, nhổ răng khôn và ăn uống]] (11 bài báo mới)
+- 31/12/2026: [[Tập lệch hai bên, bên mạnh bên yếu]] (11 bài báo mới)

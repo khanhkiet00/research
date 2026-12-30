@@ -152,4 +152,5 @@ tags: [chu-de]
 - [[Chấn động não khi chơi thể thao và quay lại tập]]: rời sân ngay, nghỉ 1–2 ngày rồi vận động nhẹ dần từng bước
 - [[Tốc độ nâng, biên độ và tập tới kiệt sức]]: hạ 2–3 giây, đủ biên độ, chừa 1–3 lần; không cần kiệt sức
 - [[Phình động mạch và suy tĩnh mạch sâu, vận động an toàn]]: vẫn đi bộ, tập nhẹ; tránh nín thở gồng tạ nặng, giữ huyết áp
+- [[Tập lệch hai bên, bên mạnh bên yếu]]: lệch vài phần trăm là thường; tập từng bên, bên yếu trước
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
