@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Mỡ máu cao: ăn gì, tập gì
-2. Gan nhiễm mỡ: ăn uống và vận động
-3. Đau khớp gối và thoái hóa khớp: tập thế nào
-4. Dầu ăn, mỡ và chất béo
-5. Ngủ trưa và làm việc ca đêm
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Gan nhiễm mỡ: ăn uống và vận động
+2. Đau khớp gối và thoái hóa khớp: tập thế nào
+3. Dầu ăn, mỡ và chất béo
+4. Ngủ trưa và làm việc ca đêm
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -83,3 +82,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Creatine và thực phẩm bổ sung khi tập gym]] (4 bài báo)
 - 30/12/2026: [[Yoga, giãn cơ và độ dẻo]] (5 bài báo)
 - 30/12/2026: [[Thư giãn và tập thở]] (5 bài báo)
+- 30/12/2026: [[Mỡ máu cao]] (7 bài báo)
