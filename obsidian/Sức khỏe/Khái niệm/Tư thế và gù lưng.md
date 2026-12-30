@@ -67,6 +67,8 @@ Tập ngực, vai trước nhiều thì **tập lưng ít nhất bằng số hi�
 - **Tập lưng trên** xem [[Tập lưng và ngực]] và [[Tập bằng dây kháng lực và trọng lượng cơ thể]]
 - **Gù ở người lớn tuổi** liên quan [[Canxi, vitamin D và xương]]
 
+- **Vẹo cột sống** xem [[Cong vẹo cột sống, tập luyện và sinh hoạt]]
+
 ## Bài báo
 
 - [[Corrective Exercise and Posture (Khorramroo 2026)]]
