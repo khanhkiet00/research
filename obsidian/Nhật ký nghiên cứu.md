@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau vai và đau khuỷu tay khi tập
-2. Đi du lịch: say tàu xe, lệch múi giờ, ăn uống
-3. Tập bụng và cơ lõi: cơ bụng 6 múi, mỡ bụng và đau lưng
-4. Vitamin tổng hợp và vitamin B12: ai cần, ai không
-5. Xây thói quen tốt và bỏ thói quen xấu
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đi du lịch: say tàu xe, lệch múi giờ, ăn uống
+2. Tập bụng và cơ lõi: cơ bụng 6 múi, mỡ bụng và đau lưng
+3. Vitamin tổng hợp và vitamin B12: ai cần, ai không
+4. Xây thói quen tốt và bỏ thói quen xấu
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -127,3 +126,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tập luyện khi bận rộn]] (5 bài báo)
 - 30/12/2026: [[Sức khỏe nam giới sau 40 tuổi]] (5 bài báo)
 - 30/12/2026: [[Người gầy muốn tăng cân khỏe mạnh]] (6 bài báo)
+- 30/12/2026: [[Đau vai và đau khuỷu tay khi tập]] (6 bài báo)

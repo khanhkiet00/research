@@ -41,4 +41,5 @@ tags: [chu-de]
 - [[Chọn giày và chăm sóc bàn chân]]: Chọn giày vừa và dễ chịu. Đau gót thì giãn cân gan chân. Tiểu đường thì nhìn chân mỗi ngày.
 - [[Tập luyện khi bận rộn]]: Hai buổi 30 phút mỗi tuần vẫn đáng tập. Dồn cuối tuần tốt hơn nhiều so với không tập.
 - [[Sức khỏe nam giới sau 40 tuổi]]: Giữ vòng bụng, tập tạ, khám định kỳ. Đừng tự dùng testosterone.
+- [[Đau vai và đau khuỷu tay khi tập]]: Đừng nghỉ hẳn. Giảm tạ, đổi bài ít đau, tăng lại từ từ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
