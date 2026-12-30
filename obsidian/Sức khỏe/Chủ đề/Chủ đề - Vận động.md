@@ -88,4 +88,5 @@ tags: [chu-de]
 - [[Tập luyện khi loãng xương và sau gãy xương]]: Vẫn nên tập cơ và thăng bằng, giữ lưng thẳng khi cúi. Gãy đốt sống thì không nhảy.
 - [[Phổi khỏe khi bị COPD và hậu COVID]]: Đi bộ và tập chân đều giúp nhiều hơn chỉ tập thở. Kiệt sức sau gắng sức thì không ép tập.
 - [[Chăm sóc người già ở nhà]]: Ăn đủ đạm, uống đủ, vận động, xem da mỗi ngày, và người chăm cũng phải nghỉ.
+- [[Giữ cơ khi giảm cân bằng thuốc hoặc sau mổ dạ dày]]: Đạm trước, tập tạ 2–3 buổi. Ngừng thuốc thì cân thường quay lại.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
