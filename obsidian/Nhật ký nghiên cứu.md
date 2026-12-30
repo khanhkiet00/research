@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập luyện khi uống thuốc huyết áp, mỡ máu
-2. Leo tường, trượt patin và môn thể thao mới
-3. Bữa cơm gia đình và ăn cùng nhau
-4. Canh, súp và cháo trong bữa ăn Việt
-5. Bóng rổ, bóng chuyền và tập bật nhảy
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Leo tường, trượt patin và môn thể thao mới
+2. Bữa cơm gia đình và ăn cùng nhau
+3. Canh, súp và cháo trong bữa ăn Việt
+4. Bóng rổ, bóng chuyền và tập bật nhảy
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -391,3 +390,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Trà xanh, trà thảo mộc và cà phê, uống sao cho lành]] (13 bài báo mới)
 - 31/12/2026: [[Phòng cảm lạnh và viêm họng khi đổi mùa]] (11 bài báo mới)
 - 31/12/2026: [[Rau đông lạnh, đồ hộp và thực phẩm để lâu]] (8 bài báo mới)
+- 31/12/2026: [[Tập luyện khi uống thuốc huyết áp, mỡ máu]] (8 bài báo mới)
