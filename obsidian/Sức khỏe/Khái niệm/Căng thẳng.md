@@ -15,6 +15,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Căng thẳng** làm khó [[Ngủ đủ]]
 - [[Vận động]] làm giảm **Căng thẳng**
 - [[Chánh niệm]] làm giảm **Căng thẳng**
+- [[Thư giãn và tập thở]] làm giảm **Căng thẳng**
 
 ## Bài báo
 
