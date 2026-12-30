@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Creatine và thực phẩm bổ sung khi tập gym
-2. Yoga, giãn cơ và độ dẻo
-3. Căng thẳng, thư giãn và tập thở
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Yoga, giãn cơ và độ dẻo
+2. Căng thẳng, thư giãn và tập thở
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -78,3 +77,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Trái cây]] (4 bài báo)
 - 30/12/2026: [[Ăn uống và vận động khi tiểu đường]] (6 bài báo)
 - 30/12/2026: [[Bữa sáng, ăn khuya và nhịn ăn gián đoạn]] (5 bài báo)
+- 30/12/2026: [[Creatine và thực phẩm bổ sung khi tập gym]] (4 bài báo)

@@ -18,4 +18,5 @@ tags: [chu-de]
 - [[Thăng bằng và ngừa té ngã]]: Tập đứng một chân, tập chân, thái cực quyền và dọn nhà an toàn.
 - [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]]: Tập cổ vai khoảng 1 giờ mỗi tuần, đứng dậy thường xuyên, đi bộ.
 - [[Chạy bộ cho người mới]]: Đi xen chạy, 3 buổi mỗi tuần, tăng từ từ.
+- [[Creatine và thực phẩm bổ sung khi tập gym]]: Creatine 3–5 g mỗi ngày đáng tiền nhất. Tránh thuốc đốt mỡ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
