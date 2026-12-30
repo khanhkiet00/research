@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ăn uống và chăm sóc tóc, rụng tóc do thiếu chất
-2. Tập luyện và ăn uống khi bị đông cứng khớp vai
-3. Ăn uống và vận động khi bị ung thư: chán ăn, sụt cân, mệt
-4. Tập luyện sau khi bó bột, bất động lâu và teo cơ
-5. Sức khỏe cho người làm nghề bếp, bán hàng và phục vụ
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập luyện và ăn uống khi bị đông cứng khớp vai
+2. Ăn uống và vận động khi bị ung thư: chán ăn, sụt cân, mệt
+3. Tập luyện sau khi bó bột, bất động lâu và teo cơ
+4. Sức khỏe cho người làm nghề bếp, bán hàng và phục vụ
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -262,3 +261,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ăn uống khi uống thuốc chống đông máu]] (7 bài báo mới)
 - 31/12/2026: [[Tập luyện khi khiếm thị hoặc khiếm thính]] (7 bài báo mới)
 - 31/12/2026: [[Đau khớp hàm và nghiến răng]] (10 bài báo mới)
+- 31/12/2026: [[Rụng tóc và ăn uống]] (8 bài báo mới)
