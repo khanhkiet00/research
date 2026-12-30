@@ -62,4 +62,5 @@ tags: [chu-de]
 - [[Tê tay và hội chứng ống cổ tay]]: Tê ngón cái, trỏ, giữa về đêm. Thử nẹp cổ tay thẳng khi ngủ, tay yếu thì đi khám sớm.
 - [[Đau hông, đau háng và đau mông]]: Bớt nằm nghiêng ép hông, bắt chéo chân, và tập mạnh cơ mông 8–12 tuần.
 - [[Chóng mặt và tụt huyết áp khi đứng dậy]]: Quay khi trở mình thường do sỏi tai, tối sầm khi đứng thường do tụt huyết áp.
+- [[Vận động khi trị ung thư và sau mổ]]: Đi bộ nhẹ mỗi ngày thường tốt hơn nằm nghỉ hoàn toàn. Hỏi bác sĩ điều trị trước.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
