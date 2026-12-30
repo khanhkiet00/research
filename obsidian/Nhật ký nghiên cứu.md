@@ -14,7 +14,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Đi bộ lùi, đi chân trần và các kiểu tập đang nổi
 3. Chăm sóc da tay, chai tay và nứt nẻ khi làm việc và tập tạ
 4. Ăn uống và vận động cho người bị thiếu men G6PD hoặc thalassemia
-5. Ngủ và ăn uống khi đổi múi giờ, đi công tác xa
+5. Ù tai, chóng mặt do tai và thăng bằng
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
