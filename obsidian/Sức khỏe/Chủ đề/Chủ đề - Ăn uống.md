@@ -98,6 +98,7 @@ tags: [chu-de]
 - [[Viêm bàng quang và nhiễm trùng tiểu tái phát]]: Uống ít thì uống thêm nước, đừng nhịn tiểu, đừng tự mua kháng sinh. D-mannose không giúp.
 - [[Ăn uống và vận động khi chạy thận nhân tạo]]: Cần nhiều đạm hơn trước khi chạy thận, bớt mặn, không bao giờ ăn khế.
 - [[Ăn uống khi khó nuốt, dễ sặc]]: Ngồi thẳng, muỗng nhỏ, miệng sạch. Sặc thường xuyên thì cần đánh giá nuốt.
+- [[Ăn uống sau viêm tụy]]: Bỏ hẳn rượu và thuốc lá, ăn mềm ít mỡ lúc đầu. Viêm tụy mạn thì ăn đủ kèm men tụy, đừng kiêng tới gầy.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
