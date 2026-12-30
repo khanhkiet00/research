@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Vận động và ăn uống cho người viêm khớp dạng thấp, đau nhiều khớp
-2. Dậy sớm hay dậy muộn: kiểu ngủ và cách dời giờ ngủ
-3. Ăn uống và vận động sau đột quỵ hoặc nhồi máu cơ tim
-4. Làm vườn, việc nhà có tính là vận động không
-5. Ăn uống và tập luyện khi loãng xương hoặc sau gãy xương
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Dậy sớm hay dậy muộn: kiểu ngủ và cách dời giờ ngủ
+2. Ăn uống và vận động sau đột quỵ hoặc nhồi máu cơ tim
+3. Làm vườn, việc nhà có tính là vận động không
+4. Ăn uống và tập luyện khi loãng xương hoặc sau gãy xương
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -211,3 +210,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Chân khỏe để leo cầu thang và đứng lâu]] (5 bài báo mới)
 - 30/12/2026: [[Đọc sách, sở thích và nghỉ ngơi]] (6 bài báo)
 - 30/12/2026: [[Ăn uống và vận động khi viêm gan B hoặc xơ gan]] (7 bài báo mới)
+- 30/12/2026: [[Viêm khớp dạng thấp và đau nhiều khớp]] (6 bài báo)
