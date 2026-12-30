@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Đạm 2,5 g mỗi kg: nhóm ăn bớt giảm 2,9 kg mỡ, tăng khoảng 1 kg khối không mỡ. Nhóm ăn đủ giảm 1,4 kg mỡ và tăng tương tự.
 
-**Loại bằng chứng và giới hạn:** So với chính họ trước đó, không có nhóm ăn ít đạm. Có tác giả nhận tiền giảng dạy về dinh dưỡng.
+**Loại bằng chứng và giới hạn:** So với chính họ trước đó, không có nhóm ăn ít đạm. Có tác giả từng làm việc và tư vấn cho hãng thực phẩm bổ sung.
 
 Khái niệm: [[Xả cơ, siết cơ và ngày ăn thả]] · [[Ăn uống khi tập gym]]
 

@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tinh bột quanh buổi tập và tập khi ăn keto
 2. Ăn uống và vận động sau ghép thận, ghép gan
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Trí nhớ cơ, nghỉ tập bao lâu thì mất cơ
+4. Bột whey và cách chọn đạm bổ sung
+5. Quay lại tập sau phẫu thuật thẩm mỹ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
