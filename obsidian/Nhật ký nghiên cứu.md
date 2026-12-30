@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ngủ chung giường, ngủ với con nhỏ và cha mẹ thiếu ngủ
-2. Suy tim: ăn nhạt, uống nước và tập thế nào
-3. Ăn trưa văn phòng, đặt đồ ăn qua mạng và buồn ngủ sau ăn
-4. Tập luyện theo lịch tuần cho người trên 40 tuổi bận rộn
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Suy tim: ăn nhạt, uống nước và tập thế nào
+2. Ăn trưa văn phòng, đặt đồ ăn qua mạng và buồn ngủ sau ăn
+3. Tập luyện theo lịch tuần cho người trên 40 tuổi bận rộn
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -220,3 +219,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Chăm sóc người già ở nhà]] (6 bài báo mới)
 - 31/12/2026: [[Ăn uống và vận động tuổi dậy thì]] (6 bài báo mới)
 - 31/12/2026: [[Giữ cơ khi giảm cân bằng thuốc hoặc sau mổ dạ dày]] (7 bài báo mới)
+- 31/12/2026: [[Ngủ khi có con nhỏ và ngủ chung giường]] (6 bài báo mới)
