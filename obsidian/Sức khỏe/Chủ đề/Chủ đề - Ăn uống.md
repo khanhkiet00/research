@@ -14,6 +14,7 @@ tags: [chu-de]
 - [[Đậu, đậu phụ và các loại hạt]]: Một nắm hạt và một món đậu mỗi ngày. Đậu phộng tốt như hạt đắt tiền.
 - [[Uống gì mỗi ngày]]: Nước lọc là chính, trà và cà phê vừa phải, bớt nước ngọt và rượu bia.
 - [[Trái cây]]: 2–3 phần nguyên trái mỗi ngày, người tiểu đường vẫn ăn được. Nước ép thì hạn chế.
+- [[Bữa sáng, ăn khuya và nhịn ăn gián đoạn]]: Nhịn ăn không hơn ăn ít đều. Nên ăn tối sớm, bớt ăn khuya.
 - [[Đường và sữa]]: Đồ ăn làm đường huyết tăng nhanh có thể góp phần gây mụn ở một số người, qua insulin và IGF-1. Bằng chứng về sữa còn trái ngược.
 - [[Chất xơ]]: Có trong rau, đậu, trái cây và ngũ cốc nguyên hạt. Người ăn nhiều hơn có tỷ lệ tử vong thấp hơn trong các nghiên cứu theo dõi.
 - [[Ăn uống và vận động khi huyết áp cao]]: Bớt mặn, nhiều rau quả, đi nhanh, ngồi dựa tường. Không thay thuốc.
