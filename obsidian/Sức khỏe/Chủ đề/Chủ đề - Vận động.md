@@ -89,4 +89,5 @@ tags: [chu-de]
 - [[Phổi khỏe khi bị COPD và hậu COVID]]: Đi bộ và tập chân đều giúp nhiều hơn chỉ tập thở. Kiệt sức sau gắng sức thì không ép tập.
 - [[Chăm sóc người già ở nhà]]: Ăn đủ đạm, uống đủ, vận động, xem da mỗi ngày, và người chăm cũng phải nghỉ.
 - [[Giữ cơ khi giảm cân bằng thuốc hoặc sau mổ dạ dày]]: Đạm trước, tập tạ 2–3 buổi. Ngừng thuốc thì cân thường quay lại.
+- [[Tập luyện sau tuổi 40]]: Bắt đầu lúc này vẫn kịp. Hai buổi tạ, 2–3 buổi tim phổi, khởi động kỹ và tăng chậm.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

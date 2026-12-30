@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập luyện theo lịch tuần cho người trên 40 tuổi bận rộn
-2. Cho con bú: mẹ ăn gì, kiêng gì, tập lại thế nào
-3. Ăn dặm cho bé 6 đến 12 tháng
-4. Rung nhĩ, hồi hộp tim và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Cho con bú: mẹ ăn gì, kiêng gì, tập lại thế nào
+2. Ăn dặm cho bé 6 đến 12 tháng
+3. Rung nhĩ, hồi hộp tim và vận động
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -223,3 +222,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ngủ khi có con nhỏ và ngủ chung giường]] (6 bài báo mới)
 - 31/12/2026: [[Ăn uống và vận động khi suy tim]] (6 bài báo mới)
 - 31/12/2026: [[Ăn trưa văn phòng và buồn ngủ sau ăn]] (5 bài báo mới)
+- 31/12/2026: [[Tập luyện sau tuổi 40]] (6 bài báo mới)
