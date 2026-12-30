@@ -27,6 +27,13 @@ Cập nhật 30/12/2026. Nguồn chính là tài liệu của Anthropic và hai 
 
 Xem [[Giữ cache ấm]]. Tóm lại: có lợi nếu sẽ quay lại **đúng phiên đó** trong khoảng một ngày; không cần nếu phiên đang làm việc; lãng phí nếu có thể mở phiên mới.
 
+## Đào sâu
+
+- [[Mức nỗ lực]]: bắt đầu thấp, chỉ nâng khi sai
+- [[Chọn mô hình theo việc]]: so chi phí mỗi việc làm xong
+- [[Agent phụ]]: chỉ có lợi trong hai trường hợp
+- [[Agent tốn token vào đâu]]: chủ yếu là đọc lại ngữ cảnh
+
 ## Thận trọng
 
 - Anthropic không công bố cách quy đổi token sang phần trăm hạn mức. Các phép tính ở đây dùng bảng giá API làm thước đo, có thể lệch với hạn mức thật.
