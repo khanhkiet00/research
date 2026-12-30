@@ -10,11 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác.
 
-1. Trứng cá đỏ (rosacea): phân biệt với mụn
-2. Miếng dán mụn và chăm nốt mụn tại nhà
-3. Mụn và cạo râu: viêm nang lông do cạo
-4. Tương tác khi phối hoạt chất: adapalene, benzoyl peroxide, vitamin C, BHA
-5. Kẽm, omega-3, probiotic và mụn
+1. Tương tác khi phối hoạt chất: adapalene, benzoyl peroxide, vitamin C, BHA
+2. Kẽm, omega-3, probiotic và mụn
+3. Đọc nhãn mỹ phẩm: “non-comedogenic” có đáng tin không
+4. Chi phí và cách mua thuốc trị mụn an toàn ở Việt Nam
+5. Ánh sáng xanh, laser và quang động trị mụn
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
@@ -40,3 +40,6 @@ Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác
 - 30/12/2026: [[Mụn lưng và ngực]] (3 bài báo)
 - 30/12/2026: [[Mụn đầu đen và lỗ chân lông]] (3 bài báo)
 - 30/12/2026: [[Viêm da dầu và gàu]] (3 bài báo)
+- 30/12/2026: [[Trứng cá đỏ]] (3 bài báo)
+- 30/12/2026: [[Chăm nốt mụn tại nhà]] (2 bài báo)
+- 30/12/2026: [[Cạo râu và mụn]] (2 bài báo)
