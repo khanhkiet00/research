@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Vận động trong nhà cho ngày mưa và phòng trọ nhỏ
 2. Bắp, mía, sắn và củ quả quê
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Nghỉ hưu khỏe: nếp sống, bạn bè và vận động
+4. Đám cưới, đám giỗ và ăn tiệc sao cho nhẹ bụng
+5. Mất người thân, đau buồn và chăm lại bản thân
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
