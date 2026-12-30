@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sốt xuất huyết, cúm mùa: chăm sóc tại nhà và khi nào đi viện
-2. Đau thần kinh tọa và thoát vị đĩa đệm: tập và sinh hoạt
-3. Lịch tập gym 12 tuần: từ mới bắt đầu tới có nền
-4. Ngày nghỉ, ngủ và ăn để cơ hồi phục: ghép thành một tuần
-5. Vệ sinh giấc ngủ, phòng ngủ và nệm gối
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đau thần kinh tọa và thoát vị đĩa đệm: tập và sinh hoạt
+2. Lịch tập gym 12 tuần: từ mới bắt đầu tới có nền
+3. Ngày nghỉ, ngủ và ăn để cơ hồi phục: ghép thành một tuần
+4. Vệ sinh giấc ngủ, phòng ngủ và nệm gối
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -151,3 +150,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tập mông, đùi và bắp chân]] (5 bài báo)
 - 30/12/2026: [[Tập lưng và ngực]] (4 bài báo)
 - 30/12/2026: [[Tập tay, vai và cầm nắm]] (5 bài báo)
+- 30/12/2026: [[Sốt xuất huyết và cúm mùa]] (5 bài báo)
