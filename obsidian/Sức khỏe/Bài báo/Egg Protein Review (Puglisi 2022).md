@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Một quả trứng có khoảng 6,3 g đạm: lòng trắng 3,6 g, lòng đỏ 2,7 g. Trứng chín dễ hấp thu đạm hơn trứng sống.
 
-**Loại bằng chứng và giới hạn:** Bài tổng quan. Tôi chưa kiểm phần tài trợ.
+**Loại bằng chứng và giới hạn:** Bài tổng quan. Tác giả khai không nhận tài trợ và không có xung đột lợi ích.
 
 Khái niệm: [[Nguồn đạm hợp túi tiền]]
 
