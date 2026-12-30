@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ăn uống khi khó nuốt, dễ sặc
-2. Nuôi thú cưng và sức khỏe
-3. Giữ mắt khỏe khi lớn tuổi, đục thủy tinh thể và tăng nhãn áp
-4. U xơ tử cung và lạc nội mạc tử cung, ăn uống và vận động
-5. Zona thần kinh và đau sau zona
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nuôi thú cưng và sức khỏe
+2. Giữ mắt khỏe khi lớn tuổi, đục thủy tinh thể và tăng nhãn áp
+3. U xơ tử cung và lạc nội mạc tử cung, ăn uống và vận động
+4. Zona thần kinh và đau sau zona
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -298,3 +297,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Hội chứng tiền kinh nguyệt, ăn uống và vận động]] (9 bài báo mới)
 - 31/12/2026: [[Đau cẳng chân và gãy xương do quá sức]] (9 bài báo mới)
 - 31/12/2026: [[Ăn uống và vận động khi chạy thận nhân tạo]] (10 bài báo mới)
+- 31/12/2026: [[Ăn uống khi khó nuốt, dễ sặc]] (7 bài báo mới)
