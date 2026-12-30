@@ -10,11 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác.
 
-1. Mụn lưng, mụn ngực
-2. Mụn đầu đen và lỗ chân lông to
-3. Viêm da dầu ở mặt và gàu
-4. Trứng cá đỏ (rosacea): phân biệt với mụn
-5. Miếng dán mụn và chăm nốt mụn tại nhà
+1. Trứng cá đỏ (rosacea): phân biệt với mụn
+2. Miếng dán mụn và chăm nốt mụn tại nhà
+3. Mụn và cạo râu: viêm nang lông do cạo
+4. Tương tác khi phối hoạt chất: adapalene, benzoyl peroxide, vitamin C, BHA
+5. Kẽm, omega-3, probiotic và mụn
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
@@ -37,3 +37,6 @@ Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác
 - 30/12/2026: [[Lối sống của người bị mụn]] (6 bài báo mới)
 - 30/12/2026: [[Ca cao]] (6 bài báo mới), [[Glutathione]] (5 bài báo mới)
 - 30/12/2026: [[Sống khỏe]] (2 bài báo mới), [[Da khỏe, sáng và đều màu]] (tổng hợp từ bài đã có)
+- 30/12/2026: [[Mụn lưng và ngực]] (3 bài báo)
+- 30/12/2026: [[Mụn đầu đen và lỗ chân lông]] (3 bài báo)
+- 30/12/2026: [[Viêm da dầu và gàu]] (3 bài báo)
