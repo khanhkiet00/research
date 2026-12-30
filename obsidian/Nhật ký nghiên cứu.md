@@ -10,16 +10,15 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đạm cho người lớn tuổi: ăn bao nhiêu, lấy từ đâu
-2. Thực đơn một tuần kiểu Việt đủ chất
-3. Lịch sinh hoạt một ngày: ngủ, ăn, tập
-4. Canxi, vitamin D và xương
-5. Đậu, đậu phụ và các loại hạt
-6. Thăng bằng và ngừa té ngã
-7. Cá và omega-3 cho tim mạch
-8. Ăn uống và vận động khi huyết áp cao
-9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-10. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Thực đơn một tuần kiểu Việt đủ chất
+2. Lịch sinh hoạt một ngày: ngủ, ăn, tập
+3. Canxi, vitamin D và xương
+4. Đậu, đậu phụ và các loại hạt
+5. Thăng bằng và ngừa té ngã
+6. Cá và omega-3 cho tim mạch
+7. Ăn uống và vận động khi huyết áp cao
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+9. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -68,3 +67,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Khởi động, đau cơ và hồi phục]] (4 bài báo)
 - 30/12/2026: [[Phụ nữ tập gym]] (4 bài báo)
 - 30/12/2026: [[Tập ở nhà hay phòng gym]] (3 bài báo)
+- 30/12/2026: [[Đạm cho người lớn tuổi]] (4 bài báo)
