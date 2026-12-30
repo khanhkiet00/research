@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Leo cầu thang và vận động ngắn trong ngày
-2. Nước tăng lực và đồ uống thể thao
-3. Ăn gì khi bị cảm, sốt, tiêu chảy
-4. Vận động khi mang thai và sau sinh
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nước tăng lực và đồ uống thể thao
+2. Ăn gì khi bị cảm, sốt, tiêu chảy
+3. Vận động khi mang thai và sau sinh
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -106,3 +105,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Đau đầu và đau nửa đầu]] (5 bài báo)
 - 30/12/2026: [[Suy giãn tĩnh mạch chân]] (5 bài báo)
 - 30/12/2026: [[Dị ứng và viêm mũi]] (5 bài báo)
+- 30/12/2026: [[Vận động ngắn trong ngày]] (5 bài báo)
