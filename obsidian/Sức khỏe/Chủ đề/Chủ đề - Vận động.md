@@ -110,4 +110,5 @@ tags: [chu-de]
 - [[Đông cứng khớp vai]]: Đang đau nhiều thì tập nhẹ, bớt đau mới kéo giãn mạnh. Nên kiểm tra đường huyết và tuyến giáp.
 - [[Tập lại sau bó bột và teo cơ]]: Còn bột thì cử động ngón và tập bên lành. Tháo bột thì cử động trước, sức mạnh sau.
 - [[Sức khỏe cho người làm bếp, bán hàng và phục vụ]]: Bật hút khói trước khi nấu, uống nước đều, ăn trước ca, đổi chân mỗi 30 phút.
+- [[Lạnh tay chân và tuần hoàn kém]]: Ấm thân trước, tập đều. Mệt thì kiểm tra sắt và tuyến giáp. Đau bắp chân khi đi thì đo ABI.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
