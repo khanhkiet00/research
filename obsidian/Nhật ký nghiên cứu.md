@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cho con bú: mẹ ăn gì, kiêng gì, tập lại thế nào
-2. Ăn dặm cho bé 6 đến 12 tháng
-3. Rung nhĩ, hồi hộp tim và vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn dặm cho bé 6 đến 12 tháng
+2. Rung nhĩ, hồi hộp tim và vận động
+3. Ăn uống khi mang thai: ăn gì, tránh gì, tăng cân bao nhiêu
+4. Hội chứng ruột kích thích và ăn ít FODMAP
+5. Đi xe máy, kẹt xe và đi làm bằng xe đạp hoặc đi bộ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -223,3 +225,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ăn uống và vận động khi suy tim]] (6 bài báo mới)
 - 31/12/2026: [[Ăn trưa văn phòng và buồn ngủ sau ăn]] (5 bài báo mới)
 - 31/12/2026: [[Tập luyện sau tuổi 40]] (6 bài báo mới)
+- 31/12/2026: [[Ăn uống và vận động khi cho con bú]] (7 bài báo mới)
