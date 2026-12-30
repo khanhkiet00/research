@@ -60,4 +60,5 @@ tags: [chu-de]
 - [[Đau gót chân, gân gót và cổ chân]]: Chữa chủ yếu bằng tập khoảng 3 tháng. Nghe "bụp" sau gót thì đi khám ngay.
 - [[Bạn tập, lớp nhóm và đồng hồ đếm bước]]: Đồng hồ giúp đi thêm khoảng 1.300 bước mỗi ngày. Tập nhóm hay một mình đều được.
 - [[Tê tay và hội chứng ống cổ tay]]: Tê ngón cái, trỏ, giữa về đêm. Thử nẹp cổ tay thẳng khi ngủ, tay yếu thì đi khám sớm.
+- [[Đau hông, đau háng và đau mông]]: Bớt nằm nghiêng ép hông, bắt chéo chân, và tập mạnh cơ mông 8–12 tuần.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
