@@ -158,4 +158,5 @@ tags: [chu-de]
 - [[Võ thuật, boxing và ép cân, tập an toàn]]: đấm bao, đi quyền thì khỏe và khá an toàn; tránh đòn vào đầu và ép cân bằng mất nước
 - [[Khiêu vũ, aerobic và thái cực quyền]]: nhảy là tập thật; thái cực quyền giúp ngừa té và hạ huyết áp
 - [[Lăn foam, massage và súng massage]]: đỡ đau cơ và dẻo hơn một ít, không giúp lên cơ; không dùng súng lên cổ
+- [[Ngồi xổm, ngồi bệt và độ linh hoạt của khớp]]: ngồi xổm vài phút thì ổn, ngồi xổm làm việc nhiều giờ mới đáng lo
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
