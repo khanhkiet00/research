@@ -10,6 +10,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 ## Quan hệ
 
+- **Insulin và androgen** thúc đẩy [[Mụn nội tiết]]
 - **Insulin và androgen** kích thích tuyến bã, gây [[Mụn]]
 - [[Đường và sữa]] làm tăng **Insulin và androgen**
 

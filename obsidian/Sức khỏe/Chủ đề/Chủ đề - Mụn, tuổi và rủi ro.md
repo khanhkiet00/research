@@ -8,3 +8,10 @@ tags: [chu-de]
 - [[Lão hóa da]]: Gồm phần tự nhiên theo tuổi và phần do môi trường. Phần do môi trường, nhất là nắng, là phần thay đổi được.
 - [[Hoạt chất bôi]]: Nhóm retinoid có bằng chứng tốt nhất cho cả mụn lẫn nếp nhăn, nhưng dễ gây kích ứng. Niacinamide dịu hơn, bằng chứng mỏng hơn.
 - [[Kem trộn, corticoid]]: Kem làm trắng không rõ nguồn gốc có thể chứa thủy ngân hoặc corticoid. Da đẹp lên nhanh lúc đầu, rồi có thể mỏng, đỏ, nổi mụn và lệ thuộc.
+
+## Đào sâu về mụn
+
+- [[Mụn hình thành thế nào]]
+- [[Mụn nội tiết]]
+- [[Sẹo mụn]]
+- [[Duy trì khi trị mụn]]
