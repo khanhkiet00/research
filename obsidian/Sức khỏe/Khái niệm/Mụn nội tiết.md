@@ -26,6 +26,7 @@ Một nhóm chuyên gia muốn xét nghiệm mọi phụ nữ trưởng thành b
 - **Nữ:** spironolactone hoặc thuốc tránh thai phối hợp, do bác sĩ kê. Spironolactone cần khoảng 3–6 tháng và phải tránh thai.
 - **Nam:** spironolactone uống dễ gây to ngực (30–62% trong một nghiên cứu nhỏ 32 nam giới, tùy liều), nên không phải lựa chọn cho nam.
 - **Cả hai:** clascoterone 1% bôi. Sạch hoặc gần sạch mụn ở 19,9% người dùng, so với 7,7% ở nhóm kem nền.
+- **Thuốc có thể gây mụn:** testosterone, steroid tăng cơ và corticoid uống. Đang dùng thì nói với bác sĩ ([[Acne Vulgaris Clinical Update (Iyengar 2026)]]).
 
 ## Quan hệ
 
