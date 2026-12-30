@@ -159,4 +159,5 @@ tags: [chu-de]
 - [[Khiêu vũ, aerobic và thái cực quyền]]: nhảy là tập thật; thái cực quyền giúp ngừa té và hạ huyết áp
 - [[Lăn foam, massage và súng massage]]: đỡ đau cơ và dẻo hơn một ít, không giúp lên cơ; không dùng súng lên cổ
 - [[Ngồi xổm, ngồi bệt và độ linh hoạt của khớp]]: ngồi xổm vài phút thì ổn, ngồi xổm làm việc nhiều giờ mới đáng lo
+- [[Đi chân trần và giày đế mỏng]]: chân trần trong nhà sạch thì tốt, đổi giày đế mỏng phải thật chậm
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
