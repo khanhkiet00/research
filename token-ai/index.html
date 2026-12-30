@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bản đồ token AI</title>
+<meta name="claude:search" content="Đồ thị tri thức tương tác bằng tiếng Việt về token trong mô hình ngôn ngữ, tổng hợp từ 36 bài báo khoa học. Bấm vào một khái niệm để xem giải thích, quan hệ và bài báo gốc. Có biểu đồ so sánh số token tiếng Việt và tiếng Anh, các điểm nghiên cứu mâu thuẫn và cách áp dụng. Trông như một bản đồ địa hình; còn gọi là knowledge graph, sơ đồ tư duy, tổng quan tài liệu.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24);--land:light-dark(#fbfbf2,#1b313b);--br:light-dark(#a8551b,#d99a68);--ink:light-dark(#13242e,#eef5f3);--mg:light-dark(#c30d6b,#ff6db0);--dim:light-dark(#40545f,#b3c6cc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sea);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}.band>*{max-width:1240px;margin-inline:auto}
+.land{background:var(--land)}
+h1,h2,h3{line-height:1.12;margin:0;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,48px)}h2{font-size:clamp(26px,3vw,34px);margin-bottom:10px}h3{font-size:18px}
+p{margin:.5em 0;max-width:68ch}a{color:var(--mg);text-underline-offset:3px}
+#top{padding-bottom:12px}
+#map{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:20px;align-items:start}
+svg{display:block;width:100%}svg text{font:600 14px Overpass,system-ui,sans-serif;fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:var(--land);stroke-width:4px;stroke-linejoin:round}
+svg text.t{font-weight:800;font-size:15px;fill:var(--br)}
+svg text.n{stroke:none;font-size:14px;font-weight:800;fill:var(--land)}
+.nd{cursor:pointer;outline:none}.nd circle{fill:var(--br)}.nd.on circle{fill:var(--mg)}.nd:focus-visible circle{stroke:var(--ink);stroke-width:3}
+.eg{fill:none;stroke:var(--br);stroke-width:1.5;opacity:.55}.eg.on{stroke:var(--mg);stroke-width:3.5;opacity:1}
+#info{background:var(--land);padding:22px;border-radius:6px}
+#info h2{font-size:26px}#info h3{margin-top:18px;font-size:16px}
+button{font:600 16px/1.3 Overpass,system-ui,sans-serif;color:var(--ink);background:none;border:0;cursor:pointer}
+#info button{display:block;width:100%;min-height:44px;text-align:start;padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--br) 35%,transparent)}
+#info button span{font-weight:400;color:var(--dim)}#info button:hover{color:var(--mg)}button:focus-visible{outline:3px solid var(--mg)}
+#info ul{margin:6px 0 0;padding:0;list-style:none}#info li{padding:5px 0}#back{display:none!important}
+.bars{display:grid;gap:22px;margin-top:22px}.bar{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 16px;align-items:center}
+.bar i{display:block;height:38px;background:var(--br)}.bar.go i{background:var(--mg)}.bar div{display:flex;align-items:center;gap:10px}.bar b{font-size:26px;font-weight:800}
+.chips{grid-column:2;display:flex;flex-wrap:wrap;gap:4px}.chips span{border:1px solid var(--br);padding:2px 7px;font-size:14px;white-space:pre}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:22px}.two p{margin:.35em 0}
+.grp{margin-top:30px}.pp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 48px;margin-top:6px}
+.pp div{padding:11px 0;border-top:1px solid color-mix(in srgb,var(--br) 40%,transparent)}.pp p{margin:2px 0 0}
+small,.dim{color:var(--dim);font-size:14px}
+@media(max-width:900px){#map{grid-template-columns:minmax(0,1fr)}#back{display:block!important}.two,.pp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.bar{grid-template-columns:minmax(0,1fr)}.chips{grid-column:1}svg text{font-size:13px}}
+</style></head><body>
+<header class="band" id="top"><h1>Token quyết định AI đọc gì, tốn bao nhiêu và nghĩ tốt đến đâu</h1>
+<p>Bản đồ nối 20 khái niệm rút ra từ 36 bài báo. Bấm vào một điểm để xem giải thích, quan hệ và bài gốc. Con số trong mỗi điểm là số bài báo.</p></header>
+<main><section class="band" style="padding-top:0"><div id="map"><svg id="g" role="group" aria-label="Đồ thị tri thức về token"></svg><div id="info" aria-live="polite"></div></div></section>
+<section class="band land"><div><h2>Tiếng Việt từng tốn gấp 4,6 lần tiếng Anh, nay còn khoảng 1,4 lần</h2>
+<p>Số token cho cùng nội dung, tiếng Anh là 1. Câu mẫu: “Tôi đang học về token”.</p><div class="bars" id="bars"></div>
+<p><small>Tự đo trên 5 cặp câu Việt–Anh bằng bộ mã hóa công khai của OpenAI, nên chỉ là ước lượng. Bài của Petrov và cộng sự đo trên FLORES-200 được 4,54 với GPT-2 và 2,45 với GPT-4. Dấu &#xFFFD; là một mảnh byte chưa đủ thành chữ. Tokenizer của Claude không công khai nên không đo được ở đây.</small></p></div></section>
+<section class="band"><div><h2>Áp dụng được ngay</h2><div class="two" id="use"></div></div></section>
+<section class="band land"><div><h2>Chỗ các nghiên cứu không thống nhất</h2><p>Đây là phần đáng học nhất: kết luận nào cũng gắn với điều kiện thí nghiệm.</p><div class="two" id="vs"></div></div></section>
+<section class="band land" style="padding-top:0"><div><h2>36 bài báo và phát hiện chính</h2><div id="list"></div></div></section>
+<footer class="band"><div><h2>Cách tổng hợp và giới hạn</h2><p>Đã tải toàn văn PDF của cả 36 bài. Phần được đọc là tóm tắt, mở đầu, kết luận, hạn chế và các bảng số liệu liên quan; không đọc từng chữ của phụ lục và chứng minh.</p><p>Đây là tuyển chọn, chưa phải toàn bộ tài liệu về token. Các bài năm 2026 là bản thảo trên arXiv, nên xem là bằng chứng ban đầu. Số liệu đo trên mô hình cũ có thể không còn đúng với mô hình hiện nay.</p></div></footer></main>
+<script>{
+const $=i=>document.getElementById(i);
+const T=['Cắt chữ thành token','Hệ quả cho người dùng','Máy xử lý token','Ngữ cảnh','Suy luận'];
+// id, chủ đề, nhãn, giải thích
+const C=[
+['bpe',0,'BPE','Bắt đầu từ từng ký tự, rồi liên tục gộp cặp đứng cạnh nhau xuất hiện nhiều nhất. Từ phổ biến thành một token, từ hiếm bị chia thành nhiều mảnh. Đây là cách cắt chữ thông dụng nhất hiện nay.'],
+['uni',0,'Cắt nhiều kiểu','Một câu có thể cắt thành token theo nhiều cách. Cho mô hình thấy nhiều cách cắt khi huấn luyện giúp nó bền hơn, rõ nhất khi ít dữ liệu.'],
+['vocab',0,'Cỡ từ vựng','Từ vựng lớn thì câu ngắn hơn, nhưng mỗi token được học ít hơn. Mức tối ưu tăng theo ngân sách tính toán.'],
+['byte',0,'Bỏ tokenizer','Đọc thẳng byte thay vì token. Chịu lỗi chính tả tốt và xử lý được mọi ngôn ngữ, đổi lại chuỗi dài hơn nhiều. BLT gom byte thành cụm để bù lại.'],
+['lang',1,'Lệch ngôn ngữ','Cùng một nội dung, có ngôn ngữ cần số token gấp nhiều lần tiếng Anh. Người dùng trả nhiều tiền hơn, chờ lâu hơn và đưa được ít nội dung hơn vào ngữ cảnh.'],
+['vi',1,'Tiếng Việt','Dấu cách trong tiếng Việt ngăn âm tiết, không ngăn từ: khoảng 85% từ có từ hai âm tiết trở lên. Tokenizer cũ còn cắt vụn chữ có dấu thành byte.'],
+['num',1,'Con số','GPT-3.5 và GPT-4 cắt số thành nhóm ba chữ số từ trái sang, nên hàng đơn vị của hai số có thể lệch nhau. Thêm dấu phẩy buộc nhóm từ phải sang.'],
+['glitch',1,'Token lỗi','Token có trong từ vựng nhưng gần như không xuất hiện khi huấn luyện. Gặp nó, mô hình có thể trả lời vô nghĩa.'],
+['attn',2,'Attention','Mỗi token được so với các token khác, nên phép tính tăng theo bình phương độ dài: O(n²·d). Đây là gốc rễ khiến ngữ cảnh dài tốn kém.'],
+['kv',2,'KV cache','Bộ nhớ giữ kết quả tính của token đã đọc để khỏi tính lại. Nó lớn dần theo từng token và thường là chỗ nghẽn khi phục vụ nhiều người.'],
+['spec',2,'Sinh nhiều token','Bình thường mô hình sinh từng token một. Có thể để mô hình nhỏ đoán trước vài token rồi mô hình lớn kiểm tra, hoặc huấn luyện mô hình dự đoán nhiều token cùng lúc.'],
+['scale',2,'Token huấn luyện','Với một ngân sách tính toán, nên chia bao nhiêu cho mô hình lớn hơn và bao nhiêu cho nhiều token dữ liệu hơn.'],
+['mid',3,'Quên ở giữa','Mô hình dùng tốt thông tin ở đầu và cuối ngữ cảnh, kém nhất với thông tin nằm giữa.'],
+['len',3,'Dài thì kém','Ngay cả khi tìm đúng thông tin, mô hình vẫn giải kém hơn nếu đầu vào dài. Chèn khoảng trắng thay cho chữ gây nhiễu cũng vẫn giảm.'],
+['comp',3,'Nén prompt','Bỏ các token ít thông tin, hoặc huấn luyện mô hình gói cả prompt vào vài token đặc biệt.'],
+['agent',3,'Dọn ngữ cảnh','Agent gọi công cụ nhiều lần nên lịch sử phình rất nhanh. Giữ phần mới, tóm tắt phần cũ thường vừa rẻ vừa đúng hơn; nhưng sửa phần đầu lịch sử sẽ làm mất cache.'],
+['cot',4,'Nghĩ từng bước','Viết ra các bước trung gian giúp mô hình lớn giải bài nhiều bước tốt hơn hẳn. Mỗi bước là thêm token, tức thêm tiền và thời gian.'],
+['over',4,'Nghĩ quá mức','Mô hình suy luận thường giải đi giải lại bài dễ dù lần đầu đã đúng.'],
+['budget',4,'Ngân sách token','Đặt giới hạn token cho phần suy nghĩ. Giới hạn hợp lý tiết kiệm nhiều; giới hạn quá thấp có thể khiến mô hình viết dài hơn.'],
+['pause',4,'Token tạm dừng','Thêm token trống để mô hình có thêm phép tính trước khi trả lời. Có lợi khi được huấn luyện với chúng từ đầu.']];
+const E=[['bpe','tạo ra và quyết định','vocab'],['byte','muốn thay thế','bpe'],['uni','thêm tính ngẫu nhiên cho','bpe'],['bpe','thiên về dữ liệu nhiều nên gây ra','lang'],['lang','thấy rõ ở','vi'],['bpe','cắt không thẳng hàng','num'],['vocab','càng lớn càng dễ có','glitch'],['vi','tốn token nên sớm đầy, chạm tới','len'],['byte','làm chuỗi dài, tăng việc cho','attn'],['attn','cần','kv'],['spec','giảm số lượt chạy','attn'],['scale','lớn hơn thì cần tăng','vocab'],['attn','tốn theo độ dài nên thúc đẩy','comp'],['comp','giúp lưu nhiều prompt hơn trong','kv'],['kv','bị mất khi sửa phần đầu lúc','agent'],['mid','là lý do phải','agent'],['len','là lý do phải','agent'],['comp','là một cách để','agent'],['cot','kéo dài quá thành','over'],['budget','kiềm chế','over'],['budget','rút ngắn','cot'],['pause','thử thay phần chữ của','cot'],['cot','làm dài thêm, dẫn tới','len']];
+// arXiv, tác giả năm, tên, khái niệm, phát hiện
+const P=[
+['1508.07909','Sennrich 2015','Neural MT of Rare Words with Subword Units','bpe','Đưa BPE vào dịch máy, giúp dịch được từ hiếm và từ chưa từng gặp.'],
+['1808.06226','Kudo 2018','SentencePiece','bpe','Học cách cắt trực tiếp từ câu thô, không cần tách từ riêng cho từng ngôn ngữ.'],
+['2503.13423','Liu 2025','SuperBPE','bpe','Cho token vượt qua dấu cách: ít hơn tới 33% token, điểm trung bình trên 30 tác vụ tăng 4,0 điểm.'],
+['2402.18376','Schmidt 2024','Tokenization Is More Than Compression','bpe','Huấn luyện 64 mô hình: ít token hơn không tự động cho kết quả tốt hơn. Chỉ thử tiếng Anh.'],
+['2601.13260','Alqahtani 2026','Stop Taking Tokenizers for Granted','bpe','Bài quan điểm: nên thiết kế tokenizer cùng mô hình. Không có thí nghiệm mới.'],
+['1804.10959','Kudo 2018','Subword Regularization','uni','Lấy mẫu nhiều cách cắt khi huấn luyện giúp dịch tốt hơn, nhất là khi ít dữ liệu.'],
+['2407.13623','Tao 2024','Scaling Laws with Vocabulary','vocab','Mô hình lớn cần từ vựng lớn: Llama 2 70B nên có ít nhất 216 nghìn token, thực tế 32 nghìn.'],
+['2105.13626','Xue 2021','ByT5','byte','Mô hình đọc byte cạnh tranh được với mô hình dùng token và chịu nhiễu tốt hơn rõ rệt.'],
+['2412.09871','Pagnoni 2024','Byte Latent Transformer','byte','Gom byte theo độ khó đoán, ngang Llama 3 ở cỡ 8B; có thể giảm tới 50% phép tính nếu chấp nhận giảm nhẹ điểm.'],
+['2305.15425','Petrov 2023','Tokenizers Introduce Unfairness Between Languages','lang','Độ dài token giữa các ngôn ngữ chênh tới 15 lần.'],
+['2305.13707','Ahia 2023','Do All Languages Cost the Same?','lang','Trên 22 ngôn ngữ, nhiều cộng đồng trả nhiều tiền hơn mà nhận kết quả kém hơn.'],
+['2012.15613','Rust 2020','How Good is Your Tokenizer?','lang','Tokenizer riêng cho một ngôn ngữ giúp gần như mọi tác vụ, quan trọng ngang lượng dữ liệu.'],
+['2003.00744','Nguyen 2020','PhoBERT','vi','Tách từ tiếng Việt trước khi chạy BPE; vượt XLM-R ở bốn tác vụ tiếng Việt.'],
+['2402.14903','Singh 2024','Tokenization Counts','num','Thêm dấu phẩy vào số nâng độ đúng phép cộng của GPT-3.5 từ 75,6% lên 97,8%, GPT-4 từ 84,4% lên 98,9%.'],
+['2405.05417','Land 2024','Fishing for Magikarp','glitch','Mọi mô hình được thử đều có token lỗi, thường khoảng 0,1–1% từ vựng.'],
+['1706.03762','Vaswani 2017','Attention Is All You Need','attn','Giới thiệu Transformer, kiến trúc nền của các mô hình ngôn ngữ hiện nay.'],
+['2309.06180','Kwon 2023','PagedAttention (vLLM)','kv','Hệ thống cũ chỉ dùng thật 20–38% vùng nhớ KV cache; chia trang giúp phục vụ nhiều gấp 2–4 lần.'],
+['2309.17453','Xiao 2023','Attention Sinks (StreamingLLM)','kv','Giữ vài token đầu cùng token gần nhất giúp chạy ổn định tới 4 triệu token. Không làm mô hình nhớ xa hơn.'],
+['2211.17192','Leviathan 2022','Speculative Decoding','spec','Mô hình nhỏ đoán, mô hình lớn duyệt: nhanh gấp 2–3 lần mà phân phối đầu ra không đổi.'],
+['2404.19737','Gloeckle 2024','Multi-token Prediction','spec','Dự đoán 4 token cùng lúc giúp sinh nhanh tới 3 lần; lợi rõ ở mô hình lớn và bài lập trình.'],
+['2001.08361','Kaplan 2020','Scaling Laws for Neural LMs','scale','Lỗi giảm theo hàm lũy thừa của cỡ mô hình, dữ liệu và phép tính.'],
+['2203.15556','Hoffmann 2022','Chinchilla','scale','Gấp đôi mô hình thì gấp đôi token dữ liệu. Bản 70B với 1,4 nghìn tỷ token vượt Gopher 280B.'],
+['2307.03172','Liu 2023','Lost in the Middle','mid','Độ đúng của GPT-3.5 có thể giảm hơn 20% khi đáp án nằm giữa, có lúc kém hơn không đưa tài liệu nào.'],
+['2510.05381','Du 2025','Context Length Alone Hurts','len','Tìm đúng thông tin nhưng điểm vẫn giảm 13,9–85% khi đầu vào dài. Nhắc lại bằng chứng trước khi giải có giúp.'],
+['2310.05736','Jiang 2023','LLMLingua','comp','Nén prompt tới 20 lần, giảm khoảng 1,5 điểm; hỏng rõ khi nén 25–30 lần.'],
+['2304.08467','Mu 2023','Gist Tokens','comp','Gói prompt nhỏ lại tới 26 lần, nhưng mất sắc thái và thời gian thực chỉ nhanh hơn 4,2%.'],
+['2606.10209','Lodha 2026','Less Context, Better Agents','agent','Giữ 5 lượt công cụ gần nhất và tóm tắt phần cũ: hoàn thành 91,6% so với 71,0%, ít hơn 62,7% token.'],
+['2606.17016','Xu 2026','TokenPilot','agent','Dọn ngữ cảnh mà vẫn giữ cache ở phần đầu: chi phí giảm 56–87% tùy bộ thử.'],
+['2606.01326','Hrubec 2026','State-in-Context Agents using Minification','agent','Rút gọn mã nguồn giảm 42% token đầu vào nhưng mất 12 điểm phần trăm số lỗi sửa được.'],
+['2608.17188','Shamay 2026','Token Optimization in Multi-Agent Workflows','agent','Báo cáo thực tế của một tác giả: ước tính giảm 60–70% token. Dữ liệu từ một người, một tuần.'],
+['2201.11903','Wei 2022','Chain-of-Thought Prompting','cot','Vài ví dụ có lời giải từng bước cải thiện mạnh bài toán; chỉ có lợi ở mô hình cỡ 100 tỷ tham số vào thời đó.'],
+['2502.18600','Xu 2025','Chain of Draft','cot','Mỗi bước tối đa khoảng 5 từ: có bài chỉ cần 7,6% số token. Kém hẳn nếu không có ví dụ mẫu.'],
+['2412.21187','Chen 2024','Overthinking of o1-Like LLMs','over','Với “2 + 3 = ?” dùng nhiều hơn 1.953% token so với mô hình thường. Lời giải đầu đúng trong hơn 92% trường hợp.'],
+['2412.18547','Han 2024','Token-Budget-Aware Reasoning (TALE)','budget','Ước lượng ngân sách cho từng câu giảm 67% token, độ đúng giảm dưới 3%.'],
+['2501.19393','Muennighoff 2025','s1: Simple Test-time Scaling','budget','Ép nghĩ lâu hơn bằng từ “Wait” nâng điểm AIME24 từ 50% lên 57%.'],
+['2310.02226','Goyal 2023','Pause Tokens','pause','Thêm token tạm dừng nâng 18% điểm trên SQuAD với mô hình 1B, nhưng cần huấn luyện từ đầu với nó.']];
+const by=Object.fromEntries(C.map(c=>[c[0],c])),pap=i=>P.filter(p=>p[3]===i),url=p=>`https://arxiv.org/abs/${p[0]}`;
+let cur='bpe';
+const blob=(x,y,w,h,s)=>{const n=16,q=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2,c=Math.cos(a),d=Math.sin(a),k=1+.035*Math.sin(a*3+s*2)+.025*Math.cos(a*5+s);q.push([x+Math.sign(c)*Math.abs(c)**.45*w/2*k,y+Math.sign(d)*Math.abs(d)**.45*h/2*k])}
+ const m=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2];let o=m(q[n-1],q[0]),r=`M${o}`;q.forEach((v,i)=>r+=`Q${v} ${m(v,q[(i+1)%n])}`);return r+'Z'};
+function draw(){const s=$('g'),W=s.clientWidth;if(!W)return;const tall=W<620,H=tall?1130:600,pos={};let o='';
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';
+ T.forEach((t,k)=>{const cs=C.filter(c=>c[1]===k);let x,y,w,h;
+  if(tall){w=W-6;h=212;x=W/2;y=113+k*226}else{w=W/5-8;h=H-24-(k%2)*26;x=W/5*(k+.5);y=H/2+(k%2?8:-4)}
+  o+=`<path d="${blob(x,y,w,h,k)}" fill="var(--land)"/><path d="${blob(x,y,w-14,h-14,k)}" fill="none" stroke="var(--br)" stroke-width="1" opacity=".35"/>`;
+  if(tall)o+=`<text class="t" x="${x}" y="${y-76}">${t}</text>`;else wrap(t,W/5-34).forEach((l,i)=>o+=`<text class="t" x="${x}" y="${y-h/2+42+i*18}">${l}</text>`);
+  cs.forEach((c,i)=>pos[c[0]]=tall?[W/2+(i%2?1:-1)*W*.23+(i>1?10:-10),y-38+(i>1?80:0)]:[x+(i%2?1:-1)*w*.13,132+(k%2?14:0)+i*112])});
+ E.forEach(([a,,b])=>{const p=pos[a],q=pos[b],mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,dx=q[0]-p[0],dy=q[1]-p[1];o+=`<path class="eg${a===cur||b===cur?' on':''}" d="M${p}Q${mx-dy*.16} ${my+dx*.16} ${q}"/>`});
+ C.forEach(c=>{const[x,y]=pos[c[0]],n=pap(c[0]).length,r=14+n*1.4;o+=`<g class="nd${c[0]===cur?' on':''}" data-i="${c[0]}" tabindex="0" role="button" aria-pressed="${c[0]===cur}" aria-label="${c[2]}, ${n} bài báo"><circle cx="${x}" cy="${y}" r="${r}"/><rect x="${x-44}" y="${y-24}" width="88" height="66" fill="transparent"/><text class="n" x="${x}" y="${y+5}">${n}</text>${wrap(c[2],tall?W/2-30:W/5-26).map((l,i)=>`<text x="${x}" y="${y+r+16+i*16}">${l}</text>`).join('')}</g>`});
+ s.innerHTML=o}
+function wrap(t,w){const m=Math.max(8,Math.floor(w/8)),r=[''];t.split(' ').forEach(x=>{const l=r[r.length-1];if(l&&(l+' '+x).length>m)r.push(x);else r[r.length-1]=l?l+' '+x:x});return r}
+function info(){const c=by[cur];$('info').innerHTML=`<small>${T[c[1]]}</small><h2>${c[2]}</h2><p>${c[3]}</p><h3>Quan hệ</h3>${E.filter(e=>e[0]===cur||e[2]===cur).map(([a,r,b])=>`<button data-i="${a===cur?b:a}">${by[a][2]} <span>${r}</span> ${by[b][2]}</button>`).join('')}<h3>Bài báo</h3><ul>${pap(cur).map(p=>`<li><a href="${url(p)}">${p[2]}</a> <small>${p[1]}</small></li>`).join('')}</ul><button id="back">Quay lại bản đồ</button>`}
+function pick(i,key){cur=i;draw();info();if(key)$('g').querySelector(`[data-i=${i}]`).focus({preventScroll:true});if(innerWidth<=900)$('info').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}
+$('g').addEventListener('click',e=>{const n=e.target.closest('.nd');if(n)pick(n.dataset.i)});
+$('g').addEventListener('keydown',e=>{const n=e.target.closest('.nd');if(n&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(n.dataset.i,1)}});
+$('info').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='back')$('g').scrollIntoView({block:'start'});else pick(b.dataset.i)});
+const U=String.fromCharCode(65533);
+$('bars').innerHTML=[['GPT-2','2019',4.58,'4,58',['T','ô','i',' '+U,U,'ang',' h',U,U,U,'c',' v',U,U,U,' token']],['GPT-4','cl100k',2.26,'2,26',['T','ô','i',' đ','ang',' h','ọc',' v','ề',' token']],['GPT-4o','o200k',1.37,'1,37',['T','ôi',' đang',' học',' về',' token']]].map((b,i)=>`<div class="bar${i===2?' go':''}"><span><strong>${b[0]}</strong><br><small>${b[1]}</small></span><div><i style="width:${b[2]/4.58*78}%"></i><b>${b[3]}</b></div><div class="chips" aria-label="${b[4].length} token">${b[4].map(x=>`<span>${x}</span>`).join('')}<small>${b[4].length} token</small></div></div>`).join('');
+$('use').innerHTML=[
+['Cứ viết tiếng Việt có dấu','Bỏ dấu không tiết kiệm với tokenizer GPT-4o: 1,41 lần so với 1,37 khi có dấu. Nó chỉ có ích với tokenizer cũ.'],
+['Chép từ PDF thì chuẩn hóa Unicode','Chữ có dấu dạng tách rời (NFD) nhìn y hệt nhưng tốn 3,77 lần tiếng Anh, thay vì 1,37. Hãy chuyển về dạng NFC.'],
+['Đặt điều quan trọng ở đầu hoặc cuối','Tránh chôn yêu cầu chính giữa một tài liệu dài. Với đầu vào dài, bảo AI trích lại bằng chứng rồi mới trả lời.'],
+['Gửi đúng đoạn cần, không gửi tất cả','Ngữ cảnh ngắn vừa rẻ vừa thường đúng hơn. Hết một việc thì tóm tắt rồi mở cuộc trò chuyện mới.'],
+['Giữ phần đầu prompt cố định','Phần chỉ dẫn không đổi đặt trước, dữ liệu thay đổi đặt sau. Sửa phần đầu làm mất cache và phải tính lại.'],
+['Nghĩ dài cho việc khó, ngắn cho việc dễ','Việc dễ thì yêu cầu trả lời thẳng. Việc khó thì để AI viết các bước, có thể giới hạn mỗi bước vài từ kèm ví dụ mẫu.'],
+['Số dài thì nhóm ba chữ số, hoặc dùng máy tính','Dấu phẩy giúp GPT-3.5 và GPT-4 cộng đúng hơn. Phép tính quan trọng vẫn nên chạy bằng mã.'],
+['Đừng rút gọn mã nguồn để tiết kiệm','Giảm 42% token nhưng sửa được ít lỗi hơn hẳn. Chọn đúng tệp để đọc thì an toàn hơn.']].map(u=>`<div><h3>${u[0]}</h3><p>${u[1]}</p></div>`).join('');
+$('vs').innerHTML=[
+['Ít token hơn có tốt hơn không?','SuperBPE ít token hơn và điểm cao hơn. Schmidt và cộng sự thử 64 mô hình thì không thấy liên hệ rõ. Cắt ở đâu có vẻ quan trọng hơn số lượng.'],
+['Nên phóng to mô hình hay thêm dữ liệu?','Kaplan khuyên mô hình rất lớn với dữ liệu vừa phải. Hai năm sau, Chinchilla cho thấy nên tăng cả hai ngang nhau.'],
+['Nghĩ nhiều hơn có đúng hơn không?','s1 ép nghĩ thêm thì điểm toán thi tăng. Bài về nghĩ quá mức cho thấy với câu dễ, phần nghĩ thêm gần như vô ích. Độ khó quyết định.'],
+['Nghĩ ngắn gọn có đủ không?','Chain of Draft gần ngang nghĩ dài khi có ví dụ mẫu. Không có ví dụ, Claude 3.5 Sonnet chỉ đạt 65,5% so với 90,4% của cách nghĩ dài trên toán GSM8K.'],
+['Cắt ngữ cảnh có luôn rẻ hơn không?','Lodha và cộng sự cắt mạnh và thắng cả hai mặt. TokenPilot chỉ ra cắt sai chỗ làm hỏng cache, nên ít token hơn chưa chắc rẻ hơn.'],
+['Có nên bỏ hết thông tin nhiễu?','Du và cộng sự thấy đầu vào dài tự nó đã làm mô hình kém đi. Shamay lại thấy trộn vài mục kém liên quan giúp mô hình chấm độ liên quan tốt hơn, nhưng dữ liệu còn nhỏ.']].map(u=>`<div><h3>${u[0]}</h3><p>${u[1]}</p></div>`).join('');
+$('list').innerHTML=T.map((t,k)=>`<div class="grp"><h3 style="color:var(--br)">${t}</h3><div class="pp">${P.filter(p=>by[p[3]][1]===k).map(p=>`<div><a href="${url(p)}">${p[2]}</a> <small>${p[1]}</small><p>${p[4]}</p></div>`).join('')}</div></div>`).join('');
+info();const ro=new ResizeObserver(draw);ro.observe($('g'));draw();
+}</script></body></html>
