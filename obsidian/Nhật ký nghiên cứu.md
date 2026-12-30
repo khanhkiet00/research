@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sống khỏe khi làm việc tại nhà
-2. Lạnh tay chân, tuần hoàn kém và vận động
-3. Tập luyện và ăn uống khi bị cong vẹo cột sống
-4. Sức khỏe cho nông dân và người làm ruộng
-5. Ăn uống và vận động khi bị viêm đại tràng, bệnh Crohn
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Lạnh tay chân, tuần hoàn kém và vận động
+2. Tập luyện và ăn uống khi bị cong vẹo cột sống
+3. Sức khỏe cho nông dân và người làm ruộng
+4. Ăn uống và vận động khi bị viêm đại tràng, bệnh Crohn
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -268,3 +267,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập lại sau bó bột và teo cơ]] (9 bài báo mới)
 - 31/12/2026: [[Sức khỏe cho người làm bếp, bán hàng và phục vụ]] (9 bài báo mới)
 - 31/12/2026: [[Dạ dày và thuốc giảm đau]] (7 bài báo mới)
+- 31/12/2026: [[Sống khỏe khi làm việc tại nhà]] (9 bài báo mới)

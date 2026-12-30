@@ -20,4 +20,5 @@ tags: [chu-de]
 - [[Giữ giọng nói và ho kéo dài]]: Ho quá 8 tuần hoặc khàn quá 3–4 tuần thì khám. Bớt nói to, nghỉ giọng.
 - [[Ù tai và bệnh tai trong]]: Đo thính lực, đừng mua viên bổ tai. Điếc đột ngột một tai phải khám trong ngày.
 - [[Đau khớp hàm và nghiến răng]]: Môi khép, răng hở. Ăn mềm vài ngày, chườm ấm, bỏ nhai kẹo cao su.
+- [[Sống khỏe khi làm việc tại nhà]]: Giờ bắt đầu và giờ tắt máy cố định, đi bộ trước khi làm, ăn trưa rời bàn, kê cao laptop.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
