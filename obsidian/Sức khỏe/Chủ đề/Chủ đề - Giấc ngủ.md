@@ -12,6 +12,7 @@ tags: [chu-de]
 - [[Dị ứng và viêm mũi]]: Rửa mũi bằng nước đun sôi để nguội, xịt mũi đúng cách, chọn thuốc ít buồn ngủ.
 - [[Ánh sáng ban ngày và thiên nhiên]]: Ra ngoài trời khoảng 20–30 phút mỗi ngày, nhất là buổi sáng.
 - [[Dùng điện thoại và mạng xã hội]]: Tắt thông báo, sạc điện thoại ngoài phòng ngủ, đặt giờ dùng.
+- [[Phòng ngủ, nệm và gối]]: Tối, mát, yên, thoáng. Nệm cứng vừa hợp với đa số người.
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.

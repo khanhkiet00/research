@@ -10,12 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Vệ sinh giấc ngủ, phòng ngủ và nệm gối
-2. Tập khi đang bị đau hoặc sau khi nghỉ lâu: quay lại thế nào
-3. Tính calo và đạm cho bản thân: cách làm không cần cân từng món
-4. Đau bàn chân, gót chân và cổ chân khi đi lại nhiều
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tính calo và đạm cho bản thân: cách làm không cần cân từng món
+2. Đau bàn chân, gót chân và cổ chân khi đi lại nhiều
+3. Nước mắm, nước chấm và gia vị Việt: muối, đường và cách bớt
+4. Nội tạng, hải sản và đồ sống: bổ gì, rủi ro gì
+5. Tập theo nhóm, bạn tập và đồng hồ đếm bước có giúp đi đều không
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -154,3 +155,5 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Đau thần kinh tọa và thoát vị đĩa đệm]] (5 bài báo)
 - 30/12/2026: [[Lịch tập gym 12 tuần]] (6 bài báo)
 - 30/12/2026: [[Ngày nghỉ và hồi phục cơ]] (5 bài báo)
+- 30/12/2026: [[Phòng ngủ, nệm và gối]] (6 bài báo)
+- 30/12/2026: [[Tập lại khi đang đau hoặc nghỉ lâu]] (4 bài báo)
