@@ -126,4 +126,5 @@ tags: [chu-de]
 - [[Sống khỏe khi trực tổng đài và làm thu ngân]]: Đứng nghe vài cuộc gọi, nhấp nước giữ giọng, đẩy hàng thay vì nhấc, được quyền dừng cuộc gọi xúc phạm.
 - [[Đau cẳng chân và gãy xương do quá sức]]: Đau dải dài thì giảm chạy. Đau đúng một điểm trên xương thì ngưng và đi khám.
 - [[Nuôi thú cưng và sức khỏe]]: Dắt chó đi bộ mỗi ngày là lợi ích rõ nhất. Bị cắn thì rửa 15 phút và đi tiêm dại trong ngày.
+- [[Giữ mắt khỏe khi lớn tuổi]]: Khám mắt từ tuổi 40, bỏ thuốc lá, che nắng. Tăng nhãn áp thường không có dấu hiệu.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
