@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau thành ngực, xương sườn và cách phân biệt với đau tim
-2. Khớp kêu lục cục và cứng khớp buổi sáng
-3. Thoát vị bẹn, thoát vị rốn, tập luyện và sinh hoạt
-4. Bệnh van tim, tim bẩm sinh và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Khớp kêu lục cục và cứng khớp buổi sáng
+2. Thoát vị bẹn, thoát vị rốn, tập luyện và sinh hoạt
+3. Bệnh van tim, tim bẩm sinh và vận động
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -304,3 +303,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Zona thần kinh và đau sau zona]] (8 bài báo mới)
 - 31/12/2026: [[Đau bắp chân khi đi bộ]] (8 bài báo mới)
 - 31/12/2026: [[Ăn uống sau viêm tụy]] (9 bài báo mới)
+- 31/12/2026: [[Đau ngực, đau thành ngực hay đau tim]] (9 bài báo mới)
