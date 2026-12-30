@@ -12,8 +12,12 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đạp xe, bơi lội và nhảy dây
 2. Trứng, sữa và thịt đỏ: ăn bao nhiêu
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Trào ngược dạ dày: ăn uống và sinh hoạt
+4. Sỏi thận: uống gì, ăn gì
+5. Đồ ngọt nhân tạo và đường ăn kiêng
+6. Mỏi mắt và ngồi máy tính cả ngày
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+8. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
