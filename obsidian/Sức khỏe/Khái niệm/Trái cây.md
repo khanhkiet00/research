@@ -44,6 +44,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 ## Quan hệ
 
+- **Trái cây** là câu hỏi hay gặp trong [[Ăn uống và vận động khi tiểu đường]]
 - **Trái cây** đi cùng [[Rau giàu dinh dưỡng]] và [[Chất xơ]]
 
 ## Bài báo
