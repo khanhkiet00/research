@@ -24,4 +24,5 @@ tags: [chu-de]
 - [[Sức khỏe cho sinh viên sống xa nhà]]: Nồi cơm điện và 5 món tủ, ngủ đều giờ, vận động miễn phí, có vài người để dựa vào.
 - [[Sa sút trí tuệ, vận động, ăn uống và người chăm]]: Nếp ngày đều đặn, tập nhẹ, ăn cùng nhau. Lú lẫn tăng nhanh thì khám trong ngày. Người chăm phải được nghỉ.
 - [[Sức khỏe cho giáo viên và người đứng lớp]]: Micro đeo để giữ giọng, đổi giữa đứng và ngồi, có giờ dừng việc, ăn đúng bữa.
+- [[Hội chứng tiền kinh nguyệt, ăn uống và vận động]]: Vận động từ 3 buổi mỗi tuần cả tháng, bớt cà phê và đồ ngọt trước kỳ. Thể nặng có thuốc chữa.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
