@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Túi thừa đại tràng, ăn uống và vận động
-2. Chấn động não khi chơi thể thao và quay lại tập
-3. Tốc độ nâng, biên độ và tập tới kiệt sức
-4. Phình động mạch và suy tĩnh mạch sâu, vận động an toàn
-5. Cường giáp và nhân tuyến giáp, ăn uống và vận động
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Chấn động não khi chơi thể thao và quay lại tập
+2. Tốc độ nâng, biên độ và tập tới kiệt sức
+3. Phình động mạch và suy tĩnh mạch sâu, vận động an toàn
+4. Cường giáp và nhân tuyến giáp, ăn uống và vận động
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -358,3 +357,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Kết hợp chạy bộ và tập tạ, có mất cơ không]] (10 bài báo mới)
 - 31/12/2026: [[Suy tuyến thượng thận, ăn uống và vận động]] (8 bài báo mới)
 - 31/12/2026: [[Testosterone, tập tạ và lối sống của nam giới]] (12 bài báo mới)
+- 31/12/2026: [[Túi thừa đại tràng, ăn uống và vận động]] (10 bài báo mới)
