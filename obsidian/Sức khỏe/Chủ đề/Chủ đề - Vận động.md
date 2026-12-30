@@ -22,4 +22,5 @@ tags: [chu-de]
 - [[Creatine và thực phẩm bổ sung khi tập gym]]: Creatine 3–5 g mỗi ngày đáng tiền nhất. Tránh thuốc đốt mỡ.
 - [[Yoga, giãn cơ và độ dẻo]]: Tập tạ đủ biên độ dẻo ngang giãn cơ. Yoga tốt cho thăng bằng và đau lưng.
 - [[Đau khớp gối và thoái hóa khớp]]: Gối đau vẫn nên tập, chọn môn làm được đều. Glucosamine lợi rất ít.
+- [[Đạp xe, bơi lội và nhảy dây]]: Chọn môn mình thích. Đạp xe và bơi nhẹ cho khớp, nhảy dây tốn ít thời gian.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
