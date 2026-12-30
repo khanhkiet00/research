@@ -8,6 +8,7 @@ tags: [chu-de]
 - [[Ngủ đều]]: Giờ ngủ và giờ dậy ổn định giữa các ngày. Trong một nghiên cứu lớn, độ đều dự đoán tử vong tốt hơn cả số giờ ngủ.
 - [[Ngủ trưa và làm ca đêm]]: Ngủ trưa 15–30 phút trước 3 giờ chiều. Ca đêm thì ăn ít, bật đèn sáng, về nhà ngủ phòng tối.
 - [[Ngáy và ngưng thở khi ngủ]]: Ngáy to kèm mệt ban ngày thì đi đo giấc ngủ. Người gầy cũng bị.
+- [[Đau đầu và đau nửa đầu]]: Ngủ đúng giờ, không bỏ bữa, uống đủ nước. Lạm dụng thuốc giảm đau làm đau thêm.
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.
