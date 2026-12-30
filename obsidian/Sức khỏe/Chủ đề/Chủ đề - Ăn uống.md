@@ -103,6 +103,7 @@ tags: [chu-de]
 - [[Không dung nạp lactose và gluten]]: giảm sữa chứ không cần bỏ hẳn; nghi celiac thì xét nghiệm trước khi kiêng gluten.
 - [[Trẻ thừa cân, béo phì, ăn uống và vận động]]: cả nhà cùng đổi, bỏ nước ngọt, ngủ đủ, không chê cân nặng.
 - [[Dị ứng thức ăn]]: khó thở sau ăn thì gọi 115, tiêm adrenaline; đừng tin xét nghiệm IgG.
+- [[Khó tiêu và đau dạ dày cơ năng]]: thử HP, bớt đồ béo, chia nhỏ bữa, vận động 5 buổi mỗi tuần; đừng kiêng tràn lan.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
