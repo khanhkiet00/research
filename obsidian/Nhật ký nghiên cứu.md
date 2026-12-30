@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bê đồ nặng đúng cách và đau lưng cấp
-2. Vận động cho trẻ em và thiếu niên
-3. Xông hơi, tắm nước lạnh và sức khỏe
-4. Gia vị Việt: nghệ, gừng, tỏi
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Vận động cho trẻ em và thiếu niên
+2. Xông hơi, tắm nước lạnh và sức khỏe
+3. Gia vị Việt: nghệ, gừng, tỏi
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -115,3 +114,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tuyến giáp, i-ốt và ăn uống]] (6 bài báo)
 - 30/12/2026: [[Trầm cảm, lo âu và vận động]] (4 bài báo)
 - 30/12/2026: [[Ăn ngoài, đi chợ và đọc nhãn thực phẩm]] (4 bài báo)
+- 30/12/2026: [[Bê đồ nặng và đau lưng cấp]] (5 bài báo)
