@@ -7,9 +7,9 @@ tags: [khai-niem, dinh-duong]
 
 Thuộc [[Chủ đề - Ăn uống]]
 
-> **Ngộ độc sắn:** sau khi ăn mà **đau bụng, nôn, chóng mặt, nhức đầu, khó thở, lơ mơ, co giật**: gọi **115** hoặc đi cấp cứu **ngay**, nói rõ là đã ăn sắn. **Trẻ nhỏ có thể tử vong trong vài giờ.** Đừng chờ, đừng chỉ cho uống nước đường ở nhà.
+> **Ngộ độc sắn (miền Nam gọi là khoai mì):** sau khi ăn mà **đau bụng, nôn, chóng mặt, nhức đầu, khó thở, lơ mơ, co giật**: gọi **115** hoặc đi cấp cứu **ngay**, nói rõ là đã ăn sắn. **Trẻ nhỏ có thể tử vong trong vài giờ.** Đừng chờ, đừng chỉ cho uống nước đường ở nhà.
 
-## Ăn sắn cho an toàn
+## Ăn sắn (khoai mì) cho an toàn
 
 Ở Philippines, hai bé 4 và 2 tuổi tử vong sau khi ăn sắn đã gọt vỏ, rửa và **luộc một giờ**. Lý do: đó là **giống sắn đắng**.
 

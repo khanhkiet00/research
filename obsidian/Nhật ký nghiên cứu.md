@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đám cưới, đám giỗ và ăn tiệc sao cho nhẹ bụng
 2. Mất người thân, đau buồn và chăm lại bản thân
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cuối tuần: ngủ bù, tập dồn và ăn uống
+4. Chè, bánh ngọt và món tráng miệng Việt
+5. Vợ chồng, đời sống gia đình và sức khỏe
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
