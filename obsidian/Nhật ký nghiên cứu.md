@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Viêm khớp vảy nến và viêm gân bám, ăn uống và vận động
-2. Ho gà, bạch hầu, viêm phổi và tiêm ngừa cho gia đình
-3. Chàm, viêm da cơ địa và da khô, sinh hoạt và ăn uống
-4. Tập khi trời lạnh và hạ thân nhiệt
-5. Xơ vữa động mạch và canxi mạch vành, ăn uống và vận động
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ho gà, bạch hầu, viêm phổi và tiêm ngừa cho gia đình
+2. Chàm, viêm da cơ địa và da khô, sinh hoạt và ăn uống
+3. Tập khi trời lạnh và hạ thân nhiệt
+4. Xơ vữa động mạch và canxi mạch vành, ăn uống và vận động
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -346,3 +345,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Nấm da, nấm móng và hắc lào ở người tập]] (7 bài báo mới)
 - 31/12/2026: [[Vitamin A, C, E, K, thiếu và thừa]] (11 bài báo mới)
 - 31/12/2026: [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]] (8 bài báo mới)
+- 31/12/2026: [[Viêm khớp vảy nến và viêm gân bám, ăn uống và vận động]] (8 bài báo mới)
