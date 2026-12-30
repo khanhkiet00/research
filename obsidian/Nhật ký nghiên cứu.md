@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sỏi mật, sau cắt túi mật và ăn uống
-2. Ăn uống và vận động khi bị động kinh hoặc hay ngất
-3. Chăm sóc giọng nói, cổ họng và ho kéo dài
-4. Đi bộ lùi, đi chân trần và các kiểu tập đang nổi
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn uống và vận động khi bị động kinh hoặc hay ngất
+2. Chăm sóc giọng nói, cổ họng và ho kéo dài
+3. Đi bộ lùi, đi chân trần và các kiểu tập đang nổi
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -238,3 +237,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Vảy nến, bệnh tự miễn, ăn uống và vận động]] (6 bài báo mới)
 - 31/12/2026: [[Chọn dụng cụ và máy tập tại nhà]] (6 bài báo mới)
 - 31/12/2026: [[Chuẩn bị có con và hiếm muộn, ăn uống và vận động]] (8 bài báo mới)
+- 31/12/2026: [[Sỏi mật và ăn uống sau cắt túi mật]] (6 bài báo mới)

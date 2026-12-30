@@ -78,6 +78,7 @@ tags: [chu-de]
 - [[Bệnh trĩ và nứt hậu môn]]: Đi vệ sinh dưới 5 phút, không điện thoại, thêm chất xơ, ngâm ấm. Ra máu lần đầu thì khám.
 - [[Vảy nến, bệnh tự miễn, ăn uống và vận động]]: Không có món chữa khỏi. Giảm cân khi thừa cân giúp vảy nến nhẹ hơn, vận động giúp bớt mệt.
 - [[Chuẩn bị có con và hiếm muộn, ăn uống và vận động]]: Axit folic trước khi có thai, cả hai bỏ thuốc lá và cùng đi khám.
+- [[Sỏi mật và ăn uống sau cắt túi mật]]: Đừng giảm cân quá nhanh. Sau mổ ăn lại dần, không cần kiêng mỡ suốt đời.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
