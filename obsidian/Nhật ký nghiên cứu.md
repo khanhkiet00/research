@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Phình động mạch và suy tĩnh mạch sâu, vận động an toàn
 2. Cường giáp và nhân tuyến giáp, ăn uống và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập buổi tối và giấc ngủ của người tập gym
+4. Niềng răng, nhổ răng khôn và ăn uống
+5. Tập lệch hai bên, bên mạnh bên yếu
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
