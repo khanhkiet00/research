@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Zona thần kinh và đau sau zona
-2. Đau bắp chân khi đi bộ, bệnh động mạch chân và hẹp ống sống
-3. Ăn uống sau viêm tụy
-4. Đau thành ngực, xương sườn và cách phân biệt với đau tim
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đau bắp chân khi đi bộ, bệnh động mạch chân và hẹp ống sống
+2. Ăn uống sau viêm tụy
+3. Đau thành ngực, xương sườn và cách phân biệt với đau tim
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -301,3 +300,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Nuôi thú cưng và sức khỏe]] (11 bài báo mới)
 - 31/12/2026: [[Giữ mắt khỏe khi lớn tuổi]] (10 bài báo mới)
 - 31/12/2026: [[U xơ tử cung và lạc nội mạc tử cung]] (8 bài báo mới)
+- 31/12/2026: [[Zona thần kinh và đau sau zona]] (8 bài báo mới)
