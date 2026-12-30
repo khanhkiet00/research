@@ -76,4 +76,5 @@ tags: [chu-de]
 - [[Tập hay nghỉ khi ốm, mất ngủ, say rượu]]: Sốt thì nghỉ, sổ mũi nhẹ thì tập nhẹ, ngủ ít thì giảm tạ, còn say thì nghỉ.
 - [[Mồ hôi, mùi cơ thể và vệ sinh khi tập]]: Mùi do vi khuẩn. Tắm, thay áo sớm, lau máy, không dùng chung khăn.
 - [[Nhịp tim khi tập và zone 2]]: Zone 2 là mức còn nói được cả câu. Tốt, dễ giữ, nhưng không hơn hẳn tập mạnh.
+- [[Đau cổ tay và đau trước gối khi tập gym]]: Giữ cổ tay thẳng, bớt độ sâu, đổi bài, tập thêm mông và đùi.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

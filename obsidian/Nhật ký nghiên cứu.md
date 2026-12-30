@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau cổ tay, đau gối khi tập gym: sửa bài và bài thay thế
-2. Tập gym có làm lùn, cứng người, hại tim không: các hiểu lầm hay gặp
-3. Đọc kết quả xét nghiệm máu và số đo thường gặp cho người mới
-4. Thói quen buổi tối: ăn, tắm, thư giãn trước khi ngủ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập gym có làm lùn, cứng người, hại tim không: các hiểu lầm hay gặp
+2. Đọc kết quả xét nghiệm máu và số đo thường gặp cho người mới
+3. Thói quen buổi tối: ăn, tắm, thư giãn trước khi ngủ
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -196,3 +195,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Mồ hôi, mùi cơ thể và vệ sinh khi tập]] (5 bài báo)
 - 30/12/2026: [[Nhịp tim khi tập và zone 2]] (4 bài báo)
 - 30/12/2026: [[Ăn uống ngày Tết]] (6 bài báo)
+- 30/12/2026: [[Đau cổ tay và đau trước gối khi tập gym]] (6 bài báo mới)
