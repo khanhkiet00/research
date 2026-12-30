@@ -165,4 +165,5 @@ tags: [chu-de]
 - [[Tập với tạ đơn và tạ ấm (kettlebell)]]: một cặp tạ là tập được cả người; vung tạ ấm là gập hông
 - [[Tập luyện khi uống thuốc huyết áp, mỡ máu]]: vẫn nên tập; chẹn beta thì đo sức theo cảm giác, không tự bỏ thuốc
 - [[Leo tường, trượt patin và môn thể thao mới]]: học cách té trước, giữ ngón tay, đeo bảo vệ cổ tay và mũ
+- [[Bóng rổ, bóng chuyền và tập bật nhảy]]: 2 buổi mỗi tuần, tiếp đất êm, giữ cổ chân và gân bánh chè
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
