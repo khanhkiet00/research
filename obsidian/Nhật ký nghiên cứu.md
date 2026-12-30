@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Kiểm tra thể lực tại nhà: tự đo sức mạnh, sức bền, độ dẻo
-2. So sánh các kiểu ăn: low-carb, keto, Địa Trung Hải khác nhau ra sao
-3. Tập khi bị cảm, mất ngủ hoặc say rượu hôm trước: tập hay nghỉ
-4. Đổ mồ hôi, mùi cơ thể và vệ sinh khi tập gym
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. So sánh các kiểu ăn: low-carb, keto, Địa Trung Hải khác nhau ra sao
+2. Tập khi bị cảm, mất ngủ hoặc say rượu hôm trước: tập hay nghỉ
+3. Đổ mồ hôi, mùi cơ thể và vệ sinh khi tập gym
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -190,3 +189,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Mệt mỏi kéo dài]] (4 bài báo)
 - 30/12/2026: [[Tư thế và gù lưng]] (4 bài báo)
 - 30/12/2026: [[Ăn cay, đồ nướng và thịt chế biến]] (7 bài báo)
+- 30/12/2026: [[Tự kiểm tra thể lực tại nhà]] (6 bài báo)
