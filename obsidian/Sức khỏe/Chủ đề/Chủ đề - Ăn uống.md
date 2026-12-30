@@ -21,6 +21,7 @@ tags: [chu-de]
 - [[Ăn uống và vận động khi tiểu đường]]: Rau và đạm trước cơm, đi bộ sau bữa, tập tạ. Tiền tiểu đường có thể quay lại bình thường.
 - [[Thiếu máu và thiếu sắt]]: Xét nghiệm trước khi uống sắt. Ăn món giàu sắt cùng trái cây chua, trà và cà phê cách bữa.
 - [[Gút và acid uric]]: Bỏ bia rượu và nước ngọt, giảm cân từ từ. Rau và đậu phụ vẫn ăn được.
+- [[Táo bón, đầy hơi và đường ruột]]: Thêm xơ từ từ, uống nước, đi vệ sinh đúng giờ. Đầy hơi thì tìm món gây hơi.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
