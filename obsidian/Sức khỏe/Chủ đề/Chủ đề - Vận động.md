@@ -104,4 +104,5 @@ tags: [chu-de]
 - [[Thoái hóa cột sống cổ và cứng cổ lâu ngày]]: Tập cổ vai 3–4 lần mỗi tuần. Tay vụng, đi loạng choạng thì khám sớm.
 - [[Sa tạng, són tiểu và sau cắt tử cung]]: Tập sàn chậu đều 3 tháng. Sau mổ đi bộ sớm, nâng nặng theo lời dặn.
 - [[Đa xơ cứng, nhược cơ và bệnh cơ, ăn uống và vận động]]: Bệnh ổn định thì tập nhẹ, dưới sức, vào giờ khỏe nhất.
+- [[Sức khỏe cho tài xế và shipper]]: Ngủ đủ, nghỉ 5 phút mỗi 60–90 phút, buồn ngủ thì dừng và chợp mắt.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

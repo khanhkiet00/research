@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chăm sóc sức khỏe cho tài xế, shipper và người chạy xe công nghệ
-2. Hạ đường huyết, ngất xỉu khi đói và ăn uống thất thường
-3. Đau cơ xơ hóa và đau mạn: vận động, ngủ và ăn uống
-4. Ăn uống khi uống thuốc chống đông máu
-5. Tập luyện cho người khiếm thị hoặc khiếm thính
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hạ đường huyết, ngất xỉu khi đói và ăn uống thất thường
+2. Đau cơ xơ hóa và đau mạn: vận động, ngủ và ăn uống
+3. Ăn uống khi uống thuốc chống đông máu
+4. Tập luyện cho người khiếm thị hoặc khiếm thính
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -256,3 +255,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Thoái hóa cột sống cổ và cứng cổ lâu ngày]] (8 bài báo mới)
 - 31/12/2026: [[Sa tạng, són tiểu và sau cắt tử cung]] (7 bài báo mới)
 - 31/12/2026: [[Đa xơ cứng, nhược cơ và bệnh cơ, ăn uống và vận động]] (10 bài báo mới)
+- 31/12/2026: [[Sức khỏe cho tài xế và shipper]] (8 bài báo mới)
