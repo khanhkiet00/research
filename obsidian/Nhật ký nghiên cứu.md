@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sữa bò, sữa đậu nành và sữa hạt, chọn loại nào
-2. Mì gói, bánh mì và bữa ăn nhanh
-3. Detox, thải độc và nhịn ăn thanh lọc
-4. BMI, cân điện tử và cách đo mỡ cơ thể
-5. Nước ép, sinh tố và nước dừa
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Mì gói, bánh mì và bữa ăn nhanh
+2. Detox, thải độc và nhịn ăn thanh lọc
+3. BMI, cân điện tử và cách đo mỡ cơ thể
+4. Nước ép, sinh tố và nước dừa
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -376,3 +375,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Khiêu vũ, aerobic và thái cực quyền]] (10 bài báo mới)
 - 31/12/2026: [[Kiệt sức vì công việc và cách hồi phục]] (14 bài báo mới)
 - 31/12/2026: [[Lăn foam, massage và súng massage]] (9 bài báo mới)
+- 31/12/2026: [[Sữa bò, sữa đậu nành và sữa hạt, chọn loại nào]] (9 bài báo mới)
