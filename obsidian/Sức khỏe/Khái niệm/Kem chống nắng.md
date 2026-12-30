@@ -20,4 +20,15 @@ Thuộc [[Chủ đề - Nắng và sắc tố]]
 - [[Two Consecutive Sunscreen Applications (Heerfordt 2018)]]: Bôi một lần bỏ sót 20% diện tích da, bôi hai lần liền còn 9%. Lượng kem tăng 13–100%.
 - [[Sunscreen over an 8-hour Workday (Kobwanthanakun 2021)]]: Lớp kem trên mặt giảm 18% sau 2 giờ và 32% sau 8 giờ làm ngoài trời.
 
+- [[Sunscreen and Pigmentation Disorders (Azevedo 2026)]]: Loại có màu chặn thêm ánh sáng nhìn thấy.
+- [[Sunscreen for Preventing Dark Marks Trial (Passeron 2025)]]: Bôi chống nắng giúp vùng da bị viêm ít sậm màu hơn.
+
+## Chọn cho da dầu, dễ mụn
+
+- Dạng lỏng, gel hoặc sữa mỏng, ghi “non-comedogenic”, phổ rộng, SPF 30 trở lên. Có thâm thì ưu tiên SPF 50.
+- Dễ thâm: chọn loại **có màu** (chứa oxit sắt), vì ánh sáng nhìn thấy cũng làm thâm sậm hơn.
+- Loại mà bạn chịu bôi đủ và đều mỗi ngày là loại tốt nhất.
+- Tối rửa sạch bằng sữa rửa dịu.
+- **Chưa chắc:** tôi chưa tìm thấy thử nghiệm nào chứng minh riêng kem chống nắng làm giảm mụn. Lợi ích chính là đỡ thâm và bảo vệ da khi dùng retinoid.
+
 ## Ghi chú của tôi

@@ -10,14 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác.
 
-1. Azelaic acid, BHA, niacinamide: so với nhau thế nào
-2. Chống nắng cho da dầu mụn và ngừa thâm
-3. Ăn uống và mụn: đường, sữa, whey
-4. Căng thẳng, giấc ngủ và đợt bùng mụn
-5. Lăn kim, laser, lột da: bằng chứng ở da châu Á
-6. Mụn và sức khỏe tinh thần
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-8. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Lăn kim, laser, lột da: bằng chứng ở da châu Á
+2. Mụn và sức khỏe tinh thần
+3. Viêm nang lông do nấm, viêm da dầu: phân biệt với mụn
+4. Mụn lưng, mụn ngực
+5. Mụn đầu đen và lỗ chân lông to
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -27,3 +26,7 @@ Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác
 - 30/12/2026: [[Mụn nội tiết]] (6 bài báo)
 - 30/12/2026: [[Isotretinoin uống]] (5 bài báo)
 - 30/12/2026: [[Kháng sinh trị mụn]] (3 bài báo mới)
+- 30/12/2026: [[Azelaic acid, BHA, niacinamide]] (2 bài báo mới)
+- 30/12/2026: [[Kem chống nắng]] cho da dầu mụn (2 bài báo mới)
+- 30/12/2026: [[Đường và sữa]] (1 bài báo mới)
+- 30/12/2026: [[Sinh hoạt và mụn]] (4 bài báo mới)

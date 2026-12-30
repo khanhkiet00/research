@@ -34,6 +34,6 @@ Dành cho người lớn, mụn nhẹ tới vừa, chưa điều trị.
 - Hết 12 tuần không đỡ
 - Đang hoặc định mang thai: không dùng retinoid
 
-Khái niệm: [[Mụn]], [[Hoạt chất bôi]], [[Rửa mặt]], [[Dưỡng ẩm]], [[Kem chống nắng]], [[Đường và sữa]], [[Insulin và androgen]]
+Khái niệm: [[Sinh hoạt và mụn]], [[Mụn]], [[Hoạt chất bôi]], [[Rửa mặt]], [[Dưỡng ẩm]], [[Kem chống nắng]], [[Đường và sữa]], [[Insulin và androgen]]
 
 Nguồn: [[NICE Acne Guidance for Primary Care (Wilcock 2021)]], [[Benzoyl Peroxide 2.5% and 5% Trial (Kawashima 2017)]], [[Topical Retinoids in Asian Acne Patients (See 2018)]], [[PRACT-India Acne Consensus (Madnani 2025)]], [[Acne Treatments Network Meta-analysis (Mavranezouli 2022)]], [[Niacinamide Multiple Functions (Marques 2024)]]
