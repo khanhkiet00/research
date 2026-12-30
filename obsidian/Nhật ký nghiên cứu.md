@@ -10,6 +10,7 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác.
 
+0. Lối sống của người bị mụn
 1. Mụn lưng, mụn ngực
 2. Mụn đầu đen và lỗ chân lông to
 3. Viêm da dầu ở mặt và gàu
@@ -34,3 +35,4 @@ Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác
 - 30/12/2026: [[Viêm nang lông do nấm]] (2 bài báo)
 - 30/12/2026: [[Thủ thuật trị sẹo mụn]] (2 bài báo)
 - 30/12/2026: [[Mụn và tâm trạng]] (3 bài báo)
+- 30/12/2026: [[Lối sống của người bị mụn]] (4 bài báo mới)

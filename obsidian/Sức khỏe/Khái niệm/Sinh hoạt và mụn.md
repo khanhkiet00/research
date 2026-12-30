@@ -44,6 +44,7 @@ Giữ trong 8–12 tuần cùng thuốc bôi rồi so ảnh. Đổi từng việ
 - [[Căng thẳng]] và [[Ngủ đủ]] là hai phần của **Sinh hoạt và mụn**
 - [[Đường và sữa]] là phần ăn uống của **Sinh hoạt và mụn**
 - Nặn mụn dễ để lại [[Sẹo mụn]]
+- So người bị mụn với người không bị: [[Lối sống của người bị mụn]]
 
 Cách trị: [[Da dầu mụn - kế hoạch 12 tuần]]
 
