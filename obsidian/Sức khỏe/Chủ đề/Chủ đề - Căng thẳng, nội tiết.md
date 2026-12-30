@@ -11,4 +11,5 @@ tags: [chu-de]
 - [[Xây thói quen tốt]]: Bắt đầu thật nhỏ, gắn vào việc đã làm mỗi ngày, làm ít nhất 2 tháng.
 - [[Sốt xuất huyết và cúm mùa]]: Sốt xuất huyết nguy hiểm nhất lúc hạ sốt. Chỉ dùng paracetamol.
 - [[Chuẩn bị trước xét nghiệm máu và tiêm ngừa]]: Nghỉ tập nặng vài ngày trước khi xét nghiệm, vì men gan có thể cao giả. Trước khi tiêm thì ăn uống như thường.
+- [[Bạn bè, cô đơn và sức khỏe]]: Vài người gặp đều và một việc làm chung mỗi tuần. Ít gặp gỡ đi cùng nguy cơ tử vong cao hơn.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

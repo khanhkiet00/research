@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Lòng tốt, bạn bè và cô đơn: quan hệ xã hội ảnh hưởng sức khỏe thế nào
-2. Tập thở khi nâng tạ, đai lưng và phụ kiện gym
-3. Ăn uống khi stress, kỳ thi và làm việc trí óc
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập thở khi nâng tạ, đai lưng và phụ kiện gym
+2. Ăn uống khi stress, kỳ thi và làm việc trí óc
+3. Tiêu cơ vân, thoát vị và chấn thương nặng khi tập: nhận biết sớm
+4. Ăn rau quả an toàn: thuốc trừ sâu, rửa rau và đồ hữu cơ
+5. Nhựa, hộp đựng nóng và chảo chống dính có đáng lo không
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -169,3 +171,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Vận động khi trị ung thư và sau mổ]] (6 bài báo)
 - 30/12/2026: [[Chuẩn bị trước xét nghiệm máu và tiêm ngừa]] (7 bài báo)
 - 30/12/2026: [[Bơi, tắm biển và an toàn dưới nước]] (5 bài báo)
+- 30/12/2026: [[Bạn bè, cô đơn và sức khỏe]] (5 bài báo)
