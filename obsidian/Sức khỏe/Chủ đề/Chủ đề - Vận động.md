@@ -71,4 +71,5 @@ tags: [chu-de]
 - [[Lợi ích của tập sức mạnh ngoài cơ bắp]]: Một tới hai giờ mỗi tuần là đủ cho sức khỏe. Giúp đường huyết, tâm trạng và xương.
 - [[Một tuần khỏe cho người làm văn phòng]]: Hai buổi tạ ngắn, đứng dậy mỗi giờ, nấu sẵn bữa trưa. Bàn đứng cần đi kèm nhắc nhở.
 - [[Tập giờ nào trong ngày]]: Giờ giữ được đều là giờ tốt nhất. Sáng, chiều, tối chưa thấy hơn kém rõ.
+- [[Tư thế và gù lưng]]: Không có tư thế hoàn hảo. Tập mạnh lưng trên giúp thẳng hơn, chỉ giãn cơ thì không.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

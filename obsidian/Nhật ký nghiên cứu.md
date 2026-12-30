@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tư thế đứng, ngồi và gù lưng: có cần sửa không, tập gì
-2. Ăn cay, đồ nướng, đồ chiên và thịt chế biến: hại tới đâu, nấu sao cho đỡ
-3. Kiểm tra thể lực tại nhà: tự đo sức mạnh, sức bền, độ dẻo
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn cay, đồ nướng, đồ chiên và thịt chế biến: hại tới đâu, nấu sao cho đỡ
+2. Kiểm tra thể lực tại nhà: tự đo sức mạnh, sức bền, độ dẻo
+3. So sánh các kiểu ăn: low-carb, keto, Địa Trung Hải khác nhau ra sao
+4. Tập khi bị cảm, mất ngủ hoặc say rượu hôm trước: tập hay nghỉ
+5. Đổ mồ hôi, mùi cơ thể và vệ sinh khi tập gym
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -187,3 +189,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tập giờ nào trong ngày]] (8 bài báo)
 - 30/12/2026: [[Thèm ngọt và ăn no lâu]] (5 bài báo)
 - 30/12/2026: [[Mệt mỏi kéo dài]] (4 bài báo)
+- 30/12/2026: [[Tư thế và gù lưng]] (4 bài báo)
