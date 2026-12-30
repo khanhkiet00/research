@@ -59,4 +59,5 @@ tags: [chu-de]
 - [[Tập lại khi đang đau hoặc nghỉ lâu]]: Nghỉ 1–3 tháng thì bắt đầu khoảng một nửa tạ cũ. Đau 0–3 điểm và hết trong 24 giờ thì tập tiếp.
 - [[Đau gót chân, gân gót và cổ chân]]: Chữa chủ yếu bằng tập khoảng 3 tháng. Nghe "bụp" sau gót thì đi khám ngay.
 - [[Bạn tập, lớp nhóm và đồng hồ đếm bước]]: Đồng hồ giúp đi thêm khoảng 1.300 bước mỗi ngày. Tập nhóm hay một mình đều được.
+- [[Tê tay và hội chứng ống cổ tay]]: Tê ngón cái, trỏ, giữa về đêm. Thử nẹp cổ tay thẳng khi ngủ, tay yếu thì đi khám sớm.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
