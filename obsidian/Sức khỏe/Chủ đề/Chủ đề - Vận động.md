@@ -117,4 +117,5 @@ tags: [chu-de]
 - [[Sức khỏe cho thợ xây và người làm việc trên cao]]: Dây an toàn phải móc, ngủ đủ và không rượu trước khi leo, chống bụi khi cắt đục, tập sức mạnh cho bớt đau.
 - [[Chạy đường dài và half marathon]]: Lịch 12 tuần, 80% chạy nhẹ, tập ăn khi chạy, uống theo khát, giảm một nửa quãng đường 1–2 tuần cuối.
 - [[Đau xương cụt khi ngồi lâu]]: Đệm khoét phía sau, đứng dậy mỗi 20–30 phút, giãn cơ mông. Cục sưng mủ ở khe mông thì đi khám.
+- [[Sức khỏe cho thợ tóc, thợ móng và spa]]: Thoáng gió, găng nitrile thay thường xuyên, không để gel dính da, giữ cổ tay thẳng.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
