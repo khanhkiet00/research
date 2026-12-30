@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Món Việt quen thuộc nấu lành hơn: kho, chiên, nướng, lẩu
-2. Đau hông, đau háng và mông khi ngồi hoặc chạy
-3. Tiểu đêm, tiểu gấp và cơ sàn chậu
-4. Chóng mặt, say xe và tụt huyết áp khi đứng dậy
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đau hông, đau háng và mông khi ngồi hoặc chạy
+2. Tiểu đêm, tiểu gấp và cơ sàn chậu
+3. Chóng mặt, say xe và tụt huyết áp khi đứng dậy
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -163,3 +162,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Bạn tập, lớp nhóm và đồng hồ đếm bước]] (5 bài báo)
 - 30/12/2026: [[Tê tay và hội chứng ống cổ tay]] (5 bài báo)
 - 30/12/2026: [[Ăn uống cho trẻ em]] (6 bài báo)
+- 30/12/2026: [[Món Việt nấu lành hơn]] (6 bài báo)
