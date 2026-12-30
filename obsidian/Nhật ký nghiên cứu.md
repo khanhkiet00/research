@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chuối, khoai lang và món ăn trước buổi tập
 2. Tiền bạc, lo tài chính và sức khỏe
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cờ vua, trò chơi trí tuệ và bida
+4. Vận động trong nhà cho ngày mưa và phòng trọ nhỏ
+5. Bắp, mía, sắn và củ quả quê
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
