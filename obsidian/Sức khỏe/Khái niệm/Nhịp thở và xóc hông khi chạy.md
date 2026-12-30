@@ -27,7 +27,7 @@ Thuộc [[Chủ đề - Vận động]]
 
 ## Xóc hông
 
-Đau nhói **dưới sườn**, hay bên phải. Trong một cuộc chạy có khoảng **1 trong 4 người** gặp. Không nguy hiểm và tự hết.
+Đau nhói **dưới sườn**, hay bên phải. Trong hai cuộc khảo sát ở giải chạy, **17–27%** người chạy gặp. Không nguy hiểm và tự hết.
 
 ### Đang bị
 
