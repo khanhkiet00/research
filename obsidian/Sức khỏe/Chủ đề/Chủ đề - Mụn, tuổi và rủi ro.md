@@ -13,6 +13,7 @@ tags: [chu-de]
 
 - [[Mụn hình thành thế nào]]
 - [[Mụn nội tiết]]
+- [[Mụn tái phát sau khi ngưng thuốc]]
 - [[Isotretinoin uống]]
 - [[Kháng sinh trị mụn]]
 - [[Azelaic acid, BHA, niacinamide]]

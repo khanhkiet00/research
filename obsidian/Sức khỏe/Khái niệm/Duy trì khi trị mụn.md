@@ -26,5 +26,6 @@ Cách làm: [[Da dầu mụn - kế hoạch 12 tuần]]
 ## Bài báo
 
 - [[Acne Treatment Adherence Systematic Review (Santer 2026)]]
+- [[Adapalene-BPO Maintenance Meta-analysis (Zhou 2014)]]: Bôi tiếp 6 tháng giữ kết quả ở 70,7%, so với 34,2% khi bôi kem nền.
 
 ## Ghi chú của tôi
