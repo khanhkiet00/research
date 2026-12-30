@@ -19,6 +19,7 @@ tags: [chu-de]
 - [[Chất xơ]]: Có trong rau, đậu, trái cây và ngũ cốc nguyên hạt. Người ăn nhiều hơn có tỷ lệ tử vong thấp hơn trong các nghiên cứu theo dõi.
 - [[Ăn uống và vận động khi huyết áp cao]]: Bớt mặn, nhiều rau quả, đi nhanh, ngồi dựa tường. Không thay thuốc.
 - [[Ăn uống và vận động khi tiểu đường]]: Rau và đạm trước cơm, đi bộ sau bữa, tập tạ. Tiền tiểu đường có thể quay lại bình thường.
+- [[Thiếu máu và thiếu sắt]]: Xét nghiệm trước khi uống sắt. Ăn món giàu sắt cùng trái cây chua, trà và cà phê cách bữa.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
