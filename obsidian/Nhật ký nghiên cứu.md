@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Xơ vữa động mạch và canxi mạch vành, ăn uống và vận động
-2. Mật ong, rong biển và nấm ăn, có gì đáng ăn
-3. Viêm nha chu, tiểu đường và tim mạch
-4. Phì đại tuyến tiền liệt và tiểu khó, sinh hoạt và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Mật ong, rong biển và nấm ăn, có gì đáng ăn
+2. Viêm nha chu, tiểu đường và tim mạch
+3. Phì đại tuyến tiền liệt và tiểu khó, sinh hoạt và vận động
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -349,3 +348,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ho gà, bạch hầu, viêm phổi và tiêm ngừa cho gia đình]] (11 bài báo mới)
 - 31/12/2026: [[Chàm, viêm da cơ địa và da khô, sinh hoạt và ăn uống]] (9 bài báo mới)
 - 31/12/2026: [[Tập khi trời lạnh và hạ thân nhiệt]] (10 bài báo mới)
+- 31/12/2026: [[Xơ vữa động mạch và canxi mạch vành, ăn uống và vận động]] (6 bài báo mới)
