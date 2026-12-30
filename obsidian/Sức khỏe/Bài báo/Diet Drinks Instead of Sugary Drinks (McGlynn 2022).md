@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Đổi nước ngọt có đường sang loại không đường giúp giảm cân chút ít, gần bằng đổi sang nước lọc.
 
-**Loại bằng chứng và giới hạn:** 17 thử nghiệm ngắn, chủ yếu ở người thừa cân. Nhóm tác giả có nhận tài trợ từ ngành thực phẩm.
+**Loại bằng chứng và giới hạn:** 17 thử nghiệm ngắn, chủ yếu ở người thừa cân. Một số tác giả từng nhận tiền từ ngành thực phẩm và chất tạo ngọt, ngoài khuôn khổ nghiên cứu này.
 
 Khái niệm: [[Đường ăn kiêng và chất tạo ngọt]]
 
