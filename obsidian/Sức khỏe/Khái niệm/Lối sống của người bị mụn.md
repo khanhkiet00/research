@@ -36,9 +36,16 @@ Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 
 Không cần bỏ cơm trắng. Những việc này tốt cho sức khỏe chung, nhưng chưa có thử nghiệm chứng minh rằng làm cả bốn thì hết mụn. Thuốc bôi vẫn là phần chính.
 
+## Ở Việt Nam
+
+- **508 sinh viên ở Hà Nội:** khoảng một nửa có mụn. Ngủ sau 23 giờ là 64% ở nhóm có mụn và 58% ở nhóm không mụn, chênh lệch nhỏ và có thể do ngẫu nhiên. Uống nước, cà phê, hút thuốc và số lần rửa mặt cũng không khác rõ. Khác rõ nhất là gia đình có người bị mụn: 64% so với 46%.
+- **50 bệnh nhân ở Bệnh viện Tuệ Tĩnh:** ai cũng nói ăn uống thất thường làm mụn nặng lên, 64% nói do thức khuya. Đây là lời kể, không có nhóm so sánh.
+
+Người bị mụn hay **tin** là do thức khuya, nhưng khi đem so với người không mụn thì khác biệt nhỏ hơn nhiều.
+
 ## Điều chưa chắc
 
-Tôi chưa đọc được toàn văn nghiên cứu nào ở Việt Nam. Dữ liệu gần nhất là Thái Lan và Trung Quốc.
+Hai nghiên cứu ở Việt Nam đều nhỏ và có chỗ số liệu không khớp. Chưa có nghiên cứu lớn trong nước đo kỹ ăn uống, giấc ngủ và căng thẳng.
 
 ## Quan hệ
 
@@ -53,6 +60,8 @@ Tôi chưa đọc được toàn văn nghiên cứu nào ở Việt Nam. Dữ li
 - [[Dairy Exercise and Acne in Kabul (Aalemi 2019)]]
 - [[Lifestyle and Acne in Saudi Arabia (Khormi 2024)]]
 - [[Epidemiology of Acne Vulgaris (Heng 2020)]]
+- [[Acne in Dai Nam University Students (Nguyen 2024)]]
+- [[Acne Patients at Tue Tinh Hospital (Nguyen 2024)]]
 - [[Adult-onset Acne Risk Factors in East India (Kashyap 2024)]]
 
 ## Ghi chú của tôi
