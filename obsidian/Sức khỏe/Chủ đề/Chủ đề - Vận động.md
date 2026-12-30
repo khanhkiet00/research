@@ -122,4 +122,5 @@ tags: [chu-de]
 - [[Viêm cột sống dính khớp, vận động và ăn uống]]: Lưng cứng sáng trên 30 phút, đỡ khi cử động, dưới 45 tuổi thì đi khám. Tập mỗi ngày, bỏ thuốc lá.
 - [[Sức khỏe cho người chơi game và thể thao điện tử]]: Đứng dậy giữa các trận, tập 3 buổi mỗi tuần, dừng trước giờ ngủ 60 phút.
 - [[Ngón tay cò súng và viêm gân gốc ngón cái]]: Nẹp vài tuần, đổi cách bế con và cầm điện thoại, khám sớm nếu ngón kẹt.
+- [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi]]: Uống thuốc đủ ngày, được phép thì đi lại sớm. Khó thở đột ngột gọi 115.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
