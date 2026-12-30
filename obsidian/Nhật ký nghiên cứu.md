@@ -14,7 +14,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Bệnh tuyến giáp: ăn uống và i-ốt
 3. Trầm cảm, lo âu và vận động
 4. Ăn ngoài, đi chợ và đọc nhãn thực phẩm
-5. Tư thế khi ngồi, nằm và bê đồ nặng
+5. Bê đồ nặng đúng cách và đau lưng cấp
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
