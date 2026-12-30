@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ngón chân cái vẹo, móng quặp và chai chân
 2. Ăn uống và vận động khi sống chung với HIV
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Hẹp ống sống thắt lưng, đi bộ và tập luyện
+4. Không dung nạp lactose và gluten
+5. Bệnh cơ tim phì đại, viêm cơ tim và tập luyện
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
