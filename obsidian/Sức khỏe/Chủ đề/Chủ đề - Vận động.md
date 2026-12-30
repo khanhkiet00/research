@@ -44,4 +44,5 @@ tags: [chu-de]
 - [[Đau vai và đau khuỷu tay khi tập]]: Đừng nghỉ hẳn. Giảm tạ, đổi bài ít đau, tăng lại từ từ.
 - [[Tập bụng và cơ lõi]]: Cơ bụng khỏe nhờ tập, nhưng thấy múi là nhờ giảm mỡ toàn thân.
 - [[Tập nâng cao và tập quá sức]]: Chững lại thì xem giấc ngủ, ăn uống và sổ tập trước. Tuần nhẹ không làm mất cơ.
+- [[Bụi mịn và không khí trong nhà]]: Vẫn nên tập, nhưng ngày bụi cao thì tập trong nhà. Nấu ăn thì bật máy hút mùi.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
