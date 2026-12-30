@@ -8,7 +8,7 @@ da_doc: false
 
 # Diminishing Efficacy of Second-Line Levofloxacin-Based Quadruple Therapy in Helicobacter pylori Eradication: A Prospective Real-World Study in Vietnam Amid Rising Antibiotic Resistance
 
-**Phát hiện chính:** Sau khi thất bại lần đầu, phác đồ bốn thuốc có levofloxacin thành công khoảng 78%. Người uống đủ thuốc dễ khỏi hơn gần 3 lần.
+**Phát hiện chính:** Sau khi thất bại lần đầu, phác đồ bốn thuốc có levofloxacin thành công khoảng 78%. Người uống đủ thuốc có tỷ lệ khỏi cao hơn rõ (tỷ số chênh 2,93, không phải gấp 3 lần).
 
 **Loại bằng chứng và giới hạn:** 225 người, không có nhóm so sánh.
 

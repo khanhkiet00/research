@@ -94,4 +94,5 @@ tags: [chu-de]
 - [[Đi làm bằng xe máy, xe đạp và đi bộ]]: Gần thì đi bộ, đạp xe. Xe máy thì mũ đạt chuẩn cài quai, khẩu trang lọc bụi, nghỉ giữa đường dài.
 - [[Đau bụng kinh và tập theo chu kỳ]]: Chườm ấm và tập đều giúp bớt đau. Tập theo cảm giác, không cần chia theo chu kỳ.
 - [[Parkinson, run tay và vận động]]: Run tay chưa chắc là Parkinson. Tập đều, nhất là có người kèm, giúp giảm té.
+- [[Chọn dụng cụ và máy tập tại nhà]]: Dây kháng lực và cặp tạ tháo lắp là đủ. Máy chạy phải để xa trẻ. Máy rung không đáng tiền.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

@@ -30,7 +30,7 @@ Trẻ em không có triệu chứng: **thường không cần xét nghiệm**. H
 
 ## Khi uống thuốc diệt HP
 
-1. Uống **đủ số ngày**, thường 14 ngày, **đúng giờ**. Trong một nghiên cứu ở Việt Nam, uống đủ thì dễ khỏi hơn gần **3 lần**.
+1. Uống **đủ số ngày**, thường 14 ngày, **đúng giờ**. Trong một nghiên cứu ở Việt Nam, người uống đủ có tỷ lệ khỏi **cao hơn rõ**.
 2. **Không rượu bia** trong lúc uống và vài ngày sau.
 3. Phân đen khi uống bismuth là bình thường. Miệng đắng, tiêu chảy nhẹ hay gặp.
 4. Có thể thêm men vi sinh, uống cách kháng sinh 2 giờ. Giúp chút và đỡ khó chịu.
