@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau cẳng chân và gãy xương do quá sức khi chạy
-2. Ăn uống và vận động khi chạy thận nhân tạo
-3. Ăn uống khi khó nuốt, dễ sặc
-4. Nuôi thú cưng và sức khỏe
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn uống và vận động khi chạy thận nhân tạo
+2. Ăn uống khi khó nuốt, dễ sặc
+3. Nuôi thú cưng và sức khỏe
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -295,3 +294,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Sống khỏe khi trực tổng đài và làm thu ngân]] (9 bài báo mới)
 - 31/12/2026: [[Chân không yên và giật chân khi ngủ]] (10 bài báo mới)
 - 31/12/2026: [[Hội chứng tiền kinh nguyệt, ăn uống và vận động]] (9 bài báo mới)
+- 31/12/2026: [[Đau cẳng chân và gãy xương do quá sức]] (9 bài báo mới)

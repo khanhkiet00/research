@@ -124,4 +124,5 @@ tags: [chu-de]
 - [[Ngón tay cò súng và viêm gân gốc ngón cái]]: Nẹp vài tuần, đổi cách bế con và cầm điện thoại, khám sớm nếu ngón kẹt.
 - [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi]]: Uống thuốc đủ ngày, được phép thì đi lại sớm. Khó thở đột ngột gọi 115.
 - [[Sống khỏe khi trực tổng đài và làm thu ngân]]: Đứng nghe vài cuộc gọi, nhấp nước giữ giọng, đẩy hàng thay vì nhấc, được quyền dừng cuộc gọi xúc phạm.
+- [[Đau cẳng chân và gãy xương do quá sức]]: Đau dải dài thì giảm chạy. Đau đúng một điểm trên xương thì ngưng và đi khám.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
