@@ -35,4 +35,5 @@ tags: [chu-de]
 - [[Cận thị, thời gian ngoài trời và màn hình]]: trẻ ra ngoài khoảng 2 giờ mỗi ngày để phòng cận; đã cận thì đeo kính đúng độ; chớp sáng, màn che phải khám gấp.
 - [[Đau mắt đỏ, chắp lẹo và kính áp tròng]]: thường tự khỏi, rửa tay và không dùng chung đồ; đeo kính áp tròng mà mắt đỏ đau thì khám ngay.
 - [[Viêm tai, ráy tai và ù tai khi bơi]]: đừng ngoáy tai; đau khi kéo vành tai thì cần thuốc nhỏ tai; điếc đột ngột phải khám ngay hôm đó.
+- [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]]: xả nước mát 20 phút, trễ tới 3 giờ vẫn ích; không kem đánh răng, không đá.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

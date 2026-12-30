@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà
-2. Nhiễm giun sán và ăn uống an toàn
-3. Thủy đậu, sởi, tay chân miệng và chăm trẻ ốm
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nhiễm giun sán và ăn uống an toàn
+2. Thủy đậu, sởi, tay chân miệng và chăm trẻ ốm
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -337,3 +336,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Viêm tai, ráy tai và ù tai khi bơi]] (8 bài báo mới)
 - 31/12/2026: [[Ngộ độc thực phẩm và ăn uống khi hồi phục]] (6 bài báo mới)
 - 31/12/2026: [[Phù chân và giữ nước]] (8 bài báo mới)
+- 31/12/2026: [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]] (7 bài báo mới)
