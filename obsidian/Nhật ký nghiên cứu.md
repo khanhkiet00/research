@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Lòng trắng trứng, whey, sữa đậu nành: nguồn đạm nào hợp túi tiền
-2. Tập mông, đùi và bắp chân
-3. Tập lưng và ngực: hít xà, chống đẩy từ con số không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập mông, đùi và bắp chân
+2. Tập lưng và ngực: hít xà, chống đẩy từ con số không
+3. Tập tay, vai và cầm nắm
+4. Sốt xuất huyết, cúm mùa: chăm sóc tại nhà và khi nào đi viện
+5. Đau thần kinh tọa và thoát vị đĩa đệm: tập và sinh hoạt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -145,3 +147,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Sơ cứu tại nhà]] (5 bài báo)
 - 30/12/2026: [[Vết thương nhỏ, côn trùng và rắn cắn]] (5 bài báo)
 - 30/12/2026: [[Uống thuốc an toàn]] (6 bài báo)
+- 30/12/2026: [[Nguồn đạm hợp túi tiền]] (5 bài báo)
