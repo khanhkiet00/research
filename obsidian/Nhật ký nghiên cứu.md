@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Phì đại tuyến tiền liệt và tiểu khó, sinh hoạt và vận động
-2. Đau bụng cấp, viêm ruột thừa và viêm gan A
-3. Kết hợp chạy bộ và tập tạ, có mất cơ không
-4. Suy tuyến thượng thận, ăn uống và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đau bụng cấp, viêm ruột thừa và viêm gan A
+2. Kết hợp chạy bộ và tập tạ, có mất cơ không
+3. Suy tuyến thượng thận, ăn uống và vận động
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -352,3 +351,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Xơ vữa động mạch và canxi mạch vành, ăn uống và vận động]] (6 bài báo mới)
 - 31/12/2026: [[Mật ong, rong biển và nấm ăn, có gì đáng ăn]] (10 bài báo mới)
 - 31/12/2026: [[Viêm nha chu, tiểu đường và tim mạch]] (9 bài báo mới)
+- 31/12/2026: [[Phì đại tuyến tiền liệt và tiểu khó, sinh hoạt và vận động]] (11 bài báo mới)
