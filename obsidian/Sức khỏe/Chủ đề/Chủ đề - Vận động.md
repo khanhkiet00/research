@@ -108,4 +108,5 @@ tags: [chu-de]
 - [[Đau cơ xơ hóa và đau mạn, vận động, ngủ và ăn uống]]: Bắt đầu 5–10 phút, tăng rất chậm, ngủ tốt. Hôm khỏe đừng làm bù.
 - [[Tập luyện khi khiếm thị hoặc khiếm thính]]: Chỗ quen, đường trống, chỉ dẫn bằng giọng hoặc bằng hình. Đừng quên tập thăng bằng.
 - [[Đông cứng khớp vai]]: Đang đau nhiều thì tập nhẹ, bớt đau mới kéo giãn mạnh. Nên kiểm tra đường huyết và tuyến giáp.
+- [[Tập lại sau bó bột và teo cơ]]: Còn bột thì cử động ngón và tập bên lành. Tháo bột thì cử động trước, sức mạnh sau.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
