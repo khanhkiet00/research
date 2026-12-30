@@ -45,6 +45,7 @@ tags: [chu-de]
 - [[Hộp cơm và nấu sẵn cho cả tuần]]: Nấu 2 lần mỗi tuần. Nửa hộp rau, một phần tư đạm, một phần tư tinh bột.
 - [[Uống thuốc an toàn]]: Không tự mua kháng sinh khi bị cảm. Đừng uống hai thuốc cùng có paracetamol.
 - [[Nguồn đạm hợp túi tiền]]: Trứng, đậu phụ, ức gà, cá nhỏ là đủ. Đậu nành không thua đạm sữa.
+- [[Tính calo và đạm cho bản thân]]: Đoán một con số, đong bằng bàn tay, rồi sửa theo cân nặng sau 2–3 tuần.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
