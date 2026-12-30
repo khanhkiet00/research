@@ -50,4 +50,5 @@ tags: [chu-de]
 - [[HIIT và tập tim phổi nhanh]]: Mạnh 1 phút, nhẹ 2 phút, lặp 6 lần. Chỉ 1–2 buổi mỗi tuần.
 - [[Sơ cứu tại nhà]]: Ngưng thở thì ép tim, hóc thì vỗ lưng, bỏng thì xả nước mát 20 phút.
 - [[Vết thương nhỏ, côn trùng và rắn cắn]]: Chó cắn thì rửa xà phòng 15 phút và tiêm ngừa trong ngày. Rắn cắn thì nằm yên, không garô.
+- [[Tập mông, đùi và bắp chân]]: Ngồi xuống, gập hông, đẩy hông, nhón gót đứng. Tập 2 buổi mỗi tuần.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
