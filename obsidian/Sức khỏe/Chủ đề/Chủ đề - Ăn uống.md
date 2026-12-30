@@ -94,6 +94,7 @@ tags: [chu-de]
 - [[Người cao tuổi ăn kém và sụt cân]]: Sụt trên 5% trong 6–12 tháng thì đi khám. Ăn 5–6 bữa nhỏ, làm đậm món quen, tập nhẹ để giữ cơ.
 - [[Polyp và phòng ung thư đại tràng]]: Tầm soát từ 45–50 tuổi, máu trong phân thì khám. Nhiều xơ, đủ canxi, ít rượu và thịt chế biến.
 - [[Rối loạn ăn uống và ám ảnh cân nặng, cơ bắp]]: Là bệnh và chữa được. Ăn đều, bỏ đếm calo, đi khám sớm. Ngất hoặc tim đập loạn thì cấp cứu.
+- [[Lupus, ăn uống, vận động và che nắng]]: Uống thuốc đều, che nắng mỗi ngày, bỏ thuốc lá, tập vừa sức. Chưa có món nào chữa được.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
