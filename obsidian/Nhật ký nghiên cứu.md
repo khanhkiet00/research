@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. So sánh các kiểu ăn: low-carb, keto, Địa Trung Hải khác nhau ra sao
-2. Tập khi bị cảm, mất ngủ hoặc say rượu hôm trước: tập hay nghỉ
-3. Đổ mồ hôi, mùi cơ thể và vệ sinh khi tập gym
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập khi bị cảm, mất ngủ hoặc say rượu hôm trước: tập hay nghỉ
+2. Đổ mồ hôi, mùi cơ thể và vệ sinh khi tập gym
+3. Nhịp tim khi tập: vùng nhịp tim, zone 2 và cách đo mức gắng sức
+4. Ăn uống theo mùa và ngày Tết: giữ sức khỏe mà vẫn vui
+5. Đau cổ tay, đau gối khi tập gym: sửa bài và bài thay thế
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -190,3 +192,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tư thế và gù lưng]] (4 bài báo)
 - 30/12/2026: [[Ăn cay, đồ nướng và thịt chế biến]] (7 bài báo)
 - 30/12/2026: [[Tự kiểm tra thể lực tại nhà]] (6 bài báo)
+- 30/12/2026: [[So sánh các kiểu ăn]] (7 bài báo)
