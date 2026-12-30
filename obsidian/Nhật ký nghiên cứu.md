@@ -10,14 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Lịch sinh hoạt một ngày: ngủ, ăn, tập
-2. Canxi, vitamin D và xương
-3. Đậu, đậu phụ và các loại hạt
-4. Thăng bằng và ngừa té ngã
-5. Cá và omega-3 cho tim mạch
-6. Ăn uống và vận động khi huyết áp cao
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-8. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Canxi, vitamin D và xương
+2. Đậu, đậu phụ và các loại hạt
+3. Thăng bằng và ngừa té ngã
+4. Cá và omega-3 cho tim mạch
+5. Ăn uống và vận động khi huyết áp cao
+6. Giảm cân bền và giữ cân
+7. Đau cổ vai gáy, đau lưng khi ngồi nhiều
+8. Đi bộ nhanh, chạy bộ cho người mới
+9. Uống gì mỗi ngày: nước, trà, cà phê, rượu bia
+10. Trái cây: ăn bao nhiêu, có sợ đường không
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+12. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -68,3 +72,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tập ở nhà hay phòng gym]] (3 bài báo)
 - 30/12/2026: [[Đạm cho người lớn tuổi]] (4 bài báo)
 - 30/12/2026: [[Thực đơn một tuần kiểu Việt]] (3 bài báo)
+- 30/12/2026: [[Lịch sinh hoạt một ngày]] (6 bài báo)

@@ -2,9 +2,10 @@
 tags: [chu-de]
 ---
 
-# Vận động
+# Vận động và sinh hoạt
 
 - [[Vận động]]: Giảm triệu chứng trầm cảm, lo âu và giúp ngủ ngon hơn.
+- [[Lịch sinh hoạt một ngày]]: Dậy cùng giờ mỗi ngày, đi bộ sau bữa, ngủ trưa ngắn, thêm từng thói quen một.
 - [[Kháng lực và tăng cơ]]: Kháng lực là lực cản cơ phải thắng. Tăng cơ cần tập đủ gắng sức, đủ đạm và nghỉ.
 - [[Tập gym cho người mới]]: Ba buổi toàn thân mỗi tuần, tăng dần, không cần tập tới kiệt sức.
 - [[Kỹ thuật các động tác gym]]: Squat, deadlift, đẩy ngực, kéo lưng, đẩy vai. Học với tạ nhẹ trước.
