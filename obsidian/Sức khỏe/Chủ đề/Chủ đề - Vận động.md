@@ -107,4 +107,5 @@ tags: [chu-de]
 - [[Sức khỏe cho tài xế và shipper]]: Ngủ đủ, nghỉ 5 phút mỗi 60–90 phút, buồn ngủ thì dừng và chợp mắt.
 - [[Đau cơ xơ hóa và đau mạn, vận động, ngủ và ăn uống]]: Bắt đầu 5–10 phút, tăng rất chậm, ngủ tốt. Hôm khỏe đừng làm bù.
 - [[Tập luyện khi khiếm thị hoặc khiếm thính]]: Chỗ quen, đường trống, chỉ dẫn bằng giọng hoặc bằng hình. Đừng quên tập thăng bằng.
+- [[Đông cứng khớp vai]]: Đang đau nhiều thì tập nhẹ, bớt đau mới kéo giãn mạnh. Nên kiểm tra đường huyết và tuyến giáp.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
