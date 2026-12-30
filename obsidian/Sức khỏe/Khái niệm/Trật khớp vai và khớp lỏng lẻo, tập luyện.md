@@ -52,7 +52,7 @@ Thời gian tùy từng người, theo bác sĩ hoặc chuyên viên vật lý t
 - Đầu gối duỗi quá 10 độ (mỗi bên 1 điểm)
 - Cúi thẳng gối, úp cả bàn tay xuống sàn (1 điểm)
 
-**Từ 4 điểm trở lên** là khớp lỏng. Dẻo mà không đau thì không phải bệnh. **Đau nhiều khớp, trật nhiều lần, da giãn, dễ bầm, nhà có người phình mạch:** đi khám.
+**Từ 4 điểm trở lên** là nghi khớp lỏng toàn thân. Dẻo mà không đau thì không phải bệnh. **Đau nhiều khớp, trật nhiều lần, da giãn, dễ bầm, nhà có người phình mạch:** đi khám.
 
 **Tập thế nào:**
 
