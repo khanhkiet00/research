@@ -171,4 +171,5 @@ tags: [chu-de]
 - [[Tennis, bóng bàn và golf cho người mới]]: bóng bàn dễ vào nhất, tennis giữ khuỷu, golf nên đi bộ
 - [[An toàn sức khỏe mùa mưa, ngập lụt và bão]]: ngắt điện sớm, không qua nước chảy, máy phát để ngoài trời
 - [[Tập luyện theo mục tiêu và ghi nhật ký tập]]: ghi 1 phút mỗi buổi, nhìn lại mỗi 4 tuần
+- [[Vận động trong nhà cho ngày mưa và phòng trọ nhỏ]]: bài 15 phút không ồn, cầu thang, mẹo cho chỗ chật
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
