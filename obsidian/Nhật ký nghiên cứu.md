@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tiếng ồn, tai nghe và giữ thính lực
-2. Tập sức mạnh bằng dây kháng lực và trọng lượng cơ thể: có lên cơ bằng tạ không
-3. Collagen, thực phẩm cho gân, khớp và sụn
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập sức mạnh bằng dây kháng lực và trọng lượng cơ thể: có lên cơ bằng tạ không
+2. Collagen, thực phẩm cho gân, khớp và sụn
+3. Leo cầu thang, đi bộ nhanh và đi bộ có tải: đi bộ sao cho lợi nhất
+4. Tập sức mạnh giúp gì cho sức khỏe ngoài cơ bắp: tuổi thọ, đường huyết, xương
+5. Ăn đủ màu: chất chống oxy hóa từ thức ăn so với viên uống
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -175,3 +177,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Tiêu cơ vân, thoát vị và chấn thương nặng khi tập]] (8 bài báo)
 - 30/12/2026: [[Rửa rau, thuốc trừ sâu và đồ hữu cơ]] (7 bài báo)
 - 30/12/2026: [[Hộp nhựa, đồ nóng và chảo chống dính]] (5 bài báo)
+- 30/12/2026: [[Tiếng ồn, tai nghe và giữ thính lực]] (6 bài báo)
