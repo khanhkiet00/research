@@ -10,11 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Gạo, bún, phở, khoai: chọn tinh bột sao cho tốt
-2. Thực phẩm cho người bận: hộp cơm, nấu sẵn cả tuần
-3. Leo cầu thang, nhảy dây, HIIT: tập tim phổi nhanh
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Thực phẩm cho người bận: hộp cơm, nấu sẵn cả tuần
+2. Leo cầu thang, nhảy dây, HIIT: tập tim phổi nhanh
+3. Sơ cứu tại nhà: hóc, bỏng, chảy máu, ép tim
+4. Vết thương nhỏ, côn trùng cắn và rắn cắn
+5. Uống thuốc an toàn: kháng sinh, giảm đau, thuốc nam
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -139,3 +141,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Bụi mịn và không khí trong nhà]] (5 bài báo)
 - 30/12/2026: [[Đột quỵ và nhồi máu cơ tim]] (5 bài báo)
 - 30/12/2026: [[Khám sức khỏe và tiêm ngừa cho người lớn]] (4 bài báo)
+- 30/12/2026: [[Cơm, bún, phở và khoai]] (5 bài báo)
