@@ -97,4 +97,5 @@ tags: [chu-de]
 - [[Chọn dụng cụ và máy tập tại nhà]]: Dây kháng lực và cặp tạ tháo lắp là đủ. Máy chạy phải để xa trẻ. Máy rung không đáng tiền.
 - [[Động kinh và hay ngất, ăn uống và vận động]]: Vẫn nên tập, có người đi cùng khi bơi. Sắp ngất thì nằm xuống, gác chân.
 - [[Các kiểu tập đang nổi, có đáng thử không]]: Đi bộ xen kẽ và Pilates đáng thử. Không kiểu nào hơn hẳn bộ cơ bản.
+- [[Chăm sóc da tay và chai tay]]: Mài phẳng chai, đừng cắt. Tay khô nứt thì thoa dưỡng ẩm sau mỗi lần rửa.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
