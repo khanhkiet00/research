@@ -28,6 +28,7 @@ tags: [chu-de]
 - [[Đường ăn kiêng và chất tạo ngọt]]: Tốt hơn nước ngọt có đường, nhưng nước lọc vẫn tốt nhất. Mật ong vẫn là đường.
 - [[Rượu bia]]: Không có mức uống có lợi. Đỏ mặt khi uống là dấu hiệu nguy cơ, không phải uống tốt.
 - [[Ăn chay đủ chất]]: Thuần chay phải bổ sung B12. Đủ đạm thì vẫn tăng cơ được.
+- [[Răng miệng và ăn uống]]: Kem có fluor, nhổ ra không súc lại, làm sạch kẽ răng mỗi tối.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
