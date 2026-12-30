@@ -118,4 +118,5 @@ tags: [chu-de]
 - [[Chạy đường dài và half marathon]]: Lịch 12 tuần, 80% chạy nhẹ, tập ăn khi chạy, uống theo khát, giảm một nửa quãng đường 1–2 tuần cuối.
 - [[Đau xương cụt khi ngồi lâu]]: Đệm khoét phía sau, đứng dậy mỗi 20–30 phút, giãn cơ mông. Cục sưng mủ ở khe mông thì đi khám.
 - [[Sức khỏe cho thợ tóc, thợ móng và spa]]: Thoáng gió, găng nitrile thay thường xuyên, không để gel dính da, giữ cổ tay thẳng.
+- [[Đứt dây chằng chéo và rách sụn chêm gối]]: Không phải ai cũng cần mổ. Ai cũng cần tập. Sau mổ dây chằng chờ ít nhất 9 tháng mới chơi lại.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
