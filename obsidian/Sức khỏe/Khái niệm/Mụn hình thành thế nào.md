@@ -15,7 +15,7 @@ Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 | Bít tắc | Retinoid bôi, như adapalene |
 | Vi khuẩn | Benzoyl peroxide |
 | Viêm | Retinoid, benzoyl peroxide, azelaic acid |
-| Dầu | Isotretinoin uống, thuốc nội tiết (bác sĩ kê) |
+| Dầu | [[Isotretinoin uống]], thuốc nội tiết (bác sĩ kê) |
 
 ## Điều chưa chắc
 

@@ -13,5 +13,6 @@ tags: [chu-de]
 
 - [[Mụn hình thành thế nào]]
 - [[Mụn nội tiết]]
+- [[Isotretinoin uống]]
 - [[Sẹo mụn]]
 - [[Duy trì khi trị mụn]]
