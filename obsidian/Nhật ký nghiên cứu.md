@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Khiêu vũ, aerobic và thái cực quyền
 2. Kiệt sức vì công việc và cách hồi phục
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Lăn foam, massage và súng massage
+4. Sữa bò, sữa đậu nành và sữa hạt, chọn loại nào
+5. Mì gói, bánh mì và bữa ăn nhanh
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
