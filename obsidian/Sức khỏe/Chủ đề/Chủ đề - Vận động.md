@@ -130,4 +130,5 @@ tags: [chu-de]
 - [[Đau bắp chân khi đi bộ]]: Đứng yên là hết thì nghĩ tới hẹp động mạch chân, phải ngồi mới hết thì nghĩ tới hẹp ống sống.
 - [[Đau ngực, đau thành ngực hay đau tim]]: Ấn vào thấy đau không loại trừ được bệnh tim. Đau trên 10 phút, lan, vã mồ hôi thì gọi 115.
 - [[Khớp kêu và cứng khớp buổi sáng]]: Kêu mà không đau, không sưng thì cứ tập. Cứng trên 30 phút kèm sưng thì khám khớp.
+- [[Thoát vị bẹn, thoát vị rốn, tập luyện và sinh hoạt]]: Ít đau thì vẫn vận động, thở ra khi gắng sức. Khối cứng, đau, nôn thì cấp cứu.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

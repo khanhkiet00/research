@@ -31,7 +31,7 @@ Cơ bị phá hủy quá nhiều, chất trong cơ tràn vào máu và có thể
 
 - **Dấu hiệu:** khối phồng ở bẹn hoặc rốn, rõ khi đứng, ho, rặn, xẹp khi nằm.
 - Lao động nặng cả ngày đi cùng nguy cơ cao hơn. Với **tập gym thì chưa rõ**.
-- Đi khám trước khi tập nặng tiếp. Ít triệu chứng thì có khi chỉ cần theo dõi.
+- Đi khám trước khi tập nặng tiếp. Ít triệu chứng thì có khi chỉ cần theo dõi. Chi tiết ở [[Thoát vị bẹn, thoát vị rốn, tập luyện và sinh hoạt]].
 - **Cấp cứu:** khối phồng cứng, đau nhiều, không đẩy vào được, kèm nôn hoặc bí trung tiện.
 
 ## Đứt gân, đứt cơ
