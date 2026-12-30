@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tiểu đêm, tiểu gấp và cơ sàn chậu
-2. Chóng mặt, say xe và tụt huyết áp khi đứng dậy
-3. Tập thể dục khi đang trị ung thư hoặc sau mổ
-4. Ăn uống trước và sau khi tiêm ngừa, trước xét nghiệm máu
-5. Bơi, tắm biển và an toàn dưới nước
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Chóng mặt, say xe và tụt huyết áp khi đứng dậy
+2. Tập thể dục khi đang trị ung thư hoặc sau mổ
+3. Ăn uống trước và sau khi tiêm ngừa, trước xét nghiệm máu
+4. Bơi, tắm biển và an toàn dưới nước
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -166,3 +165,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Ăn uống cho trẻ em]] (6 bài báo)
 - 30/12/2026: [[Món Việt nấu lành hơn]] (6 bài báo)
 - 30/12/2026: [[Đau hông, đau háng và đau mông]] (5 bài báo)
+- 30/12/2026: [[Tiểu đêm, tiểu gấp và cơ sàn chậu]] (5 bài báo)
