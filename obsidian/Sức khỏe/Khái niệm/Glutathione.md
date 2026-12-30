@@ -8,6 +8,14 @@ Glutathione là chất chống oxy hóa cơ thể tự tạo ra, được quản
 
 Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 
+## Trong cơ thể nó làm gì
+
+- Ghép từ ba axit amin: glutamate, cysteine và glycine.
+- Bảo vệ tế bào khỏi stress oxy hóa và giúp cơ thể thải một số chất độc.
+- Người khỏe mạnh tự tạo được. **Ăn đủ đạm (cá, trứng, thịt, đậu) và nhiều rau** là cách cung cấp nguyên liệu.
+- Uống 250–1.000 mg mỗi ngày trong 6 tháng làm tăng lượng dự trữ trong máu. Nhưng một thử nghiệm 4 tuần khác không thấy thay đổi, và chưa rõ người khỏe có khỏe hơn hay không.
+- Ở người bị tiểu đường loại 2 có tín hiệu tốt ban đầu, chưa đủ để tự dùng.
+
 ## So sánh các dạng
 
 | Dạng | Tác dụng làm sáng da | An toàn |
@@ -41,6 +49,7 @@ Thứ có bằng chứng tốt hơn là chống nắng mỗi ngày và thuốc b
 ## Bài báo
 
 - [[Glutathione for Skin Lightening Critical Review (Aloraini 2026)]]
+- [[Nutrients for Glutathione Support (Minich 2019)]]
 - [[Systemic Glutathione as Skin Whitener (Sitohang 2020)]]
 - [[Oral S-Acetyl Glutathione Trial in Indonesia (Kusumawardani 2026)]]
 - [[Glutathione Myth or Verity Review (Sonthalia 2018)]]

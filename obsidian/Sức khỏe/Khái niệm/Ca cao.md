@@ -19,6 +19,15 @@ Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 
 Một nghiên cứu cũ trên 65 người từng kết luận sô-cô-la không gây mụn. Vì vậy chưa thể nói chắc.
 
+## Trong ca cao có gì
+
+| Thành phần | Có ích gì | Lưu ý |
+|---|---|---|
+| Flavanol | Giúp mạch máu giãn tốt hơn, giảm nhẹ huyết áp | Giảm khi chế biến; mỗi loại sô-cô-la rất khác nhau |
+| Theobromine, một ít caffeine | Gây tỉnh táo nhẹ | Có thể làm khó ngủ nếu uống tối |
+| Magie, đồng, kali, sắt | Khoáng chất cơ thể cần | Rau, đậu, hạt cũng có |
+| Đường, sữa, chất béo (trong sô-cô-la) | Chủ yếu là năng lượng | Phần dễ gây hại nhất |
+
 ## Nếu bạn bị mụn
 
 1. Ăn nhiều sô-cô-la hoặc uống ca cao mỗi ngày: thử ngưng 4 tuần, chụp ảnh so sánh.

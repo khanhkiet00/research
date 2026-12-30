@@ -4,6 +4,7 @@ tags: [chu-de]
 
 # Nắng và sắc tố
 
+- [[Da khỏe, sáng và đều màu]]: Sáng về đúng màu da tự nhiên bằng chống nắng, trị mụn sớm và một hoạt chất; tránh thứ trắng cấp tốc.
 - [[Tia nắng]]: UVB gây cháy nắng. UVA xuyên sâu hơn, qua được mây và kính, góp phần gây lão hóa. Ánh sáng nhìn thấy cũng làm da sẫm màu bị thâm thêm.
 - [[Kem chống nắng]]: Biện pháp chống lão hóa da có thử nghiệm ngẫu nhiên dài hạn ủng hộ. Điểm yếu lớn nhất là người dùng bôi quá ít và bỏ sót chỗ.
 - [[Thâm và nám]]: Thâm sau viêm là vết sẫm còn lại sau mụn hay kích ứng, có thể kéo dài nhiều tháng tới nhiều năm. Nám là bệnh mạn tính hay tái phát. Cả hai nặng lên khi gặp nắng.
