@@ -49,7 +49,7 @@ Không có oresol: tạm dùng cháo loãng có muối, canh, nước dừa kèm
 | Lúc | Uống |
 |---|---|
 | Ngày thường, tập dưới 1 giờ | **Nước lọc** |
-| Tập trên 1 giờ, trời nóng, ra nhiều mồ hôi | Nước lọc **kèm món mặn**, nước thể thao hoặc oresol loãng đúng gói |
+| Tập trên 1 giờ, trời nóng, ra nhiều mồ hôi | Nước lọc **kèm món mặn**, nước thể thao hoặc oresol pha đúng gói |
 | Tiêu chảy, nôn, sốt cao | **Oresol** |
 | Sau buổi tập dài | Nước và một bữa ăn, sữa cũng tốt |
 
