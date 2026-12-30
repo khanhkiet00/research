@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Gạo lứt, yến mạch và ngũ cốc nguyên hạt
-2. Tập vòng (circuit) và sức bền cơ
-3. Tập với tạ đơn và tạ ấm (kettlebell)
-4. Trà xanh, trà thảo mộc và cà phê, uống sao cho lành
-5. Phòng cảm lạnh và viêm họng khi đổi mùa
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập vòng (circuit) và sức bền cơ
+2. Tập với tạ đơn và tạ ấm (kettlebell)
+3. Trà xanh, trà thảo mộc và cà phê, uống sao cho lành
+4. Phòng cảm lạnh và viêm họng khi đổi mùa
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -385,3 +384,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ngồi xổm, ngồi bệt và độ linh hoạt của khớp]] (10 bài báo mới)
 - 31/12/2026: [[Đi chân trần và giày đế mỏng]] (11 bài báo mới)
 - 31/12/2026: [[Hít đất và hít xà cho người mới]] (8 bài báo mới)
+- 31/12/2026: [[Gạo lứt, yến mạch và ngũ cốc nguyên hạt]] (12 bài báo mới)
