@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nấu ăn cho một người: rẻ, nhanh, đủ chất
-2. Leo núi, đi bộ đường dài và cắm trại an toàn
-3. Ăn uống và vận động cho người bệnh thận mạn giai đoạn sớm
-4. Tập đôi chân khỏe để leo cầu thang và đứng lâu
-5. Đọc sách, sở thích và nghỉ ngơi chủ động
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Leo núi, đi bộ đường dài và cắm trại an toàn
+2. Ăn uống và vận động cho người bệnh thận mạn giai đoạn sớm
+3. Tập đôi chân khỏe để leo cầu thang và đứng lâu
+4. Đọc sách, sở thích và nghỉ ngơi chủ động
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -205,3 +204,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 30/12/2026: [[Số lần, số hiệp và nghỉ giữa hiệp]] (4 bài báo mới)
 - 30/12/2026: [[Ăn uống khi làm việc nặng và ngoài trời]] (5 bài báo mới)
 - 30/12/2026: [[Kiểm tra trước khi tập khi có bệnh nền]] (6 bài báo)
+- 30/12/2026: [[Nấu ăn cho một người]] (3 bài báo mới)
