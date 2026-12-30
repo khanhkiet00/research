@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bột whey và cách chọn đạm bổ sung
 2. Quay lại tập sau phẫu thuật thẩm mỹ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Võ thuật, boxing và ép cân, tập an toàn
+4. Khiêu vũ, aerobic và thái cực quyền
+5. Kiệt sức vì công việc và cách hồi phục
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
