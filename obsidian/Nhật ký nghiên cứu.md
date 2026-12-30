@@ -10,11 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác.
 
-1. Tương tác khi phối hoạt chất: adapalene, benzoyl peroxide, vitamin C, BHA
-2. Kẽm, omega-3, probiotic và mụn
-3. Đọc nhãn mỹ phẩm: “non-comedogenic” có đáng tin không
-4. Chi phí và cách mua thuốc trị mụn an toàn ở Việt Nam
-5. Ánh sáng xanh, laser và quang động trị mụn
+1. Chi phí và cách mua thuốc trị mụn an toàn ở Việt Nam
+2. Ánh sáng xanh, laser và quang động trị mụn
+3. Mụn ở người lớn: vì sao sau 25 tuổi vẫn bị
+4. Di truyền và mụn: phần nào không đổi được
+5. Thời tiết nóng ẩm và mụn
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
@@ -43,3 +43,6 @@ Trục chính: **mụn và da dầu**, đào hết rồi mới sang nhánh khác
 - 30/12/2026: [[Trứng cá đỏ]] (3 bài báo)
 - 30/12/2026: [[Chăm nốt mụn tại nhà]] (2 bài báo)
 - 30/12/2026: [[Cạo râu và mụn]] (2 bài báo)
+- 30/12/2026: [[Phối hoạt chất trị mụn]] (3 bài báo)
+- 30/12/2026: [[Kẽm, omega-3, probiotic]] (3 bài báo)
+- 30/12/2026: [[Nhãn non-comedogenic]] (2 bài báo)
