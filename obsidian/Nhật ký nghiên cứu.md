@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nem nướng, bánh căn, gỏi cá và món miền biển
-2. Tập gập hông (hip hinge), good morning cho lưng và mông
-3. Trồng nếp sống mới trong 30 ngày cho người mới bắt đầu
-4. Món nhậu, mồi lai rai và cách ăn đỡ hại
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập gập hông (hip hinge), good morning cho lưng và mông
+2. Trồng nếp sống mới trong 30 ngày cho người mới bắt đầu
+3. Món nhậu, mồi lai rai và cách ăn đỡ hại
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -655,3 +654,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Bún ốc, bún thang, bánh đa cua và món miền Bắc]] (3 bài báo mới)
 - 31/12/2026: [[Tập toàn thân 2 buổi mỗi tuần cho người bận]] (2 bài báo mới)
 - 31/12/2026: [[Ở trọ, ở ghép, ký túc xá và giữ nếp ăn ngủ]] (4 bài báo mới)
+- 31/12/2026: [[Nem nướng, bánh căn, gỏi cá và món miền biển]] (4 bài báo mới)
