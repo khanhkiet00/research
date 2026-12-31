@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hạt nho, vỏ thông (pycnogenol), có bền mạch và đẹp da không
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -977,3 +976,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Lactoferrin, có giúp thiếu sắt và ít ốm hơn không]] (5 bài báo mới)
 - 01/01/2027: [[Cưỡi ngựa và máy tập cưỡi ngựa, lợi gì và coi chừng gì]] (6 bài báo mới)
 - 01/01/2027: [[Bơ ghee và bơ lạt, có lành hơn dầu ăn không]] (5 bài báo mới)
+- 01/01/2027: [[Hạt nho, vỏ thông (pycnogenol), có bền mạch và đẹp da không]] (7 bài báo mới)
