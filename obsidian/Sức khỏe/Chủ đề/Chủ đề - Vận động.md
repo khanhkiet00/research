@@ -236,4 +236,5 @@ tags: [chu-de]
 - [[Nằm đẩy ngực (bench press) cho đúng và không đau vai]]: bảy bước, chọn kiểu, lịch 8 tuần
 - [[Tập đẩy tạ qua đầu và nâng tạ khi vai cứng]]: tự thử độ dẻo, leo năm bậc, 5 phút cho lưng trên
 - [[Chèo tạ, kéo xô và các bài kéo cho lưng khỏe]]: hai kiểu kéo, chọn bài khi lưng dưới hay mỏi, buổi 30 phút
+- [[Đeo đai gối, băng quấn, tất ép khi tập và đi lại]]: món nào đáng dùng, đo và đeo đúng, khi nào không nên
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
