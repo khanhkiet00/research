@@ -29,6 +29,23 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 5. Phim kinh dị, phim gay cấn xem **buổi chiều**. Tối xem phim nhẹ.
 6. Không xem trên giường. Để điện thoại sạc ngoài phòng.
 
+## Nằm sofa cả buổi thì sao
+
+| Câu hỏi | Kết quả |
+|---|---|
+| Đứng dậy giữa chừng có đáng không | **Có.** 30 người ngồi 4 giờ buổi tối: cứ 30 phút tập 3 phút tại chỗ thì đường huyết sau ăn thấp hơn **khoảng 31%** |
+| Đi bộ hay tập tại chỗ | 18 người: xen kẽ cả hai tốt hơn chỉ đi bộ |
+| Bao nhiêu giờ thì đáng lo | Nguy cơ tử vong tăng rõ hơn khi xem **trên 3–4 giờ mỗi ngày** |
+| Xem liền 5 giờ có phổ biến không | Gần một nửa học sinh Hồng Kông từng làm trong một tháng, và nhóm này buồn, lo hơn. Chưa biết cái nào có trước |
+
+**3 phút giữa hai tập:** 1 phút ngồi xuống đứng lên ghế, 1 phút nhón gót, 1 phút đá chân ra sau hoặc bước tại chỗ.
+
+**Nằm cho đỡ mỏi:** gối đỡ cả cổ và vai, không gập cằm. Tivi ngang tầm mắt. Đổi bên mỗi tập. Tê tay, tê chân thì đổi ngay.
+
+**Lỡ cày cả ngày Chủ nhật?** Không cần tự trách. Tối đi bộ 15 phút, ăn bữa có rau, ngủ đúng giờ.
+
+**Video ngắn khó dừng hơn phim** vì không có điểm hết. Đặt khóa ứng dụng theo giờ, nhờ một người nhắc.
+
 ## Ăn lúc xem
 
 - **Ăn cơm xong rồi hãy xem.** Bữa cơm thì tắt tivi.
@@ -73,6 +90,10 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 - [[Rerun Episodes and Snacking (Mathur 2015)]]
 - [[Evening Activity Breaks at Home (Gale 2026)]]
 - [[Screen Time and Sleep (He 2025)]]
+- [[Three-Minute Breaks in the Evening (Gale 2023)]]
+- [[Walking or Strength Breaks Over 26 Hours (Ma Sheng-Xia 2026)]]
+- [[Binge-Watching in Hong Kong Students (Tse 2025)]]
+- [[Short Videos and Sleep, Eight Weeks (Feng 2026)]]
 
 Mức 2 giờ mỗi tối, sáu mẹo, giờ tắt, món ăn vặt và bài tập là lời khuyên chung. Các nghiên cứu về bệnh chỉ là quan sát nên chưa chứng minh tivi gây bệnh. Các bài mới đều chỉ đọc tóm tắt.
 
