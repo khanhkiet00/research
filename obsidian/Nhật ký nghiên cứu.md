@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Gỏi, nộm, salad và nước trộn
-2. Hồi hộp trước khi thi đấu, thuyết trình và cách bình tĩnh
-3. Chọn ghế, bàn đứng và đeo ba lô, túi xách sao cho đỡ đau
-4. Chả giò, nem, chả lụa và món cuốn chiên
-5. Nhịn tiểu, nhịn đi cầu và thói quen nhà vệ sinh
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hồi hộp trước khi thi đấu, thuyết trình và cách bình tĩnh
+2. Chọn ghế, bàn đứng và đeo ba lô, túi xách sao cho đỡ đau
+3. Chả giò, nem, chả lụa và món cuốn chiên
+4. Nhịn tiểu, nhịn đi cầu và thói quen nhà vệ sinh
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -433,3 +432,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Khô, mắm và thực phẩm ướp muối phơi khô]] (12 bài báo mới)
 - 31/12/2026: [[Tập cổ, cẳng tay và nhóm cơ hay bỏ quên]] (14 bài báo mới)
 - 31/12/2026: [[Tiếng cười, lòng biết ơn và làm việc thiện]] (15 bài báo mới)
+- 31/12/2026: [[Gỏi, nộm, salad và nước trộn]] (9 bài báo mới)
