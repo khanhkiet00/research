@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đậu xanh, đậu đen, đậu đỏ và các món từ đậu
-2. Squat và deadlift sao cho an toàn lưng, gối
-3. Thức khuya, cú đêm và cách giảm hại
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Squat và deadlift sao cho an toàn lưng, gối
+2. Thức khuya, cú đêm và cách giảm hại
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -520,3 +519,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Cá nước ngọt, cá hộp và cách kho, chiên, hấp]] (20 bài báo mới)
 - 31/12/2026: [[Tăng tạ thế nào cho đúng và khi bị chững]] (7 bài báo mới)
 - 31/12/2026: [[Hay quên, đãng trí và nếp sống giúp nhớ tốt]] (16 bài báo mới)
+- 31/12/2026: [[Đậu xanh, đậu đen, đậu đỏ và các món từ đậu]] (11 bài báo mới)
