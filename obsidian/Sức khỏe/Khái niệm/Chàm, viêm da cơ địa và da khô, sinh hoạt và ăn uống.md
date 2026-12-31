@@ -60,6 +60,8 @@ Hay gặp ở người lớn tuổi, phòng máy lạnh, tắm nước nóng lâ
 - **Chàm** nặng lên vì [[Kem trộn, corticoid|kem trộn]]
 - **Chàm** không nên kiêng bừa, xem [[Dị ứng thức ăn]]
 
+- Riêng cho trẻ em, từng bước tắm và bôi: [[Trẻ bị chàm, tắm và dưỡng ẩm mỗi ngày]]
+
 ## Bài báo
 
 - [[Steroid Cream Safety in Eczema (Axon 2021)]]
