@@ -200,4 +200,5 @@ tags: [chu-de]
 - [[Vàng da sơ sinh và những tuần đầu của bé]]: nhìn bé dưới ánh sáng ban ngày, bú đủ, không dựa vào phơi nắng
 - [[Cha mẹ đi làm xa và trẻ ở với ông bà]]: gọi về đều, nghe con, ông bà ấm áp mà có nề nếp
 - [[Trẻ nói dối và cách dạy con nói thật]]: đừng hỏi bẫy, cảm ơn khi con nói thật, bớt phạt nặng
+- [[Chó mèo cắn, tiêm phòng dại và dạy trẻ chơi với chó]]: rửa xà phòng 15 phút rồi đi tiêm trong ngày, kể cả chó nhà; trẻ nhỏ không ở một mình với chó.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
