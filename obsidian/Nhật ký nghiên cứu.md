@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thịt dê, thịt trâu, thịt cừu và thịt rừng
-2. Hiệp giảm tạ (drop set), nghỉ ngắn trong hiệp và khi nào dùng
-3. Kiên nhẫn, chờ kết quả lâu và cách không nản
-4. Pa tê, đồ phết bánh mì và các loại xốt chấm béo
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hiệp giảm tạ (drop set), nghỉ ngắn trong hiệp và khi nào dùng
+2. Kiên nhẫn, chờ kết quả lâu và cách không nản
+3. Pa tê, đồ phết bánh mì và các loại xốt chấm béo
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -745,3 +744,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Bánh mì nguyên cám, bánh mì đen và sandwich tự làm]] (6 bài báo mới)
 - 31/12/2026: [[Tập chuyên một nhóm cơ yếu trong 6 tuần]] (3 bài báo mới)
 - 31/12/2026: [[Khóc, buồn thoáng qua và cách để cảm xúc đi qua]] (7 bài báo mới)
+- 31/12/2026: [[Thịt dê, thịt trâu, thịt cừu và thịt rừng]] (5 bài báo mới)
