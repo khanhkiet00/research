@@ -135,4 +135,5 @@ tags: [chu-de]
 - [[Bất đồng ý kiến, tranh luận mà không mất lòng]]: nói hay nhắn, bốn bước, với người lớn tuổi, trong nhóm chat
 - [[Dạy lại người khác, chia sẻ điều mình biết và thấy mình có ích]]: học bằng cách dạy, chỉ người mới, mười việc nhỏ
 - [[Chia việc nhà cho công bằng và phần việc không ai thấy]]: ba phần của một việc, buổi chia việc 30 phút, bảng mẫu
+- [[Sống tiết kiệm điện nước, bớt rác và thấy nhẹ lòng]]: bốn tuần làm thử, việc nào đáng làm, đừng tiết kiệm kiểu nào
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
