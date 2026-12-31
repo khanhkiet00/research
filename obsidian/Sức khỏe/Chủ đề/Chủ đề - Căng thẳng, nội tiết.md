@@ -65,4 +65,5 @@ tags: [chu-de]
 - [[Khói nhang, khói bếp và thông gió trong nhà]]: thắp một cây nơi thoáng, bật hút mùi trước khi nấu, không đốt than trong phòng kín
 - [[Muỗi, diệt muỗi và ngủ mùng an toàn]]: đổ nước đọng mỗi tuần, gắn lưới cửa, ngủ mùng cả trưa, bôi DEET hoặc picaridin
 - [[Câu cá, chụp ảnh và thú vui ngoài trời nhẹ nhàng]]: nhẹ đầu và có bạn, nhớ áo phao, tránh dây điện, đứng dậy mỗi 30–45 phút
+- [[Hàng xóm, tiếng ồn khu trọ và sống chung đông người]]: nút tai cho đêm nay, nói chuyện nhẹ nhàng cho đêm sau, thỏa thuận phòng ngay tuần đầu
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
