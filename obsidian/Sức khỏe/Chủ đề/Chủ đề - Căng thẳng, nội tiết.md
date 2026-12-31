@@ -160,4 +160,5 @@ tags: [chu-de]
 - [[Hắt hơi, xì mũi và nhịn ho, làm sao cho đúng]]: đừng nín hắt hơi, xì nhẹ từng bên, đang bệnh thì đeo khẩu trang
 - [[Khó chịu vì tiếng nhai, tiếng gõ của người khác, vì sao và làm gì]]: có thật, bật tiếng nền, đổi chỗ, nặng thì trị liệu
 - [[Hôi chân, mồ hôi chân và chọn vớ, giữ chân khô]]: lau khô kẽ chân, thay vớ, cho giày nghỉ một ngày; lòng bàn chân lỗ chỗ thì khám.
+- [[Ngại đi khám, sợ bác sĩ, sợ kim tiêm và cách bớt sợ]]: nói trước là mình sợ, xin nằm, hay choáng thì gồng cơ đùi bụng.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ngại đi khám, sợ bác sĩ, sợ kim tiêm và cách bớt sợ
-2. Khoai mỡ, nần nghệ và các loại củ họ khoai mài
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Khoai mỡ, nần nghệ và các loại củ họ khoai mài
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1016,3 +1015,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Đan sâm, hoắc hương và lá mơ, dùng sao cho lành]] (6 bài báo mới)
 - 01/01/2027: [[Đi dây thăng bằng (slackline) và lướt sóng cho người mới]] (6 bài báo mới)
 - 01/01/2027: [[Hôi chân, mồ hôi chân và chọn vớ, giữ chân khô]] (4 bài báo mới)
+- 01/01/2027: [[Ngại đi khám, sợ bác sĩ, sợ kim tiêm và cách bớt sợ]] (6 bài báo mới)
