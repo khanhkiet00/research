@@ -21,7 +21,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 ## Bằng chứng tới đâu
 
-- **Ghee so với dầu ô liu:** 30 người, 4 tuần, ghee làm **apoB và mỡ xấu cao hơn** (thử nghiệm được dẫn trong [[Ghee and Heart Risk in South Asians (Pappu 2026)]]).
+- **Ghee so với dầu ô liu:** 30 người, 4 tuần, ghee làm **apoB và cholesterol "không HDL" (nhóm mỡ xấu) cao hơn** (thử nghiệm được dẫn trong [[Ghee and Heart Risk in South Asians (Pappu 2026)]]).
 - **Ghee so với dầu hydro hóa:** 206 người, 40 ngày. Dầu lỏng giảm được LDL, **ghee thì không** ([[Ghee and Other Fats in Iran (Mohammadifard 2013)]]).
 - **Bơ lạt so với dầu ô liu:** LDL tăng sau **2 tuần** ăn bơ ([[Butter or Olive Oil for Two Weeks (Liang 2023)]]). Thử nghiệm 4 tuần khác cũng vậy ([[Coconut Oil, Olive Oil or Butter (Khaw 2018)]]).
 - **Theo dõi lâu dài:** thay bơ bằng dầu ô liu đi cùng tử vong thấp hơn khoảng **6%** ([[Swapping Butter for Olive Oil (Kiesswetter 2024)]]).

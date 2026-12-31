@@ -3,7 +3,7 @@ tags: [khai-niem, van-dong]
 ---
 # Cưỡi ngựa và máy tập cưỡi ngựa, lợi gì và coi chừng gì
 
-**Máy tập cưỡi ngựa có thể giúp giữ thăng bằng và bớt đau lưng chút ít, nhưng không hơn hẳn bài tập thường. Cưỡi ngựa thật thì vui, đổi lại dễ ngã và bị đá. Luôn đội mũ đúng loại.**
+**Máy tập cưỡi ngựa có thể giúp giữ thăng bằng và bớt đau lưng chút ít, nhưng chưa có bằng chứng là hơn bài tập thường. Cưỡi ngựa thật thì vui, đổi lại dễ ngã và bị đá. Luôn đội mũ đúng loại.**
 
 Thuộc [[Chủ đề - Vận động]]
 
@@ -15,7 +15,7 @@ Ghế lắc theo nhịp ngựa đi, người ngồi phải giữ thăng bằng b
 
 | Ai | Kết quả |
 |---|---|
-| **Phụ nữ 61–84 tuổi đau lưng mạn** | 12 tuần: bớt đau, cơ lưng khỏe hơn nhóm không tập ([[Riding Simulator in Older Women (Park 2020)]]) |
+| **Phụ nữ 61–84 tuổi đau lưng mạn** | 12 tuần: bớt đau, cơ lưng khỏe hơn, so với nhóm chứng ([[Riding Simulator in Older Women (Park 2020)]]) |
 | **Người đau lưng, gộp nhiều bài** | Có bớt đau, nhưng **chưa chắc** vì đổi cách tính là mất ý nghĩa ([[Horse Riding and Chronic Pain (Collado-Mateo 2020)]]) |
 | **Sau đột quỵ** | Thăng bằng tốt hơn, ít bài, chất lượng thấp ([[Riding Simulators After Stroke (Dominguez-Romero 2019)]]) |
 
