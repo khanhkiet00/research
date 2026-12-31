@@ -198,6 +198,7 @@ tags: [chu-de]
 - [[Cơm cuộn, sushi, cơm nắm và món ăn kiểu Nhật, Hàn]]: gọi món nào, tự cuốn gimbap, ăn cá sống an toàn
 - [[Tương ớt, mayonnaise, xì dầu và các loại sốt]]: sốt nào lo muối, sốt nào lo dầu, cách đổi
 - [[Kiểu ăn Địa Trung Hải với nguyên liệu Việt]]: đổi nguyên liệu, lượng mỗi tuần, ba ngày mẫu
+- [[Món Hoa, món Thái, dimsum và ăn nhà hàng châu Á]]: gọi món nào, bốn câu nói khi gọi món
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
