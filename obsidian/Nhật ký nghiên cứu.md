@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập bụng dưới, bụng chéo và hiểu đúng về múi bụng
-2. Sữa chua, kim chi, dưa muối và món lên men
-3. Đi xem phim, bảo tàng, lễ hội và đời sống văn hóa
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Sữa chua, kim chi, dưa muối và món lên men
+2. Đi xem phim, bảo tàng, lễ hội và đời sống văn hóa
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -622,3 +621,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập vai sau, kéo dây ngang mặt cho vai cân bằng]] (4 bài báo mới)
 - 31/12/2026: [[Bánh mì Việt, ăn sao cho đủ chất và bớt mặn]] (1 bài báo mới)
 - 31/12/2026: [[Ngày đầu đi làm, chỗ làm mới và giữ sức khỏe]] (4 bài báo mới)
+- 31/12/2026: [[Tập bụng dưới, bụng chéo và hiểu đúng về múi bụng]] (5 bài báo mới)
