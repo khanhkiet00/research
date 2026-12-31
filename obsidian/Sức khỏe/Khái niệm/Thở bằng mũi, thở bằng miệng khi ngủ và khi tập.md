@@ -13,7 +13,7 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 
 ## Vì sao mũi tốt hơn lúc nghỉ
 
-Mũi **làm ấm, làm ẩm và lọc bụi**. Thở miệng cả đêm làm khô miệng, khô họng, dễ hôi miệng. Bịt mũi hoàn toàn làm ngưng thở khi ngủ tăng thêm khoảng **14 lần mỗi giờ**.
+Mũi **làm ấm, làm ẩm và lọc bụi**. Thở miệng cả đêm làm khô miệng, khô họng, dễ hôi miệng. Nghẹt hoặc bịt mũi làm ngưng thở khi ngủ tăng thêm khoảng **14 lần mỗi giờ**.
 
 ## Dán miệng khi ngủ
 

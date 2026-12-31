@@ -8,7 +8,7 @@ da_doc: false
 
 # Impact of Nasal Obstruction and Mouth Taping on Sleep Apnea Indicators: Systematic Review and Meta‐Analysis
 
-**Phát hiện chính:** Bị nghẹt mũi hoàn toàn làm ngưng thở khi ngủ tăng thêm khoảng 14 lần mỗi giờ.
+**Phát hiện chính:** Bị nghẹt hoặc bịt mũi làm ngưng thở khi ngủ tăng thêm khoảng 14 lần mỗi giờ.
 
 **Loại bằng chứng và giới hạn:** Đọc tóm tắt. Gồm cả nghiên cứu cố ý bịt mũi và sau mổ mũi. Các nghiên cứu khác nhau nhiều.
 

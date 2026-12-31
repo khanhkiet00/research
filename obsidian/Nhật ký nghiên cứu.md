@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tương ớt, mayonnaise, xì dầu và các loại sốt
 2. Tập dưới nước, đi bộ trong hồ bơi cho người đau khớp
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Kiểu ăn Địa Trung Hải với nguyên liệu Việt
+4. Đồng hồ thông minh đo giấc ngủ và nhịp tim, tin tới đâu
+5. Món Hoa, món Thái, dimsum và ăn nhà hàng châu Á
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
