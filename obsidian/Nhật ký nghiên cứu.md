@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bánh chưng, bánh tét, bánh ít và món nếp
 2. Mang cơm nhà, giữ sức khi đi công trình và làm ngoài trời
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cháo lòng, phá lấu, bò né và món ăn sáng nhiều mỡ
+4. Tập với máy Smith, khi nào nên dùng
+5. Họp mặt gia đình cuối năm, dọn nhà đón Tết không kiệt sức
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
