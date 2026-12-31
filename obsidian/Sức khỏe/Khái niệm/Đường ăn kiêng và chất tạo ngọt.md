@@ -41,6 +41,7 @@ Vị giác quen dần sau vài tuần. Trẻ em nên tập uống nước lọc 
 - **Đường ăn kiêng và chất tạo ngọt** có thể thay một phần đường, xem [[Uống gì mỗi ngày]]
 - **Đường ăn kiêng và chất tạo ngọt** có thể dùng khi [[Ăn uống và vận động khi tiểu đường]]
 - **Đường ăn kiêng và chất tạo ngọt** không thay được [[Giảm cân bền và giữ cân]]
+- **Allulose** xem [[Allulose và các loại đường hiếm, thay đường được không]]
 
 ## Bài báo
 

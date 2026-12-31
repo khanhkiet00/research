@@ -388,6 +388,7 @@ tags: [chu-de]
 - [[Lá ổi, lá lốt và diếp cá, dùng chữa bệnh tới đâu]]: lá ổi có vài thử nghiệm, hai loại kia chủ yếu là rau ăn
 - [[Sữa tăng cân (mass gainer), ai cần và tự pha ở nhà ra sao]]: phần lớn là đường bột, công thức ly xay 600 kcal tại nhà
 - [[Nhũ hương (boswellia) và bromelain, có bớt đau khớp không]]: nhũ hương có thể đỡ đau gối chút ít, bromelain chưa thấy giúp khớp
+- [[Allulose và các loại đường hiếm, thay đường được không]]: dùng ít thì được, nhiều dễ tiêu chảy, chưa có nghiên cứu dài hạn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
