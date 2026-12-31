@@ -154,4 +154,5 @@ tags: [chu-de]
 - [[Thở kiểu Wim Hof và nín thở, lợi gì và nguy hiểm gì]]: tỉnh ngay lúc đó, lợi lâu dài chưa rõ, không bao giờ làm dưới nước
 - [[Tắm khoáng nóng và tắm bùn, có đỡ đau nhức không]]: đỡ đau khớp vừa phải, ngâm 10–15 phút, coi chừng ngất và nhiễm khuẩn
 - [[Phòng muối và liệu pháp muối, có đỡ ho và dễ thở không]]: chưa đủ bằng chứng, không bỏ thuốc hen, thuốc COPD
+- [[Húng chanh, dầu tràm và mẹo dân gian trị ho, dùng sao cho an toàn]]: mật ong chắc hơn cả (trên 1 tuổi), dầu tràm không bao giờ cho uống
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
