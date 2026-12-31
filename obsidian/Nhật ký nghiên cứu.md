@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Squat và deadlift sao cho an toàn lưng, gối
 2. Thức khuya, cú đêm và cách giảm hại
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Miến, hủ tiếu, bánh canh và các loại sợi
+4. Lười tập, mất động lực và cách bắt đầu lại
+5. Dùng máy tập ở phòng gym cho người mới
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
