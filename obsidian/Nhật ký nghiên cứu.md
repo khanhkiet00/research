@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Rau dền, mồng tơi, rau ngót và canh rau mỗi ngày
 2. Tha thứ, xin lỗi và buông chuyện cũ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập vai sau, kéo dây ngang mặt cho vai cân bằng
+4. Bánh mì Việt, ăn sao cho đủ chất và bớt mặn
+5. Ngày đầu đi làm, chỗ làm mới và giữ sức khỏe
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
