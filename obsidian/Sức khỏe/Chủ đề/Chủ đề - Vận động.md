@@ -200,4 +200,5 @@ tags: [chu-de]
 - [[Tập lưng, vai và tay tại nhà không cần xà]]: hít đất cho phần đẩy, dây hoặc balo cho phần kéo, kéo ít nhất bằng đẩy
 - [[Tập hông, lưng trên và vai cho đỡ cứng mỗi ngày]]: 8 phút cử động đủ tầm mỗi ngày, thêm tập cơ thì hơn chỉ giãn
 - [[Tập thể dục cùng con và trò chơi vận động trong nhà]]: 15 phút chơi thật cùng con, cho con chọn trò
+- [[Tập gym buổi sáng khi đói và ăn gì trước, sau]]: tập dưới 1 giờ lúc đói vẫn được, không giảm mỡ hơn; đủ đạm cả ngày mới quan trọng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
