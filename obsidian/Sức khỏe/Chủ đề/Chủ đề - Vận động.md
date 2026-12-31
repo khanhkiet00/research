@@ -297,4 +297,5 @@ tags: [chu-de]
 - [[Tập gym khi đang học, đang thi và giữ sức cho đầu óc]]: tập trước hay sau khi học, lịch mùa thi, buổi 30 phút
 - [[Người nặng ký mới vào phòng gym, bài nào dễ chịu cho khớp]]: bài dễ chịu cho khớp, 8 tuần đầu, cho đỡ ngại
 - [[Tự quay phim buổi tập, xem lại kỹ thuật và tập với gương]]: quay góc nào, xem gì trong 20 giây, dùng gương sao cho lợi
+- [[Chọn mức tạ theo sức từng ngày, ngày khỏe và ngày mệt]]: thử sức lúc khởi động, ngày xanh, ngày vàng, ngày đỏ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
