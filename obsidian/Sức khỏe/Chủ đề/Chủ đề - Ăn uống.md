@@ -173,6 +173,7 @@ tags: [chu-de]
 - [[Bữa tối nhẹ, ăn tối mấy giờ và ngủ ngon]]: ăn xong trước ngủ khoảng 3 giờ, về trễ thì ăn bữa nhỏ chứ đừng nhịn
 - [[Canxi từ món Việt không cần sữa]]: rau cải, đậu hũ thạch cao, cá nhỏ ăn cả xương; nước hầm xương gần như không có canxi
 - [[Đạm trong từng bữa, chia sao cho đều]]: tổng cả ngày quan trọng nhất, chia 3–4 bữa cho dễ đủ, lo bữa sáng trước
+- [[Đậu bắp, mướp, bí đao và rau quả nhiều nước]]: ít calo, dễ no; bầu bí đắng bất thường thì bỏ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
