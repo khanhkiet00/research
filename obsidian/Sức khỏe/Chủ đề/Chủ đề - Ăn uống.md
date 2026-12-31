@@ -408,6 +408,7 @@ tags: [chu-de]
 - [[Thục địa, bạch truật và phục linh, thuốc thang bồi bổ có nên uống không]]: người khỏe không cần, người bệnh phải có người khám và kê đơn
 - [[Muối hồng, muối biển và muối thảo mộc, có lành hơn muối thường không]]: không lành hơn, thường thiếu i-ốt
 - [[Trần bì, vỏ quýt và vỏ bưởi, dùng sao cho lành]]: làm gia vị thì tốt, rửa kỹ và bỏ khi mốc
+- [[Hương thảo, cỏ xạ hương và lá oregano, thơm và có lợi gì]]: gia vị giúp bớt muối, siro có cỏ xạ hương giúp mau bớt ho
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
