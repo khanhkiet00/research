@@ -50,6 +50,7 @@ Thuộc [[Chủ đề - Vận động]]
 
 **Đi khám khi:** sau 2–3 tuổi còn vòng kiềng rõ, **lệch một bên**, nặng dần, đau, đi khập khiễng, thấp hơn bạn nhiều. Có thể do còi xương hoặc bệnh Blount.
 
+- Đo giày và các kiểu dáng đi của bé: [[Chọn giày cho trẻ, chân bẹt và dáng đi của bé]].
 - Đóng bỉm, cõng, địu đúng cách **không gây** vòng kiềng. **Đừng nắn, bó chân** cho bé.
 - Phòng còi xương: vitamin D theo lời bác sĩ, ăn đủ canxi, ra ngoài trời. **Không tự cho liều cao.**
 
