@@ -305,4 +305,5 @@ tags: [chu-de]
 - [[Gân có lên chậm hơn cơ không, tập sao cho gân khỏe]]: hai phía của bằng chứng, cách tăng tạ, bài cho gân gót và gối
 - [[Cảm nhận cơ khi tập và tưởng tượng động tác]]: nghĩ tới cơ hay nghĩ tới tạ, không cảm thấy cơ thì làm sao
 - [[Uống quá nhiều nước và hạ natri khi vận động]]: dấu hiệu nguy hiểm, uống bao nhiêu khi tập, ai dễ bị
+- [[Nhịp tim lúc nghỉ và biến thiên nhịp tim (HRV) nói gì]]: tự đo, đọc sự thay đổi, khi nào nên khám
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
