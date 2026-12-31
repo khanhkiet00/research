@@ -10,8 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Thuốc lá điện tử, thuốc lá nung nóng và shisha, có đỡ hại không
+2. Nhuộm tóc, uốn duỗi tóc và hóa chất ở tiệm tóc, an toàn tới đâu
+3. Lăn khử mùi, nước hoa và đồ thơm, có hại không
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
