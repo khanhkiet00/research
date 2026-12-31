@@ -244,6 +244,7 @@ tags: [chu-de]
 - [[Cá viên, khoai tây chiên, bánh rán và món chiên cổng trường]]: nhìn màu dầu, phần nhỏ, làm ở nhà, nói chuyện với con
 - [[Đặt đồ ăn giao tận nơi, chọn món sao cho lành]]: năm bước trước khi đặt, bảng đổi món, nhìn quán, đặt ít lại
 - [[Ăn no lâu với ngân sách ít, bữa ăn dưới 30.000 đồng]]: công thức một bữa, mười bữa tự nấu, đi chợ một tuần
+- [[Bỏ bữa, ăn thất thường và cách ăn lại cho đều]]: năm kiểu lỡ bữa, hai tuần ăn đều lại, ai không nên bỏ bữa
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

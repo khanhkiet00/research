@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bỏ bữa, ăn thất thường và cách ăn lại cho đều
-2. Đi công tác, tập trong phòng khách sạn
-3. Tập theo video và ứng dụng, chọn sao cho đúng
-4. Chọn huấn luyện viên và lớp tập nhóm
-5. Tối chủ nhật bồn chồn và vào tuần mới nhẹ nhàng
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đi công tác, tập trong phòng khách sạn
+2. Tập theo video và ứng dụng, chọn sao cho đúng
+3. Chọn huấn luyện viên và lớp tập nhóm
+4. Tối chủ nhật bồn chồn và vào tuần mới nhẹ nhàng
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -697,3 +696,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ăn no lâu với ngân sách ít, bữa ăn dưới 30.000 đồng]] (4 bài báo mới)
 - 31/12/2026: [[Tập gym giờ đông người, hết máy thì đổi bài nào]] (1 bài báo mới)
 - 31/12/2026: [[Tăng ca, làm thêm hai việc và giữ sức]] (6 bài báo mới)
+- 31/12/2026: [[Bỏ bữa, ăn thất thường và cách ăn lại cho đều]] (4 bài báo mới)
