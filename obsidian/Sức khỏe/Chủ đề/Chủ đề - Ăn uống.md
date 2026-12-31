@@ -216,6 +216,7 @@ tags: [chu-de]
 - [[Dưa leo, xà lách, ớt chuông và rau ăn sống]]: sống hay chín, rửa rau, ăn đủ vitamin C
 - [[Táo, lê, nho, dâu và trái cây ôn đới]]: một phần bao nhiêu, trái Việt thay được, rửa và cất
 - [[Hành tây, hành lá, hẹ và cách dùng hằng ngày]]: mỗi loại dùng làm gì, món nhanh, bụng khó chịu thì sao
+- [[Mì Ý, nui và món Tây nấu tại nhà]]: đĩa mì cân bằng, bốn món nhanh, cách luộc
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
