@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Mì Quảng, cao lầu, cơm hến và món miền Trung
-2. Đi karaoke, giữ giọng và giữ tai
-3. Tập xoay hông, mở hông và ngồi xếp bằng cho dễ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đi karaoke, giữ giọng và giữ tai
+2. Tập xoay hông, mở hông và ngồi xếp bằng cho dễ
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -637,3 +636,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Cá kho, canh chua và mâm cơm miền quê]] (4 bài báo mới)
 - 31/12/2026: [[Tập đùi và mông bằng hack squat, leg press, bước lùi trên máy]] (3 bài báo mới)
 - 31/12/2026: [[Đi phượt, chạy xe đường dài và nghỉ dọc đường]] (4 bài báo mới)
+- 31/12/2026: [[Mì Quảng, cao lầu, cơm hến và món miền Trung]] (4 bài báo mới)

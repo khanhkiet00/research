@@ -223,6 +223,7 @@ tags: [chu-de]
 - [[Cơm gà, cơm niêu, cơm cháy và món cơm ngoài quán]]: so năm món, câu gọi món, cơm gà nấu nhà
 - [[Bún chả, bún đậu mắm tôm và bún thịt nướng]]: so ba món, mắm tôm, bún chả nấu nhà
 - [[Cá kho, canh chua và mâm cơm miền quê]]: mâm 3 người, kho nhạt, canh chua, thực đơn tuần
+- [[Mì Quảng, cao lầu, cơm hến và món miền Trung]]: so năm món, hến nấu sao cho lành, mì Quảng nấu nhanh
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
