@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập với ghế, tường và khăn tại nhà
 2. Ngủ ở chỗ lạ, ngủ khách sạn và ngủ nhờ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cá nước ngọt, cá hộp và cách kho, chiên, hấp
+4. Tăng tạ thế nào cho đúng và khi bị chững
+5. Hay quên, đãng trí và nếp sống giúp nhớ tốt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
