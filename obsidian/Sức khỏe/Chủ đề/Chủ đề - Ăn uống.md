@@ -321,6 +321,7 @@ tags: [chu-de]
 - [[Nhụy hoa nghệ tây (saffron), có giúp ngủ ngon và bớt buồn không]]: có thể giúp ngủ chút ít, đắt và dễ bị làm giả
 - [[Ăn một bữa mỗi ngày (OMAD), có nên không]]: sụt cân vì ăn ít đi, không phải vì chỉ có một bữa
 - [[Tam thất, đinh lăng và cà gai leo, có bổ như lời đồn không]]: dùng thuốc nam thì nhớ nói với bác sĩ
+- [[Nước ép cần tây, bột sắn dây và nước lá sen, có lợi gì]]: thức uống bình thường, không phải thuốc
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

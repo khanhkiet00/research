@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nước ép cần tây, bột sắn dây và nước lá sen, có lợi gì
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -865,3 +864,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Nhụy hoa nghệ tây (saffron), có giúp ngủ ngon và bớt buồn không]] (7 bài báo mới)
 - 31/12/2026: [[Ăn một bữa mỗi ngày (OMAD), có nên không]] (6 bài báo mới)
 - 31/12/2026: [[Tam thất, đinh lăng và cà gai leo, có bổ như lời đồn không]] (5 bài báo mới)
+- 31/12/2026: [[Nước ép cần tây, bột sắn dây và nước lá sen, có lợi gì]] (7 bài báo mới)
