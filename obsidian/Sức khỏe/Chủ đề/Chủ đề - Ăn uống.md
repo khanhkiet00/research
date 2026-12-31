@@ -359,6 +359,7 @@ tags: [chu-de]
 - [[Trà gạo lứt, trà đậu đen và trà ngưu bàng, lợi tới đâu]]: thay nước ngọt tốt, nhưng chất xơ nằm lại trong bã
 - [[Trái nhàu và nước nhàu, có bớt đau nhức và hạ huyết áp không]]: bằng chứng yếu, hiếm khi hại gan, bệnh thận nên tránh
 - [[Hoa hòe và rutin, có bền mạch và hạ huyết áp không]]: rutin liều cao hạ huyết áp trong một thử nghiệm nhỏ, trà thì chưa ai thử
+- [[Kim tiền thảo và râu ngô, có tan sỏi thận không]]: viên chiết xuất giúp thêm khoảng 1 trong 9 người ra sỏi nhỏ, không làm tan sỏi
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
