@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cặp sách nặng và tư thế của học sinh
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1070,3 +1069,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ học thêm nhiều, bài tập về nhà và thời gian chơi]] (7 bài báo mới)
 - 01/01/2027: [[Bữa ăn bán trú, căng tin và hộp cơm cho học sinh]] (6 bài báo mới)
 - 01/01/2027: [[Kinh nguyệt lần đầu, băng vệ sinh và vận động ở tuổi dậy thì]] (8 bài báo mới)
+- 01/01/2027: Cặp sách nặng của học sinh, đã có sẵn trong [[Chọn ghế, bàn đứng và đeo ba lô, túi xách sao cho đỡ đau]] (không thêm bài mới)
