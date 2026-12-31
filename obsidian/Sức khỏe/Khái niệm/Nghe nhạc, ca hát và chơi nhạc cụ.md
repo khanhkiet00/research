@@ -51,6 +51,8 @@ Người chơi nhạc cụ ít sa sút trí tuệ hơn, nhưng họ cũng thư�
 - **Nhảy theo nhạc** xem [[Khiêu vũ, aerobic và thái cực quyền]]
 - **Ngủ** xem [[Chữa mất ngủ]]
 
+- Cho con học nhạc, vẽ: [[Trẻ học nhạc, vẽ và chơi nghệ thuật, lợi gì cho con]]
+
 ## Bài báo
 
 - [[Music Habits, Mood and Thinking (Liu 2026)]]
