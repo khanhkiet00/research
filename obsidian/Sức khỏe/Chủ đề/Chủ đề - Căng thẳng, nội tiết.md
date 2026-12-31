@@ -86,4 +86,5 @@ tags: [chu-de]
 - [[Ngày sinh nhật, họp lớp, liên hoan và giữ nếp ăn ngủ]]: trước, trong, sau tiệc, câu từ chối, họp lớp mà ngại
 - [[Đi phượt, chạy xe đường dài và nghỉ dọc đường]]: lịch một ngày, dấu hiệu phải dừng, đổ đèo, túi thuốc
 - [[Đi karaoke, giữ giọng và giữ tai]]: phòng ồn ở được bao lâu, khởi động giọng, chọn quán an toàn
+- [[Gội đầu dưỡng sinh, spa và thư giãn an toàn]]: nằm gội đỡ cổ, dịch vụ nên và bỏ, dụng cụ sạch
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
