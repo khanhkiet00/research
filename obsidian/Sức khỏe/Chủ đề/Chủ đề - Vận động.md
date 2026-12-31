@@ -257,4 +257,5 @@ tags: [chu-de]
 - [[Tập gập hông (hip hinge), good morning cho lưng và mông]]: học trong 5 phút, lên dần 8 tuần, khi nào mới tập good morning
 - [[Tuần xả tải (deload), khi nào nên tập nhẹ lại]]: đếm dấu hiệu, ba cách tập nhẹ, bao lâu một lần
 - [[Tập với máy Smith, khi nào nên dùng]]: khi nào hợp, đặt chốt an toàn, sáu bài, chuyển sang tạ tự do
+- [[Tập với áo tạ, ba lô tạ và tăng tải khi tập tay không]]: khi nào thêm nặng, áo hay ba lô, lịch 8 tuần, ai nên tránh
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
