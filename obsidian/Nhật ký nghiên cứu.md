@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bánh giò, bánh tiêu, sữa đậu nành và đồ ăn sáng mang đi
-2. Nghe góp ý, bị chê và giữ tinh thần vững
-3. Cảm nhận cơ, căng bơm cơ và điều gì thật sự làm cơ lớn
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nghe góp ý, bị chê và giữ tinh thần vững
+2. Cảm nhận cơ, căng bơm cơ và điều gì thật sự làm cơ lớn
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -709,3 +708,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Mì xào, bún xào, phở xào và món xào chua ngọt]] (3 bài báo mới)
 - 31/12/2026: [[Biết nói không, đặt giới hạn và giữ thời gian cho mình]] (6 bài báo mới)
 - 31/12/2026: [[Tập kéo, gập khi lưng mỏi, chọn bài thay thế nhẹ lưng]] (5 bài báo mới)
+- 31/12/2026: [[Bánh giò, bánh tiêu, sữa đậu nành và đồ ăn sáng mang đi]] (6 bài báo mới)

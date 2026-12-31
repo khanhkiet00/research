@@ -247,6 +247,7 @@ tags: [chu-de]
 - [[Bỏ bữa, ăn thất thường và cách ăn lại cho đều]]: năm kiểu lỡ bữa, hai tuần ăn đều lại, ai không nên bỏ bữa
 - [[Kho quẹt, rau củ luộc và các món chấm]]: chén chấm nào nhẹ, kho quẹt bớt mặn, đĩa rau luộc
 - [[Mì xào, bún xào, phở xào và món xào chua ngọt]]: gọi món cho khéo, mì xào một chảo, sốt chua ngọt nhẹ hơn
+- [[Bánh giò, bánh tiêu, sữa đậu nành và đồ ăn sáng mang đi]]: so món mang đi, bốn combo, sữa đậu nành nấu kỹ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
