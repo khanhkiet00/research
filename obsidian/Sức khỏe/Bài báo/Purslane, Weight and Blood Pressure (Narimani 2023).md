@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** 7 thử nghiệm: cân nặng giảm 0,7 kg, huyết áp tâm thu giảm 3,6 mmHg. Vòng eo và huyết áp tâm trương không đổi rõ.
 
-**Loại bằng chứng và giới hạn:** Đọc tóm tắt.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt và bảng thử nghiệm. Hầu hết dùng 10 g hạt rau sam mỗi ngày hoặc chiết xuất, làm ở Iran.
 
 Khái niệm: [[Rau sam, rau dại và rau rừng, hái và ăn sao cho lành]]
 

@@ -19,7 +19,7 @@ Rau sam lá mập, thân đỏ, hơi chua, có omega-3 thực vật, kali, magie
 | **Mỡ máu**, 13 thử nghiệm | Triglyceride giảm **17 mg/dL**, LDL **không đổi** ([[Purslane and Blood Fats (Jafari 2023)]]) |
 | **Cân nặng, huyết áp**, 7 thử nghiệm | Giảm **0,7 kg**, huyết áp trên giảm **3,6 mmHg** ([[Purslane, Weight and Blood Pressure (Narimani 2023)]]) |
 
-Kết quả nhỏ, có chỗ trái nhau. **Rau sam là rau, không phải thuốc tiểu đường.**
+Kết quả nhỏ, có chỗ trái nhau. **Phần lớn thử nghiệm dùng hạt rau sam, thường 10 g hạt mỗi ngày, hoặc chiết xuất**, nên không suy thẳng ra dĩa rau luộc. **Rau sam là rau, không phải thuốc tiểu đường.**
 
 **Nhiều oxalat:** trụng nước sôi bớt **gần một nửa**, muối chua bớt khoảng **hai phần ba** ([[Blanching Purslane for Oxalate (Zherkova 2025)]]). Người **từng sỏi thận oxalat, suy thận** nên ăn ít hoặc tránh.
 
