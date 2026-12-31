@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập vai to, lưng rộng cho người vai hẹp
 2. Ngủ nướng, nằm lì trên giường và cách ra khỏi giường
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Sô cô la, kẹo và đồ ngọt cầm tay, ăn sao cho vừa
+4. Tập bắp tay, bắp sau trong 15 phút tại nhà
+5. Giữ nhà ít bụi, ít ẩm mốc để ngủ và thở dễ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
