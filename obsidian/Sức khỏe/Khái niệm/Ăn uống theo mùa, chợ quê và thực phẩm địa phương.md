@@ -12,7 +12,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 ## Bằng chứng nói gì
 
-- Ở Hà Nội, phụ nữ thu nhập thấp ăn đa dạng nhờ **chợ**. Siêu thị chưa giúp họ ăn tốt hơn, lại hay mua đồ siêu chế biến ở đó.
+- Ở Hà Nội, 400 phụ nữ thu nhập thấp mua đồ tươi chủ yếu ở **chợ**, còn vào siêu thị chủ yếu mua đồ siêu chế biến. Bữa ăn của họ vẫn chưa đủ đa dạng. Khoảng 3 trong 4 người ăn từ 5 nhóm thực phẩm trở lên, và sống gần hay xa chợ thì tỉ lệ này không khác nhau rõ.
+- Phần lớn đồ siêu chế biến họ ăn (67%) mua ở **tiệm tạp hóa, cửa hàng tiện lợi**, siêu thị chỉ 17%.
 - Trái cây trong bữa ăn lên xuống theo mùa, còn tổng rau quả khá đều.
 - Rau lá cất tủ lạnh 10 ngày mất khoảng 35–86% vitamin C. Vì vậy **mua ít, ăn sớm**.
 - **Chưa có thử nghiệm nào** cho thấy ăn theo mùa thì ít bệnh hơn. Điều chắc là ăn đủ rau và trái cây, mùa nào cũng được. Đồ đông lạnh vẫn tốt.
