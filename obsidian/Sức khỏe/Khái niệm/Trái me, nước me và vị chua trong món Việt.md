@@ -30,7 +30,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 | **Đá me** | Tự pha, bớt nửa đường, nhiều đá, thêm đậu phộng. Uống như món ngọt, không thay nước |
 | **Me dầm, me ngào** | Nhiều muối hoặc đường, ăn vài trái cho vui |
 
-**Đổi vị chua cho đỡ chán:** me, chanh, tắc, giấm, khế, sấu, lá giang, cơm mẻ. Món nào hợp món đó, không loại nào là thuốc.
+**Đổi vị chua cho đỡ chán:** me, chanh, tắc, giấm, khế, sấu, lá giang, cơm mẻ. Món nào hợp món đó, không loại nào là thuốc. Người **bệnh thận tránh khế**, xem [[Sơ ri, chùm ruột, trứng cá và trái vườn nhà nhiều vitamin C]].
 
 ## Răng và vị chua
 

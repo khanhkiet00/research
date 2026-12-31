@@ -419,6 +419,7 @@ tags: [chu-de]
 - [[Trái me, nước me và vị chua trong món Việt]]: gia vị chua giúp bớt muối, không giảm cân; coi chừng đường trong đá me.
 - [[Lá dứa, nước lá dứa, có hạ đường huyết và giảm đau khớp không]]: thơm, giúp bớt đường; hạ đường huyết mới có một nghiên cứu nhỏ ở người khỏe.
 - [[Bơ thực vật, shortening và chất béo chuyển hóa]]: tránh dầu "hydro hóa một phần", ưu tiên dầu lỏng, đọc nhãn.
+- [[Sơ ri, chùm ruột, trứng cá và trái vườn nhà nhiều vitamin C]]: vài trái sơ ri là đủ vitamin C; đừng ép nước khế, khế tàu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
