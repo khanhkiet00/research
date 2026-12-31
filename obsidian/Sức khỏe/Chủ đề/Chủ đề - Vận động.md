@@ -292,4 +292,5 @@ tags: [chu-de]
 - [[Buổi tập gym nên dài bao lâu, 30, 60 hay 90 phút]]: bao lâu cho ai, chia một buổi 50 phút, cách rút ngắn
 - [[Bay ngực (fly), kéo tạ qua đầu (pullover) và bài cô lập ngực, lưng]]: chọn bài phụ, làm cho đúng, ai nên tránh
 - [[Đi thảm nghiêng (12-3-30) và bài cardio nhẹ gối]]: tốn bao nhiêu, lên dần 6 tuần, chọn cardio nhẹ gối
+- [[Máy elip, máy leo thang và chọn máy cardio ở phòng gym]]: bảy máy so kcal, chọn theo người, dùng cho đúng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
