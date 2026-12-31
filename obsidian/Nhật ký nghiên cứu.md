@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nấm men bia và beta-glucan, có đỡ ốm và hạ mỡ máu không
-2. Chitosan và viên chặn mỡ, có giảm cân không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Chitosan và viên chặn mỡ, có giảm cân không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -944,3 +943,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Chè vằng và món lợi sữa, có thật tăng sữa không]] (8 bài báo mới)
 - 01/01/2027: [[Sơn tra và hoàng kỳ, có bổ tim và bớt mệt không]] (7 bài báo mới)
 - 01/01/2027: [[Yohimbine và L-arginine, có đốt mỡ và tăng bơm cơ không]] (7 bài báo mới)
+- 01/01/2027: [[Nấm men bia và beta-glucan, có đỡ ốm và hạ mỡ máu không]] (6 bài báo mới)
