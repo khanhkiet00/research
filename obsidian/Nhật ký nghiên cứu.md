@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập trước và sau khi đi làm, ghép buổi tập vào giờ đi lại
 2. Ngủ khi bị đau lưng, đau vai và tư thế nằm
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Đi bộ nhanh chậm xen kẽ kiểu Nhật
+4. Cơm cuộn, sushi, cơm nắm và món ăn kiểu Nhật, Hàn
+5. Thở bằng mũi, thở bằng miệng khi ngủ và khi tập
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 

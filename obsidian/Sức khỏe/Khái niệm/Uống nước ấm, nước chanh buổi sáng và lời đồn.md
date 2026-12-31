@@ -73,6 +73,6 @@ Thuộc [[Chủ đề - Ăn uống]]
 - [[Very Hot Drinks in a Million Adults (Papier 2026)]]
 - [[Measured Tea Temperature in Iran (Islami 2019)]]
 
-Không tìm được thử nghiệm tốt nào về "nước ấm buổi sáng" hay "nước chanh buổi sáng" trong kho mở. Phần thải độc, kiềm máu, đi tiêu, cách pha, chờ 30 phút và phần thuốc là kiến thức hoặc lời khuyên chung. Các bài mới chỉ đọc tóm tắt.
+Vài lượt tìm trong kho mở chưa ra thử nghiệm nào về "nước ấm buổi sáng" hay "nước chanh buổi sáng". Có thể còn sót. Phần thải độc, kiềm máu, đi tiêu, cách pha, chờ 30 phút và phần thuốc là kiến thức hoặc lời khuyên chung. Các bài mới chỉ đọc tóm tắt.
 
 ## Ghi chú của tôi
