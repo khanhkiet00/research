@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. HMB và beta-alanine cho người tập gym, có cần không
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -812,3 +811,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Viên vitamin K2 và D3 K2 cho xương, mạch máu, có cần không]] (5 bài báo mới)
 - 31/12/2026: [[Ashwagandha (sâm Ấn Độ) cho ngủ, căng thẳng và tập tạ]] (5 bài báo mới)
 - 31/12/2026: [[Tảo xoắn spirulina, có đáng tiền không]] (7 bài báo mới)
+- 31/12/2026: [[HMB và beta-alanine cho người tập gym, có cần không]] (6 bài báo mới)
