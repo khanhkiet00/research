@@ -18,6 +18,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Người châu Á trẻ:** từ **0 tới 9,7%** thời gian trên 140, tức nhiều nhất hơn 2 giờ mỗi ngày.
 - **Cùng một bữa, hai lần đo khác nhau:** 30 người ăn lại đúng bữa cũ, kết quả lệch gần bằng ăn món khác. **Đừng cấm một món chỉ vì một lần đo cao.**
 - **Đeo máy có đổi được thói quen không:** kèm học ăn uống thì có thể bớt tinh bột. Đeo máy không thôi thì chưa rõ.
+- **Trên mạng nói quá:** một bài so 48 nguồn trên mạng với 11 bài y khoa. Trên mạng gán thêm chuyện ung thư, tâm trạng, giấc ngủ, năng lượng, những điều các bài y khoa đó không nói tới.
 - **Người có tiểu đường** mới là nhóm được nghiên cứu nhiều, HbA1c giảm khoảng 0,28%.
 
 **Chưa tìm thấy** nghiên cứu nào cho thấy người khỏe đeo máy thì về sau ít bị tiểu đường hay bệnh tim hơn. Gần một nửa thử nghiệm có người liên quan hãng bán máy.
@@ -64,6 +65,7 @@ Số trong ngoặc là mmol/L. Kết quả cao cần làm lại hoặc bác sĩ 
 ## Bài báo
 
 - [[Normal Glucose Range on a Sensor (Spartano 2025)]]
+- [[Glucose Spikes Online and in Research (Avner 2025)]]
 - [[Same Meal, Different Glucose (Hengist 2023)]]
 - [[Watching Your Own Glucose (Makkena 2026)]]
 - [[Glucose Sensors in Healthy Asians (Rama Chandran 2025)]]

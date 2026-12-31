@@ -29,6 +29,7 @@ Thuộc [[Chủ đề - Vận động]]
 - Có một thử nghiệm ở người thừa cân so lắc vòng nặng 1,5 kg với đi bộ trong 6 tuần: vòng eo giảm khoảng 3 cm so với khoảng 1 cm, cân nặng như nhau ([PMC6758714](https://pmc.ncbi.nlm.nih.gov/articles/PMC6758714/)). **Tôi không mở được toàn văn, số này chỉ lấy từ phần tóm tắt của công cụ tìm kiếm.**
 - Bắt đầu **2–5 phút mỗi ngày**, tăng dần tới 10–15 phút, lắc đều hai chiều.
 - Chọn vòng to ngang rốn, nhẹ khoảng 1 kg, có bọc xốp. Mặc áo vừa người.
+- **Đã có một ca tụ máu quanh thận** ở người 26 tuổi lắc vòng nhựa cứng có bi sắt 30 phút mỗi ngày trong 6 tháng, đau hông mà vẫn tập ([[Kidney Bleed After Hula-Hooping (Park Sung Keun 2007)]]). Rất hiếm, nhưng **tránh vòng cứng, nặng**. Đau hông lưng, sốt, tiểu ra máu thì đi khám ngay.
 - Bầm nhẹ lúc đầu hay gặp. **Đau, bầm lan rộng thì nghỉ.**
 - **Không lắc** khi mang thai, vừa sinh, vừa mổ bụng, thoát vị, đang uống thuốc chống đông, loãng xương nặng, đang đau lưng cấp.
 
@@ -100,6 +101,6 @@ Kết thúc bằng 3–5 phút lắc vòng hoặc nhảy dây. Tập **2–3 bu�
 - [[How Hard Is Hula Dancing (Usagawa 2013)]]
 - [[Elastic Bands Versus Weights for Strength (Lopes 2019)]]
 
-Thứ tự mua, giá tiền, cỡ bóng, bài tập, số lần và danh sách người không nên lắc vòng là lời khuyên chung. Không tìm thấy nghiên cứu nào về chấn thương do lắc vòng. Phần lớn chỉ đọc tóm tắt.
+Thứ tự mua, giá tiền, cỡ bóng, bài tập, số lần và danh sách người không nên lắc vòng là lời khuyên chung. Về chấn thương do lắc vòng, chỉ tìm thấy một ca bệnh. Phần lớn chỉ đọc tóm tắt.
 
 ## Ghi chú của tôi
