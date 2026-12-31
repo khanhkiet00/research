@@ -13,8 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Chờ tin, chờ kết quả và sống qua những ngày chưa biết
 2. Ốc, sò, nghêu hấp và bữa ăn quán ốc
 3. Tự quay phim buổi tập, xem lại kỹ thuật và tập với gương
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+4. Giữ lời hứa, hẹn nhau và sống có uy tín
+5. Chọn mức tạ theo sức từng ngày, ngày khỏe và ngày mệt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
