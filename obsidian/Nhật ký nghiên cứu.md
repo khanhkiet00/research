@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. NMN, resveratrol và viên chống lão hóa, có đáng tiền không
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -828,3 +827,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: bổ sung [[Đường huyết vọt sau ăn và máy đo đeo tay ở người khỏe]] và [[Tập với bóng, vòng lắc eo và dụng cụ rẻ tiền]] (2 bài báo mới)
 - 31/12/2026: [[Nha đam, chùm ngây và sữa non, lợi tới đâu]] (7 bài báo mới)
 - 31/12/2026: [[Băng dán cơ (kinesio tape), có đỡ đau và khỏe hơn không]] (5 bài báo mới)
+- 31/12/2026: [[NMN, resveratrol và viên chống lão hóa, có đáng tiền không]] (4 bài báo mới)
