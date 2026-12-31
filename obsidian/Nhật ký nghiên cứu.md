@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sữa tăng chiều cao và cách cao thêm, điều gì có thật
-2. Viên giải rượu và cách bớt say, có tác dụng không
-3. Viên bổ não ginkgo và viên bổ gan cây kế sữa, có đáng uống không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Viên giải rượu và cách bớt say, có tác dụng không
+2. Viên bổ não ginkgo và viên bổ gan cây kế sữa, có đáng uống không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -846,3 +845,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Thực dưỡng, gạo lứt muối mè và chế độ ăn kiêng quá mức, có chữa bệnh không]] (7 bài báo mới)
 - 31/12/2026: [[Truyền vitamin và truyền nước biển cho khỏe, có nên không]] (6 bài báo mới)
 - 31/12/2026: [[Sóng điện thoại, wifi và sức khỏe, có đáng lo không]] (9 bài báo mới)
+- 31/12/2026: [[Sữa tăng chiều cao và cách cao thêm, điều gì có thật]] (4 bài báo mới)
