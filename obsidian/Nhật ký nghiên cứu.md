@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chia tay, thất tình và chăm lại bản thân
 2. Món kho, món xào và cách bớt mặn, bớt dầu
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bơ, phô mai và bơ đậu phộng
+4. Cày phim, xem tivi và giải trí buổi tối
+5. Tập nhanh nhẹn, phản xạ và đổi hướng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
