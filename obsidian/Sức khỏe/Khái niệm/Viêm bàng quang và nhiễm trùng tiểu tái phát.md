@@ -74,6 +74,8 @@ Bằng chứng còn ít, nhưng dễ làm và an toàn:
 - **Tiểu đường** xem [[Ăn uống và vận động khi tiểu đường]]
 - **Dùng thuốc** xem [[Uống thuốc an toàn]]
 
+- Riêng cho trẻ em: [[Trẻ nhiễm trùng tiểu, uống nước và thói quen đi tiểu]]
+
 ## Bài báo
 
 - [[Recurrent UTI Care Update (Sanyaolu 2026)]]

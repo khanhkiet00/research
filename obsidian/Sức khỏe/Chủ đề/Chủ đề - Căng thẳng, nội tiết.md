@@ -214,4 +214,5 @@ tags: [chu-de]
 - [[Trẻ bị chàm, tắm và dưỡng ẩm mỗi ngày]]: tắm ngắn, bôi dưỡng ẩm ngay, thuốc bôi mỏng đủ ngày; loại dưỡng ẩm tốt nhất là loại con chịu bôi.
 - [[Chọn đồ chơi an toàn và hợp tuổi cho trẻ]]: dưới 3 tuổi không cho món lọt lõi giấy vệ sinh; tránh hạt nở, nam châm bi; đồ đơn giản có người chơi cùng là tốt nhất.
 - [[Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm]]: cho bú trước và trong lúc tiêm; không uống hạ sốt phòng sẵn; ở lại 30 phút.
+- [[Trẻ nhiễm trùng tiểu, uống nước và thói quen đi tiểu]]: sốt không rõ lý do thì thử nước tiểu; đi tiểu mỗi 2–3 giờ, uống đủ, chữa táo bón.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

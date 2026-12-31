@@ -74,6 +74,8 @@ Bế bé đi tiểu lúc nửa đêm giúp nệm khô, nhưng không dạy bé t
 - **Đái dầm** đi cùng [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]
 - **Tập bỏ tã** nằm trong [[Lần đầu làm cha mẹ, chăm con và chăm mình]]
 
+- Tiểu buốt, sốt không rõ lý do: [[Trẻ nhiễm trùng tiểu, uống nước và thói quen đi tiểu]]
+
 ## Bài báo
 
 - [[Alarm or Desmopressin for Bedwetting (Peng 2018)]]
