@@ -58,6 +58,8 @@ Có người ăn bánh mì hay tôm bình thường, nhưng **ăn rồi đi tậ
 
 [[Không dung nạp lactose và gluten]] · [[Sơ cứu tại nhà]] · [[Dị ứng và viêm mũi]] · [[Nội tạng, hải sản và đồ sống]] · [[Ăn dặm cho bé 6 đến 12 tháng]] · [[Ăn ngoài, đi chợ và đọc nhãn thực phẩm]] · [[Hen suyễn và vận động]] · [[Ăn uống khi tập gym]] · [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- Bé dưới 1 tuổi và sữa bò: [[Bé nôn trớ, trào ngược và dị ứng đạm sữa bò]]
+
 ## Bài báo
 
 - [[Food Allergy in Vietnamese Adults (Le 2020)]]
