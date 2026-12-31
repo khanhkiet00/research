@@ -39,6 +39,7 @@ tags: [chu-de]
 - [[Ngủ nướng, nằm lì trên giường và cách ra khỏi giường]]: phân biệt ngủ bù với nằm lì; năm bước để dậy
 - [[Giữ nhà ít bụi, ít ẩm mốc để ngủ và thở dễ]]: tìm chỗ ẩm, dọn mốc an toàn, lịch dọn nhẹ
 - [[Vợ chồng ngủ chung, ngủ riêng và lệch giờ ngủ]]: hai chăn riêng, đừng vào giường đúng lúc người kia sắp ngủ
+- [[Ngủ khi bị đau lưng, đau vai và tư thế nằm]]: kê gối theo chỗ đau, cách ra khỏi giường
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.

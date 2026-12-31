@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ngủ khi bị đau lưng, đau vai và tư thế nằm
-2. Đi bộ nhanh chậm xen kẽ kiểu Nhật
-3. Cơm cuộn, sushi, cơm nắm và món ăn kiểu Nhật, Hàn
-4. Thở bằng mũi, thở bằng miệng khi ngủ và khi tập
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đi bộ nhanh chậm xen kẽ kiểu Nhật
+2. Cơm cuộn, sushi, cơm nắm và món ăn kiểu Nhật, Hàn
+3. Thở bằng mũi, thở bằng miệng khi ngủ và khi tập
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -559,3 +558,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Uống nước ấm, nước chanh buổi sáng và lời đồn]] (3 bài báo mới)
 - 31/12/2026: [[Nấm, rong biển, giá đỗ và món rau ít calo no lâu]] (7 bài báo mới)
 - 31/12/2026: [[Tập trước và sau khi đi làm, ghép buổi tập vào giờ đi lại]] (6 bài báo mới)
+- 31/12/2026: [[Ngủ khi bị đau lưng, đau vai và tư thế nằm]] (7 bài báo mới)
