@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ đau đầu, ngủ, uống nước và màn hình
 2. Thay răng sữa, đánh răng và phòng sâu răng cho trẻ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ đau tai, viêm tai giữa và nghe kém
+4. Bé sinh non, bú, tăng cân và vận động
+5. Trẻ hen, khò khè và chơi thể thao
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
