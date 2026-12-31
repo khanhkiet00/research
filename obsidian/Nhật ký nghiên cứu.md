@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Kiểu deadlift, sumo, trap bar, Romania và chọn kiểu nào
 2. Chè dưỡng nhan, tuyết yến, nhựa đào và món chè làm đẹp
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tò mò, thử điều mới nhỏ mỗi tuần và đời sống đỡ nhàm
+4. Báo thức, nút ngủ thêm và cách thức dậy êm hơn
+5. Bánh đúc, bánh bèo, bánh bột lọc và món bột hấp
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
