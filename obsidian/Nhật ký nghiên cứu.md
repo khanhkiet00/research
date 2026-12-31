@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sữa chua uống, sữa trái cây và đồ uống cho trẻ em
-2. Tập hông, lưng trên và vai cho đỡ cứng mỗi ngày
-3. Chuẩn bị bữa sáng nhanh trong 10 phút
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập hông, lưng trên và vai cho đỡ cứng mỗi ngày
+2. Chuẩn bị bữa sáng nhanh trong 10 phút
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -493,3 +492,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Trẻ biếng ăn, kén ăn và cách cho ăn không ép]] (17 bài báo mới)
 - 31/12/2026: [[Tập lưng, vai và tay tại nhà không cần xà]] (4 bài báo mới)
 - 31/12/2026: [[Mồ hôi trộm, nóng trong người và ngủ hay tỉnh giữa đêm]] (9 bài báo mới)
+- 31/12/2026: [[Sữa chua uống, sữa trái cây và đồ uống cho trẻ em]] (17 bài báo mới)
