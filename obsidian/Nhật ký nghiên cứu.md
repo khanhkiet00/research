@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nồi nhôm, gang, inox và giấy bạc, chọn đồ nấu sao cho lành
-2. Xí muội, ô mai, chanh muối và trái cây ngâm, ăn sao cho vừa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Xí muội, ô mai, chanh muối và trái cây ngâm, ăn sao cho vừa
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -878,3 +877,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Trứng muối, trứng bắc thảo, ăn bao nhiêu là vừa]] (5 bài báo mới)
 - 31/12/2026: [[Bóng tập, bosu và đệm mất thăng bằng, có đáng dùng không]] (7 bài báo mới)
 - 31/12/2026: [[Quấn dây hạn chế máu khi tập (BFR), có giúp to cơ và có an toàn không]] (9 bài báo mới)
+- 31/12/2026: [[Nồi nhôm, gang, inox và giấy bạc, chọn đồ nấu sao cho lành]] (9 bài báo mới)

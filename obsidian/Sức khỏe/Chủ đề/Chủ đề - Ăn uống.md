@@ -328,6 +328,7 @@ tags: [chu-de]
 - [[Kẹo dẻo vitamin và viên sủi, có nên dùng hằng ngày không]]: viên sủi vitamin có thể chứa gần 1 g muối
 - [[Hoa đậu biếc, lá cẩm và màu thực phẩm từ cây, an toàn tới đâu]]: tạo màu thì được, đừng coi là thuốc
 - [[Trứng muối, trứng bắc thảo, ăn bao nhiêu là vừa]]: một quả trứng muối khoảng 2–3 g muối
+- [[Nồi nhôm, gang, inox và giấy bạc, chọn đồ nấu sao cho lành]]: bỏ nồi nhôm đúc không nhãn trước tiên
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
