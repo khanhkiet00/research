@@ -194,4 +194,5 @@ tags: [chu-de]
 - [[Trẻ làm việc nhà và tập tự lập]]: cho phụ việc vừa sức từ sớm, đừng làm hộ hết
 - [[Cha mẹ ly hôn và cách đỡ con]]: thôi cãi nhau trước mặt con, giữ nếp sống đều
 - [[Dạy trẻ về cơ thể, vùng riêng tư và cách tự bảo vệ]]: nói không, đi khỏi, kể ngay; trẻ không có lỗi
+- [[Con có điện thoại riêng và dùng mạng xã hội]]: máy sạc ngoài phòng ngủ, đặt quy định sớm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
