@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Kiên nhẫn, chờ kết quả lâu và cách không nản
 2. Pa tê, đồ phết bánh mì và các loại xốt chấm béo
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Lạc quan, hy vọng và nhìn chuyện khó cho vừa phải
+4. Gánh tạ trước, goblet squat và chọn kiểu squat hợp mình
+5. Chả cá, cá nướng, cá chiên giòn và cách ăn cá ngoài tiệm
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
