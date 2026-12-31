@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cọ lùn và hạt bí, có đỡ tiểu đêm do tuyến tiền liệt không
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -938,3 +937,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Nước ép anh đào chua, có đỡ đau cơ và ngủ ngon không]] (7 bài báo mới)
 - 01/01/2027: [[Nam việt quất và D-mannose, có phòng nhiễm trùng tiểu không]] (4 bài báo mới)
 - 01/01/2027: [[Trà bụp giấm (hibiscus), có hạ huyết áp không]] (5 bài báo mới)
+- 01/01/2027: [[Cọ lùn và hạt bí, có đỡ tiểu đêm do tuyến tiền liệt không]] (6 bài báo mới)

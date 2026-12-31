@@ -372,6 +372,7 @@ tags: [chu-de]
 - [[Nước ép anh đào chua, có đỡ đau cơ và ngủ ngon không]]: lợi nhỏ và chưa chắc, người tập bình thường không cần mua
 - [[Nam việt quất và D-mannose, có phòng nhiễm trùng tiểu không]]: nam việt quất có thể giúp người hay bị lại, D-mannose thì không rõ ích
 - [[Trà bụp giấm (hibiscus), có hạ huyết áp không]]: có thể giảm khoảng 7 mmHg, uống thêm được, không thay thuốc
+- [[Cọ lùn và hạt bí, có đỡ tiểu đêm do tuyến tiền liệt không]]: cọ lùn gần như không giúp, hạt bí lợi rất nhỏ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
