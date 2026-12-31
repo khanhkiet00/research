@@ -260,6 +260,7 @@ tags: [chu-de]
 - [[Bánh mì nguyên cám, bánh mì đen và sandwich tự làm]]: đọc nhãn 20 giây, công thức sandwich, cất giữ
 - [[Thịt dê, thịt trâu, thịt cừu và thịt rừng]]: so với bò, nấu cho mềm, vì sao nên từ chối thịt rừng
 - [[Pa tê, đồ phết bánh mì và các loại xốt chấm béo]]: bao nhiêu là vừa, đồ phết tự làm, ai không nên ăn pa tê gan
+- [[Chả cá, cá nướng, cá chiên giòn và cách ăn cá ngoài tiệm]]: cá chiên khác cá hấp ra sao, nướng ít cháy, chả cá tự làm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
