@@ -251,4 +251,5 @@ tags: [chu-de]
 - [[Tập xoay hông, mở hông và ngồi xếp bằng cho dễ]]: tự kiểm, bài 8 phút, kê gối, lộ trình 6 tuần
 - [[Hít xà có hỗ trợ, kéo xà ngược tay cho người yếu]]: bốn cách hỗ trợ, nắm ngược tay, lịch 10 tuần
 - [[Tập xà kép (dips), chống đẩy ghế cho ngực dưới và tay sau]]: khi nào nên tập, lịch 8 tuần, vì sao cẩn thận với chống đẩy ghế
+- [[Cử tạ (giật, đẩy) và tập sức bật với tạ cho người mới]]: sức bật 6 tuần, bốn bước học cử tạ, ai nên cẩn thận
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
