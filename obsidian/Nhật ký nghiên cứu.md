@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Giữ lời hứa, hẹn nhau và sống có uy tín
 2. Chọn mức tạ theo sức từng ngày, ngày khỏe và ngày mệt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bò kho, ragu, sốt vang và món hầm mềm
+4. Bất đồng ý kiến, tranh luận mà không mất lòng
+5. Tập hai buổi trong một ngày, tách tạ và cardio
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
