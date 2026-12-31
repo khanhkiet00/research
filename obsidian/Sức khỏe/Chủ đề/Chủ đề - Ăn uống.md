@@ -139,6 +139,7 @@ tags: [chu-de]
 - [[Uống nước đá, ăn kem và đồ lạnh]]: lo đá bẩn và đường, không phải lo lạnh
 - [[Chuối, khoai lang và món ăn trước buổi tập]]: ăn gì, ăn lúc nào để tập khỏe mà không đau bụng
 - [[Bắp, mía, sắn và củ quả quê]]: ăn sắn cho an toàn, bắp và khoai thay cơm, nước mía
+- [[Đám cưới, đám giỗ và ăn tiệc sao cho nhẹ bụng]]: ăn gì trước, uống sao cho an toàn, tránh ngộ độc
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
