@@ -349,4 +349,5 @@ tags: [chu-de]
 - [[Chụp ảnh, đo vòng và theo dõi tiến bộ khi tập]]: 4 tuần một lần là đủ; nhìn sổ tạ trước, ảnh và cân sau.
 - [[Đeo khẩu trang khi tập và khi đi đường]]: oxy gần như không đổi nhưng thấy bí hơn; đi đường thì cần loại ôm kín.
 - [[Sấm sét, mưa dông khi ở ngoài trời]]: Nghe sấm thì vào nhà hoặc ô tô kín, chờ 30 phút sau tiếng sấm cuối. Đừng trú dưới cây.
+- [[Trẻ em tập tạ và chơi thể thao năng khiếu]]: Tập tạ có người kèm chưa thấy làm lùn. Đừng chuyên một môn quá sớm, mỗi tuần có 1–2 ngày nghỉ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
