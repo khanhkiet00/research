@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thay răng sữa, đánh răng và phòng sâu răng cho trẻ
-2. Trẻ đau tai, viêm tai giữa và nghe kém
-3. Bé sinh non, bú, tăng cân và vận động
-4. Trẻ hen, khò khè và chơi thể thao
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ đau tai, viêm tai giữa và nghe kém
+2. Bé sinh non, bú, tăng cân và vận động
+3. Trẻ hen, khò khè và chơi thể thao
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1114,3 +1113,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ nói ngọng và tập phát âm ở nhà]] (11 bài báo mới)
 - 01/01/2027: [[Nằm sấp, lẫy, bò, tập đi và vận động của bé dưới 2 tuổi]] (9 bài báo mới)
 - 01/01/2027: [[Trẻ đau đầu, ngủ, uống nước và màn hình]] (7 bài báo mới)
+- 01/01/2027: [[Thay răng sữa, đánh răng và phòng sâu răng cho trẻ]] (6 bài báo mới)
