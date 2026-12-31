@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chè dây và bồ công anh, có chữa đau dạ dày không
-2. Taurine, có giúp tập khỏe và sống lâu không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Taurine, có giúp tập khỏe và sống lâu không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -926,3 +925,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Trái nhàu và nước nhàu, có bớt đau nhức và hạ huyết áp không]] (6 bài báo mới)
 - 31/12/2026: [[Hoa hòe và rutin, có bền mạch và hạ huyết áp không]] (6 bài báo mới)
 - 01/01/2027: [[Kim tiền thảo và râu ngô, có tan sỏi thận không]] (6 bài báo mới)
+- 01/01/2027: [[Chè dây và bồ công anh, có chữa đau dạ dày không]] (6 bài báo mới)

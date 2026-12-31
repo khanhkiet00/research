@@ -360,6 +360,7 @@ tags: [chu-de]
 - [[Trái nhàu và nước nhàu, có bớt đau nhức và hạ huyết áp không]]: bằng chứng yếu, hiếm khi hại gan, bệnh thận nên tránh
 - [[Hoa hòe và rutin, có bền mạch và hạ huyết áp không]]: rutin liều cao hạ huyết áp trong một thử nghiệm nhỏ, trà thì chưa ai thử
 - [[Kim tiền thảo và râu ngô, có tan sỏi thận không]]: viên chiết xuất giúp thêm khoảng 1 trong 9 người ra sỏi nhỏ, không làm tan sỏi
+- [[Chè dây và bồ công anh, có chữa đau dạ dày không]]: chưa có thử nghiệm ở người đủ tốt, đau lâu thì xét nghiệm HP
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
