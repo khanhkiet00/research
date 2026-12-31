@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đi xe buýt, tàu điện và đi lại công cộng cho khỏe
 2. Bún ốc, bún thang, bánh đa cua và món miền Bắc
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập toàn thân 2 buổi mỗi tuần cho người bận
+4. Ở trọ, ở ghép, ký túc xá và giữ nếp ăn ngủ
+5. Nem nướng, bánh căn, gỏi cá và món miền biển
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
