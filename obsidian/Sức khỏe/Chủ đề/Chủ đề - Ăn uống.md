@@ -169,6 +169,7 @@ tags: [chu-de]
 - [[Trẻ biếng ăn, kén ăn và cách cho ăn không ép]]: cha mẹ lo món và giờ, con quyết ăn bao nhiêu, thử lại nhiều lần, tắt màn hình
 - [[Sữa chua uống, sữa trái cây và đồ uống cho trẻ em]]: nước lọc và sữa không đường là đủ, không uống ngọt sau khi đánh răng tối
 - [[Chuẩn bị bữa sáng nhanh trong 10 phút]]: một món đạm, một món tinh bột, một nắm rau quả; nhiều đạm thì no lâu hơn
+- [[Ăn uống cho học sinh tiểu học và hộp cơm mang đi học]]: gói nhiều loại, mỗi loại một ít; đồ để ngoài quá 2 giờ thì bỏ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
