@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tự xoa bóp cổ, vai, tay chân tại nhà
-2. Bún chả, bún đậu mắm tôm và bún thịt nướng
-3. Dang tay ngang và tập vai giữa cho tròn vai
-4. Xem bóng đá khuya, cổ vũ và giữ sức khỏe
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bún chả, bún đậu mắm tôm và bún thịt nướng
+2. Dang tay ngang và tập vai giữa cho tròn vai
+3. Xem bóng đá khuya, cổ vũ và giữ sức khỏe
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -631,3 +630,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Dã ngoại, picnic và cuối tuần ngoài trời cùng gia đình]] (6 bài báo mới)
 - 31/12/2026: [[Tập cầu vai, nhún vai và giữ bả vai khỏe]] (6 bài báo mới)
 - 31/12/2026: [[Ngày sinh nhật, họp lớp, liên hoan và giữ nếp ăn ngủ]] (5 bài báo mới)
+- 31/12/2026: [[Tự xoa bóp cổ, vai, tay chân tại nhà]] (6 bài báo mới)
