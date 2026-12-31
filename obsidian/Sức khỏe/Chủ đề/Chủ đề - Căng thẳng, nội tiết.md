@@ -195,4 +195,5 @@ tags: [chu-de]
 - [[Cha mẹ ly hôn và cách đỡ con]]: thôi cãi nhau trước mặt con, giữ nếp sống đều
 - [[Dạy trẻ về cơ thể, vùng riêng tư và cách tự bảo vệ]]: nói không, đi khỏi, kể ngay; trẻ không có lỗi
 - [[Con có điện thoại riêng và dùng mạng xã hội]]: máy sạc ngoài phòng ngủ, đặt quy định sớm
+- [[Viết tay, cầm bút và thuận tay trái ở trẻ]]: bút trên giấy khi mới học chữ, không ép đổi tay
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
