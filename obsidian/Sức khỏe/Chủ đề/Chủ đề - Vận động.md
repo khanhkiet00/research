@@ -208,4 +208,5 @@ tags: [chu-de]
 - [[Tập với ghế, tường và khăn tại nhà]]: đứng lên ngồi xuống ghế 3 buổi mỗi tuần; ngồi tựa tường giúp hạ huyết áp
 - [[Tăng tạ thế nào cho đúng và khi bị chững]]: tăng số lần trước, đủ rồi mới tăng tạ; chững thì xem ngủ, ăn, số hiệp
 - [[Squat và deadlift sao cho an toàn lưng, gối]]: lưng chắc hơn là lưng thẳng tuyệt đối; tăng tạ từ từ; bảng chọn bài và mức đau
+- [[Lười tập, mất động lực và cách bắt đầu lại]]: hụt là chuyện thường; luật 10 phút, hai khung giờ, bảng tập lại sau khi nghỉ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
