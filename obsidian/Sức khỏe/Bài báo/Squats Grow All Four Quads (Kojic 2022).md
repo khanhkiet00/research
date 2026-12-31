@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Squat 7 tuần làm cả bốn phần cơ đùi trước to lên.
 
-**Loại bằng chứng và giới hạn:** Đọc tóm tắt. 18 sinh viên, không có nhóm đối chứng trong phần tóm tắt.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt. 18 sinh viên. Tóm tắt không nhắc nhóm đối chứng.
 
 Khái niệm: [[Tập đùi trước, đạp đùi và duỗi gối cho gối khỏe]]
 

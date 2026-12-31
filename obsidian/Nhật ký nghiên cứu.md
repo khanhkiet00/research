@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Học kỹ năng mới, học ngoại ngữ khi đã lớn
 2. Hành tây, hành lá, hẹ và cách dùng hằng ngày
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Nhón gót, tập bắp chân cho khỏe và đỡ chuột rút
+4. Mì Ý, nui và món Tây nấu tại nhà
+5. Cầm điện thoại khi vừa dậy và nếp buổi sáng yên tĩnh
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
