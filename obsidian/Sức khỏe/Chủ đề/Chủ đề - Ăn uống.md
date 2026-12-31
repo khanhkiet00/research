@@ -231,6 +231,7 @@ tags: [chu-de]
 - [[Nem nướng, bánh căn, gỏi cá và món miền biển]]: so sáu món, vì sao chanh không làm chín cá, cá rạn san hô
 - [[Món nhậu, mồi lai rai và cách ăn đỡ hại]]: chọn mồi, ăn trước khi uống, lời đồn giải rượu, dấu hiệu cấp cứu
 - [[Bánh chưng, bánh tét, bánh ít và món nếp]]: một miếng bằng bao nhiêu cơm, gói nhà nhẹ hơn, giữ bánh và bánh mốc
+- [[Cháo lòng, phá lấu, bò né và món ăn sáng nhiều mỡ]]: so bảy món sáng, gọi sao cho nhẹ, liên cầu lợn và tiết canh
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

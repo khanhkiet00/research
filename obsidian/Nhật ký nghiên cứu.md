@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cháo lòng, phá lấu, bò né và món ăn sáng nhiều mỡ
-2. Tập với máy Smith, khi nào nên dùng
-3. Họp mặt gia đình cuối năm, dọn nhà đón Tết không kiệt sức
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập với máy Smith, khi nào nên dùng
+2. Họp mặt gia đình cuối năm, dọn nhà đón Tết không kiệt sức
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -661,3 +660,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tuần xả tải (deload), khi nào nên tập nhẹ lại]] (2 bài báo mới)
 - 31/12/2026: [[Bánh chưng, bánh tét, bánh ít và món nếp]] (1 bài báo mới)
 - 31/12/2026: [[Mang cơm nhà, giữ sức khi đi công trình và làm ngoài trời]] (3 bài báo mới)
+- 31/12/2026: [[Cháo lòng, phá lấu, bò né và món ăn sáng nhiều mỡ]] (5 bài báo mới)
