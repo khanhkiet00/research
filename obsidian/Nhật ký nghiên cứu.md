@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Quản lý thời gian, nghỉ giữa giờ và làm việc tập trung
 2. Tập một chân, tập xoay người và chống xoay
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tôm, cua, mực và hải sản, ăn bao nhiêu là vừa
+4. Chuyển nhà, đổi việc và giữ nếp sống khi có thay đổi lớn
+5. Tập sức bền tim phổi, VO2max và cách đo tại nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
