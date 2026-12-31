@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đi karaoke, giữ giọng và giữ tai
 2. Tập xoay hông, mở hông và ngồi xếp bằng cho dễ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Ăn buffet, chợ đêm và ăn thử nhiều món
+4. Hít xà có hỗ trợ, kéo xà ngược tay cho người yếu
+5. Gội đầu dưỡng sinh, spa và thư giãn an toàn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
