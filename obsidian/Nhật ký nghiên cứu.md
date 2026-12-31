@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Mì căn và đạm thực vật dạng sợi, ăn chay có tốt không
-2. Rau sam, rau dại và rau rừng, hái và ăn sao cho lành
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Rau sam, rau dại và rau rừng, hái và ăn sao cho lành
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1007,3 +1006,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Hắt hơi, xì mũi và nhịn ho, làm sao cho đúng]] (6 bài báo mới)
 - 01/01/2027: [[Tầm bóp và trà hoa vàng, có như lời đồn không]] (5 bài báo mới)
 - 01/01/2027: [[Ngáp nhiều trong ngày, vì sao và khi nào cần khám]] (5 bài báo mới)
+- 01/01/2027: thêm phần mì căn và đạm chay dạng sợi vào [[Món chay ngày rằm, đồ chay giả mặn và đậu hũ]] (4 bài báo mới; đã có ghi chú sẵn nên không tạo ghi chú trùng)

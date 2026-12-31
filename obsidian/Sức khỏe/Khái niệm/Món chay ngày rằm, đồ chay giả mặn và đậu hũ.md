@@ -30,6 +30,24 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 **Mì căn (seitan)** là gluten lúa mì: người bệnh celiac hoặc dị ứng lúa mì **không ăn**. Đồ chay hay có đậu nành, đậu phộng, mè.
 
+## Mì căn và đạm chay dạng sợi
+
+**Mì căn** là đạm lúa mì, dai như thịt. **Đạm chay dạng sợi** (thịt chay khô, sườn non chay) thường là đạm đậu nành ép. Cả hai **nhiều đạm, ít béo** khi chưa chiên và chưa nêm.
+
+| Câu hỏi | Trả lời |
+|---|---|
+| **Đạm mì căn có đủ chất không?** | **Thiếu lysine**. Người lớn tuổi dùng 35 g đạm lúa mì chưa thấy tăng xây cơ rõ, **60 g** mới thấy ([[Plant Protein and Muscle Review (Pinckaers 2021)]]) |
+| **Làm sao cho tốt hơn?** | **Trộn nhiều nguồn**: lúa mì, bắp, đậu Hà Lan cộng lại thì không khác rõ đạm sữa ở 24 thanh niên ([[Wheat, Corn and Pea Blend for Muscle (Pinckaers 2022)]]) |
+| **Đổi hẳn thịt sang thịt chay?** | Phần lớn vẫn đủ đạm, nhưng tỉ lệ đủ giảm từ **93% xuống 86%** ([[Plant Meat and Protein Adequacy (Wanders 2025)]]) |
+| **Có yếu đi không?** | 19 nghiên cứu, phần lớn ngắn: cơ và sức **không kém** ([[Swapping Meat for Plant Meat Review (Del Bo 2024)]]) |
+
+**Chưa tìm thấy** thử nghiệm nào đo riêng mì căn kiểu Việt.
+
+- **Ăn mì căn thì kèm đậu hũ, đậu, sữa đậu nành** trong ngày để bù lysine.
+- Đạm khô: ngâm nước ấm 15–20 phút, **vắt bỏ nước đầu**, ướp lạt, áp chảo.
+- Mì căn chiên sẵn hút dầu: trụng nước sôi rồi mới kho.
+- Đầy bụng khi ăn mì căn, bánh mì hoài: đi khám **trước khi** tự bỏ gluten.
+
 ## Đậu hũ
 
 - **Chọn:** trắng ngà, chắc, không nhớt, không chua. Mua chỗ bán nhanh.
@@ -75,6 +93,10 @@ Thuộc [[Chủ đề - Ăn uống]]
 - [[Plant-Based Packaged Foods in Europe (Kokkorou 2026)]]
 - [[Plant Meat or Red Meat for Six Days (Ferreira 2026)]]
 - [[Plant Meat and Inflammation (Crimarco 2022)]]
+- [[Swapping Meat for Plant Meat Review (Del Bo 2024)]]
+- [[Plant Meat and Protein Adequacy (Wanders 2025)]]
+- [[Plant Protein and Muscle Review (Pinckaers 2021)]]
+- [[Wheat, Corn and Pea Blend for Muscle (Pinckaers 2022)]]
 - [[Vegetarians and Stroke in Taiwan (Chiu 2020)]]
 - [[Vegetarians and Blood Pressure in Taiwan (Feng 2023)]]
 - [[Vegetarian Diet and Bone Density (Chuang 2021)]]
