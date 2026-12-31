@@ -12,7 +12,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đeo khẩu trang khi tập và khi đi đường
 2. Hạt dưa, hạt hướng dương, hạt bí và thói quen cắn hạt
-3. Sợ gián, sợ nhện, sợ độ cao và cách bớt sợ
+3. Sợ gián, sợ nhện, sợ chó và cách bớt sợ
 4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
