@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ăn bằng tay, ăn bốc, có hại hay có lợi
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -986,3 +985,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Húng chanh, dầu tràm và mẹo dân gian trị ho, dùng sao cho an toàn]] (7 bài báo mới)
 - 01/01/2027: [[Urolithin A và nước ép lựu, có giúp cơ khỏe và trẻ lâu không]] (4 bài báo mới; phần spermidine đã có ở [[GABA, PQQ và spermidine dạng viên, có giúp ngủ và trẻ lâu không]])
 - 01/01/2027: [[Trượt băng và đấu kiếm cho người mới, lợi gì và coi chừng gì]] (4 bài báo mới)
+- 01/01/2027: [[Ăn bằng tay, ăn bốc, có hại hay có lợi]] (3 bài báo mới)
