@@ -106,4 +106,5 @@ tags: [chu-de]
 - [[Vừa làm vừa học buổi tối, ăn ngủ sao cho nổi]]: tính giờ trước khi đăng ký, ngày có lớp tối, học ít giờ mà vào
 - [[Đi chơi, đi ăn một mình và tận hưởng thời gian riêng]]: một mình khác cô đơn, năm bậc cho người ngại, đi xa an toàn
 - [[Biết nói không, đặt giới hạn và giữ thời gian cho mình]]: công thức ba nhịp, câu mẫu, tập từ dễ tới khó
+- [[Nghe góp ý, bị chê và giữ tinh thần vững]]: năm bước lúc nghe, bảng lọc lời chê, việc làm tối hôm đó
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
