@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chè vằng và món lợi sữa, có thật tăng sữa không
-2. Sơn tra và hoàng kỳ, có bổ tim và bớt mệt không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Sơn tra và hoàng kỳ, có bổ tim và bớt mệt không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -941,3 +940,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trà bụp giấm (hibiscus), có hạ huyết áp không]] (5 bài báo mới)
 - 01/01/2027: [[Cọ lùn và hạt bí, có đỡ tiểu đêm do tuyến tiền liệt không]] (6 bài báo mới)
 - 01/01/2027: [[Trà hoa cúc, có giúp ngủ ngon và bớt lo không]] (6 bài báo mới)
+- 01/01/2027: [[Chè vằng và món lợi sữa, có thật tăng sữa không]] (8 bài báo mới)
