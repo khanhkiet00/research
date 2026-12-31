@@ -239,6 +239,7 @@ tags: [chu-de]
 - [[Sườn nướng, thịt xiên và món nướng tại nhà cho lành]]: nước ướp, nướng từng bước, khí CO, mâm nướng cân bằng
 - [[Gà hầm, vịt tiềm và món bồi bổ, tin tới đâu]]: súp gà, nước cốt gà, sâm, yến, thuốc bắc và gan
 - [[Bánh trung thu, bánh kem và bánh nướng ngày lễ]]: cắt tám, làm bánh bớt đường, cất bánh kem an toàn
+- [[Ăn một mình, ăn khi buồn miệng và bữa xế chiều]]: đói thật hay chán, món xế 150–200 kcal, ăn một mình cho đủ chất
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
