@@ -52,6 +52,7 @@ Người ăn natto đều có thể cũng ăn uống, vận động khác ngư�
 
 ## Quan hệ
 
+- **Viên nattokinase** xem [[Nattokinase và viên quảng cáo tan cục máu đông, có nên uống không]]
 - **Muối** xem [[Muối]]
 - **Đậu hũ, đậu hột** xem [[Đậu, đậu phụ và các loại hạt]]
 - **Thuốc chống đông** xem [[Ăn uống khi uống thuốc chống đông máu]]
