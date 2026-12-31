@@ -236,6 +236,7 @@ tags: [chu-de]
 - [[Bún cá, cháo cá, canh cá và món cá có nước]]: cái bổ ở miếng cá, gọi ở quán, gỡ xương, không nuốt mật cá
 - [[Thịt kho trứng, dưa giá và món kho để nhiều ngày]]: kho cho nhẹ, vớt mỡ, giữ nồi kho mấy ngày, dưa giá an toàn
 - [[Thịt luộc, gà luộc, cuốn bánh tráng và món luộc]]: luộc cho mềm, mâm cuốn nhiều rau, chén chấm bớt mặn
+- [[Sườn nướng, thịt xiên và món nướng tại nhà cho lành]]: nước ướp, nướng từng bước, khí CO, mâm nướng cân bằng
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
