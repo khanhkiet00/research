@@ -307,4 +307,5 @@ tags: [chu-de]
 - [[Uống quá nhiều nước và hạ natri khi vận động]]: dấu hiệu nguy hiểm, uống bao nhiêu khi tập, ai dễ bị
 - [[Nhịp tim lúc nghỉ và biến thiên nhịp tim (HRV) nói gì]]: tự đo, đọc sự thay đổi, khi nào nên khám
 - [[Chạy bộ có làm mòn khớp gối không]]: nghiên cứu nói gì, tăng quãng đường ra sao, khi nào ngừng
+- [[Ngồi vắt chéo chân có hại không]]: đúng sai chuyện vẹo lưng, huyết áp, ai nên tránh
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
