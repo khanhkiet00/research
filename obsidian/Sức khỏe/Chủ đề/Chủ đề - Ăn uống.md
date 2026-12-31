@@ -416,6 +416,7 @@ tags: [chu-de]
 - [[Đan sâm, hoắc hương và lá mơ, dùng sao cho lành]]: lá mơ ăn như rau, đan sâm tránh dùng chung thuốc loãng máu
 - [[Khoai mỡ, nần nghệ và các loại củ họ khoai mài]]: khoai mỡ luộc thay bớt cơm; củ nần rừng có độc, nần nghệ chưa thay được thuốc mỡ máu.
 - [[Hoa ăn được, bông bí, điên điển, thiên lý, so đũa]]: ăn như rau, nấu chín, mua ở hàng rau; đừng hái hoa lạ.
+- [[Trái me, nước me và vị chua trong món Việt]]: gia vị chua giúp bớt muối, không giảm cân; coi chừng đường trong đá me.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
