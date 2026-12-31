@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Keo ong, có đỡ viêm họng và lở miệng không
-2. Astaxanthin và hyaluronic acid dạng uống, có lợi cho da và sức bền không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Astaxanthin và hyaluronic acid dạng uống, có lợi cho da và sức bền không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -947,3 +946,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Nấm men bia và beta-glucan, có đỡ ốm và hạ mỡ máu không]] (6 bài báo mới)
 - 01/01/2027: [[Chitosan và viên chặn mỡ, có giảm cân không]] (6 bài báo mới)
 - 01/01/2027: [[Xuyên tâm liên, cúc dại và quả cơm cháy, có đỡ cảm không]] (8 bài báo mới)
+- 01/01/2027: [[Keo ong, có đỡ viêm họng và lở miệng không]] (7 bài báo mới)
