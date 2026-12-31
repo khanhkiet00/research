@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Vừa làm vừa học buổi tối, ăn ngủ sao cho nổi
 2. Đi chơi, đi ăn một mình và tận hưởng thời gian riêng
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Mì xào, bún xào, phở xào và món xào chua ngọt
+4. Biết nói không, đặt giới hạn và giữ thời gian cho mình
+5. Tập kéo, gập khi lưng mỏi, chọn bài thay thế nhẹ lưng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
