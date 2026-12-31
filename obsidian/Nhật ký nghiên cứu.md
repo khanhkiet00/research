@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ở trọ, ở ghép, ký túc xá và giữ nếp ăn ngủ
 2. Nem nướng, bánh căn, gỏi cá và món miền biển
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập gập hông (hip hinge), good morning cho lưng và mông
+4. Trồng nếp sống mới trong 30 ngày cho người mới bắt đầu
+5. Món nhậu, mồi lai rai và cách ăn đỡ hại
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
