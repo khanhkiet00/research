@@ -57,4 +57,5 @@ tags: [chu-de]
 - [[Hồi hộp trước khi thi đấu, thuyết trình và cách bình tĩnh]]: 10 phút trước giờ G, tập từng bậc, chuyện thuốc
 - [[Chia tay, thất tình và chăm lại bản thân]]: bao lâu thì đỡ, bốn việc giữ mình, khi nào cần giúp
 - [[Nhút nhát, ngại giao tiếp và tập tự tin]]: nhút nhát hay lo âu xã hội, thang bảy bậc, câu mẫu
+- [[Mục tiêu năm mới và cách không bỏ cuộc]]: đổi câu mục tiêu, viết trong 5 phút, lỡ thì sao
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
