@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Rau muống, rau lá xanh và cách luộc, xào giữ chất
-2. Quản lý thời gian, nghỉ giữa giờ và làm việc tập trung
-3. Tập một chân, tập xoay người và chống xoay
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Quản lý thời gian, nghỉ giữa giờ và làm việc tập trung
+2. Tập một chân, tập xoay người và chống xoay
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -448,3 +447,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Thịt heo, thịt bò, chọn phần nào và ăn bao nhiêu]] (14 bài báo mới)
 - 31/12/2026: [[Mục tiêu năm mới và cách không bỏ cuộc]] (12 bài báo mới)
 - 31/12/2026: [[Tập đẩy, kéo, gánh, chia buổi tập sao cho hợp]] (8 bài báo mới)
+- 31/12/2026: [[Rau muống, rau lá xanh và cách luộc, xào giữ chất]] (10 bài báo mới)
