@@ -193,4 +193,5 @@ tags: [chu-de]
 - [[Tập thể lực cho người mang vác, đi chợ và việc nặng trong nhà]]: việc nặng không thay được tập, chia đồ hai tay, tập gập hông và xách nặng đi bộ
 - [[Đi bộ sau ăn, đi bộ buổi sáng và đi bộ cùng nhau]]: 10–15 phút sau bữa ăn, buổi nào cũng được, có bạn thì dễ giữ
 - [[Tập giữ thăng bằng và phối hợp tay chân cho trẻ mẫu giáo]]: chơi nhiều kiểu mỗi ngày, 12 trò không tốn tiền, xe thăng bằng
+- [[Đạp xe đường dài, chỉnh yên xe và đau khi đạp]]: yên đúng cao, tay lái đừng thấp, tăng quãng từ từ, đội mũ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
