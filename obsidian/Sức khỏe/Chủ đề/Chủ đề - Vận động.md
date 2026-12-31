@@ -174,4 +174,5 @@ tags: [chu-de]
 - [[Vận động trong nhà cho ngày mưa và phòng trọ nhỏ]]: bài 15 phút không ồn, cầu thang, mẹo cho chỗ chật
 - [[Hiến máu, ăn uống và tập luyện quanh ngày hiến]]: uống nước, nghỉ tập bao lâu, bù sắt
 - [[Xăm mình, xỏ khuyên và tập luyện]]: nghỉ tập bao lâu, khi nào bơi lại, chọn chỗ làm
+- [[Quần áo tập, đồ lót và áo ngực thể thao]]: chọn vải, thử áo ngực, đồ bó, giặt hết hôi
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
