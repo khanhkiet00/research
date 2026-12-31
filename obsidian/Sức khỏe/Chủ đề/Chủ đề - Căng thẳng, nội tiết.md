@@ -82,4 +82,5 @@ tags: [chu-de]
 - [[Tha thứ, xin lỗi và buông chuyện cũ]]: năm bước viết ra giấy, xin lỗi cho đúng, tha thứ cho mình
 - [[Ngày đầu đi làm, chỗ làm mới và giữ sức khỏe]]: năm câu nên hỏi, ba mốc cần giữ, 90 ngày đầu
 - [[Đi xem phim, bảo tàng, lễ hội và đời sống văn hóa]]: mỗi tháng một buổi, đi ít tiền, an toàn chỗ đông
+- [[Dã ngoại, picnic và cuối tuần ngoài trời cùng gia đình]]: chọn chuyến, giỏ đồ ăn, sáu trò chơi, an toàn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
