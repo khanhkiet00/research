@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Món chay ngày rằm, đồ chay giả mặn và đậu hũ
-2. Thói quen dùng thang máy, thang bộ và đi lại trong tòa nhà
-3. Nhảy dây đúng cách và lịch tập nhảy dây 6 tuần
-4. Trà đá, nước mía và đồ uống vỉa hè
-5. Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Thói quen dùng thang máy, thang bộ và đi lại trong tòa nhà
+2. Nhảy dây đúng cách và lịch tập nhảy dây 6 tuần
+3. Trà đá, nước mía và đồ uống vỉa hè
+4. Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -484,3 +483,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập giữ thăng bằng và phối hợp tay chân cho trẻ mẫu giáo]] (11 bài báo mới)
 - 31/12/2026: [[Mắt kính, đèn học và chỗ ngồi học ở nhà]] (10 bài báo mới)
 - 31/12/2026: [[Đạp xe đường dài, chỉnh yên xe và đau khi đạp]] (11 bài báo mới)
+- 31/12/2026: [[Món chay ngày rằm, đồ chay giả mặn và đậu hũ]] (11 bài báo mới)

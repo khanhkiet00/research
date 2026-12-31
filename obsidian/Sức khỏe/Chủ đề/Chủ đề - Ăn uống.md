@@ -163,6 +163,7 @@ tags: [chu-de]
 - [[Tủ lạnh, thức ăn thừa và hâm nóng lại]]: cất trong 2 giờ, tủ dưới 5°C, ăn trong 3–4 ngày, hâm một lần tới bốc hơi
 - [[Gia vị thơm, quế, hồi, hành và nước dùng]]: thơm để bớt muối, mua nguyên thanh nguyên hạt, không cho em bé uống nước hồi
 - [[Ăn uống theo mùa, chợ quê và thực phẩm địa phương]]: đúng mùa thì rẻ và tươi, mua ít ăn sớm, đồ quê vẫn phải rửa và nấu chín
+- [[Món chay ngày rằm, đồ chay giả mặn và đậu hũ]]: đậu hũ, đậu, nấm là chính, chả chay ăn thỉnh thoảng, coi chừng pate chay
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
