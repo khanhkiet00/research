@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bình nước, bình giữ nhiệt, chọn sao và rửa thế nào
-2. Cày phim nhiều tập và nằm sofa cả buổi
-3. Mặc ấm, giữ ấm trong nhà những ngày lạnh
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Cày phim nhiều tập và nằm sofa cả buổi
+2. Mặc ấm, giữ ấm trong nhà những ngày lạnh
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1040,3 +1039,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Mồ hôi tay, ra nhiều mồ hôi và cách sống chung]] (5 bài báo mới)
 - 01/01/2027: bổ sung cơm nhà, bếp ăn cơ quan và ăn trước máy tính vào [[Ăn trưa văn phòng và buồn ngủ sau ăn]] (5 bài báo mới)
 - 01/01/2027: [[Chụp ảnh, đo vòng và theo dõi tiến bộ khi tập]] (4 bài báo mới)
+- 01/01/2027: [[Bình nước, bình giữ nhiệt, chọn sao và rửa thế nào]] (6 bài báo mới)

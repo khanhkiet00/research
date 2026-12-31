@@ -167,4 +167,5 @@ tags: [chu-de]
 - [[Vừa đi vừa bấm điện thoại và làm nhiều việc cùng lúc]]: muốn bấm máy thì đứng lại sát lề; ghép việc tay chân với việc nghe.
 - [[Trở trời đau nhức, thời tiết có làm đau khớp không]]: có ở một số người nhưng nhẹ; giữ ấm và vẫn đi lại trong nhà.
 - [[Mồ hôi tay, ra nhiều mồ hôi và cách sống chung]]: ướt hai bên từ nhỏ, ngủ thì khô thường là cơ địa; mới ra ướt áo ban đêm thì đi khám.
+- [[Bình nước, bình giữ nhiệt, chọn sao và rửa thế nào]]: inox miệng rộng, rửa xà phòng mỗi ngày, để khô; bình nhôm không đựng đồ chua.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
