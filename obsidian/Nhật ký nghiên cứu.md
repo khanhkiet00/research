@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bò kho, ragu, sốt vang và món hầm mềm
-2. Bất đồng ý kiến, tranh luận mà không mất lòng
-3. Tập hai buổi trong một ngày, tách tạ và cardio
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bất đồng ý kiến, tranh luận mà không mất lòng
+2. Tập hai buổi trong một ngày, tách tạ và cardio
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -781,3 +780,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tự quay phim buổi tập, xem lại kỹ thuật và tập với gương]] (7 bài báo mới)
 - 31/12/2026: [[Giữ lời hứa, hẹn nhau và sống có uy tín]] (6 bài báo mới)
 - 31/12/2026: [[Chọn mức tạ theo sức từng ngày, ngày khỏe và ngày mệt]] (2 bài báo mới)
+- 31/12/2026: [[Bò kho, ragu, sốt vang và món hầm mềm]] (7 bài báo mới)
