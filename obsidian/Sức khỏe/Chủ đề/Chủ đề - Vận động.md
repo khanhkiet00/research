@@ -271,4 +271,5 @@ tags: [chu-de]
 - [[Tập gym giờ đông người, hết máy thì đổi bài nào]]: bảng đổi bài, buổi 40 phút một góc nhỏ, giờ vắng
 - [[Đi công tác, tập trong phòng khách sạn]]: bài 15 phút không ồn, lịch ba ngày, ăn và ngủ khi đi xa
 - [[Tập theo video và ứng dụng, chọn sao cho đúng]]: bảy dấu hiệu video tốt, khi nào tắt, bốn tuần đầu
+- [[Chọn huấn luyện viên và lớp tập nhóm]]: tám câu hỏi trước khi trả tiền, khi nào đổi người, hợp đồng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
