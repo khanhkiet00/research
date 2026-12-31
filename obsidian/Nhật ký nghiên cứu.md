@@ -10,8 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Quấn dây hạn chế máu khi tập (BFR), có giúp to cơ và có an toàn không
+2. Ngủ để đèn, đèn ngủ mờ và rèm chắn sáng, có hại không
+3. Xí muội, ô mai, chanh muối và trái cây ngâm, ăn sao cho vừa
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
