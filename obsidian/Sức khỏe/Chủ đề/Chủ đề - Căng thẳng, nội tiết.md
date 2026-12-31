@@ -209,4 +209,5 @@ tags: [chu-de]
 - [[Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày]]: ngủ đủ, vận động trước giờ học, dặn một việc một lần, khen ngay; kéo dài trên 6 tháng ở cả nhà lẫn trường thì khám.
 - [[Trẻ sốt, sốt co giật và cách hạ sốt tại nhà]]: co giật thì đặt nằm nghiêng, xem đồng hồ, không nhét gì vào miệng, từ 5 phút gọi 115; hạ sốt để con dễ chịu.
 - [[Trẻ nói ngọng và tập phát âm ở nhà]]: 4 tuổi mà người lạ không hiểu được một nửa thì đi đánh giá; nói mẫu lại cho đúng, không nhại, không chê.
+- [[Trẻ đau tai, viêm tai giữa và nghe kém]]: giảm đau trước, hỏi bác sĩ có theo dõi 2–3 ngày được không; sưng sau tai thì cấp cứu; hay hỏi lại, mở tivi to thì đo thính lực.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

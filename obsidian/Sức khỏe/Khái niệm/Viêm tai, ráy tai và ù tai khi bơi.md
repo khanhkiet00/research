@@ -53,6 +53,8 @@ Lau sạch nút tai mỗi tuần, không dùng chung, nghỉ tai mỗi giờ. Đ
 
 [[Bơi, tắm biển và an toàn dưới nước]] · [[Tiếng ồn, tai nghe và giữ thính lực]] · [[Ù tai và bệnh tai trong]] · [[Đi du lịch khỏe]] · [[Viêm xoang và nghẹt mũi kéo dài]] · [[Dị ứng và viêm mũi]] · [[Viêm họng, amidan và ăn uống]] · [[Ăn uống và vận động khi cho con bú]] · [[Ăn uống và vận động khi tiểu đường]] · [[Liệt mặt và phục hồi]]
 
+- Riêng cho trẻ em: [[Trẻ đau tai, viêm tai giữa và nghe kém]]
+
 ## Bài báo
 
 - [[Earwax Guidelines Compared (Kfoury 2026)]]
