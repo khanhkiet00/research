@@ -53,4 +53,5 @@ tags: [chu-de]
 - [[Lần đầu làm cha mẹ, chăm con và chăm mình]]: khi con khóc hoài, trầm cảm sau sinh, việc của người cha
 - [[Sống chung nhiều thế hệ, ông bà chăm cháu]]: chăm cháu bao nhiêu là vừa, sống chung cho nhẹ, con ở xa
 - [[Lo lắng về bệnh và tra bệnh trên mạng]]: khi nào đi khám, tra mạng cho đúng, hỏi AI thì sao
+- [[Tiếng cười, lòng biết ơn và làm việc thiện]]: viết 3 điều, cười cùng người thật, việc tử tế nhỏ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
