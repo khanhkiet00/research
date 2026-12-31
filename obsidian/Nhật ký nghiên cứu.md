@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập bắp tay, bắp sau trong 15 phút tại nhà
 2. Giữ nhà ít bụi, ít ẩm mốc để ngủ và thở dễ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Khoai tây, nấu và ăn sao cho đỡ lên đường huyết
+4. Ngại phòng gym, sợ bị nhìn và cách vượt qua
+5. Cây trong nhà, chăm cây và góc xanh để thư giãn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
