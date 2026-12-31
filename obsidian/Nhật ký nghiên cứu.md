@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ đau bụng hay tái lại, ăn uống và khi nào cần lo
-2. Trẻ tiêu chảy, nôn ói và cách pha oresol đúng
-3. Trẻ nói ngọng và tập phát âm ở nhà
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ tiêu chảy, nôn ói và cách pha oresol đúng
+2. Trẻ nói ngọng và tập phát âm ở nhà
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1108,3 +1107,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ đau chân ban đêm và đau tuổi lớn]] (10 bài báo mới)
 - 01/01/2027: [[Đi bộ trên phố, sang đường và an toàn cho người đi bộ]] (6 bài báo mới)
 - 01/01/2027: [[Trẻ sốt, sốt co giật và cách hạ sốt tại nhà]] (8 bài báo mới)
+- 01/01/2027: [[Trẻ đau bụng hay tái lại, ăn uống và khi nào cần lo]] (8 bài báo mới)
