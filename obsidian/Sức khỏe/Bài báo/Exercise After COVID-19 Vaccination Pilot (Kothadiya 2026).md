@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Tập 90 phút ngay sau tiêm COVID-19: ở người chưa có miễn dịch từ trước, kháng thể giữ được lâu hơn.
 
-**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Nghiên cứu thử, nhỏ, có vẻ cùng nhóm với bài năm 2022 nên chưa phải lặp lại độc lập.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Nghiên cứu thử, nhỏ, cùng nhóm nghiên cứu với bài năm 2022 nên chưa phải lặp lại độc lập.
 
 Khái niệm: [[Tập luyện trước và sau khi tiêm vắc xin]]
 

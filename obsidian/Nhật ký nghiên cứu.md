@@ -13,7 +13,9 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Học ép tim và dùng máy sốc tim cho người thường
 2. Trẻ đi lạc và an toàn nơi đông người
 3. Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Chọn giày cho trẻ, chân bẹt và dáng đi của bé
+5. Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
