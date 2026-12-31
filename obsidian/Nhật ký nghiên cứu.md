@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Khen người khác, nhận lời khen và lòng tự tin
-2. Bít tết, bò lúc lắc và độ chín của thịt
-3. Lịch đẩy, kéo, chân 6 buổi và khi nào nên dùng
-4. Việc dở dang, danh sách việc cần làm và đầu óc nhẹ
-5. Bánh mì nguyên cám, bánh mì đen và sandwich tự làm
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bít tết, bò lúc lắc và độ chín của thịt
+2. Lịch đẩy, kéo, chân 6 buổi và khi nào nên dùng
+3. Việc dở dang, danh sách việc cần làm và đầu óc nhẹ
+4. Bánh mì nguyên cám, bánh mì đen và sandwich tự làm
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -739,3 +738,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Cơm trộn, tô cơm một món và cách ghép đủ chất]] (2 bài báo mới)
 - 31/12/2026: [[Hay trễ giờ, đi vội và cách ra khỏi nhà đúng giờ]] (6 bài báo mới)
 - 31/12/2026: [[Lịch thân trên, thân dưới 4 buổi mỗi tuần]] (2 bài báo mới)
+- 31/12/2026: [[Khen người khác, nhận lời khen và lòng tự tin]] (7 bài báo mới)

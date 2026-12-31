@@ -115,4 +115,5 @@ tags: [chu-de]
 - [[Khó quyết định, sợ chọn sai và cách chốt việc nhỏ]]: chuyện nào chốt trong 2 phút, chuyện nào để lâu, khi sợ chọn sai
 - [[Than phiền, nghe người khác than và giữ năng lượng]]: than có ích và than vòng tròn, cách nghe, cách giữ sức
 - [[Hay trễ giờ, đi vội và cách ra khỏi nhà đúng giờ]]: tính ngược từ giờ hẹn, soạn từ tối trước, lỡ trễ thì làm gì
+- [[Khen người khác, nhận lời khen và lòng tự tin]]: khen cụ thể, đáp lại lời khen, tự tin từ việc nhỏ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
