@@ -346,6 +346,7 @@ tags: [chu-de]
 - [[Củ đậu, củ năng và rau củ giòn mát, bổ gì]]: ít calo, chỉ ăn củ vì hạt củ đậu có độc, củ năng nên nấu chín
 - [[Nhung hươu và viên bổ thận, có đáng tiền không]]: bằng chứng ở người còn ít, viên tăng sinh lực hay bị trộn thuốc
 - [[Mủ trôm, hạt đười ươi và đồ uống giải nhiệt, lợi gì]]: mát nhờ nước, phải ngâm nở hết, ít đường, đừng nuốt khô
+- [[Nước diệp lục (chlorophyll), có thải độc và khử mùi cơ thể không]]: chưa có bằng chứng tốt, có thể làm da dễ phỏng nắng, ăn rau lợi hơn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
