@@ -160,6 +160,7 @@ tags: [chu-de]
 - [[Xoài, dứa, mít và trái cây nhiệt đới ngọt]]: ăn tươi, phần nhỏ, sầu riêng tính như tinh bột, trẻ không ăn nhiều vải khi đói
 - [[Rau thơm, sả, tía tô, tiêu và ăn ngon mà ít muối]]: rau thơm giúp món giảm nửa muối vẫn ngon, rửa kỹ vì hay ăn sống
 - [[Dừa, mè, đậu phộng và chất béo trong món Việt]]: một nắm đậu phộng, 1–2 muỗng mè mỗi ngày, bớt nước cốt dừa, đậu mốc thì vứt cả gói
+- [[Tủ lạnh, thức ăn thừa và hâm nóng lại]]: cất trong 2 giờ, tủ dưới 5°C, ăn trong 3–4 ngày, hâm một lần tới bốc hơi
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
