@@ -17,7 +17,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 | Câu hỏi | Kết quả | Mức tin |
 |---|---|---|
 | Đánh đòn có làm trẻ ngoan hơn? | Đi cùng **điều xấu hơn**, không thấy lợi | 160.927 trẻ, quan sát |
-| Đánh nhẹ, đánh có lý thì khác không? | **Không khác** | 8 nước |
+| Đánh nhẹ, đánh có lý thì khác không? | **Chưa thấy khác**, tác giả nói cần kiểm thêm | 998 trẻ, 8 nước |
 | "Ở Việt Nam ai cũng vậy"? | Vẫn đi cùng rối loạn cảm xúc | 1.851 học sinh |
 | Ăn vạ có bình thường? | **Có.** Mỹ: 83,7% có lúc, 8,6% mỗi ngày. Thái Lan: 95,3% từng có | Tự khai |
 | Học làm cha mẹ có ích? | Giảm đánh, mắng, hiệu quả **nhỏ dần** | 60 thử nghiệm |

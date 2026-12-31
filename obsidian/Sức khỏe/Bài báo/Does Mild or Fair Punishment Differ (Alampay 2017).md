@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** 998 trẻ ở 8 nước, có Thái Lan, Philippines và Trung Quốc: đánh nhẹ hay "có lý" không làm mối liên quan với điều xấu mất đi.
 
-**Loại bằng chứng và giới hạn:** Quan sát, theo dõi 1 năm. Kết luận lấy từ tên bài và phần đầu tóm tắt.
+**Loại bằng chứng và giới hạn:** Quan sát, theo dõi 1 năm. Tác giả nói chưa thể kết luận chắc là không có khác biệt. Mới đọc tóm tắt.
 
 Khái niệm: [[Dạy con không đòn roi, cơn ăn vạ và khi cha mẹ nóng giận]]
 
