@@ -89,4 +89,5 @@ tags: [chu-de]
 - [[Gội đầu dưỡng sinh, spa và thư giãn an toàn]]: nằm gội đỡ cổ, dịch vụ nên và bỏ, dụng cụ sạch
 - [[Ngồi quán cà phê làm việc, học bài sao cho khỏe]]: việc nào hợp với quán, nhạc có lời, nhịp 2 tiếng, uống gì
 - [[Đi dạo phố, đi mua sắm và đi bộ trong trung tâm thương mại]]: buổi đi bộ 40 phút trong nhà, giữ tiền, khi mua sắm để giải buồn
+- [[Đi xe buýt, tàu điện và đi lại công cộng cho khỏe]]: thêm bao nhiêu bước, đứng cho vững, dùng thời gian trên xe
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
