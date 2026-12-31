@@ -303,4 +303,5 @@ tags: [chu-de]
 - [[Bao lâu nên đổi bài tập, đổi nhiều hay giữ nguyên]]: giữ gì, đổi gì, bảng bài thay thế, ví dụ 12 tuần
 - [[Vì sao người lên cơ nhanh, người lên cơ chậm]]: gen, sai số đo, tám câu hỏi trước khi nói tại cơ địa
 - [[Gân có lên chậm hơn cơ không, tập sao cho gân khỏe]]: hai phía của bằng chứng, cách tăng tạ, bài cho gân gót và gối
+- [[Cảm nhận cơ khi tập và tưởng tượng động tác]]: nghĩ tới cơ hay nghĩ tới tạ, không cảm thấy cơ thì làm sao
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

@@ -16,6 +16,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - Người trẻ ăn thuần chay **khoảng 2 g đạm mỗi kg cân nặng**, tập 10 tuần: cơ và sức tăng **ngang** người ăn mặn.
 - Gộp 8 thử nghiệm: ăn chay **không làm yếu** đi.
 - Đậu nành **26 g đạm** ngang whey **19 g**: cả hai nhóm tăng khoảng 1,5 kg khối nạc sau 12 tuần.
+- 44 nam trẻ mới tập uống thêm **45 g đạm mỗi ngày**: đậu nành trộn đậu Hà Lan tăng 2,4 kg khối nạc, whey tăng 2,5 kg sau 12 tuần.
+- Gộp nhiều thử nghiệm: **đậu nành ngang sữa**. Đạm từ gạo, yến mạch, khoai tây, hạt chia thì kém đạm động vật. Nên lấy **đậu nành làm gốc**.
 - Có tổng hợp thấy đạm động vật hơn ở người dưới 50 tuổi, nhưng chỉ khoảng **0,4 kg**.
 - **Cảnh báo:** người lớn tuổi **tự** chuyển sang thuần chay 12 tuần thì ăn ít đạm hơn và **mất khoảng 1,2 kg cơ nạc** ở tay chân. Có tập tạ thì đỡ mất.
 
@@ -82,6 +84,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 ## Bài báo
 
+- [[Plant Blend or Whey for New Lifters (Santini 2025)]]
+- [[Plant versus Animal Protein for Muscle (Reid-McCann 2025)]]
 - [[Vegan Diet and Muscle in Young Adults (Monteyne 2023)]]
 - [[Vegan Diet and Muscle in Older Adults (Domić 2026)]]
 - [[Plant-Based Diets and Strength (López-Moreno 2025)]]
