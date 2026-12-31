@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ăn chay mà vẫn tăng cơ
 2. Ghi lại bữa ăn, chụp ảnh món và ứng dụng đếm calo
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tiếng ồn trắng, tiếng mưa và âm thanh dễ ngủ
+4. Hạt chia, hạt lanh, hạt é và cách dùng
+5. Tập với thanh đòn, tạ đĩa và khung tập cho người mới
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
