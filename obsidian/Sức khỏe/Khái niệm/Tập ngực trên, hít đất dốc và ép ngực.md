@@ -20,7 +20,23 @@ Thuộc [[Chủ đề - Vận động]]
 - **Hít đất đủ nặng** cho ngực to và khỏe **ngang đẩy tạ** sau 8 tuần.
 - **Thêm bài ép ngực riêng** thì ngực hoạt động nhiều hơn khi đẩy tạ. Chỉ 16 người.
 
+- **Đo cơ thật sau nhiều tuần:** một [thử nghiệm ở 47 nam chưa tập](https://pmc.ncbi.nlm.nih.gov/articles/PMC7449336/) so ghế phẳng, ghế dốc và làm cả hai. Ghế dốc chỉ hơn ở **1 trong 3 chỗ đo**, là phần ngực trên gần xương đòn. Sức mạnh như nhau. Không đọc được toàn văn, chỉ biết qua phần tìm kiếm.
+
 **Hạn chế lớn:** hầu hết đo **điện cơ trong một buổi**, không phải cơ to lên sau nhiều tháng.
+
+## Đặt ghế mấy nấc
+
+| Góc | Làm gì |
+|---|---|
+| **0 độ, phẳng** | Ngực giữa và dưới nhiều nhất. Bài chính của đa số |
+| **15–30 độ**, thường nấc 1–2 | **Ngực trên**, vai trước chưa làm thay nhiều |
+| **45 độ** | Vai trước bắt đầu làm nhiều, dùng khi 30 độ khó chịu vai |
+| **60 độ trở lên** | Gần như bài vai |
+
+- **Ghế dốc nâng nhẹ hơn ghế phẳng** là bình thường. Bắt đầu bằng khoảng **70–80%** mức ghế phẳng, đừng bê nguyên tạ qua.
+- Mỗi bài tính sức tối đa riêng ([[Bar Speed on Flat and Incline Bench (Marques 2025)]]).
+- **Có cần ghế dốc không?** Không bắt buộc. Mới tập thì ghế phẳng hoặc hít đất là đủ. Thêm ghế dốc khi đã tập vài tháng và muốn ngực trên đầy hơn: khoảng **1/3 số hiệp ngực**.
+- **Không có ghế chỉnh góc:** hít đất gác chân, hoặc đẩy dây kháng lực từ dưới lên.
 
 ## Chọn bài
 
@@ -69,6 +85,7 @@ Thuộc [[Chủ đề - Vận động]]
 
 - [[Five Bench Angles (Rodriguez-Ridao 2020)]]
 - [[Bench Angle in Beginners (Chigira 2025)]]
+- [[Bar Speed on Flat and Incline Bench (Marques 2025)]]
 - [[Dumbbell Presses in Women (Luczak 2013)]]
 - [[Push-up Types Reviewed (Kowalski 2021)]]
 - [[Push-up Versus Bench Press (Kikuchi 2017)]]
@@ -77,6 +94,6 @@ Thuộc [[Chủ đề - Vận động]]
 - [[Bench Press Technique and Shoulder Loads (Noteboom 2024)]]
 - [[Pectoralis Major Tendon Repair (Yu 2018)]]
 
-Bảng chọn bài, lịch 8 tuần, cách làm và phần hay hỏi là lời khuyên chung. Các bài mới chỉ đọc tóm tắt.
+Bảng góc ghế, mức 70–80%, bảng chọn bài, lịch 8 tuần, cách làm và phần hay hỏi là lời khuyên chung. Các bài mới chỉ đọc tóm tắt.
 
 ## Ghi chú của tôi

@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập ngực trên ghế dốc, dốc bao nhiêu và có cần không
-2. Ngủ không gối, có tốt cho cổ và lưng không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ngủ không gối, có tốt cho cổ và lưng không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -962,3 +961,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Sữa tăng cân (mass gainer), ai cần và tự pha ở nhà ra sao]] (5 bài báo mới)
 - 01/01/2027: [[Đo sức tối đa (1RM) và ước tính mức tạ cho an toàn]] (7 bài báo mới)
 - 01/01/2027: [[Hiệp cụm (cluster set), nghỉ ngắn giữa các lần nâng có lợi gì]] (7 bài báo mới)
+- 01/01/2027: [[Tập ngực trên, hít đất dốc và ép ngực]] (1 bài báo mới, bổ sung ghi chú cũ)
