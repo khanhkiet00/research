@@ -17,7 +17,7 @@ Thuộc [[Chủ đề - Vận động]]
 - **Trên và dưới:** siêu âm ở 15 người thấy đoạn cơ **gần phía chịu tải** làm nhiều hơn. Khác biệt có, nhưng **không tách hẳn** được bụng trên với bụng dưới.
 - **Gập bụng** làm cơ co dày hơn **nâng chân** khoảng 36%.
 - **Nâng chân kèm cuộn hông** làm bụng nhiều hơn nâng chân thẳng.
-- **Cơ to lên:** 28 cầu thủ tập 10 tuần. Bụng thẳng chỉ dày lên ở nhóm **bánh xe lăn**, nhóm chỉ dùng cân nặng cơ thể thì không.
+- **Cơ to lên:** 28 cầu thủ tập 10 tuần. Bụng thẳng chỉ dày lên ở nhóm tập trên **bệ có bánh xe**, nhóm chỉ dùng cân nặng cơ thể thì không. Nhóm bánh xe cũng tập nhiều bài hơn.
 - **Giảm mỡ riêng ở bụng:** có vài thử nghiệm nhỏ 14–16 người thấy có, nhưng ít và phải tập rất nhiều. **Đừng trông vào đó.**
 
 ## Bốn hướng, mỗi hướng một bài

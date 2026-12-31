@@ -11,8 +11,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Sườn nướng, thịt xiên và món nướng tại nhà cho lành
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+2. Tập với thanh đòn một đầu (landmine) cho vai, lưng, chân
+3. Gà hầm, vịt tiềm và món bồi bổ, tin tới đâu
+4. Hẹn hò, quen bạn mới và giữ nếp sống khỏe
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
