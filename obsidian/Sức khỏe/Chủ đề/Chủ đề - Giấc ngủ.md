@@ -53,6 +53,7 @@ tags: [chu-de]
 - [[Xem bóng đá khuya, cổ vũ và giữ sức khỏe]]: trận mấy giờ thì ngủ sao, tim mạch, cá độ, sáng hôm sau
 - [[Đêm giao thừa, thức khuya một đêm và cách về lại nếp]]: chuẩn bị, trong đêm, sáng mồng một, pháo và lái xe
 - [[L-theanine, glycine và viên giúp ngủ không kê đơn]]: từng viên giúp tới đâu, nhãn sai, thuốc dị ứng để ngủ
+- [[Tinh dầu và mùi hương, có giúp ngủ và bớt căng thẳng không]]: giúp một ít, không uống, để xa trẻ em
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.
