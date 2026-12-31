@@ -347,4 +347,5 @@ tags: [chu-de]
 - [[Găng tay tập, phấn tay và độ bám khi kéo tạ]]: tay trơn thì dùng phấn; găng chỉ đỡ rát, không giúp nắm chắc hơn.
 - [[Run cơ, ngứa chân và những cảm giác lạ khi tập]]: run lúc gần kiệt sức thường lành; ngứa kèm sưng môi, khó thở thì gọi 115.
 - [[Chụp ảnh, đo vòng và theo dõi tiến bộ khi tập]]: 4 tuần một lần là đủ; nhìn sổ tạ trước, ảnh và cân sau.
+- [[Đeo khẩu trang khi tập và khi đi đường]]: oxy gần như không đổi nhưng thấy bí hơn; đi đường thì cần loại ôm kín.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
