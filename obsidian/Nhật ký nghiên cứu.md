@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Gánh tạ trước, goblet squat và chọn kiểu squat hợp mình
 2. Chả cá, cá nướng, cá chiên giòn và cách ăn cá ngoài tiệm
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tự nói với mình, lời tự nhủ khi làm việc khó
+4. Kiểu deadlift, sumo, trap bar, Romania và chọn kiểu nào
+5. Chè dưỡng nhan, tuyết yến, nhựa đào và món chè làm đẹp
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
