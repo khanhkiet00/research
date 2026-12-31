@@ -8,9 +8,9 @@ da_doc: false
 
 # Effect of silymarin on biochemical indicators in patients with liver disease: Systematic review with meta-analysis
 
-**Phát hiện chính:** Gộp 6 thử nghiệm ở người bệnh gan: men gan giảm rất ít, chưa tới 1 đơn vị.
+**Phát hiện chính:** Gộp 6 thử nghiệm ở người bệnh gan: men gan giảm nhiều hơn nhóm so sánh, nhưng khó biết là bao nhiêu.
 
-**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Kết quả tìm kiếm cho biết hầu hết thử nghiệm không được làm chặt.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Bài ghi mức giảm 0,26 và 0,53 IU/mL, trông giống chỉ số chuẩn hóa hơn là đơn vị thật, nên đừng hiểu theo nghĩa đen. Kết quả tìm kiếm cho biết hầu hết thử nghiệm không được làm chặt.
 
 Khái niệm: [[Viên bổ não ginkgo và viên bổ gan cây kế sữa, có đáng uống không]]
 
