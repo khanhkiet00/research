@@ -132,4 +132,5 @@ tags: [chu-de]
 - [[Đùa vui, trêu chọc nhau và giới hạn của trò đùa]]: bốn kiểu đùa, kiểm tra nhanh trước khi đùa, khi bị trêu
 - [[Chờ tin, chờ kết quả và sống qua những ngày chưa biết]]: chuẩn bị một lần, trong những ngày chờ, lúc nhận tin
 - [[Giữ lời hứa, hẹn nhau và sống có uy tín]]: trước khi nhận lời, khi sắp thất hứa, hứa với chính mình
+- [[Bất đồng ý kiến, tranh luận mà không mất lòng]]: nói hay nhắn, bốn bước, với người lớn tuổi, trong nhóm chat
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
