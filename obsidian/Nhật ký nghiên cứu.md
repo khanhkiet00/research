@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Men vi sinh và men tiêu hóa, khi nào nên uống
-2. Viên mầm đậu nành và nội tiết nữ, uống có ích không
-3. Kim loại nặng trong gạo, cá, rau và cách ăn cho bớt lo
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Viên mầm đậu nành và nội tiết nữ, uống có ích không
+2. Kim loại nặng trong gạo, cá, rau và cách ăn cho bớt lo
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -852,3 +851,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Viên bổ mắt lutein và ăn gì cho mắt khỏe]] (7 bài báo mới)
 - 31/12/2026: [[Viên tăng đề kháng, có giúp bớt bệnh vặt không]] (5 bài báo mới)
 - 31/12/2026: [[Rượu thuốc, cao động vật và thuốc nam không rõ nguồn gốc]] (8 bài báo mới)
+- 31/12/2026: [[Men vi sinh và men tiêu hóa, khi nào nên uống]] (9 bài báo mới)
