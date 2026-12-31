@@ -345,4 +345,5 @@ tags: [chu-de]
 - [[Rung chân, nhịp chân khi ngồi, thói xấu hay có lợi]]: hơn ngồi yên một chút, đứng dậy đi vẫn tốt hơn
 - [[Đi dây thăng bằng (slackline) và lướt sóng cho người mới]]: dây thấp tập thăng bằng, lướt sóng mà đau lưng tê chân thì lên bờ ngay
 - [[Găng tay tập, phấn tay và độ bám khi kéo tạ]]: tay trơn thì dùng phấn; găng chỉ đỡ rát, không giúp nắm chắc hơn.
+- [[Run cơ, ngứa chân và những cảm giác lạ khi tập]]: run lúc gần kiệt sức thường lành; ngứa kèm sưng môi, khó thở thì gọi 115.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
