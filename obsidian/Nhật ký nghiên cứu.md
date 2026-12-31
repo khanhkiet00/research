@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập chân tại nhà không tạ và lịch 8 tuần
-2. Tủ thuốc gia đình, hạn dùng và bỏ thuốc cũ
-3. Ăn cơm bụi, cơm tấm và cơm phần sao cho đủ chất
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tủ thuốc gia đình, hạn dùng và bỏ thuốc cũ
+2. Ăn cơm bụi, cơm tấm và cơm phần sao cho đủ chất
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -487,3 +486,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Nhảy dây đúng cách và lịch tập nhảy dây 6 tuần]] (9 bài báo mới)
 - 31/12/2026: [[Trà đá, nước mía và đồ uống vỉa hè]] (6 bài báo mới)
 - 31/12/2026: [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]] (12 bài báo mới)
+- 31/12/2026: [[Tập chân tại nhà không tạ và lịch 8 tuần]] (7 bài báo mới)

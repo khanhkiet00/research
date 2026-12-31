@@ -196,4 +196,5 @@ tags: [chu-de]
 - [[Đạp xe đường dài, chỉnh yên xe và đau khi đạp]]: yên đúng cao, tay lái đừng thấp, tăng quãng từ từ, đội mũ
 - [[Thói quen dùng thang máy, thang bộ và đi lại trong tòa nhà]]: bắt đầu 1–2 tầng mỗi ngày, vịn tay, đau gối thì xuống thang máy
 - [[Nhảy dây đúng cách và lịch tập nhảy dây 6 tuần]]: nhảy thấp, chụm chân, 20 giây nhảy 40 giây nghỉ, tăng dần
+- [[Tập chân tại nhà không tạ và lịch 8 tuần]]: khó dần từ hai chân sang một chân, 2 buổi mỗi tuần, 25 phút
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
