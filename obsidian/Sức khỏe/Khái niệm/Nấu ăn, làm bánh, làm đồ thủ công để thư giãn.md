@@ -21,6 +21,20 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 Nấu ăn mỗi ngày vì **bắt buộc** thì khác. Mệt vì việc bếp là chuyện chia việc nhà, không phải thiếu thư giãn.
 
+## Có giữ tay khéo và đầu óc nhanh không
+
+| Ai | Kết quả |
+|---|---|
+| **53 người khoảng 75 tuổi**, thủ công và nấu ăn, 12 tuần | Tay **khéo hơn**, khả năng điều hành **khá hơn**, lực nắm không đổi ([[Handicrafts and Nimble Fingers (Kobayashi-Cuya 2024)]]) |
+| **57 người 65–88 tuổi**, tập ngón ở nhà 20 phút mỗi ngày | Lắp ghép **nhanh hơn** ([[Finger Training at Home (Seol 2023)]]) |
+| **51 người lớn tuổi**, 12 buổi làm đồ | Khá hơn ở **một** bài thử, trí nhớ **không khác** ([[Making Things and Executive Function (Iizuka 2025)]]) |
+| **61 người chăm cha mẹ già**, 5 buổi cuốn giấy | Buồn, lo, căng **giảm**, không chia ngẫu nhiên ([[Paper Quilling for Caregivers (Liu Tianyin 2026)]]) |
+| **7.182 người ở Anh** | Ai làm đồ thủ công thì **vui hơn**, chỉ là khảo sát ([[Crafting and Happiness in England (Keyes 2024)]]) |
+
+Các nhóm đều nhỏ, phần lớn ở Nhật. **Chưa tìm thấy** thử nghiệm nào cho thấy đan len, may vá ngừa được sa sút trí tuệ. Đan không làm mạnh cơ: muốn tay khỏe thì tập thêm bóp, xách, treo người.
+
+**Mới tập đan, móc:** chọn sợi to, màu sáng, kim móc 5–6 mm, làm khăn vuông nhỏ trước. Tựa khuỷu tay lên gối ôm, vai thả lỏng.
+
 ## Chọn theo tâm trạng
 
 | Bạn đang | Thử |
@@ -83,6 +97,11 @@ Thấy phải làm cho kịp đơn, phải đẹp để đăng, hay mua đồ qu
 - [[Cooking for Others (Hui 2026)]]
 - [[Online Cooking Class and Stress (Krenek 2025)]]
 - [[Crafts and Mental Health Review (Bukhave 2025)]]
+- [[Handicrafts and Nimble Fingers (Kobayashi-Cuya 2024)]]
+- [[Finger Training at Home (Seol 2023)]]
+- [[Making Things and Executive Function (Iizuka 2025)]]
+- [[Crafting and Happiness in England (Keyes 2024)]]
+- [[Paper Quilling for Caregivers (Liu Tianyin 2026)]]
 - [[Hobbies and Wellbeing in 16 Countries (Mak 2023)]]
 - [[Hobbies and Depression in England (Fancourt 2020)]]
 - [[Cooking Skills and Diet Review (Andrade 2026)]]

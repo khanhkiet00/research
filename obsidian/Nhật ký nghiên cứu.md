@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đan len, may vá và đồ thủ công, có thư giãn và giữ khéo tay không
-2. Chan canh, uống nước và nói chuyện khi ăn, có hại tiêu hóa không
-3. Thổ phục linh, hoài sơn và đẳng sâm, ăn uống sao cho lành
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Chan canh, uống nước và nói chuyện khi ăn, có hại tiêu hóa không
+2. Thổ phục linh, hoài sơn và đẳng sâm, ăn uống sao cho lành
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -995,3 +994,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Học đàn, học nhạc cụ khi đã lớn, lợi gì cho não và tay]] (4 bài báo mới)
 - 01/01/2027: [[Betaine (TMG), có giúp tập khỏe và bảo vệ gan không]] (5 bài báo mới)
 - 01/01/2027: [[Cỏ mực, lược vàng và trinh nữ hoàng cung, có đáng tin không]] (5 bài báo mới)
+- 01/01/2027: thêm phần khéo tay và đan len vào [[Nấu ăn, làm bánh, làm đồ thủ công để thư giãn]] (5 bài báo mới; ghi chú đã có sẵn nên không tạo ghi chú trùng)
