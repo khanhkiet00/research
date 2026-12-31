@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Crom và berberine cho đường huyết, giảm cân, có đáng uống không
-2. Citrulline và viên pre-workout, chất nào có ích
-3. Bột rau xanh và nước ép xanh có thay được rau không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Citrulline và viên pre-workout, chất nào có ích
+2. Bột rau xanh và nước ép xanh có thay được rau không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -818,3 +817,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[L-carnitine và CLA, viên đốt mỡ có đốt thật không]] (6 bài báo mới)
 - 31/12/2026: [[Nhân sâm, hồng sâm và đông trùng hạ thảo, lợi tới đâu]] (7 bài báo mới)
 - 31/12/2026: [[Phơi nấm dưới nắng để có vitamin D]] (5 bài báo mới)
+- 31/12/2026: [[Crom và berberine cho đường huyết, giảm cân, có đáng uống không]] (7 bài báo mới)
