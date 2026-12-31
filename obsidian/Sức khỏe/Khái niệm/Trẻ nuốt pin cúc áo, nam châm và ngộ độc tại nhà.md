@@ -68,6 +68,8 @@ Pin nhét **mũi, tai** cũng gây bỏng, đi viện ngay.
 - **Trẻ nuốt pin và ngộ độc** cần biết [[Hóc dị vật, hóc xương và ăn cho khỏi nghẹn]] và [[Sơ cứu tại nhà]]
 - **Trẻ nuốt pin và ngộ độc** liên quan [[Vòng từ, đá phong thủy và miếng dán giảm đau, có tác dụng không]]
 
+- Chọn đồ chơi, hạt nở: [[Chọn đồ chơi an toàn và hợp tuổi cho trẻ]]
+
 ## Bài báo
 
 - [[Swallowed Objects in Children, Position Paper (Ledder 2026)]]
