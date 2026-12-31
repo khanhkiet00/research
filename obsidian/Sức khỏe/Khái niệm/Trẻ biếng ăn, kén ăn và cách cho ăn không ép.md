@@ -77,6 +77,8 @@ Thống nhất ba câu: không rượt đút, không màn hình, không bánh tr
 - [[Táo bón, đầy hơi và đường ruột]]
 - [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]
 
+- Khi bé tụt cân hoặc đứng cân: [[Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp]]
+
 ## Bài báo
 
 - [[Picky Eating Causes and Consequences (Taylor 2018)]]

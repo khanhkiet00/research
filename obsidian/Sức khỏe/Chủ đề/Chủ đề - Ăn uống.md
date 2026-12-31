@@ -434,6 +434,7 @@ tags: [chu-de]
 - [[Trẻ đau bụng hay tái lại, ăn uống và khi nào cần lo]]: xem táo bón trước, giữ nếp ăn ngủ vận động và đi học; đau dồn bụng dưới bên phải, nôn xanh, ra máu thì cấp cứu.
 - [[Trẻ tiêu chảy, nôn ói và cách pha oresol đúng]]: pha nguyên gói với đúng lượng nước ghi trên gói, uống từng muỗng, vẫn bú và ăn; pha đặc có thể gây co giật.
 - [[Thay răng sữa, đánh răng và phòng sâu răng cho trẻ]]: người lớn chải cho con ngày hai lần, kem từ 1.000 ppm fluor, sau khi chải tối chỉ uống nước; răng vĩnh viễn rơi ra thì ngâm sữa và tới nha sĩ trong 1 giờ.
+- [[Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp]]: chấm lên biểu đồ trước, cho ăn đậm hơn bằng dầu, trứng, thịt cá và thêm bữa; phù chân thì đi viện.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
