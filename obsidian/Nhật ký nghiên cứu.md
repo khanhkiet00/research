@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Muối hồng, muối biển và muối thảo mộc, có lành hơn muối thường không
-2. Xếp hình, rubik và tô màu, có thư giãn và luyện trí nhớ không
-3. Trần bì, vỏ quýt và vỏ bưởi, dùng sao cho lành
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Xếp hình, rubik và tô màu, có thư giãn và luyện trí nhớ không
+2. Trần bì, vỏ quýt và vỏ bưởi, dùng sao cho lành
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1001,3 +1000,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: thêm phần hồ đào và hạt dẻ vào [[Óc chó, hạnh nhân, hạt điều, mắc ca, ăn mỗi ngày bao nhiêu]] (4 bài báo mới; mắc ca đã có sẵn nên không tạo ghi chú trùng)
 - 01/01/2027: [[Bắn cung, phi tiêu và bi sắt, môn nhẹ cần tập trung có lợi gì]] (6 bài báo mới)
 - 01/01/2027: [[Thục địa, bạch truật và phục linh, thuốc thang bồi bổ có nên uống không]] (6 bài báo mới)
+- 01/01/2027: [[Muối hồng, muối biển và muối thảo mộc, có lành hơn muối thường không]] (5 bài báo mới)
