@@ -212,4 +212,5 @@ tags: [chu-de]
 - [[Dùng máy tập ở phòng gym cho người mới]]: máy làm cơ to ngang tạ tự do; cách chỉnh ghế và sáu máy đủ cả người
 - [[Kết hợp cardio và tạ trong một tuần để giảm mỡ]]: tập cả hai giảm mỡ ngang cardio, giữ cơ ngang tạ; lịch 3 và 5 ngày
 - [[Tập mông tại nhà và hip thrust cho đúng]]: sáu bậc từ cầu mông tới đẩy hông; mỏi đùi hay mỏi lưng thì sửa sao
+- [[Tập bơi cho người lớn mới học]]: thở, nổi, lướt rồi mới bơi; 12 buổi mẫu, cách vượt nỗi sợ nước
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
