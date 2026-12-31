@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập với máy Smith, khi nào nên dùng
 2. Họp mặt gia đình cuối năm, dọn nhà đón Tết không kiệt sức
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Biên độ động tác, tập nửa hành trình hay hết hành trình
+4. Trứng chiên, đậu hũ sốt cà và món nhanh sau giờ làm
+5. Đêm giao thừa, thức khuya một đêm và cách về lại nếp
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
