@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cà phê sữa đá, sữa đặc và cách uống bớt ngọt
-2. Cơm chiên, cơm rang và cách dùng cơm nguội
-3. Giãn cơ sau khi ngồi và sau buổi tập, bao lâu là đủ
-4. Nghỉ lễ dài ngày mà không đảo lộn ăn ngủ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Cơm chiên, cơm rang và cách dùng cơm nguội
+2. Giãn cơ sau khi ngồi và sau buổi tập, bao lâu là đủ
+3. Nghỉ lễ dài ngày mà không đảo lộn ăn ngủ
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -535,3 +534,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tối về mệt, nếp nghỉ ngơi sau giờ làm]] (11 bài báo mới)
 - 31/12/2026: [[Trứng vịt lộn, trứng cút và cách ăn trứng]] (11 bài báo mới)
 - 31/12/2026: [[Tập bơi cho người lớn mới học]] (9 bài báo mới)
+- 31/12/2026: [[Cà phê sữa đá, sữa đặc và cách uống bớt ngọt]] (6 bài báo mới)
