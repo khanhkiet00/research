@@ -10,7 +10,7 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Say xe, say sóng, ăn gì và làm gì cho đỡ
+1. Glucosamine, chondroitin và MSM cho khớp, có đáng uống không
 2. Sữa ong chúa, phấn hoa và nấm linh chi, lợi tới đâu
 3. Ghế massage, bàn treo ngược và thảm gai, có ích gì cho cơ thể
 4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
