@@ -211,6 +211,7 @@ tags: [chu-de]
 - [[Cỡ chén, dĩa, muỗng và khẩu phần nhìn bằng mắt]]: dĩa nhỏ có ích không, chia dĩa cơm Việt, mốc để nhớ
 - [[Tàu hũ, sương sáo, rau câu và món thạch]]: so calo từng món, cách bớt đường, chuyện hóc thạch
 - [[Sầu riêng, mãng cầu, sa-kê và trái cây béo, bột]]: ăn mấy múi, chuyện mãng cầu và thần kinh, tin đồn
+- [[Cà tím, đậu que, su su, bầu và rau quả nấu mềm]]: nấu ít dầu, đậu que phải chín, bầu đắng thì bỏ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
