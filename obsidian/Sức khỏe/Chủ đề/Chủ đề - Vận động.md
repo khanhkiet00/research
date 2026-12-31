@@ -315,4 +315,5 @@ tags: [chu-de]
 - [[Băng dán cơ (kinesio tape), có đỡ đau và khỏe hơn không]]: đỡ đau ít, không khỏe hơn, cách dán và khi nào đừng dán
 - [[Ghế massage, bàn treo ngược và thảm gai, có ích gì cho cơ thể]]: thư giãn ngắn hạn thì được, treo ngược cần khám trước
 - [[Giác hơi, cạo gió và châm cứu cho đau cơ, lợi tới đâu]]: đỡ đau ít và ngắn hạn, tránh trích máu
+- [[Đèn đỏ và đèn hồng ngoại cho cơ và đau, có tác dụng không]]: bớt đau một ít, không cần mua
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
