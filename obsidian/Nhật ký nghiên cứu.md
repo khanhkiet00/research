@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trứng muối, trứng bắc thảo, ăn bao nhiêu là vừa
-2. Bóng tập, bosu và đệm mất thăng bằng, có đáng dùng không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bóng tập, bosu và đệm mất thăng bằng, có đáng dùng không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -875,3 +874,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Mền nặng, đồ ngủ và mang vớ khi ngủ, có giúp ngủ ngon không]] (5 bài báo mới)
 - 31/12/2026: [[Hoa đậu biếc, lá cẩm và màu thực phẩm từ cây, an toàn tới đâu]] (6 bài báo mới)
 - 31/12/2026: [[Nhai trầu, thuốc lào và thuốc lá nhai, hại tới đâu]] (9 bài báo mới)
+- 31/12/2026: [[Trứng muối, trứng bắc thảo, ăn bao nhiêu là vừa]] (5 bài báo mới)
