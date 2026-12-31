@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thịt bằm, thịt viên, dồi trường và món băm nhỏ dễ ăn
-2. Hoài niệm, xem ảnh cũ và kể chuyện ngày xưa
-3. Tập gym khi đang học, đang thi và giữ sức cho đầu óc
-4. Đùa vui, trêu chọc nhau và giới hạn của trò đùa
-5. Tôm rim, thịt rim, sườn chua ngọt và món áo sốt
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hoài niệm, xem ảnh cũ và kể chuyện ngày xưa
+2. Tập gym khi đang học, đang thi và giữ sức cho đầu óc
+3. Đùa vui, trêu chọc nhau và giới hạn của trò đùa
+4. Tôm rim, thịt rim, sườn chua ngọt và món áo sốt
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -772,3 +771,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ngại nhờ vả, xin giúp đỡ và giúp nhau cho đúng cách]] (5 bài báo mới)
 - 31/12/2026: [[Sống theo kế hoạch hay ngẫu hứng, chừa khoảng trống trong ngày]] (5 bài báo mới)
 - 31/12/2026: [[Bài tạ một tay, một bên và cách giữ thân không xoay]] (3 bài báo mới)
+- 31/12/2026: [[Thịt bằm, thịt viên, dồi trường và món băm nhỏ dễ ăn]] (3 bài báo mới)
