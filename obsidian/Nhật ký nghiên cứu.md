@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tuổi teen thiếu ngủ, giờ vào học và điện thoại ban đêm
 2. Trẻ sứt môi, hở hàm ếch, bú và ăn uống
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Tuổi teen buồn lâu, trầm cảm và cách cha mẹ đỡ con
+4. Trẻ bị hội chứng thận hư, ăn nhạt và vận động
+5. Tuổi teen, rượu bia và thuốc lá điện tử, cha mẹ nói gì
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
