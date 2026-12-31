@@ -9,7 +9,7 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 
 > **Sưng môi, sưng họng, khó thở, nổi mề đay khắp người sau khi uống: gọi 115.** Hay gặp hơn ở người dị ứng phấn hoa, hoa cúc, ngải cứu.
 >
-> **Lo âu kèm ý nghĩ tự làm hại mình:** gọi người thân ở cạnh ngay và tới bệnh viện, đừng chờ trà ngấm.
+> **Lo âu kèm ý nghĩ tự làm hại mình:** nhờ người thân ở cạnh và tới bệnh viện ngay, hoặc gọi 115.
 
 ## Hai loại cúc khác nhau
 
