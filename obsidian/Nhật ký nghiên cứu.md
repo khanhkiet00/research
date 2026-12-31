@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trồng nếp sống mới trong 30 ngày cho người mới bắt đầu
 2. Món nhậu, mồi lai rai và cách ăn đỡ hại
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tuần xả tải (deload), khi nào nên tập nhẹ lại
+4. Bánh chưng, bánh tét, bánh ít và món nếp
+5. Mang cơm nhà, giữ sức khi đi công trình và làm ngoài trời
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
