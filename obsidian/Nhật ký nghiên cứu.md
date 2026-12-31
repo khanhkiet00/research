@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thuốc lá điện tử, thuốc lá nung nóng và shisha, có đỡ hại không
-2. Nhuộm tóc, uốn duỗi tóc và hóa chất ở tiệm tóc, an toàn tới đâu
-3. Lăn khử mùi, nước hoa và đồ thơm, có hại không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nhuộm tóc, uốn duỗi tóc và hóa chất ở tiệm tóc, an toàn tới đâu
+2. Lăn khử mùi, nước hoa và đồ thơm, có hại không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -896,3 +895,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Óc chó, hạnh nhân, hạt điều, mắc ca, ăn mỗi ngày bao nhiêu]] (6 bài báo mới)
 - 31/12/2026: [[Giày cao gót, giày mũi nhọn và đau bàn chân, đau gối]] (7 bài báo mới)
 - 31/12/2026: [[Bàn chải điện, kem than hoạt tính và miếng trắng răng, có đáng mua không]] (7 bài báo mới)
+- 31/12/2026: [[Thuốc lá điện tử, thuốc lá nung nóng và shisha, có đỡ hại không]] (8 bài báo mới)
