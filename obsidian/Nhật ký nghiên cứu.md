@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập bật cóc, plank và thử thách 30 ngày, nên hay không
-2. Khói nhang, khói bếp và thông gió trong nhà
-3. Muỗi, diệt muỗi và ngủ mùng an toàn
-4. Câu cá, chụp ảnh và thú vui ngoài trời nhẹ nhàng
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Khói nhang, khói bếp và thông gió trong nhà
+2. Muỗi, diệt muỗi và ngủ mùng an toàn
+3. Câu cá, chụp ảnh và thú vui ngoài trời nhẹ nhàng
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -466,3 +465,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ngồi lâu trên xe khách, máy bay và cách vận động]] (8 bài báo mới)
 - 31/12/2026: [[Bế con, cõng con và đau lưng, đau cổ tay của cha mẹ]] (11 bài báo mới)
 - 31/12/2026: [[Rau thơm, sả, tía tô, tiêu và ăn ngon mà ít muối]] (9 bài báo mới)
+- 31/12/2026: [[Tập bật cóc, plank và thử thách 30 ngày, nên hay không]] (9 bài báo mới)
