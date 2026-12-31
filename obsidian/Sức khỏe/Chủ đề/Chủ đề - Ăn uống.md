@@ -289,6 +289,7 @@ tags: [chu-de]
 - [[Nhân sâm, hồng sâm và đông trùng hạ thảo, lợi tới đâu]]: đỡ mệt tới đâu, có khỏe hơn khi tập không, thạch tín, ai nên tránh
 - [[Phơi nấm dưới nắng để có vitamin D]]: phơi bao lâu, thái lát, vì sao D2 yếu hơn D3
 - [[Crom và berberine cho đường huyết, giảm cân, có đáng uống không]]: hạ đường tới đâu, giảm cân bao nhiêu, tương tác thuốc
+- [[Bột rau xanh và nước ép xanh có thay được rau không]]: so với đĩa rau thật, oxalat và thận, uống sao cho lành
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
