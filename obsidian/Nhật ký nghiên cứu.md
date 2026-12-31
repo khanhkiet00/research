@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ ngủ ngáy, thở miệng và amidan to
-2. Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp
-3. Trẻ bị chàm, tắm và dưỡng ẩm mỗi ngày
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp
+2. Trẻ bị chàm, tắm và dưỡng ẩm mỗi ngày
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1117,3 +1116,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ đau tai, viêm tai giữa và nghe kém]] (8 bài báo mới)
 - 01/01/2027: [[Bé sinh non, bú, tăng cân và vận động]] (8 bài báo mới)
 - 01/01/2027: [[Trẻ hen, khò khè và chơi thể thao]] (8 bài báo mới)
+- 01/01/2027: [[Trẻ ngủ ngáy, thở miệng và amidan to]] (9 bài báo mới)

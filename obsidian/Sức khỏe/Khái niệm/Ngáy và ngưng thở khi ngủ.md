@@ -59,6 +59,8 @@ CPAP cần làm quen vài tuần. Chỉnh mặt nạ cho vừa quan trọng hơn
 - **Ngáy và ngưng thở khi ngủ** nặng hơn khi uống [[Rượu bia]]
 - **Ngáy và ngưng thở khi ngủ** liên quan [[Ăn uống và vận động khi huyết áp cao|huyết áp cao]]
 
+- Riêng cho trẻ em: [[Trẻ ngủ ngáy, thở miệng và amidan to]]
+
 ## Bài báo
 
 - [[Sleep Apnea Treatments Umbrella Review (Figard 2025)]]
