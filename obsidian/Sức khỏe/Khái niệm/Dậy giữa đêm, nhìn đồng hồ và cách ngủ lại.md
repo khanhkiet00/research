@@ -24,9 +24,16 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 
 - Ở Mỹ, **hơn một phần ba** người lớn thức giấc ít nhất 3 đêm mỗi tuần. Bạn không phải người duy nhất.
 - Cái làm mệt là **khó ngủ lại**, không phải số lần tỉnh. Khoảng **43%** người hay thức giấc bị như vậy.
+- Khảo sát **22.740 người** ở 5 nước châu Âu: **16%** khó ngủ lại từ 3 đêm mỗi tuần, trung bình đã kéo dài **hơn 3 năm**. Họ ngủ ít hơn người khác khoảng **1 giờ**. Hay đi kèm nhất là **đau nhức, lo âu, trầm cảm**, nên chữa những thứ đó cũng là chữa giấc ngủ.
 - **Nhìn đồng hồ:** một thử nghiệm cho người mất ngủ nhìn đồng hồ hoặc màn hình số giả. Nhóm nhìn đồng hồ **lo hơn** và tưởng mình thức lâu hơn thực tế.
 - Người hay canh giờ rồi bực thường **mất ngủ nặng hơn, dùng thuốc ngủ nhiều hơn**.
 - **Đừng canh đúng 15 phút.** Dấu hiệu để ra khỏi giường là **bắt đầu bực, trằn trọc**.
+
+## Vì sao hay tỉnh lúc 3 giờ sáng
+
+- Nửa đầu đêm nhiều **giấc ngủ sâu**, nửa sau nhiều **giấc ngủ nông và mơ**, nên dễ tỉnh hơn. Tỉnh lúc này không có gì bất thường.
+- "3 giờ sáng là giờ của gan, của phổi": **chưa tìm thấy** nghiên cứu nào ủng hộ.
+- Tỉnh **đúng một giờ** mỗi đêm thường vì mình có nhìn giờ và nhớ. Thêm nữa là tiếng xe, máy lạnh hẹn giờ tắt, buồn tiểu.
 
 ## Vừa tỉnh giấc thì làm gì
 
@@ -50,7 +57,8 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 
 | Hay tỉnh vì | Thử |
 |---|---|
-| **Đi tiểu** | Bớt nước 2 giờ trước ngủ, gác chân buổi chiều |
+| **Đi tiểu** | Bớt nước 2 giờ trước ngủ, gác chân buổi chiều. Từ **2 lần mỗi đêm** thì nên khám |
+| **Đau nhức** | Đổi tư thế, gối kê, khám chỗ đau |
 | **Rượu** | Bỏ rượu buổi tối. Rượu làm tỉnh giấc nửa đêm |
 | **Nóng** | Quạt, chăn mỏng, phòng mát |
 | **Ồn, sáng** | Nút tai, bịt mắt |
@@ -81,9 +89,12 @@ Quá 3 đêm mỗi tuần, trên 3 tháng: chữa bằng **đổi thói quen và
 - [[How Common Is Waking at Night (Ohayon 2010)]]
 - [[Misjudging Sleep in Insomnia (Harvey 2011)]]
 - [[When to Get Out of Bed (Cuddihy 2025)]]
+- [[Trouble Falling Back Asleep in Europe (Ohayon 2009)]]
+- [[Cost of Waking in the Night (Moline 2014)]]
+- [[Night Urination and Sleep (Ancoli-Israel 2010)]]
 - [[Awake at Four in Older Adults (Fiorentino 2010)]]
 - [[Components of CBT for Insomnia (Furukawa 2024)]]
 
-Các bước khi tỉnh giấc, trò nghĩ tên món ăn và bảng sửa từ ban ngày là lời khuyên chung. Các bài mới chỉ đọc tóm tắt hoặc vài đoạn. Thử nghiệm đồng hồ được đọc qua bài tổng quan, chưa đọc bản gốc.
+Các bước khi tỉnh giấc, phần giải thích vì sao tỉnh lúc 3 giờ, trò nghĩ tên món ăn và bảng sửa từ ban ngày là lời khuyên chung. Các bài mới chỉ đọc tóm tắt hoặc vài đoạn. Thử nghiệm đồng hồ được đọc qua bài tổng quan, chưa đọc bản gốc.
 
 ## Ghi chú của tôi
