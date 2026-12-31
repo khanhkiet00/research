@@ -189,4 +189,5 @@ tags: [chu-de]
 - [[Ngồi lâu trên xe khách, máy bay và cách vận động]]: nhúc nhích chân mỗi 30 phút, một bên chân sưng đau hay khó thở thì đi cấp cứu
 - [[Bế con, cõng con và đau lưng, đau cổ tay của cha mẹ]]: giữ con sát người, nâng bằng chân, luôn thấy mặt bé khi địu, đừng kéo tay bé
 - [[Tập bật cóc, plank và thử thách 30 ngày, nên hay không]]: plank 20–40 giây là đủ, có ngày nghỉ, nước tiểu sẫm sau tập thì đi cấp cứu
+- [[Tập với bóng, vòng lắc eo và dụng cụ rẻ tiền]]: dây kháng lực và ba lô sách là đủ, vòng lắc và bóng để đổi món
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
