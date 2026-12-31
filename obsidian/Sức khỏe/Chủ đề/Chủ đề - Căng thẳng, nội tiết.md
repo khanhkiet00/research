@@ -81,4 +81,5 @@ tags: [chu-de]
 - [[Cầm điện thoại khi vừa dậy và nếp buổi sáng yên tĩnh]]: sửa từ buổi tối, 30 phút đầu, kế hoạch 7 ngày
 - [[Tha thứ, xin lỗi và buông chuyện cũ]]: năm bước viết ra giấy, xin lỗi cho đúng, tha thứ cho mình
 - [[Ngày đầu đi làm, chỗ làm mới và giữ sức khỏe]]: năm câu nên hỏi, ba mốc cần giữ, 90 ngày đầu
+- [[Đi xem phim, bảo tàng, lễ hội và đời sống văn hóa]]: mỗi tháng một buổi, đi ít tiền, an toàn chỗ đông
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
