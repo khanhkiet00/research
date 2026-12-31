@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng
-2. Chọn giày cho trẻ, chân bẹt và dáng đi của bé
-3. Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Chọn giày cho trẻ, chân bẹt và dáng đi của bé
+2. Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1102,3 +1101,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Tập luyện trước và sau khi tiêm vắc xin]] (9 bài báo mới)
 - 01/01/2027: [[Học ép tim và dùng máy sốc tim cho người thường]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ đi lạc và an toàn nơi đông người]] (8 bài báo mới)
+- 01/01/2027: [[Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng]] (9 bài báo mới)

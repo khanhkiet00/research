@@ -39,7 +39,7 @@ Thuộc [[Chủ đề - Vận động]]
 - Khám trước để biết đúng bên và đúng ống tai. Sau đó có thể xin hướng dẫn tự làm ở nhà.
 - **Không tự làm** khi đau cổ nặng, bệnh mạch máu cổ, bong võng mạc, mới mổ.
 - Thuốc chống chóng mặt chỉ dùng vài ngày lúc nặng. Dùng lâu có thể làm chậm hồi phục.
-- Có thể tái phát, làm lại vẫn được.
+- Có thể tái phát, làm lại vẫn được. Bài tập từng tuần ở [[Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng]].
 
 ## Say xe
 

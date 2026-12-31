@@ -355,4 +355,5 @@ tags: [chu-de]
 - [[Tập xe đạp cho trẻ và đi xe đạp an toàn]]: tập thăng bằng trước, đạp sau; tập phanh trước khi ra đường
 - [[Thể dục giữa giờ và vận động trong lớp học]]: vài lần 5 phút mỗi ngày giúp trẻ bớt ngồi và chăm vào bài hơn; điểm số thì chưa rõ.
 - [[Tập luyện trước và sau khi tiêm vắc xin]]: khỏe thì tập nhẹ được ngay trong ngày; sốt, mệt thì nghỉ 1–3 ngày; đau ngực thì đi cấp cứu.
+- [[Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng]]: khám cho đúng loại rồi tập 10–20 phút mỗi ngày; nhìn đôi, nói khó, không đứng nổi thì gọi 115.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
