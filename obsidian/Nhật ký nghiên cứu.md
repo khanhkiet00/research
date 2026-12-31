@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Hạt chia, hạt lanh, hạt é và cách dùng
 2. Tập với thanh đòn, tạ đĩa và khung tập cho người mới
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Viết nhật ký, viết ra nỗi lo và ngủ ngon
+4. Đường phèn, đường thốt nốt, mật ong và các loại đường
+5. Tập với dây cáp và máy kéo cho lưng, ngực, tay
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
