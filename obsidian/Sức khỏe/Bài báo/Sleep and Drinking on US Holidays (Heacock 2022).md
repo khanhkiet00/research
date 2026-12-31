@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Đêm giao thừa dương lịch, người đeo vòng theo dõi ở Mỹ ngủ trễ hơn khoảng 89 phút và dậy trễ hơn 78 phút. Người báo có uống rượu tăng từ 31% lên 74%.
 
-**Loại bằng chứng và giới hạn:** Đọc tóm tắt. 24.250 khách hàng của một hãng vòng đeo, đa số nam, trong năm dịch 2020–2021.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt. 24.250 khách hàng của một hãng vòng đeo, đa số nam, trong năm dịch 2020–2021. Hai tác giả là người của chính hãng vòng đeo WHOOP.
 
 Khái niệm: [[Đêm giao thừa, thức khuya một đêm và cách về lại nếp]]
 
