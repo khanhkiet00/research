@@ -91,4 +91,5 @@ tags: [chu-de]
 - [[Đi dạo phố, đi mua sắm và đi bộ trong trung tâm thương mại]]: buổi đi bộ 40 phút trong nhà, giữ tiền, khi mua sắm để giải buồn
 - [[Đi xe buýt, tàu điện và đi lại công cộng cho khỏe]]: thêm bao nhiêu bước, đứng cho vững, dùng thời gian trên xe
 - [[Ở trọ, ở ghép, ký túc xá và giữ nếp ăn ngủ]]: xem phòng trước khi thuê, năm thỏa thuận tuần đầu, lệch giờ ngủ, ăn khi chỉ có nồi cơm
+- [[Trồng nếp sống mới trong 30 ngày cho người mới bắt đầu]]: chọn một việc nhỏ, lịch từng tuần, bản một phút cho ngày tệ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
