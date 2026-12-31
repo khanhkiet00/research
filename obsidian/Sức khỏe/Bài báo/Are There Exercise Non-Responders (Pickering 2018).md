@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Tác giả cho rằng khó có ai tập mà không được lợi gì. Người chậm ở mặt này vẫn khá lên ở mặt khác, và có thể tăng lượng tập hoặc kéo dài thêm.
 
-**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Bài quan điểm. Một tác giả ghi địa chỉ ở công ty xét nghiệm gen.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Bài quan điểm. Một tác giả là nhân viên công ty xét nghiệm gen.
 
 Khái niệm: [[Vì sao người lên cơ nhanh, người lên cơ chậm]]
 
