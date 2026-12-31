@@ -11,7 +11,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Ngày đầu đi học và trẻ khóc khi xa cha mẹ
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Đọc sách cho con nghe và chơi cùng con mỗi ngày
+3. Anh chị em trong nhà, sinh thêm em và ganh tị
+4. Trẻ sợ bóng tối, sợ ma và tập ngủ riêng
+5. Trẻ hay ốm vặt khi mới đi nhà trẻ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
