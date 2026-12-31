@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Hối tiếc, nghĩ hoài chuyện đã qua và cách bước tiếp
 2. Khởi động riêng cho từng buổi, ngực, lưng, chân trong 6 phút
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Vịt quay, heo quay, da giòn và món quay ngoài tiệm
+4. Tập gym một mình cho an toàn, khung chặn và cách thoát tạ
+5. Tặng quà, nhận quà và dịp lễ không áp lực
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
