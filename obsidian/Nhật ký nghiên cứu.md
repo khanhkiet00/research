@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thứ tự bài trong buổi tập, bài nào làm trước
-2. Cơm trộn, tô cơm một món và cách ghép đủ chất
-3. Hay trễ giờ, đi vội và cách ra khỏi nhà đúng giờ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Cơm trộn, tô cơm một món và cách ghép đủ chất
+2. Hay trễ giờ, đi vội và cách ra khỏi nhà đúng giờ
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -733,3 +732,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ngũ cốc ăn liền, granola, bột ngũ cốc pha và bữa sáng khô]] (6 bài báo mới)
 - 31/12/2026: [[Tập gym cùng tuần với đá bóng, cầu lông, bơi]] (6 bài báo mới)
 - 31/12/2026: [[Than phiền, nghe người khác than và giữ năng lượng]] (6 bài báo mới)
+- 31/12/2026: [[Thứ tự bài trong buổi tập, bài nào làm trước]] (2 bài báo mới)
