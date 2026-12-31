@@ -240,4 +240,5 @@ tags: [chu-de]
 - [[Tập đùi sau, gân kheo cho khỏe và ít căng cơ]]: gập hông và gập gối, bài theo mức, căng đùi sau suốt ngày
 - [[Tập đùi trước, đạp đùi và duỗi gối cho gối khỏe]]: đạp đùi hay đá đùi, cách chỉnh máy, khi gối hay đau
 - [[Nhón gót, tập bắp chân cho khỏe và đỡ chuột rút]]: đứng hay ngồi, tự kiểm tra, 5 mức bài
+- [[Tập ngực trên, hít đất dốc và ép ngực]]: góc ghế, chọn bài theo chỗ tập, lịch 8 tuần
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

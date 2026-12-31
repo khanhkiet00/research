@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập ngực trên, hít đất dốc và ép ngực
-2. Rau dền, mồng tơi, rau ngót và canh rau mỗi ngày
-3. Tha thứ, xin lỗi và buông chuyện cũ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Rau dền, mồng tơi, rau ngót và canh rau mỗi ngày
+2. Tha thứ, xin lỗi và buông chuyện cũ
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -616,3 +615,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Nhón gót, tập bắp chân cho khỏe và đỡ chuột rút]] (6 bài báo mới)
 - 31/12/2026: [[Mì Ý, nui và món Tây nấu tại nhà]] (6 bài báo mới)
 - 31/12/2026: [[Cầm điện thoại khi vừa dậy và nếp buổi sáng yên tĩnh]] (5 bài báo mới)
+- 31/12/2026: [[Tập ngực trên, hít đất dốc và ép ngực]] (5 bài báo mới)
