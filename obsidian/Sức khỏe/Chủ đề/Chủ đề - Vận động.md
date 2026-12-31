@@ -299,4 +299,5 @@ tags: [chu-de]
 - [[Tự quay phim buổi tập, xem lại kỹ thuật và tập với gương]]: quay góc nào, xem gì trong 20 giây, dùng gương sao cho lợi
 - [[Chọn mức tạ theo sức từng ngày, ngày khỏe và ngày mệt]]: thử sức lúc khởi động, ngày xanh, ngày vàng, ngày đỏ
 - [[Tập hai buổi trong một ngày, tách tạ và cardio]]: ai hợp, ghép buổi nào với buổi nào, ăn gì ở giữa
+- [[Tập chung với bạn không cùng trình độ, chia máy và chia bài]]: ba cách ghép, buổi mẫu cho hai người, đỡ tạ cho nhau
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
