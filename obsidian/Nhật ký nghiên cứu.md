@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chăn, ga, giặt đồ và phơi quần áo
 2. Tập thể lực cho người mang vác, đi chợ và việc nặng trong nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Gia vị thơm: quế, hồi, hành, ngò và nước dùng
+4. Đi bộ sau ăn, đi bộ buổi sáng và đi bộ cùng nhau
+5. Ở một mình, tự lo khi ốm và an toàn trong nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
