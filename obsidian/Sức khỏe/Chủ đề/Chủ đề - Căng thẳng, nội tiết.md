@@ -51,4 +51,5 @@ tags: [chu-de]
 - [[Mất người thân, đau buồn và chăm lại bản thân]]: ăn, ngủ, vận động khi có tang và khi nào cần đi khám
 - [[Vợ chồng, đời sống gia đình và sức khỏe]]: đổi thói quen cùng nhau, chia việc nhà, khi có bạo lực
 - [[Lần đầu làm cha mẹ, chăm con và chăm mình]]: khi con khóc hoài, trầm cảm sau sinh, việc của người cha
+- [[Sống chung nhiều thế hệ, ông bà chăm cháu]]: chăm cháu bao nhiêu là vừa, sống chung cho nhẹ, con ở xa
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
