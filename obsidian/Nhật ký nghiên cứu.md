@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập giữ thăng bằng và phối hợp tay chân cho trẻ mẫu giáo
 2. Mắt kính, đèn học và chỗ ngồi học ở nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Đạp xe đường dài, chỉnh yên xe và đau khi đạp
+4. Món chay ngày rằm, đồ chay giả mặn và đậu hũ
+5. Thói quen dùng thang máy, thang bộ và đi lại trong tòa nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
