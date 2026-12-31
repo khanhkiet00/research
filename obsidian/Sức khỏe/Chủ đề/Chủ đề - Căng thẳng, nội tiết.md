@@ -164,4 +164,5 @@ tags: [chu-de]
 - [[Tự bấm huyệt khi đau đầu, buồn nôn, mất ngủ, có đỡ không]]: điểm cổ tay cho buồn nôn có bằng chứng khá nhất; mất ngủ, đau bụng kinh còn yếu.
 - [[Sợ độ cao, sợ chỗ kín và cách tập quen dần]]: tiếp xúc từng nấc nhỏ, lặp lại nhiều lần, ở chỗ có lan can chắc.
 - [[Cơn hoảng loạn, xử trí lúc lên cơn và cách bớt tái lại]]: cơn sẽ qua, thở chậm nhẹ, không thở vào túi; lần đầu bị thì đi khám.
+- [[Vừa đi vừa bấm điện thoại và làm nhiều việc cùng lúc]]: muốn bấm máy thì đứng lại sát lề; ghép việc tay chân với việc nghe.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
