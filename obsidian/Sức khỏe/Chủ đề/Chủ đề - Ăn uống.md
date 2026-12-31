@@ -409,6 +409,7 @@ tags: [chu-de]
 - [[Muối hồng, muối biển và muối thảo mộc, có lành hơn muối thường không]]: không lành hơn, thường thiếu i-ốt
 - [[Trần bì, vỏ quýt và vỏ bưởi, dùng sao cho lành]]: làm gia vị thì tốt, rửa kỹ và bỏ khi mốc
 - [[Hương thảo, cỏ xạ hương và lá oregano, thơm và có lợi gì]]: gia vị giúp bớt muối, siro có cỏ xạ hương giúp mau bớt ho
+- [[Tầm bóp và trà hoa vàng, có như lời đồn không]]: ăn uống như rau trái và trà thường, chưa chữa được bệnh
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
