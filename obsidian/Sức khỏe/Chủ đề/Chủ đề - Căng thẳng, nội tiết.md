@@ -69,4 +69,5 @@ tags: [chu-de]
 - [[Chăn, ga, giặt đồ và phơi quần áo]]: ga gối mỗi tuần, phơi khô nhanh, khăn bếp giặt nóng, viên giặt để xa trẻ
 - [[Ở một mình, tự lo khi ốm và an toàn trong nhà]]: hai người biết tin mình mỗi ngày, túi đồ ốm có sẵn, nhà ít chỗ dễ té dễ cháy
 - [[Mắt kính, đèn học và chỗ ngồi học ở nhà]]: kính đúng độ, sáng cả phòng, bàn ghế vừa người, nghỉ sau 30–40 phút
+- [[Tủ thuốc gia đình, hạn dùng và bỏ thuốc cũ]]: khô, mát, có khóa, không để phòng tắm, dọn mỗi 6 tháng, không trữ kháng sinh
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
