@@ -312,6 +312,7 @@ tags: [chu-de]
 - [[Rượu thuốc, cao động vật và thuốc nam không rõ nguồn gốc]]: tê môi, tê lưỡi sau khi uống thì gọi 115
 - [[Men vi sinh và men tiêu hóa, khi nào nên uống]]: đáng thử khi đang uống kháng sinh, người khỏe không cần
 - [[Viên mầm đậu nành và nội tiết nữ, uống có ích không]]: ăn đậu hũ thì yên tâm, viên uống chưa chắc có ích
+- [[Kim loại nặng trong gạo, cá, rau và cách ăn cho bớt lo]]: đổi món, chọn cá nhỏ, đừng uống nước giếng chưa kiểm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
