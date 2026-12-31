@@ -190,4 +190,5 @@ tags: [chu-de]
 - [[Ngày đầu đi học và trẻ khóc khi xa cha mẹ]]: khóc lúc chia tay là thường, chào ngắn và giống nhau mỗi ngày
 - [[Đọc sách cho con nghe và chơi cùng con mỗi ngày]]: nói qua nói lại quan trọng hơn đọc hết sách
 - [[Anh chị em trong nhà, sinh thêm em và ganh tị]]: đừng so sánh, giải thích khi phải đối xử khác nhau
+- [[Trẻ hay ốm vặt khi mới đi nhà trẻ]]: ốm nhiều nhất vài tháng đầu rồi bớt, biết lúc nào cần khám
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
