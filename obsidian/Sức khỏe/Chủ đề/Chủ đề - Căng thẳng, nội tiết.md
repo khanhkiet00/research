@@ -176,4 +176,5 @@ tags: [chu-de]
 - [[Đi khám bệnh, hỏi bác sĩ gì và nhớ lời dặn]]: Viết sẵn 3 câu hỏi, trước khi về nói lại lời dặn bằng lời của mình.
 - [[Khám răng định kỳ và cạo vôi răng]]: Không phải ai cũng cần đúng 6 tháng. Nhiều năm chưa khám thì nên đi một lần cho biết.
 - [[Phòng cháy trong nhà, rò gas và sạc xe điện]]: Không sạc xe điện qua đêm ở lối ra. Gắn báo khói và có lối thoát thứ hai.
+- [[Điện giật và an toàn điện trong nhà]]: Ngắt điện trước, chạm vào người sau. Lắp thiết bị chống giật và bấm thử mỗi tháng.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
