@@ -303,6 +303,7 @@ tags: [chu-de]
 - [[Trà giảm cân và thuốc giảm cân bán trên mạng, nguy hiểm tới đâu]]: đừng mua, hay bị trộn thuốc cấm
 - [[Thực phẩm biến đổi gen, có hại không]]: chưa thấy hại khi ăn
 - [[Thực dưỡng, gạo lứt muối mè và chế độ ăn kiêng quá mức, có chữa bệnh không]]: ăn đủ món thì được, chỉ gạo lứt muối mè thì hại
+- [[Truyền vitamin và truyền nước biển cho khỏe, có nên không]]: còn ăn uống được thì không cần truyền
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
