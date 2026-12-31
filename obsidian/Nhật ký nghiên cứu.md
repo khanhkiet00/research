@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đi khám bệnh, hỏi bác sĩ gì và nhớ lời dặn
-2. Khám răng định kỳ và cạo vôi răng
-3. Ngộ độc khí CO, rò gas và phòng cháy trong nhà
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Khám răng định kỳ và cạo vôi răng
+2. Ngộ độc khí CO, rò gas và phòng cháy trong nhà
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1052,3 +1051,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Uống thuốc đúng giờ, quên liều và cách nhớ]] (8 bài báo mới)
 - 01/01/2027: [[Đo nhiệt độ, sốt ở nhà và chọn nhiệt kế]] (7 bài báo mới)
 - 01/01/2027: bổ sung [[Bơi, tắm biển và an toàn dưới nước]] (3 bài báo mới)
+- 01/01/2027: [[Đi khám bệnh, hỏi bác sĩ gì và nhớ lời dặn]] (5 bài báo mới)
