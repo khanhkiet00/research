@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Lẩu, món cuốn và rau sống sao cho lành
 2. Xăm mình, xỏ khuyên và tập luyện
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bánh tráng, xôi và quà vặt vỉa hè
+4. Sống chung nhiều thế hệ, ông bà chăm cháu
+5. Tập thể dục giữa giờ và vận động ở trường, ở cơ quan
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
