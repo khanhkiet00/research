@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp
 2. Trẻ bị chàm, tắm và dưỡng ẩm mỗi ngày
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Bé nôn trớ, trào ngược và dị ứng đạm sữa bò
+4. Trẻ thiếu sắt, thiếu vitamin D và còi xương
+5. Trẻ đi nhón chân, chân vòng kiềng và khi nào cần khám
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
