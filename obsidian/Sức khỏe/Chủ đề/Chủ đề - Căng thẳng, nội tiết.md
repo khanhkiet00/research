@@ -85,4 +85,5 @@ tags: [chu-de]
 - [[Dã ngoại, picnic và cuối tuần ngoài trời cùng gia đình]]: chọn chuyến, giỏ đồ ăn, sáu trò chơi, an toàn
 - [[Ngày sinh nhật, họp lớp, liên hoan và giữ nếp ăn ngủ]]: trước, trong, sau tiệc, câu từ chối, họp lớp mà ngại
 - [[Đi phượt, chạy xe đường dài và nghỉ dọc đường]]: lịch một ngày, dấu hiệu phải dừng, đổ đèo, túi thuốc
+- [[Đi karaoke, giữ giọng và giữ tai]]: phòng ồn ở được bao lâu, khởi động giọng, chọn quán an toàn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
