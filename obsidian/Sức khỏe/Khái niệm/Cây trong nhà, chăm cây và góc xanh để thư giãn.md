@@ -87,6 +87,6 @@ Ra công viên 20–30 phút, mở cửa sổ nhìn cây, làm vườn chung v�
 - [[Gardening Umbrella Review (Panțiru 2024)]]
 - [[Nature-based Activities and Mental Health (Coventry 2021)]]
 
-Danh sách cây dễ sống, phần lớn bảng cây cần tránh, cách tưới, thói quen 10 phút và phần giữ sạch là kiến thức chung. Các bài mới chỉ đọc tóm tắt hoặc vài đoạn.
+Nhận định cây ít lọc được không khí ở phòng thật, chuyện oxy ban đêm, danh sách cây dễ sống, phần lớn bảng cây cần tránh, cách tưới, thói quen 10 phút và phần giữ sạch là kiến thức chung. Các bài mới chỉ đọc tóm tắt hoặc vài đoạn.
 
 ## Ghi chú của tôi

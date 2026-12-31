@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Gà rán, pizza, bánh mì kẹp và ăn nhanh cuối tuần
 2. Tập đùi trong, đùi ngoài và chuyện đùi to, đùi nhỏ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Vợ chồng ngủ chung, ngủ riêng và lệch giờ ngủ
+4. Bắp cải, cải thảo, bông cải và rau họ cải
+5. Tập lưng dưới, cơ dựng sống cho lưng khỏe
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
