@@ -112,4 +112,5 @@ tags: [chu-de]
 - [[Buồn chán, không biết làm gì và cách lấp thời gian rảnh]]: chán kiểu nào, thực đơn chống chán, quy tắc 10 phút
 - [[Hối tiếc, nghĩ hoài chuyện đã qua và cách bước tiếp]]: rút kinh nghiệm hay nghĩ quẩn, bốn bước viết giấy, thư cho mình ngày trước
 - [[Tặng quà, nhận quà và dịp lễ không áp lực]]: đặt mức tiền, chọn quà bằng ba câu hỏi, bớt áp lực cả nhóm
+- [[Khó quyết định, sợ chọn sai và cách chốt việc nhỏ]]: chuyện nào chốt trong 2 phút, chuyện nào để lâu, khi sợ chọn sai
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Khó quyết định, sợ chọn sai và cách chốt việc nhỏ
-2. Ngũ cốc ăn liền, granola, bột ngũ cốc pha và bữa sáng khô
-3. Tập gym cùng tuần với đá bóng, cầu lông, bơi
-4. Than phiền, nghe người khác than và giữ năng lượng
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ngũ cốc ăn liền, granola, bột ngũ cốc pha và bữa sáng khô
+2. Tập gym cùng tuần với đá bóng, cầu lông, bơi
+3. Than phiền, nghe người khác than và giữ năng lượng
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -730,3 +729,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tặng quà, nhận quà và dịp lễ không áp lực]] (5 bài báo mới)
 - 31/12/2026: [[Cà phê trứng, trà chanh, trà tắc và đồ uống quán vỉa hè đêm]] (3 bài báo mới)
 - 31/12/2026: [[Cách cầm tạ, độ rộng tay và dây kéo hỗ trợ]] (3 bài báo mới)
+- 31/12/2026: [[Khó quyết định, sợ chọn sai và cách chốt việc nhỏ]] (5 bài báo mới)
