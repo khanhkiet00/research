@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bé khóc dạ đề, mọc răng và hăm tã
-2. Tắm bé, địu bé và chăm bé hằng ngày
-3. Bắt nạt ở trường và sức khỏe của trẻ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tắm bé, địu bé và chăm bé hằng ngày
+2. Bắt nạt ở trường và sức khỏe của trẻ
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1064,3 +1063,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Đái dầm, bỏ tã và tập đi vệ sinh cho trẻ]] (5 bài báo mới)
 - 01/01/2027: [[Trẻ nhỏ xem điện thoại, tivi và chậm nói]] (6 bài báo mới)
 - 01/01/2027: [[Mút tay, ngậm núm vú giả và bú bình ban đêm]] (5 bài báo mới)
+- 01/01/2027: [[Bé khóc dạ đề, mọc răng và hăm tã]] (7 bài báo mới)
