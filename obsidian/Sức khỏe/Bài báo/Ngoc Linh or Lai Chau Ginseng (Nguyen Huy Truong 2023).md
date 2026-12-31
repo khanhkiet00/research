@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Nguyễn Huy Trường và cộng sự
+tac_gia: Nguyen Huy Truong và cộng sự
 nam: 2023
 pmc: PMC10301110
 da_doc: false
