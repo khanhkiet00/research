@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập với dây treo (TRX) tại nhà và ngoài công viên
 2. Nghỉ sâu không ngủ, yoga nidra và nằm thả lỏng giữa ngày
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tàu hũ, sương sáo, rau câu và món thạch
+4. Bước lên bục, leo cầu thang tại chỗ và step
+5. Kẹt xe, chờ đợi và giữ bình tĩnh khi đi đường
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
