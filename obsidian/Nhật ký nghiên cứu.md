@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nấm hầu thủ và nấm vân chi, có bổ não và tăng đề kháng không
-2. Tim sen, lạc tiên và lá vông, có giúp ngủ không
-3. Trà gạo lứt, trà đậu đen và trà ngưu bàng, lợi tới đâu
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tim sen, lạc tiên và lá vông, có giúp ngủ không
+2. Trà gạo lứt, trà đậu đen và trà ngưu bàng, lợi tới đâu
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -920,3 +919,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tryptophan và 5-HTP, có giúp ngủ và vui vẻ hơn không]] (7 bài báo mới)
 - 31/12/2026: [[Rễ vàng rhodiola, có bớt mệt và tập khỏe hơn không]] (7 bài báo mới)
 - 31/12/2026: [[Viên quercetin, có giúp dị ứng và huyết áp không]] (6 bài báo mới)
+- 31/12/2026: [[Nấm hầu thủ và nấm vân chi, có bổ não và tăng đề kháng không]] (7 bài báo mới)

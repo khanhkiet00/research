@@ -355,6 +355,7 @@ tags: [chu-de]
 - [[Tryptophan và 5-HTP, có giúp ngủ và vui vẻ hơn không]]: lợi nhỏ, chưa chắc, không dùng chung thuốc trầm cảm
 - [[Rễ vàng rhodiola, có bớt mệt và tập khỏe hơn không]]: bằng chứng trái nhau, hàng hay sai nhãn
 - [[Viên quercetin, có giúp dị ứng và huyết áp không]]: huyết áp giảm khoảng 3 mmHg, chưa thay được thuốc dị ứng
+- [[Nấm hầu thủ và nấm vân chi, có bổ não và tăng đề kháng không]]: món ngon, bằng chứng bổ não còn mỏng, không thay điều trị ung thư
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
