@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Nằm đẩy ngực (bench press) cho đúng và không đau vai
 2. Nằm võng, ngủ ghế và ngủ ngồi
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cà tím, đậu que, su su, bầu và rau quả nấu mềm
+4. Tập đẩy tạ qua đầu và nâng tạ khi vai cứng
+5. Họp nhiều, tin nhắn công việc và ngắt kết nối sau giờ làm
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
