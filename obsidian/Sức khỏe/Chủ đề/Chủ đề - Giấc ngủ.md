@@ -26,6 +26,7 @@ tags: [chu-de]
 - [[Dùng máy lạnh, quạt và ngủ mát khi trời nóng]]: 26 đến 28°C kèm quạt nhẹ, rất nóng thì quạt không đủ
 - [[Cuối tuần, ngủ bù, tập dồn và ăn uống]]: ngủ bù bao nhiêu, dồn buổi tập có được không
 - [[Cày phim, xem tivi và giải trí buổi tối]]: vui hay mất kiểm soát, mẹo dừng, vừa xem vừa vận động
+- [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]: nếp 20–30 phút giống nhau mỗi tối, ngủ trưa sớm, tắt màn hình trước một giờ
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.
