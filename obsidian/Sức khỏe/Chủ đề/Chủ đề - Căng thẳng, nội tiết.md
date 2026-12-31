@@ -117,4 +117,5 @@ tags: [chu-de]
 - [[Hay trễ giờ, đi vội và cách ra khỏi nhà đúng giờ]]: tính ngược từ giờ hẹn, soạn từ tối trước, lỡ trễ thì làm gì
 - [[Khen người khác, nhận lời khen và lòng tự tin]]: khen cụ thể, đáp lại lời khen, tự tin từ việc nhỏ
 - [[Việc dở dang, danh sách việc cần làm và đầu óc nhẹ]]: dọn đầu 15 phút, ba việc mỗi ngày, đóng ngày 5 phút
+- [[Khóc, buồn thoáng qua và cách để cảm xúc đi qua]]: khóc xong bao lâu thì nhẹ, năm bước, buồn hay trầm cảm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
