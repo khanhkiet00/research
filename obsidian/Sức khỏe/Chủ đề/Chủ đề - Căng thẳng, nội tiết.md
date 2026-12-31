@@ -108,4 +108,5 @@ tags: [chu-de]
 - [[Biết nói không, đặt giới hạn và giữ thời gian cho mình]]: công thức ba nhịp, câu mẫu, tập từ dễ tới khó
 - [[Nghe góp ý, bị chê và giữ tinh thần vững]]: năm bước lúc nghe, bảng lọc lời chê, việc làm tối hôm đó
 - [[Ghen tị, so đo trong bạn bè, họ hàng và cách nhẹ lòng]]: hai kiểu ghen, năm bước khi thấy nhói, câu đáp họ hàng
+- [[Mua sắm theo cảm xúc, săn sale và giữ túi tiền, giữ tâm trạng]]: bốn câu hỏi trước khi trả tiền, gỡ mẹo của sàn, ngày sale lớn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
