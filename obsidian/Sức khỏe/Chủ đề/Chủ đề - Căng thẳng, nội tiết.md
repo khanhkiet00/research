@@ -144,4 +144,5 @@ tags: [chu-de]
 - [[Nhai trầu, thuốc lào và thuốc lá nhai, hại tới đâu]]: trầu không thuốc vẫn hại, thuốc lào không sạch hơn thuốc lá
 - [[Rửa tay, nước rửa tay khô và khăn lau, rửa sao cho đúng]]: xà phòng thường, khoảng 20 giây, nước lạnh cũng được
 - [[Thuốc lá điện tử, thuốc lá nung nóng và shisha, có đỡ hại không]]: không loại nào an toàn, shisha dễ ngộ độc khí CO
+- [[Nhuộm tóc, uốn duỗi tóc và hóa chất ở tiệm tóc, an toàn tới đâu]]: thử dị ứng trước 48 giờ, tránh thuốc duỗi có axit glyoxylic
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
