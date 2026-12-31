@@ -8,9 +8,9 @@ da_doc: false
 
 # Potential Lipid-Lowering Effects of Eleusine indica (L) Gaertn. Extract on High-Fat-Diet-Induced Hyperlipidemic Rats
 
-**Phát hiện chính:** Chiết xuất cỏ mần trầu được thử hạ mỡ máu trên chuột ăn nhiều mỡ.
+**Phát hiện chính:** Chuột ăn nhiều mỡ dùng chiết xuất cỏ mần trầu (tách bằng hexan) thì nhẹ cân hơn, chưa thấy độc tính rõ. Đây không phải nước lá nấu.
 
-**Loại bằng chứng và giới hạn:** Chỉ xem đề mục và kết quả tìm kiếm. Trên chuột, không suy ra người.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Trên chuột, không suy ra người.
 
 Khái niệm: [[Râu mèo, mã đề và cỏ mần trầu, có lợi tiểu và mát gan không]]
 
