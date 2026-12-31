@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trứng chiên, đậu hũ sốt cà và món nhanh sau giờ làm
-2. Đêm giao thừa, thức khuya một đêm và cách về lại nếp
-3. Burpee, leo núi tại chỗ và bài tập toàn thân không dụng cụ
-4. Bún cá, cháo cá, canh cá và món cá có nước
-5. Đọc tin tức, tin xấu và giữ đầu óc nhẹ nhàng
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đêm giao thừa, thức khuya một đêm và cách về lại nếp
+2. Burpee, leo núi tại chỗ và bài tập toàn thân không dụng cụ
+3. Bún cá, cháo cá, canh cá và món cá có nước
+4. Đọc tin tức, tin xấu và giữ đầu óc nhẹ nhàng
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -667,3 +666,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập với máy Smith, khi nào nên dùng]] (2 bài báo mới)
 - 31/12/2026: [[Họp mặt gia đình cuối năm, dọn nhà đón Tết không kiệt sức]] (5 bài báo mới)
 - 31/12/2026: [[Tập với áo tạ, ba lô tạ và tăng tải khi tập tay không]] (5 bài báo mới)
+- 31/12/2026: [[Trứng chiên, đậu hũ sốt cà và món nhanh sau giờ làm]] (3 bài báo mới)
