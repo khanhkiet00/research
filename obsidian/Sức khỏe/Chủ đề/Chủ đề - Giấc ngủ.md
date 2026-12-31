@@ -34,6 +34,7 @@ tags: [chu-de]
 - [[Buồn ngủ ban ngày, ngủ gật và cách tỉnh táo lại]]: thường do ngủ thiếu; buồn ngủ khi chạy xe thì tấp vào ngủ 15–20 phút
 - [[Ngủ ở chỗ lạ, ngủ khách sạn và ngủ nhờ]]: đêm đầu ngủ kém là bình thường; mang gối quen, nút tai, kiểm rệp
 - [[Thức khuya, cú đêm và cách giảm hại]]: hại chính là ngủ thiếu và lệch giờ; đêm buộc phải thức làm gì; dời giờ trong 3 tuần
+- [[Sáng dậy mệt, khó dậy và cách tỉnh táo]]: lơ mơ là bình thường; chuyện bấm báo lại; vì sao sáng nào cũng mệt
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.

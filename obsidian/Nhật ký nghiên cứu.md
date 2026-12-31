@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sáng dậy mệt, khó dậy và cách tỉnh táo
-2. Kết hợp cardio và tạ trong một tuần để giảm mỡ
-3. Ốc, lươn, ếch và món dân dã nhiều đạm
-4. Tập mông tại nhà và hip thrust cho đúng
-5. Tối về mệt, nếp nghỉ ngơi sau giờ làm
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Kết hợp cardio và tạ trong một tuần để giảm mỡ
+2. Ốc, lươn, ếch và món dân dã nhiều đạm
+3. Tập mông tại nhà và hip thrust cho đúng
+4. Tối về mệt, nếp nghỉ ngơi sau giờ làm
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -529,3 +528,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Lười tập, mất động lực và cách bắt đầu lại]] (13 bài báo mới)
 - 31/12/2026: [[Dùng máy tập ở phòng gym cho người mới]] (6 bài báo mới)
 - 31/12/2026: [[Bánh cuốn, bánh xèo, bánh bao và bữa sáng ngoài hàng]] (6 bài báo mới)
+- 31/12/2026: [[Sáng dậy mệt, khó dậy và cách tỉnh táo]] (9 bài báo mới)
