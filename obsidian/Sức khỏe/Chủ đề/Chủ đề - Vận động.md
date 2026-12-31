@@ -262,4 +262,5 @@ tags: [chu-de]
 - [[Tập calisthenics, xà và các kỹ năng giữ người]]: mức nền, bậc thang L-sit, muscle-up, front lever, giữ gân khớp
 - [[Đi chơi xuân, đi bộ hội chợ hoa và giữ sức đầu năm]]: mang gì, đi bao lâu, tránh phồng chân, đám đông, giữ sức
 - [[Tập với vòng treo (rings) và parallettes tại nhà]]: chọn vòng hay parallettes, treo an toàn, bậc thang, 8 tuần
+- [[Tập với con lăn bụng (ab wheel) và bài chống duỗi lưng]]: đủ sức chưa, bậc thang, lăn không võng lưng, 6 tuần
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
