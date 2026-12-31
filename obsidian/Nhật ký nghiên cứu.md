@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Dang tay ngang và tập vai giữa cho tròn vai
 2. Xem bóng đá khuya, cổ vũ và giữ sức khỏe
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cá kho, canh chua và mâm cơm miền quê
+4. Tập đùi và mông bằng hack squat, leg press, bước lùi trên máy
+5. Đi phượt, chạy xe đường dài và nghỉ dọc đường
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
