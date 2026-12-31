@@ -333,4 +333,5 @@ tags: [chu-de]
 - [[Đo sức tối đa (1RM) và ước tính mức tạ cho an toàn]]: tính từ hiệp 3–6 lần, ai không nên đo thật
 - [[Hiệp cụm (cluster set), nghỉ ngắn giữa các lần nâng có lợi gì]]: lên cơ như tập thường, đỡ mệt, hợp bài nặng và sức bật
 - [[CrossFit và HYROX, tập cường độ cao có an toàn không]]: khỏe và vui, người mới dễ chấn thương hơn, lịch vào tập 3 tháng
+- [[Nhún trên bạt lò xo và tập đi kiểu thú (animal flow)]]: vui, tốt cho thăng bằng, khu bạt lớn thì mỗi ô một trẻ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
