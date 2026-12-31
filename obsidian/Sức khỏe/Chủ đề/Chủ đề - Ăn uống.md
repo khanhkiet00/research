@@ -349,6 +349,7 @@ tags: [chu-de]
 - [[Nước diệp lục (chlorophyll), có thải độc và khử mùi cơ thể không]]: chưa có bằng chứng tốt, có thể làm da dễ phỏng nắng, ăn rau lợi hơn
 - [[Ketone uống sẵn, có giúp giảm cân và tập khỏe hơn không]]: không đáng mua, ketone từ ly nước không phải đốt mỡ
 - [[Baking soda trước buổi tập, có giúp tập khỏe hơn không]]: lợi nhỏ cho gắng sức ngắn, dễ đau bụng, rất nhiều natri
+- [[Dầu hoa anh thảo, có giúp đau ngực và bốc hỏa không]]: lợi nhỏ và còn cãi nhau, không phải thuốc nội tiết
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

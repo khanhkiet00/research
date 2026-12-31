@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dầu hoa anh thảo, có giúp đau ngực và bốc hỏa không
-2. Lecithin và phosphatidylserine, có bổ não không
-3. Inositol, có giúp buồng trứng đa nang và ngủ ngon không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Lecithin và phosphatidylserine, có bổ não không
+2. Inositol, có giúp buồng trứng đa nang và ngủ ngon không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -914,3 +913,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Baking soda trước buổi tập, có giúp tập khỏe hơn không]] (8 bài báo mới)
 - 31/12/2026: [[Mặt nạ tập thở và phòng tập thiếu oxy, có đáng tiền không]] (8 bài báo mới)
 - 31/12/2026: [[Tạ đeo cổ chân, cổ tay khi đi bộ và tập, lợi gì và coi chừng gì]] (7 bài báo mới)
+- 31/12/2026: [[Dầu hoa anh thảo, có giúp đau ngực và bốc hỏa không]] (6 bài báo mới)
