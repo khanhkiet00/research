@@ -56,6 +56,7 @@ tags: [chu-de]
 - [[Tinh dầu và mùi hương, có giúp ngủ và bớt căng thẳng không]]: giúp một ít, không uống, để xa trẻ em
 - [[Mền nặng, đồ ngủ và mang vớ khi ngủ, có giúp ngủ ngon không]]: mền nặng lợi ít, không dùng cho trẻ nhỏ
 - [[Tim sen, lạc tiên và lá vông, có giúp ngủ không]]: lạc tiên tây có vài thử nghiệm nhỏ, tim sen mới thử trên chuột
+- [[Trà hoa cúc, có giúp ngủ ngon và bớt lo không]]: thơm và không caffeine, nhưng không chữa được mất ngủ lâu ngày
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.
