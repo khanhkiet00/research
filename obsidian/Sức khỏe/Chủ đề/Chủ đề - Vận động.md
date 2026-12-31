@@ -312,4 +312,5 @@ tags: [chu-de]
 - [[Citrulline và viên pre-workout, chất nào có ích]]: từng chất trong hộp, tự làm rẻ hơn, ai nên tránh
 - [[Viên tăng testosterone, mật nhân và bạch tật lê có tác dụng không]]: từng chất, ca hại gan thận, rượu ngâm, làm gì thay vào
 - [[Máy rung, đai kích điện EMS và áo nịt bụng, có thay được tập không]]: EMS so với tạ, ca tiêu cơ vân, bệ rung hợp với ai
+- [[Băng dán cơ (kinesio tape), có đỡ đau và khỏe hơn không]]: đỡ đau ít, không khỏe hơn, cách dán và khi nào đừng dán
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
