@@ -73,4 +73,5 @@ tags: [chu-de]
 - [[Hay quên, đãng trí và nếp sống giúp nhớ tốt]]: hay quên ở người trẻ thường đi cùng ngủ kém, căng thẳng; đặt nhắc việc là cách tốt
 - [[Tối về mệt, nếp nghỉ ngơi sau giờ làm]]: dứt khỏi việc, vận động nhẹ, buổi tối mẫu
 - [[Cây trong nhà, chăm cây và góc xanh để thư giãn]]: có ích tới đâu, cây dễ sống, cây độc cần tránh
+- [[Nghe podcast, sách nói khi đi bộ và làm việc nhà]]: ghép việc gì với nội dung gì, giữ tai, an toàn ngoài đường
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
