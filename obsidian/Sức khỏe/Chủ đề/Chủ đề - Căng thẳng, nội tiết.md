@@ -203,4 +203,5 @@ tags: [chu-de]
 - [[Chó mèo cắn, tiêm phòng dại và dạy trẻ chơi với chó]]: rửa xà phòng 15 phút rồi đi tiêm trong ngày, kể cả chó nhà; trẻ nhỏ không ở một mình với chó.
 - [[Thuốc nhỏ mắt, nước muối và chăm mắt hằng ngày]]: mắt khỏe không cần nhỏ gì; một giọt, không chạm đầu chai, không tự mua thuốc có corticoid.
 - [[Trẻ nói lắp và cách nói chuyện cùng con]]: nhiều trẻ tự hết; chờ con nói hết, không nhắc "nói chậm lại"; trên 6 tháng hay con khổ sở thì đi khám.
+- [[Trẻ chơi một mình, bạn tưởng tượng và chơi giả vờ]]: bạn tưởng tượng rất thường gặp, không phải dấu hiệu hư; để ý xem con có vui và chơi được với bạn khi muốn không.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
