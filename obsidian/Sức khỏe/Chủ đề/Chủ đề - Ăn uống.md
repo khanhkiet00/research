@@ -225,6 +225,7 @@ tags: [chu-de]
 - [[Cá kho, canh chua và mâm cơm miền quê]]: mâm 3 người, kho nhạt, canh chua, thực đơn tuần
 - [[Mì Quảng, cao lầu, cơm hến và món miền Trung]]: so năm món, hến nấu sao cho lành, mì Quảng nấu nhanh
 - [[Ăn buffet, chợ đêm và ăn thử nhiều món]]: buffet theo lượt, chọn quầy, lỡ no quá thì làm gì
+- [[Bún mắm, lẩu mắm, bánh khọt và món miền Tây]]: so sáu món, lẩu mắm bớt mặn, rau miền Tây, mua mắm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
