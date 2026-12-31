@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cỏ mực, lược vàng và trinh nữ hoàng cung, có đáng tin không
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -992,3 +991,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Dù lượn, đu dây zipline và trò mạo hiểm khi du lịch, đi sao cho an toàn]] (5 bài báo mới)
 - 01/01/2027: [[Học đàn, học nhạc cụ khi đã lớn, lợi gì cho não và tay]] (4 bài báo mới)
 - 01/01/2027: [[Betaine (TMG), có giúp tập khỏe và bảo vệ gan không]] (5 bài báo mới)
+- 01/01/2027: [[Cỏ mực, lược vàng và trinh nữ hoàng cung, có đáng tin không]] (5 bài báo mới)
