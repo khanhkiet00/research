@@ -70,6 +70,7 @@ Cuối buổi, 2 lần mỗi tuần: treo xà 3 x 20–40 giây, xách tạ đi 
 - [[Tập tay, vai và cầm nắm]]
 - [[Chèo tạ, kéo xô và các bài kéo cho lưng khỏe]]
 - [[Nằm đẩy ngực (bench press) cho đúng và không đau vai]]
+- [[Găng tay tập, phấn tay và độ bám khi kéo tạ]]
 - [[Chăm sóc da tay và chai tay]]
 - [[Đau vai và đau khuỷu tay khi tập]]
 

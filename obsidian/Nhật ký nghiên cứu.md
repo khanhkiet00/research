@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Găng tay tập, phấn tay và độ bám khi kéo tạ
-2. Trở trời đau nhức, thời tiết có làm đau khớp không
-3. Run cơ, ngứa chân và những cảm giác lạ khi tập
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Trở trời đau nhức, thời tiết có làm đau khớp không
+2. Run cơ, ngứa chân và những cảm giác lạ khi tập
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1034,3 +1033,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Vừa đi vừa bấm điện thoại và làm nhiều việc cùng lúc]] (5 bài báo mới)
 - 01/01/2027: [[Hạt mít, hạt sầu riêng và các loại hạt trái cây ăn được]] (7 bài báo mới)
 - 01/01/2027: [[Vỏ trái cây, vỏ rau củ, vỏ nào ăn được]] (6 bài báo mới)
+- 01/01/2027: [[Găng tay tập, phấn tay và độ bám khi kéo tạ]] (4 bài báo mới)
