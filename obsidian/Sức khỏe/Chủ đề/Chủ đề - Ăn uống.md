@@ -432,6 +432,7 @@ tags: [chu-de]
 - [[Táo bón ở trẻ nhỏ, ăn uống và thói quen đi vệ sinh]]: làm phân mềm và làm trẻ hết sợ, kê ghế dưới chân
 - [[Trẻ ăn chay và cách ăn cho đủ chất]]: có trứng sữa thì thường ổn; thuần chay bắt buộc uống B12
 - [[Trẻ đau bụng hay tái lại, ăn uống và khi nào cần lo]]: xem táo bón trước, giữ nếp ăn ngủ vận động và đi học; đau dồn bụng dưới bên phải, nôn xanh, ra máu thì cấp cứu.
+- [[Trẻ tiêu chảy, nôn ói và cách pha oresol đúng]]: pha nguyên gói với đúng lượng nước ghi trên gói, uống từng muỗng, vẫn bú và ăn; pha đặc có thể gây co giật.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

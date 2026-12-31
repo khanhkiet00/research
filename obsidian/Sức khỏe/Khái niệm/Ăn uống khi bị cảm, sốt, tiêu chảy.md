@@ -47,6 +47,8 @@ Trẻ em Việt Nam bị tiêu chảy thường được bác sĩ cho thêm kẽ
 - **Ăn uống khi bị cảm, sốt, tiêu chảy** liên quan [[Táo bón, đầy hơi và đường ruột]]
 - **Ăn uống khi bị cảm, sốt, tiêu chảy** có thể thêm [[Kẽm, omega-3, probiotic|kẽm, probiotic]]
 
+- Cho trẻ nhỏ, xem riêng: [[Trẻ tiêu chảy, nôn ói và cách pha oresol đúng]]
+
 ## Bài báo
 
 - [[Childhood Diarrhea Guidelines Compared (Lo Vecchio 2016)]]
