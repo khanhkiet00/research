@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bữa ăn bán trú, căng tin và hộp cơm cho học sinh
-2. Kinh nguyệt lần đầu, băng vệ sinh và vận động ở tuổi dậy thì
-3. Cặp sách nặng và tư thế của học sinh
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Kinh nguyệt lần đầu, băng vệ sinh và vận động ở tuổi dậy thì
+2. Cặp sách nặng và tư thế của học sinh
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1070,3 +1069,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Pha sữa công thức, trữ sữa mẹ và vệ sinh bình]] (6 bài báo mới)
 - 01/01/2027: [[Dạy con không đòn roi, cơn ăn vạ và khi cha mẹ nóng giận]] (8 bài báo mới)
 - 01/01/2027: [[Trẻ học thêm nhiều, bài tập về nhà và thời gian chơi]] (7 bài báo mới)
+- 01/01/2027: [[Bữa ăn bán trú, căng tin và hộp cơm cho học sinh]] (6 bài báo mới)
