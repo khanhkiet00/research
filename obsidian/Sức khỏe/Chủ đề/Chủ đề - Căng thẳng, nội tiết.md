@@ -55,4 +55,5 @@ tags: [chu-de]
 - [[Lo lắng về bệnh và tra bệnh trên mạng]]: khi nào đi khám, tra mạng cho đúng, hỏi AI thì sao
 - [[Tiếng cười, lòng biết ơn và làm việc thiện]]: viết 3 điều, cười cùng người thật, việc tử tế nhỏ
 - [[Hồi hộp trước khi thi đấu, thuyết trình và cách bình tĩnh]]: 10 phút trước giờ G, tập từng bậc, chuyện thuốc
+- [[Chia tay, thất tình và chăm lại bản thân]]: bao lâu thì đỡ, bốn việc giữ mình, khi nào cần giúp
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

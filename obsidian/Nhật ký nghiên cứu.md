@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chia tay, thất tình và chăm lại bản thân
-2. Món kho, món xào và cách bớt mặn, bớt dầu
-3. Bơ, phô mai và bơ đậu phộng
-4. Cày phim, xem tivi và giải trí buổi tối
-5. Tập nhanh nhẹn, phản xạ và đổi hướng
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Món kho, món xào và cách bớt mặn, bớt dầu
+2. Bơ, phô mai và bơ đậu phộng
+3. Cày phim, xem tivi và giải trí buổi tối
+4. Tập nhanh nhẹn, phản xạ và đổi hướng
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -439,3 +438,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Chả giò, nem, chả lụa và món cuốn chiên]] (10 bài báo mới)
 - 31/12/2026: [[Nhịn tiểu, nhịn đi cầu và thói quen nhà vệ sinh]] (14 bài báo mới)
 - 31/12/2026: [[Chạy trên máy, chạy ngoài đường và đi lùi]] (14 bài báo mới)
+- 31/12/2026: [[Chia tay, thất tình và chăm lại bản thân]] (13 bài báo mới)
