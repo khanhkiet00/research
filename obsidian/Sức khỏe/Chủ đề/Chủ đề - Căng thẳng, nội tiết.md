@@ -185,4 +185,5 @@ tags: [chu-de]
 - [[Tắm bé, dưỡng da và chăm bé hằng ngày]]: Bày sẵn khăn, tã trước khi tắm. Rời đi thì bế bé theo. Kem dưỡng phòng chàm còn tranh cãi.
 - [[Bắt nạt ở trường và sức khỏe của trẻ]]: Đau bụng, đau đầu sáng ngày đi học thì hỏi nhẹ chuyện ở trường. Nghe, ghi lại, gặp thầy cô.
 - [[Dạy con không đòn roi, cơn ăn vạ và khi cha mẹ nóng giận]]: Con ăn vạ thì giữ an toàn, nói ít, không nhượng bộ, không đánh. Dạy khi con đã dịu.
+- [[Kinh nguyệt lần đầu, băng vệ sinh và vận động ở tuổi dậy thì]]: Nói với con trước khi có kinh. Vẫn tắm gội, vận động được. Kinh quá nhiều thì đi khám và kiểm tra sắt.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
