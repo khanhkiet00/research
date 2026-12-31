@@ -12,8 +12,12 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đùa vui, trêu chọc nhau và giới hạn của trò đùa
 2. Tôm rim, thịt rim, sườn chua ngọt và món áo sốt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Người nặng ký mới vào phòng gym, bài nào dễ chịu cho khớp
+4. Chờ tin, chờ kết quả và sống qua những ngày chưa biết
+5. Ốc, sò, nghêu hấp và bữa ăn quán ốc
+6. Tự quay phim buổi tập, xem lại kỹ thuật và tập với gương
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+8. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
