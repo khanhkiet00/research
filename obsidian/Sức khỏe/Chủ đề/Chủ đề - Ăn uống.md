@@ -227,6 +227,7 @@ tags: [chu-de]
 - [[Ăn buffet, chợ đêm và ăn thử nhiều món]]: buffet theo lượt, chọn quầy, lỡ no quá thì làm gì
 - [[Bún mắm, lẩu mắm, bánh khọt và món miền Tây]]: so sáu món, lẩu mắm bớt mặn, rau miền Tây, mua mắm
 - [[Cơm lam, gà nướng, thịt gác bếp và món vùng cao]]: so bảy món, thịt gác bếp ăn bao nhiêu, món sống nên từ chối
+- [[Bún ốc, bún thang, bánh đa cua và món miền Bắc]]: so bảy món, bún ốc nấu nhà, cua đồng và ốc sao cho an toàn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
