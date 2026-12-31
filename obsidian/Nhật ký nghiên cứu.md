@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dưa hấu, nhãn, vải, chôm chôm và trái cây theo mùa
-2. Tập với ghế, tường và khăn tại nhà
-3. Ngủ ở chỗ lạ, ngủ khách sạn và ngủ nhờ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập với ghế, tường và khăn tại nhà
+2. Ngủ ở chỗ lạ, ngủ khách sạn và ngủ nhờ
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -514,3 +513,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Đu đủ, ổi, thanh long và trái cây nhiều xơ]] (9 bài báo mới)
 - 31/12/2026: [[Hít thở, uống nước và nghỉ giữa các hiệp cho người mới]] (9 bài báo mới)
 - 31/12/2026: [[Buồn ngủ ban ngày, ngủ gật và cách tỉnh táo lại]] (12 bài báo mới)
+- 31/12/2026: [[Dưa hấu, nhãn, vải, chôm chôm và trái cây theo mùa]] (15 bài báo mới)
