@@ -11,8 +11,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Tham gia câu lạc bộ, làm tình nguyện và có nhóm để thuộc về
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+2. Máy tập công cộng ở công viên, dùng sao cho đúng
+3. Cá viên, khoai tây chiên, bánh rán và món chiên cổng trường
+4. Chào hỏi, nói chuyện với người lạ và những mối quen nhẹ mỗi ngày
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
