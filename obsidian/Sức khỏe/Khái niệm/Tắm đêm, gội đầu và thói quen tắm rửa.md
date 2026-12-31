@@ -48,6 +48,21 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 - Tóc rụng khi gội là tóc đã tới lúc rụng. **Rụng từng mảng, da đầu đỏ, có mủ:** đi khám.
 - **Gội khi có kinh, sau sinh** vẫn được, dùng nước ấm.
 
+## Tóc ướt đi ngủ và cách sấy
+
+| Câu hỏi | Trả lời |
+|---|---|
+| **Ngủ tóc ướt có bị cảm, méo miệng không** | Cảm do virus. **Chưa tìm thấy** nghiên cứu nào thử ngủ với tóc ướt rồi đếm người bệnh |
+| **Có bị nấm da đầu, gàu không** | **Chưa tìm thấy** nghiên cứu trực tiếp. Ẩm lâu thì ngứa và hôi gối, nên cứ để khô rồi ngủ |
+| **Sấy hại tóc hơn để khô tự nhiên?** | Không hẳn. Sấy nóng hư **mặt ngoài** sợi tóc, để ướt hơn 2 tiếng hư **lớp keo bên trong**. Sấy cách **15 cm**, đưa qua lại là cách ít hại nhất trong thí nghiệm |
+| **Là, uốn khi tóc còn ướt** | **Đừng.** Nước trong tóc sôi lên, tóc nổi bọt và gãy |
+
+**Cách làm 5 phút:** thấm khăn, đừng chà → chờ 10 phút → sấy **chân tóc trước**, mức ấm, cách 15 cm, đưa máy liên tục → ngọn tóc còn hơi ẩm thì dừng.
+
+- Gội tối thì gội **trước khi ngủ 1–2 tiếng**. Về trễ quá thì để sáng gội, hoặc chỉ tắm.
+- Lỡ phải ngủ khi tóc còn ẩm: lót khăn khô, xõa tóc, đừng cột chặt. Sáng phơi gối.
+- Không cầm máy sấy trong phòng tắm còn nước, tay ướt. Không để máy sấy dưới chăn.
+
 ## An toàn điện, gas
 
 Bình nóng lạnh có **chống giật**, bảo trì đều. **Tắt bình trước khi tắm** nếu dây điện cũ. Máy gas đặt **ngoài phòng tắm**, chỗ thoáng.
@@ -78,7 +93,9 @@ Bình nóng lạnh có **chống giật**, bảo trì đều. **Tắt bình trư
 - [[Washing Hair More Often (Gourion-Arsiquaud 2026)]]
 - [[Shampoo Habits in Saudi Arabia (Rubaian 2026)]]
 - [[Hair Care Beliefs (Belcadi 2025)]]
+- [[Hair Dryer Distance and Damage (Lee Yoonhee 2011)]]
+- [[Bubble Hair From Ironing Wet Hair (Savitha 2011)]]
 
-Chưa tìm được nghiên cứu về tắm đêm ở Việt Nam. Mốc nhiệt độ, thứ tự làm ướt, số lần gội, an toàn điện gas, danh sách ai cần cẩn thận và khung cấp cứu là lời khuyên chung. Mới đọc các đoạn chính của từng bài.
+Chưa tìm được nghiên cứu về tắm đêm ở Việt Nam. Cách sấy 5 phút, giờ gội, mốc nhiệt độ, thứ tự làm ướt, số lần gội, an toàn điện gas, danh sách ai cần cẩn thận và khung cấp cứu là lời khuyên chung. Mới đọc các đoạn chính của từng bài.
 
 ## Ghi chú của tôi
