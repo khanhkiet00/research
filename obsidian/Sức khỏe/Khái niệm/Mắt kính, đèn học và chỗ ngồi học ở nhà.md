@@ -21,7 +21,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Chọn gọng:** ôm sống mũi, không tuột, con ngươi gần giữa tròng. Trẻ dùng tròng nhựa khó vỡ.
 - **Lau:** rửa nước, giọt xà phòng, khăn mềm. Đừng lau khô bằng áo.
 
-**Kính lọc ánh sáng xanh có đáng mua?** Tổng quan Cochrane 2023 kết luận có lẽ không giảm mỏi mắt trong thời gian ngắn, và không có bằng chứng bảo vệ võng mạc (tôi chỉ xem qua phần tóm lược tìm kiếm, chưa mở được bài). Một thử nghiệm 3 tháng năm 2026 thì thấy bớt mỏi. **Chưa đáng trả thêm nhiều tiền.** Nghỉ mắt và chớp mắt thì miễn phí.
+**Kính lọc ánh sáng xanh có đáng mua?** Tổng quan Cochrane 2023 kết luận kính này có thể không giảm mỏi mắt trong thời gian ngắn, và chưa có thử nghiệm nào về bảo vệ võng mạc (chỉ xem qua kết quả tìm kiếm, chưa mở được bài). Một thử nghiệm 3 tháng năm 2026 thì thấy bớt mỏi. **Chưa đáng trả thêm nhiều tiền.** Nghỉ mắt và chớp mắt thì miễn phí.
 
 ## Đèn
 

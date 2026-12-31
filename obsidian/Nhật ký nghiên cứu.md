@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Món chay ngày rằm, đồ chay giả mặn và đậu hũ
 2. Thói quen dùng thang máy, thang bộ và đi lại trong tòa nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Nhảy dây đúng cách và lịch tập nhảy dây 6 tuần
+4. Trà đá, nước mía và đồ uống vỉa hè
+5. Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 

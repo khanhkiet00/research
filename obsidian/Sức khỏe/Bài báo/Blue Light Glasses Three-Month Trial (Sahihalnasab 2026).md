@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Sahihalnasab và cộng sự
+tac_gia: Sahihalnasab Seyed Saber và cộng sự
 nam: 2026
 pmc: PMC13822687
 da_doc: false
