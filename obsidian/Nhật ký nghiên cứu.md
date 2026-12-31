@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trái nhàu và nước nhàu, có bớt đau nhức và hạ huyết áp không
-2. Hoa hòe và rutin, có bền mạch và hạ huyết áp không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hoa hòe và rutin, có bền mạch và hạ huyết áp không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -923,3 +922,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tim sen, lạc tiên và lá vông, có giúp ngủ không]] (6 bài báo mới)
 - 31/12/2026: [[Trà gạo lứt, trà đậu đen và trà ngưu bàng, lợi tới đâu]] (6 bài báo mới)
 - 31/12/2026: [[Ngải cứu, ăn và chườm có trị đau nhức không]] (6 bài báo mới)
+- 31/12/2026: [[Trái nhàu và nước nhàu, có bớt đau nhức và hạ huyết áp không]] (6 bài báo mới)
