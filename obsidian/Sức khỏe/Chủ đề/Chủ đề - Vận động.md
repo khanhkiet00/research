@@ -316,4 +316,5 @@ tags: [chu-de]
 - [[Ghế massage, bàn treo ngược và thảm gai, có ích gì cho cơ thể]]: thư giãn ngắn hạn thì được, treo ngược cần khám trước
 - [[Giác hơi, cạo gió và châm cứu cho đau cơ, lợi tới đâu]]: đỡ đau ít và ngắn hạn, tránh trích máu
 - [[Đèn đỏ và đèn hồng ngoại cho cơ và đau, có tác dụng không]]: bớt đau một ít, không cần mua
+- [[Vòng từ, đá phong thủy và miếng dán giảm đau, có tác dụng không]]: vòng từ không hơn vòng giả, tránh vòng "ion âm"
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
