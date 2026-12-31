@@ -59,6 +59,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 ## Quan hệ
 
+- [[Sâm Ngọc Linh và sâm bố chính, có đáng tiền không]]
 - [[Gà hầm, vịt tiềm và món bồi bổ, tin tới đâu]]
 - [[Ăn uống khi uống thuốc chống đông máu]]
 - [[Uống thuốc an toàn]]
