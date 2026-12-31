@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ngày sinh nhật, họp lớp, liên hoan và giữ nếp ăn ngủ
 2. Tự xoa bóp cổ, vai, tay chân tại nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bún chả, bún đậu mắm tôm và bún thịt nướng
+4. Dang tay ngang và tập vai giữa cho tròn vai
+5. Xem bóng đá khuya, cổ vũ và giữ sức khỏe
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
