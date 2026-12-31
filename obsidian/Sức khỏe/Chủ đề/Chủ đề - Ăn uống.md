@@ -306,6 +306,7 @@ tags: [chu-de]
 - [[Truyền vitamin và truyền nước biển cho khỏe, có nên không]]: còn ăn uống được thì không cần truyền
 - [[Sữa tăng chiều cao và cách cao thêm, điều gì có thật]]: sữa thường là đủ, người lớn không cao thêm
 - [[Viên giải rượu và cách bớt say, có tác dụng không]]: không viên nào làm hết cồn, ăn trước khi uống mới có ích
+- [[Viên bổ não ginkgo và viên bổ gan cây kế sữa, có đáng uống không]]: người khỏe không cần
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
