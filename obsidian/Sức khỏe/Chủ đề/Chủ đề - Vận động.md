@@ -334,4 +334,5 @@ tags: [chu-de]
 - [[Hiệp cụm (cluster set), nghỉ ngắn giữa các lần nâng có lợi gì]]: lên cơ như tập thường, đỡ mệt, hợp bài nặng và sức bật
 - [[CrossFit và HYROX, tập cường độ cao có an toàn không]]: khỏe và vui, người mới dễ chấn thương hơn, lịch vào tập 3 tháng
 - [[Nhún trên bạt lò xo và tập đi kiểu thú (animal flow)]]: vui, tốt cho thăng bằng, khu bạt lớn thì mỗi ô một trẻ
+- [[Chạy địa hình (trail), khác chạy đường phố chỗ nào]]: tính theo thời gian, dốc thì đi bộ, xuống dốc bước ngắn
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
