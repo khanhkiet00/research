@@ -23,6 +23,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Phytat có làm khó hấp thu sắt, kẽm:** 13 trong 17 nghiên cứu trên người thấy vậy.
 - **Ngâm bớt ít, nấu bớt nhiều hơn:** đậu tây ngâm giảm 12–16% phytat, nấu giảm 37–38%.
+- **Làm nhiều bước thì bớt nhiều:** ở bắp, lên men tự nhiên giảm khoảng một nửa phytat, còn ngâm + ủ mầm + lên men giảm tới 86%. Đây là số đo trong phòng thí nghiệm, chưa đo người ăn hấp thu thêm bao nhiêu.
 - **Cơ thể có thể thích nghi:** 7 phụ nữ uống phytat 4 tuần mà sắt không giảm rõ. Nghiên cứu quá nhỏ để chắc.
 - **Lectin:** chưa có bằng chứng mạnh trên người cho thấy đậu **nấu chín** gây viêm hay "thủng ruột". Đậu sống thì gây ngộ độc thật.
 - **Oxalat:** luộc 12 phút rồi bỏ nước giảm 30–87% tùy loại rau.
@@ -46,6 +47,19 @@ Thuộc [[Chủ đề - Ăn uống]]
 5. Đậu cô ve, đậu đũa: xào hoặc luộc tới khi hết màu xanh tươi, hết giòn sống.
 
 Đậu xanh, đậu đỏ, đậu đen nhỏ cũng nên nấu mềm. Đậu hộp đã chín sẵn.
+
+## Ngâm, ủ mầm, lên men: cái nào đáng làm
+
+| Cách | Được gì | Công sức |
+|---|---|---|
+| **Ngâm 12 giờ** | Nấu nhanh hơn khoảng **25 phút**, đậu ít bể. Phytat bớt ít | Thấp, nên làm |
+| **Ngâm + ủ mầm 1–2 ngày** | Phytat bớt thêm, đậu mềm hơn | Vừa. Phải **nấu chín** vì giá, mầm dễ có vi khuẩn |
+| **Bỏ vỏ** (đậu xanh cà) | Bớt phytat, tanin | Thấp, nhưng mất bớt chất xơ |
+| **Lên men** (tempeh, natto, bột chua) | Bớt nhiều phytat | Mua sẵn cho chắc |
+| **Thêm baking soda** | Mềm nhanh | Dễ nát, thêm natri. Chỉ một nhúm |
+| **Ngâm hạnh nhân, óc chó qua đêm** | **Chưa tìm thấy** thử nghiệm tốt cho thấy hấp thu tốt hơn | Thích giòn mềm thì ngâm, không bắt buộc |
+
+**Sợ đầy hơi?** Trong ba thử nghiệm ăn nửa chén đậu mỗi ngày, tuần đầu có từ 19% đến 50% người thấy nhiều hơi hơn, tùy loại đậu. Sang tuần hai thì giảm nhiều. Bắt đầu 2–3 muỗng canh mỗi ngày rồi tăng dần.
 
 ## Ghép bữa cho dễ hấp thu
 
@@ -78,6 +92,10 @@ Thuộc [[Chủ đề - Ăn uống]]
 - [[Oxalate and Other Plant Compounds (Petroski 2020)]]
 - [[Making Kidney Beans Safe (Zhang Zifan 2023)]]
 - [[Soaking and Fermenting Red Haricot (Kitum 2020)]]
+- [[Soak, Sprout, Ferment Maize (Nsabimana 2024)]]
+- [[Soaking Beans and Cooking Time (Munthali 2022)]]
+- [[Soak, Sprout, Dehull Beans (Nakitto 2015)]]
+- [[Do Beans Really Cause Gas (Winham 2011)]]
 
 Cách nấu đậu, cách ghép bữa, phần ai cần để ý và tin đồn là lời khuyên chung. Các bài chủ yếu đọc tóm tắt và vài đoạn cần thiết.
 
