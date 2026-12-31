@@ -241,4 +241,5 @@ tags: [chu-de]
 - [[Tập đùi trước, đạp đùi và duỗi gối cho gối khỏe]]: đạp đùi hay đá đùi, cách chỉnh máy, khi gối hay đau
 - [[Nhón gót, tập bắp chân cho khỏe và đỡ chuột rút]]: đứng hay ngồi, tự kiểm tra, 5 mức bài
 - [[Tập ngực trên, hít đất dốc và ép ngực]]: góc ghế, chọn bài theo chỗ tập, lịch 8 tuần
+- [[Tập vai sau, kéo dây ngang mặt cho vai cân bằng]]: năm bài, lịch 6 tuần, bản 2 phút ở bàn làm việc
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
