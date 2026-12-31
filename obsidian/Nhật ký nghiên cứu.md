@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hành tây, hành lá, hẹ và cách dùng hằng ngày
-2. Nhón gót, tập bắp chân cho khỏe và đỡ chuột rút
-3. Mì Ý, nui và món Tây nấu tại nhà
-4. Cầm điện thoại khi vừa dậy và nếp buổi sáng yên tĩnh
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nhón gót, tập bắp chân cho khỏe và đỡ chuột rút
+2. Mì Ý, nui và món Tây nấu tại nhà
+3. Cầm điện thoại khi vừa dậy và nếp buổi sáng yên tĩnh
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -613,3 +612,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Táo, lê, nho, dâu và trái cây ôn đới]] (8 bài báo mới)
 - 31/12/2026: [[Tập đùi trước, đạp đùi và duỗi gối cho gối khỏe]] (8 bài báo mới)
 - 31/12/2026: [[Học kỹ năng mới, học ngoại ngữ khi đã lớn]] (8 bài báo mới)
+- 31/12/2026: [[Hành tây, hành lá, hẹ và cách dùng hằng ngày]] (8 bài báo mới)
