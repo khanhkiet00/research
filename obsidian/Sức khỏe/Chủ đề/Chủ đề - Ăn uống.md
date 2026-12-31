@@ -332,6 +332,7 @@ tags: [chu-de]
 - [[Xí muội, ô mai, chanh muối và trái cây ngâm, ăn sao cho vừa]]: món nhấm mặn ngọt, không phải thuốc
 - [[Bắp rang, snack khoai tây và món nhấm giòn, chọn sao cho đỡ hại]]: bắp rang ít dầu, ít muối đáng chọn nhất
 - [[Trái bơ, ăn mỗi ngày có tốt không]]: tốt khi ăn thay chất béo khác, không làm tan mỡ bụng
+- [[Bia không cồn, bia ít cồn và nước lên men, có lành hơn không]]: đáng dùng để thay lon bia, không phải để uống thêm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

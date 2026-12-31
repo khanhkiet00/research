@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bia không cồn, bia ít cồn và nước lên men, có lành hơn không
-2. Dáng đi, tốc độ đi và cách bước cho đỡ mỏi
-3. Mỡ heo, tóp mỡ và da gà, ăn được tới đâu
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Dáng đi, tốc độ đi và cách bước cho đỡ mỏi
+2. Mỡ heo, tóp mỡ và da gà, ăn được tới đâu
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -884,3 +883,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Chạy, đi bộ và tập trên cát, bãi biển, lợi gì và coi chừng gì]] (7 bài báo mới)
 - 31/12/2026: [[Bắp rang, snack khoai tây và món nhấm giòn, chọn sao cho đỡ hại]] (7 bài báo mới)
 - 31/12/2026: [[Trái bơ, ăn mỗi ngày có tốt không]] (6 bài báo mới)
+- 31/12/2026: [[Bia không cồn, bia ít cồn và nước lên men, có lành hơn không]] (7 bài báo mới)
