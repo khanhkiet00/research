@@ -405,6 +405,7 @@ tags: [chu-de]
 - [[Cỏ mực, lược vàng và trinh nữ hoàng cung, có đáng tin không]]: mới thử trên tế bào và chuột, đừng dùng thay thuốc
 - [[Chan canh, uống nước và nói chuyện khi ăn, có hại tiêu hóa không]]: nước và canh trong bữa không hại người khỏe, coi chừng nuốt vội và mặn
 - [[Thổ phục linh, hoài sơn và đẳng sâm, ăn uống sao cho lành]]: hoài sơn là thức ăn, thổ phục linh không thay thuốc gút
+- [[Thục địa, bạch truật và phục linh, thuốc thang bồi bổ có nên uống không]]: người khỏe không cần, người bệnh phải có người khám và kê đơn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
