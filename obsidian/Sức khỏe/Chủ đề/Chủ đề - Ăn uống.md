@@ -282,6 +282,7 @@ tags: [chu-de]
 - [[Ăn lặp lại vài món mỗi ngày, lợi gì và thiếu gì]]: lặp gì, đổi gì, một khung đổi ruột
 - [[Cân nặng lên xuống mỗi ngày, cân sao cho đỡ lo]]: vì sao sáng nay nặng hơn, cân lúc nào, so theo tuần
 - [[Leucine và ngưỡng đạm mỗi bữa, có cần tính không]]: có ngưỡng thật không, món nào nhiều, có cần viên uống
+- [[Selen trong cá, trứng, hạt Brazil, thiếu và thừa]]: cần rất ít, món nào có, vì sao hạt Brazil chỉ ăn vài hạt
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

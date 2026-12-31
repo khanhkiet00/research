@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Selen trong cá, trứng, hạt Brazil, thiếu và thừa
-2. Ngồi vắt chéo chân có hại không
-3. Tập buổi sáng hay buổi chiều thì lợi hơn
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ngồi vắt chéo chân có hại không
+2. Viên vitamin K2 và D3 K2 cho xương, mạch máu, có cần không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -809,3 +808,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Cân nặng lên xuống mỗi ngày, cân sao cho đỡ lo]] (3 bài báo mới)
 - 31/12/2026: [[Chạy bộ có làm mòn khớp gối không]] (4 bài báo mới)
 - 31/12/2026: [[Leucine và ngưỡng đạm mỗi bữa, có cần tính không]] (4 bài báo mới)
+- 31/12/2026: [[Selen trong cá, trứng, hạt Brazil, thiếu và thừa]] (4 bài báo mới)
