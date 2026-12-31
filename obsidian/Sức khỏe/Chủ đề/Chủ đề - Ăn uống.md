@@ -242,6 +242,7 @@ tags: [chu-de]
 - [[Ăn một mình, ăn khi buồn miệng và bữa xế chiều]]: đói thật hay chán, món xế 150–200 kcal, ăn một mình cho đủ chất
 - [[Chà bông, xúc xích, thịt nguội và món đạm ăn liền]]: so muối và đạm, đọc nhãn, chà bông nhà làm, đạm nhanh 5 phút
 - [[Cá viên, khoai tây chiên, bánh rán và món chiên cổng trường]]: nhìn màu dầu, phần nhỏ, làm ở nhà, nói chuyện với con
+- [[Đặt đồ ăn giao tận nơi, chọn món sao cho lành]]: năm bước trước khi đặt, bảng đổi món, nhìn quán, đặt ít lại
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
