@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Chen và cộng sự
+tac_gia: Chen Liqian và cộng sự
 nam: 2021
 pmc: PMC7868570
 da_doc: false
