@@ -325,4 +325,5 @@ tags: [chu-de]
 - [[Dáng đi, tốc độ đi và cách bước cho đỡ mỏi]]: muốn nhanh thì bước dày hơn, đừng sải dài hơn
 - [[Chóng mặt, buồn nôn và đau đầu khi tập gym, xử trí sao]]: đừng đứng im ngay sau khi dừng, ngất trong lúc tập phải khám tim
 - [[Giày cao gót, giày mũi nhọn và đau bàn chân, đau gối]]: mũi hẹp hại hơn gót cao, tới nơi mới đổi giày
+- [[Thảm tập, thảm yoga, chọn sao và giữ sạch thế nào]]: dày 4–6 mm cho người mới, lau và để khô rồi mới cuộn
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

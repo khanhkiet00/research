@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thảm tập, thảm yoga, chọn sao và giữ sạch thế nào
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -905,3 +904,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Củ đậu, củ năng và rau củ giòn mát, bổ gì]] (7 bài báo mới)
 - 31/12/2026: [[Nhung hươu và viên bổ thận, có đáng tiền không]] (7 bài báo mới)
 - 31/12/2026: [[Mủ trôm, hạt đười ươi và đồ uống giải nhiệt, lợi gì]] (3 bài báo mới)
+- 31/12/2026: [[Thảm tập, thảm yoga, chọn sao và giữ sạch thế nào]] (7 bài báo mới)
