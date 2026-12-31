@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập đẩy tạ qua đầu và nâng tạ khi vai cứng
 2. Họp nhiều, tin nhắn công việc và ngắt kết nối sau giờ làm
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Củ cải trắng, củ dền, su hào và dưa góp
+4. Chèo tạ, kéo xô và các bài kéo cho lưng khỏe
+5. Đèn ngủ, rèm cửa và phòng tối để ngủ ngon
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
