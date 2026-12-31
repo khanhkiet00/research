@@ -142,4 +142,5 @@ tags: [chu-de]
 - [[Nối đất và tắm nắng, có lợi thật không]]: ra ngoài trời có lợi, thảm nối đất đừng mua
 - [[Sóng điện thoại, wifi và sức khỏe, có đáng lo không]]: sóng chưa thấy hại rõ, thức khuya và bấm máy khi đi xe mới đáng lo
 - [[Nhai trầu, thuốc lào và thuốc lá nhai, hại tới đâu]]: trầu không thuốc vẫn hại, thuốc lào không sạch hơn thuốc lá
+- [[Rửa tay, nước rửa tay khô và khăn lau, rửa sao cho đúng]]: xà phòng thường, khoảng 20 giây, nước lạnh cũng được
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
