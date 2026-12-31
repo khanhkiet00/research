@@ -10,8 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hạt macca, hồ đào và hạt dẻ, ăn bao nhiêu là vừa
+2. Bắn cung, phi tiêu và bi sắt, môn nhẹ cần tập trung có lợi gì
+3. Thục địa, bạch truật và phục linh, thuốc thang bồi bổ có nên uống không
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
