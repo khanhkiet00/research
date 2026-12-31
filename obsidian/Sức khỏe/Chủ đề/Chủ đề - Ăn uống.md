@@ -401,6 +401,7 @@ tags: [chu-de]
 - [[Ăn bằng tay, ăn bốc, có hại hay có lợi]]: tay sạch, móng ngắn thì không hại, đũa giúp ăn chậm hơn
 - [[Ergothioneine và carnosine, viên chống oxy hóa mới, có đáng uống không]]: nấm và thịt cá đã có sẵn, viên uống bằng chứng còn mỏng
 - [[Dầu sachi, dầu lanh và dầu hạt giàu omega-3, chọn sao cho đúng]]: để trộn chứ không chiên, lợi nhỏ, ăn cá đều thì không bắt buộc
+- [[Betaine (TMG), có giúp tập khỏe và bảo vệ gan không]]: so thẳng với giả dược thì không khỏe hơn rõ, gan cũng chưa thấy lợi
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
