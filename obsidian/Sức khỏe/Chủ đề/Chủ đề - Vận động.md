@@ -293,4 +293,5 @@ tags: [chu-de]
 - [[Bay ngực (fly), kéo tạ qua đầu (pullover) và bài cô lập ngực, lưng]]: chọn bài phụ, làm cho đúng, ai nên tránh
 - [[Đi thảm nghiêng (12-3-30) và bài cardio nhẹ gối]]: tốn bao nhiêu, lên dần 6 tuần, chọn cardio nhẹ gối
 - [[Máy elip, máy leo thang và chọn máy cardio ở phòng gym]]: bảy máy so kcal, chọn theo người, dùng cho đúng
+- [[Bài tạ một tay, một bên và cách giữ thân không xoay]]: sáu bài một tay, chọn tạ, giữ thân không xoay
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
