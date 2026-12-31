@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ngại phòng gym, sợ bị nhìn và cách vượt qua
-2. Cây trong nhà, chăm cây và góc xanh để thư giãn
-3. Cà ri, món cay có nước cốt dừa và cách nấu nhẹ
-4. Gà rán, pizza, bánh mì kẹp và ăn nhanh cuối tuần
-5. Tập đùi trong, đùi ngoài và chuyện đùi to, đùi nhỏ
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Cây trong nhà, chăm cây và góc xanh để thư giãn
+2. Cà ri, món cay có nước cốt dừa và cách nấu nhẹ
+3. Gà rán, pizza, bánh mì kẹp và ăn nhanh cuối tuần
+4. Tập đùi trong, đùi ngoài và chuyện đùi to, đùi nhỏ
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -547,3 +546,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập bắp tay, bắp sau trong 15 phút tại nhà]] (6 bài báo mới)
 - 31/12/2026: [[Giữ nhà ít bụi, ít ẩm mốc để ngủ và thở dễ]] (5 bài báo mới)
 - 31/12/2026: [[Khoai tây, nấu và ăn sao cho đỡ lên đường huyết]] (7 bài báo mới)
+- 31/12/2026: [[Ngại phòng gym, sợ bị nhìn và cách vượt qua]] (4 bài báo mới)

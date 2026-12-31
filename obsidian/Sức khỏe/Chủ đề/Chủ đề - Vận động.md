@@ -216,4 +216,5 @@ tags: [chu-de]
 - [[Giãn cơ sau khi ngồi và sau buổi tập, bao lâu là đủ]]: giãn để dẻo, không phải để bớt đau cơ; liều cho người bận
 - [[Tập vai to, lưng rộng cho người vai hẹp]]: bốn bài chính, lịch 2 buổi, những chi tiết không cần cãi nhau
 - [[Tập bắp tay, bắp sau trong 15 phút tại nhà]]: hai cặp bài với balo và hít đất tay hẹp
+- [[Ngại phòng gym, sợ bị nhìn và cách vượt qua]]: buổi đầu 30 phút, bốn tuần quen dần
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
