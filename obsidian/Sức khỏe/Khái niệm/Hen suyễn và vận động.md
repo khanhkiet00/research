@@ -50,6 +50,8 @@ Dùng từ **3 lọ thuốc cắt cơn trong một năm** là dấu hiệu nguy 
 - **Hen suyễn và vận động** có thể nặng thêm vì [[Trào ngược dạ dày]]
 - **Hen suyễn và vận động** hợp với [[Đạp xe, bơi lội và nhảy dây]]
 
+- Riêng cho trẻ em: [[Trẻ hen, khò khè và chơi thể thao]]
+
 ## Bài báo
 
 - [[Exercise Improves Asthma Control Trial (Jaakkola 2019)]]
