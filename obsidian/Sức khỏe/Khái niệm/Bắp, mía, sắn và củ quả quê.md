@@ -31,7 +31,7 @@ Bánh bột năng, trân châu làm từ bột sắn đã chế biến công ngh
 | **Bắp nếp, bắp hạt** | Cao hơn, khoảng 70 đến 75 | No lâu, có xơ | Nhai kỹ, dễ đầy bụng |
 | **Bắp xào bơ, bắp nướng mỡ hành** | | | Nhiều mỡ và muối, ăn ít |
 | **Khoai môn, khoai sọ** | Khoảng 69 | Nấu canh đỡ tốn dầu | **Nấu chín kỹ**, sống thì ngứa rát họng |
-| **Khoai mỡ, củ mài** | Khoảng 68 đến 79 | Nấu canh với tôm, thịt | Lời đồn hạ đường huyết mới chỉ thấy ở chuột |
+| **Khoai mỡ, củ mài** | Tùy nghiên cứu, 50 (luộc) đến 79 | Nấu canh với tôm, thịt | Lời đồn hạ đường huyết mới chỉ thấy ở chuột |
 | **Sắn luộc** | Cao, khoảng 79 | No | Xem phần an toàn ở trên |
 | **Củ đậu (củ sắn miền Nam)** | Chưa có số đo tốt ở người | Nhiều nước, giòn, ít calo | **Chỉ ăn củ. Hạt và lá có độc** |
 
