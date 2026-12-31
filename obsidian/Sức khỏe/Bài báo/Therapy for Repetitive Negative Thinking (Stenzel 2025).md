@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** 55 thử nghiệm, 4.970 người: trị liệu nhận thức hành vi giúp bớt nghĩ quẩn ở mức vừa. Loại nhắm thẳng vào thói nghĩ quẩn có hiệu quả hơn.
 
-**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Có một bản đính chính sau đó, tôi chưa đọc.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Bản đính chính năm 2026 (PMC12902165) sửa vài con số do xếp lại nhóm trị liệu, kết luận giữ nguyên.
 
 Khái niệm: [[Hối tiếc, nghĩ hoài chuyện đã qua và cách bước tiếp]]
 
