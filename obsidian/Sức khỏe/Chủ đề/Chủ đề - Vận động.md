@@ -209,4 +209,5 @@ tags: [chu-de]
 - [[Tăng tạ thế nào cho đúng và khi bị chững]]: tăng số lần trước, đủ rồi mới tăng tạ; chững thì xem ngủ, ăn, số hiệp
 - [[Squat và deadlift sao cho an toàn lưng, gối]]: lưng chắc hơn là lưng thẳng tuyệt đối; tăng tạ từ từ; bảng chọn bài và mức đau
 - [[Lười tập, mất động lực và cách bắt đầu lại]]: hụt là chuyện thường; luật 10 phút, hai khung giờ, bảng tập lại sau khi nghỉ
+- [[Dùng máy tập ở phòng gym cho người mới]]: máy làm cơ to ngang tạ tự do; cách chỉnh ghế và sáu máy đủ cả người
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
