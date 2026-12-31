@@ -217,4 +217,5 @@ tags: [chu-de]
 - [[Tập vai to, lưng rộng cho người vai hẹp]]: bốn bài chính, lịch 2 buổi, những chi tiết không cần cãi nhau
 - [[Tập bắp tay, bắp sau trong 15 phút tại nhà]]: hai cặp bài với balo và hít đất tay hẹp
 - [[Ngại phòng gym, sợ bị nhìn và cách vượt qua]]: buổi đầu 30 phút, bốn tuần quen dần
+- [[Tập đùi trong, đùi ngoài và chuyện đùi to, đùi nhỏ]]: squat sâu đã tập đùi trong, không tan mỡ tại chỗ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
