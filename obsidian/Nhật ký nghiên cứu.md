@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bé sinh non, bú, tăng cân và vận động
 2. Trẻ hen, khò khè và chơi thể thao
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ ngủ ngáy, thở miệng và amidan to
+4. Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp
+5. Trẻ bị chàm, tắm và dưỡng ẩm mỗi ngày
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
