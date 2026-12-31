@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Leucine và ngưỡng đạm mỗi bữa, có cần tính không
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -806,3 +805,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Cắn móng, ăn vặt vô thức và cách bỏ một thói quen]] (4 bài báo mới)
 - 31/12/2026: [[Cân nặng lên xuống mỗi ngày, cân sao cho đỡ lo]] (3 bài báo mới)
 - 31/12/2026: [[Chạy bộ có làm mòn khớp gối không]] (4 bài báo mới)
+- 31/12/2026: [[Leucine và ngưỡng đạm mỗi bữa, có cần tính không]] (4 bài báo mới)
