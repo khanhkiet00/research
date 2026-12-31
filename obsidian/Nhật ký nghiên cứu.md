@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trái gấc, dầu gấc và xôi gấc, bổ mắt tới đâu
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -890,3 +889,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tương hột, chao, natto và đậu nành lên men, ăn sao cho lành]] (7 bài báo mới)
 - 31/12/2026: [[Rửa tay, nước rửa tay khô và khăn lau, rửa sao cho đúng]] (11 bài báo mới)
 - 31/12/2026: [[Thớt, dao, đũa và miếng rửa chén, giữ bếp sạch sao cho đúng]] (7 bài báo mới)
+- 31/12/2026: [[Trái gấc, dầu gấc và xôi gấc, bổ mắt tới đâu]] (6 bài báo mới)
