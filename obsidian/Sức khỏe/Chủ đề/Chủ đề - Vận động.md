@@ -243,4 +243,5 @@ tags: [chu-de]
 - [[Tập ngực trên, hít đất dốc và ép ngực]]: góc ghế, chọn bài theo chỗ tập, lịch 8 tuần
 - [[Tập vai sau, kéo dây ngang mặt cho vai cân bằng]]: năm bài, lịch 6 tuần, bản 2 phút ở bàn làm việc
 - [[Tập bụng dưới, bụng chéo và hiểu đúng về múi bụng]]: bốn hướng tập, mẹo cuộn hông, sự thật về múi
+- [[Tập chùng chân (lunge), split squat cho mông và đùi]]: năm bậc từ dễ tới khó, bước dài hay ngắn, lịch 6 tuần
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
