@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Buồn chán, không biết làm gì và cách lấp thời gian rảnh
-2. Tập khi chỉ có 20 phút mỗi ngày, lịch cả tuần
-3. Bánh flan, rau câu, kem chuối và món lạnh tự làm
-4. Hối tiếc, nghĩ hoài chuyện đã qua và cách bước tiếp
-5. Khởi động riêng cho từng buổi, ngực, lưng, chân trong 6 phút
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập khi chỉ có 20 phút mỗi ngày, lịch cả tuần
+2. Bánh flan, rau câu, kem chuối và món lạnh tự làm
+3. Hối tiếc, nghĩ hoài chuyện đã qua và cách bước tiếp
+4. Khởi động riêng cho từng buổi, ngực, lưng, chân trong 6 phút
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -721,3 +720,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Mua sắm theo cảm xúc, săn sale và giữ túi tiền, giữ tâm trạng]] (6 bài báo mới)
 - 31/12/2026: [[Chỉ có một cặp tạ đơn, tập cả người trong 8 tuần]] (4 bài báo mới)
 - 31/12/2026: [[Yến sào, súp cua, súp bắp và món súp đặc]] (4 bài báo mới)
+- 31/12/2026: [[Buồn chán, không biết làm gì và cách lấp thời gian rảnh]] (6 bài báo mới)
