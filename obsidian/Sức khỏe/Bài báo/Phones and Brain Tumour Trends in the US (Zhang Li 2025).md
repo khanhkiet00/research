@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Zhang Li và Muscat Joshua E.
+tac_gia: Zhang Li và Muscat J. E.
 nam: 2025
 pmc: PMC12193503
 da_doc: false
