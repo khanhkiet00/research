@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập với ghế, tường và khăn tại nhà
-2. Ngủ ở chỗ lạ, ngủ khách sạn và ngủ nhờ
-3. Cá nước ngọt, cá hộp và cách kho, chiên, hấp
-4. Tăng tạ thế nào cho đúng và khi bị chững
-5. Hay quên, đãng trí và nếp sống giúp nhớ tốt
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ngủ ở chỗ lạ, ngủ khách sạn và ngủ nhờ
+2. Cá nước ngọt, cá hộp và cách kho, chiên, hấp
+3. Tăng tạ thế nào cho đúng và khi bị chững
+4. Hay quên, đãng trí và nếp sống giúp nhớ tốt
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -517,3 +516,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Hít thở, uống nước và nghỉ giữa các hiệp cho người mới]] (9 bài báo mới)
 - 31/12/2026: [[Buồn ngủ ban ngày, ngủ gật và cách tỉnh táo lại]] (12 bài báo mới)
 - 31/12/2026: [[Dưa hấu, nhãn, vải, chôm chôm và trái cây theo mùa]] (15 bài báo mới)
+- 31/12/2026: [[Tập với ghế, tường và khăn tại nhà]] (12 bài báo mới)

@@ -205,4 +205,5 @@ tags: [chu-de]
 - [[Đi bộ giờ nghỉ trưa và vận động cùng đồng nghiệp]]: 10–15 phút sau bữa trưa, rủ một người, giữ một buổi cố định
 - [[Ghép hai bài tập (superset) để rút ngắn buổi tập]]: kết quả như tập thường, buổi ngắn hơn, mệt hơn; ghép đẩy với kéo
 - [[Hít thở, uống nước và nghỉ giữa các hiệp cho người mới]]: thở ra khi dùng sức, đừng nín; nghỉ tới khi nói được câu dài
+- [[Tập với ghế, tường và khăn tại nhà]]: đứng lên ngồi xuống ghế 3 buổi mỗi tuần; ngồi tựa tường giúp hạ huyết áp
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
