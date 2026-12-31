@@ -83,4 +83,5 @@ tags: [chu-de]
 - [[Ngày đầu đi làm, chỗ làm mới và giữ sức khỏe]]: năm câu nên hỏi, ba mốc cần giữ, 90 ngày đầu
 - [[Đi xem phim, bảo tàng, lễ hội và đời sống văn hóa]]: mỗi tháng một buổi, đi ít tiền, an toàn chỗ đông
 - [[Dã ngoại, picnic và cuối tuần ngoài trời cùng gia đình]]: chọn chuyến, giỏ đồ ăn, sáu trò chơi, an toàn
+- [[Ngày sinh nhật, họp lớp, liên hoan và giữ nếp ăn ngủ]]: trước, trong, sau tiệc, câu từ chối, họp lớp mà ngại
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
