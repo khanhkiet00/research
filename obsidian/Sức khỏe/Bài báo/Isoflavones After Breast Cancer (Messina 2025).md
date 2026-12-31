@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Messina Mark và Nechuta Sarah
+tac_gia: Messina Mark và Nechuta S.
 nam: 2025
 pmc: PMC11937148
 da_doc: false
