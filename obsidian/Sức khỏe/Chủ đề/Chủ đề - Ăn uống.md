@@ -203,6 +203,7 @@ tags: [chu-de]
 - [[Ăn chay mà vẫn tăng cơ]]: cần bao nhiêu đạm, một ngày mẫu 100 g đạm
 - [[Ghi lại bữa ăn, chụp ảnh món và ứng dụng đếm calo]]: chụp ảnh 7 ngày, năm câu hỏi cuối tuần, khi nào nên dừng
 - [[Hạt chia, hạt lanh, hạt é và cách dùng]]: chọn loại nào, ngâm sao, ai nên tránh
+- [[Đường phèn, đường thốt nốt, mật ong và các loại đường]]: so từng loại, mỗi ngày bao nhiêu, bốn lời đồn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
