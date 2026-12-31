@@ -310,4 +310,5 @@ tags: [chu-de]
 - [[Ngồi vắt chéo chân có hại không]]: đúng sai chuyện vẹo lưng, huyết áp, ai nên tránh
 - [[HMB và beta-alanine cho người tập gym, có cần không]]: ai có lợi, ai bỏ qua, tiền nên dùng vào đâu trước
 - [[Citrulline và viên pre-workout, chất nào có ích]]: từng chất trong hộp, tự làm rẻ hơn, ai nên tránh
+- [[Viên tăng testosterone, mật nhân và bạch tật lê có tác dụng không]]: từng chất, ca hại gan thận, rượu ngâm, làm gì thay vào
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
