@@ -279,4 +279,5 @@ tags: [chu-de]
 - [[Chỉ có một cặp tạ đơn, tập cả người trong 8 tuần]]: mua cặp nào, hai buổi xen kẽ, lịch 8 tuần, hết tạ nặng thì làm gì
 - [[Tập khi chỉ có 20 phút mỗi ngày, lịch cả tuần]]: lịch 7 ngày, buổi tạ 20 phút, tiến lên trong 8 tuần
 - [[Khởi động riêng cho từng buổi, ngực, lưng, chân trong 6 phút]]: khung 6 phút, mẫu cho từng buổi, bao nhiêu hiệp nhẹ
+- [[Tập gym một mình cho an toàn, khung chặn và cách thoát tạ]]: đặt thanh chặn ở đâu, thoát tạ ra sao, bài nào để hôm có người
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
