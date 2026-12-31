@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Óc chó, hạnh nhân, hạt điều, mắc ca, ăn mỗi ngày bao nhiêu
-2. Giày cao gót, giày mũi nhọn và đau bàn chân, đau gối
-3. Bắt chéo chân, ngồi lệch một bên và những kiểu ngồi hay gặp
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Giày cao gót, giày mũi nhọn và đau bàn chân, đau gối
+2. Bàn chải điện, kem than hoạt tính và miếng trắng răng, có đáng mua không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -893,3 +892,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Rửa tay, nước rửa tay khô và khăn lau, rửa sao cho đúng]] (11 bài báo mới)
 - 31/12/2026: [[Thớt, dao, đũa và miếng rửa chén, giữ bếp sạch sao cho đúng]] (7 bài báo mới)
 - 31/12/2026: [[Trái gấc, dầu gấc và xôi gấc, bổ mắt tới đâu]] (6 bài báo mới)
+- 31/12/2026: [[Óc chó, hạnh nhân, hạt điều, mắc ca, ăn mỗi ngày bao nhiêu]] (6 bài báo mới)

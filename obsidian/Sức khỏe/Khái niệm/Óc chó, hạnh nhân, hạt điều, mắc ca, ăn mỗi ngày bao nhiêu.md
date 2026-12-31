@@ -1,0 +1,83 @@
+---
+tags: [khai-niem, dinh-duong]
+---
+# Óc chó, hạnh nhân, hạt điều, mắc ca, ăn mỗi ngày bao nhiêu
+
+**Một nắm nhỏ, khoảng 25–30 g mỗi ngày, loại nào cũng được, không muối không đường.** Hạt đắt tiền không hơn hẳn đậu phộng. Lợi rõ nhất khi hạt **thay cho** bánh kẹo.
+
+Thuộc [[Chủ đề - Ăn uống]]
+
+> **Gọi 115 ngay** nếu sau khi ăn hạt mà sưng môi, lưỡi, khó thở, nổi mề đay khắp người, choáng. Trẻ hóc hạt, ho sặc, tím tái: vỗ lưng ấn ngực và gọi 115.
+
+## Mỗi loại có gì hay
+
+Số dưới là **ước tính** cho 28 g, khoảng một nắm nhỏ.
+
+| Hạt | Khoảng bao nhiêu hạt | Điểm nổi bật |
+|---|---|---|
+| **Óc chó** | 7 nhân nguyên | Nhiều omega-3 thực vật nhất |
+| **Hạnh nhân** | 23 | Nhiều vitamin E, chất xơ, đạm |
+| **Hạt điều** | 16–18 | Trồng ở Việt Nam, nhiều magie, ít xơ hơn |
+| **Mắc ca** | 10–12 | Béo nhất, ít đạm nhất |
+| **Hạt dẻ cười** | 49 | Có vỏ nên ăn chậm hơn |
+| **Đậu phộng** | 1 nắm | Rẻ nhất, nhiều đạm nhất |
+
+## Nghiên cứu nói gì
+
+- **Sống lâu, tim mạch:** mỗi 28 g hạt mỗi ngày đi cùng bệnh mạch vành thấp hơn 29%, tử vong thấp hơn 22%. **Đậu phộng cũng tương tự** ([[Nuts and Mortality Dose-Response (Aune 2016)]]). Đây là quan sát.
+- **Mỡ máu:** gom 139 thử nghiệm thấy LDL và triglyceride giảm, nhưng độ chắc cho LDL rất thấp ([[Tree Nuts, Peanuts and Heart Risk Trials (Houston 2023)]]).
+- **Óc chó:** LDL giảm khoảng **5,7 mg/dL**. Có thật nhưng nhỏ, không thay được thuốc mỡ máu ([[Walnuts and Blood Fats, 49 Trials (Mashayekhi 2026)]]).
+- **Mắc ca:** 35 người ăn 8 tuần, không tăng cân, mỡ máu chưa giảm rõ ([[Macadamia Nuts for Eight Weeks (Jones 2023)]]).
+- **Bổ não vì óc chó giống não:** **chưa tìm thấy** bằng chứng trong các bài đã đọc.
+
+## Ăn hạt có mập không
+
+- 105 thử nghiệm: **không** ([[Which Nut for Waist and Weight (Fernandez-Rodriguez 2021)]], [[Nuts and Weight Meta-Analysis (Nishi 2021)]]).
+- Khi đang giảm cân, thêm 30 g hạt điều mỗi ngày không làm giảm mỡ kém đi ([[Cashews While Losing Weight (Meneguelli 2024)]]).
+- Một lý do: cơ thể **không hấp thu hết**. Hạt điều cho ít calo hơn nhãn khoảng 16% ([[Real Calories in Cashews (Baer 2018)]]).
+- Nhưng ngồi xem phim ăn hết hũ 300 g thì vẫn là **hơn 1.500 kcal**.
+
+## Chọn và cất
+
+1. Mua loại **còn nguyên hạt, rang mộc hoặc sống**, ít hoặc không muối.
+2. Tránh loại tẩm đường, bơ, phô mai, wasabi ăn mỗi ngày.
+3. **Mốc, đắng, hôi dầu thì bỏ cả gói.** Mốc có thể chứa aflatoxin hại gan, rang không hết.
+4. Loại xay sẵn và đựng bao vải dễ nhiễm hơn, đựng hũ thủy tinh ít nhất ([[Aflatoxin in Imported Nuts (Osaili 2023)]]).
+5. Đậy kín, để **ngăn mát**. Óc chó mau hôi dầu nhất.
+
+## Ăn lúc nào cho tiện
+
+- Chia sẵn từng hũ nhỏ 25–30 g.
+- Xế chiều đói: 1 nắm hạt với 1 trái cây.
+- Rắc vào sữa chua, yến mạch, gỏi.
+- Ngày Tết: hạt không muối thay cho mứt.
+
+## Ai nên cẩn thận
+
+- **Dị ứng hạt hoặc đậu phộng:** tránh hẳn, đọc nhãn.
+- **Trẻ dưới 5 tuổi:** không ăn hạt nguyên vì dễ hóc. Dùng bơ hạt phết mỏng.
+- **Bệnh thận, sỏi thận oxalat:** hỏi bác sĩ, hạnh nhân và hạt điều nhiều oxalat.
+- Bụng yếu: bắt đầu nửa nắm.
+
+## Quan hệ
+
+- **Đậu và hạt nói chung** xem [[Đậu, đậu phụ và các loại hạt]]
+- **Bơ đậu phộng** xem [[Bơ, phô mai và bơ đậu phộng]]
+- **Hạt Brazil** xem [[Selen trong cá, trứng, hạt Brazil, thiếu và thừa]]
+- **Hạt ngày Tết** xem [[Trái cây sấy, mứt, hạt rang và khay bánh kẹo]]
+
+## Bài báo
+
+- [[Tree Nuts, Peanuts and Heart Risk Trials (Houston 2023)]]
+- [[Walnuts and Blood Fats, 49 Trials (Mashayekhi 2026)]]
+- [[Macadamia Nuts for Eight Weeks (Jones 2023)]]
+- [[Real Calories in Cashews (Baer 2018)]]
+- [[Cashews While Losing Weight (Meneguelli 2024)]]
+- [[Which Nut for Waist and Weight (Fernandez-Rodriguez 2021)]]
+- [[Nuts and Mortality Dose-Response (Aune 2016)]]
+- [[Nuts and Weight Meta-Analysis (Nishi 2021)]]
+- [[Aflatoxin in Imported Nuts (Osaili 2023)]]
+
+Bảng số hạt và điểm nổi bật, cách cất, và ai nên cẩn thận là kiến thức và lời khuyên chung. Các bài chủ yếu đọc tóm tắt.
+
+## Ghi chú của tôi
