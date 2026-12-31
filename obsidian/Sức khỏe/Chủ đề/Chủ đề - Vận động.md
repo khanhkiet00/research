@@ -198,4 +198,5 @@ tags: [chu-de]
 - [[Nhảy dây đúng cách và lịch tập nhảy dây 6 tuần]]: nhảy thấp, chụm chân, 20 giây nhảy 40 giây nghỉ, tăng dần
 - [[Tập chân tại nhà không tạ và lịch 8 tuần]]: khó dần từ hai chân sang một chân, 2 buổi mỗi tuần, 25 phút
 - [[Tập lưng, vai và tay tại nhà không cần xà]]: hít đất cho phần đẩy, dây hoặc balo cho phần kéo, kéo ít nhất bằng đẩy
+- [[Tập hông, lưng trên và vai cho đỡ cứng mỗi ngày]]: 8 phút cử động đủ tầm mỗi ngày, thêm tập cơ thì hơn chỉ giãn
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
