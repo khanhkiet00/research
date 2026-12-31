@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bước lên bục, leo cầu thang tại chỗ và step
 2. Kẹt xe, chờ đợi và giữ bình tĩnh khi đi đường
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Sầu riêng, mãng cầu, sa-kê và trái cây béo, bột
+4. Nằm đẩy ngực (bench press) cho đúng và không đau vai
+5. Nằm võng, ngủ ghế và ngủ ngồi
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
