@@ -103,4 +103,5 @@ tags: [chu-de]
 - [[Tối chủ nhật bồn chồn và vào tuần mới nhẹ nhàng]]: chốt việc chiều thứ sáu, lịch chủ nhật, sáng thứ hai dễ hơn
 - [[Cầu toàn, so sánh mình với người khác và tử tế với bản thân]]: tập đủ tốt, đổi câu tự mắng, bớt so sánh
 - [[Mệt đầu óc vì chọn lựa nhiều và cách làm nhẹ một ngày]]: quyết sẵn việc lặp lại, năm bước chọn, một ngày nhẹ đầu
+- [[Vừa làm vừa học buổi tối, ăn ngủ sao cho nổi]]: tính giờ trước khi đăng ký, ngày có lớp tối, học ít giờ mà vào
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

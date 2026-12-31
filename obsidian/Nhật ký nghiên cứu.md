@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Vừa làm vừa học buổi tối, ăn ngủ sao cho nổi
-2. Đi chơi, đi ăn một mình và tận hưởng thời gian riêng
-3. Mì xào, bún xào, phở xào và món xào chua ngọt
-4. Biết nói không, đặt giới hạn và giữ thời gian cho mình
-5. Tập kéo, gập khi lưng mỏi, chọn bài thay thế nhẹ lưng
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đi chơi, đi ăn một mình và tận hưởng thời gian riêng
+2. Mì xào, bún xào, phở xào và món xào chua ngọt
+3. Biết nói không, đặt giới hạn và giữ thời gian cho mình
+4. Tập kéo, gập khi lưng mỏi, chọn bài thay thế nhẹ lưng
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -706,3 +705,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Kho quẹt, rau củ luộc và các món chấm]] (5 bài báo mới)
 - 31/12/2026: [[Mệt đầu óc vì chọn lựa nhiều và cách làm nhẹ một ngày]] (7 bài báo mới)
 - 31/12/2026: [[Chia giai đoạn tập trong năm, lúc tăng cơ, lúc giữ sức]] (4 bài báo mới)
+- 31/12/2026: [[Vừa làm vừa học buổi tối, ăn ngủ sao cho nổi]] (7 bài báo mới)
