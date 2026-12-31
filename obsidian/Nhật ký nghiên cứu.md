@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Giãn cơ sau khi ngồi và sau buổi tập, bao lâu là đủ
 2. Nghỉ lễ dài ngày mà không đảo lộn ăn ngủ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bún bò, bún riêu, bò kho và món nước đậm đà
+4. Tập vai to, lưng rộng cho người vai hẹp
+5. Ngủ nướng, nằm lì trên giường và cách ra khỏi giường
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
