@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nhung hươu và viên bổ thận, bổ xương khớp, có đáng tiền không
-2. Mủ trôm, hạt đười ươi và đồ uống giải nhiệt, lợi gì
-3. Thảm tập, thảm yoga, chọn sao và giữ sạch thế nào
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Mủ trôm, hạt đười ươi và đồ uống giải nhiệt, lợi gì
+2. Thảm tập, thảm yoga, chọn sao và giữ sạch thế nào
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -905,3 +904,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[BCAA, EAA và glutamine, uống có tăng cơ và đỡ mỏi không]] (8 bài báo mới)
 - 31/12/2026: [[CoQ10 cho tim, cơ bắp và người uống statin, có đáng mua không]] (8 bài báo mới)
 - 31/12/2026: [[Củ đậu, củ năng và rau củ giòn mát, bổ gì]] (7 bài báo mới)
+- 31/12/2026: [[Nhung hươu và viên bổ thận, có đáng tiền không]] (7 bài báo mới)
