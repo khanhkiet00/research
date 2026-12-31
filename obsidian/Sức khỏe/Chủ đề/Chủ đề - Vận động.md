@@ -340,4 +340,5 @@ tags: [chu-de]
 - [[Parkour và múa cột cho người mới, tập sao cho an toàn]]: học tiếp đất và siết bả vai trước, tập thấp trước khi tập cao
 - [[Yoga nóng (hot yoga), có hơn yoga thường không]]: không đốt thêm calo, coi chừng sốc nhiệt và uống quá nhiều nước
 - [[Trượt băng và đấu kiếm cho người mới, lợi gì và coi chừng gì]]: trượt băng phải đội mũ, đeo bảo vệ cổ tay, đấu kiếm coi chừng quá tải gối
+- [[Dù lượn, đu dây zipline và trò mạo hiểm khi du lịch, đi sao cho an toàn]]: chọn nơi có phép, gió mạnh thì hủy, đang đau lưng thì đừng chơi
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

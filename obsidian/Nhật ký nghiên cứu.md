@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dù lượn, đu dây zipline và trò mạo hiểm khi du lịch, đi sao cho an toàn
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -989,3 +988,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Ăn bằng tay, ăn bốc, có hại hay có lợi]] (3 bài báo mới)
 - 01/01/2027: [[Ergothioneine và carnosine, viên chống oxy hóa mới, có đáng uống không]] (5 bài báo mới)
 - 01/01/2027: [[Dầu sachi, dầu lanh và dầu hạt giàu omega-3, chọn sao cho đúng]] (4 bài báo mới)
+- 01/01/2027: [[Dù lượn, đu dây zipline và trò mạo hiểm khi du lịch, đi sao cho an toàn]] (5 bài báo mới)
