@@ -328,4 +328,5 @@ tags: [chu-de]
 - [[Thảm tập, thảm yoga, chọn sao và giữ sạch thế nào]]: dày 4–6 mm cho người mới, lau và để khô rồi mới cuộn
 - [[Gel năng lượng và tinh bột khi chạy, đạp xe dài, ăn bao nhiêu]]: dưới 75 phút chỉ cần nước, 1,5–2,5 giờ thì 30–60 g mỗi giờ
 - [[Mặt nạ tập thở và phòng tập thiếu oxy, có đáng tiền không]]: không hơn tập thường, chỉ làm khó thở và yếu đi trong buổi
+- [[Tạ đeo cổ chân, cổ tay khi đi bộ và tập, lợi gì và coi chừng gì]]: để tập chậm từng động tác, không đeo khi chạy hay cả ngày
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

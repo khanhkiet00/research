@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tạ đeo cổ chân, cổ tay khi đi bộ và tập, lợi gì và coi chừng gì
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -911,3 +910,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Gel năng lượng và tinh bột khi chạy, đạp xe dài, ăn bao nhiêu]] (6 bài báo mới)
 - 31/12/2026: [[Baking soda trước buổi tập, có giúp tập khỏe hơn không]] (8 bài báo mới)
 - 31/12/2026: [[Mặt nạ tập thở và phòng tập thiếu oxy, có đáng tiền không]] (8 bài báo mới)
+- 31/12/2026: [[Tạ đeo cổ chân, cổ tay khi đi bộ và tập, lợi gì và coi chừng gì]] (7 bài báo mới)
