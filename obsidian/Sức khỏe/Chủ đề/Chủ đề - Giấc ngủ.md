@@ -41,6 +41,7 @@ tags: [chu-de]
 - [[Vợ chồng ngủ chung, ngủ riêng và lệch giờ ngủ]]: hai chăn riêng, đừng vào giường đúng lúc người kia sắp ngủ
 - [[Ngủ khi bị đau lưng, đau vai và tư thế nằm]]: kê gối theo chỗ đau, cách ra khỏi giường
 - [[Thở bằng mũi, thở bằng miệng khi ngủ và khi tập]]: đừng dán miệng, thông mũi trước
+- [[Đồng hồ thông minh đo giấc ngủ và nhịp tim, tin tới đâu]]: số nào tin được, khi nào nên tháo ra
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.
