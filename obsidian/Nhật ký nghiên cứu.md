@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dừa, mè, đậu phộng và chất béo trong món Việt
-2. Hàng xóm, tiếng ồn khu trọ và sống chung đông người
-3. Tập với bóng, vòng lắc eo và dụng cụ rẻ tiền
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hàng xóm, tiếng ồn khu trọ và sống chung đông người
+2. Tập với bóng, vòng lắc eo và dụng cụ rẻ tiền
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -469,3 +468,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Khói nhang, khói bếp và thông gió trong nhà]] (14 bài báo mới)
 - 31/12/2026: [[Muỗi, diệt muỗi và ngủ mùng an toàn]] (15 bài báo mới)
 - 31/12/2026: [[Câu cá, chụp ảnh và thú vui ngoài trời nhẹ nhàng]] (12 bài báo mới)
+- 31/12/2026: [[Dừa, mè, đậu phộng và chất béo trong món Việt]] (8 bài báo mới)
