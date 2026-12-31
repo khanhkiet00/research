@@ -210,4 +210,5 @@ tags: [chu-de]
 - [[Trẻ sốt, sốt co giật và cách hạ sốt tại nhà]]: co giật thì đặt nằm nghiêng, xem đồng hồ, không nhét gì vào miệng, từ 5 phút gọi 115; hạ sốt để con dễ chịu.
 - [[Trẻ nói ngọng và tập phát âm ở nhà]]: 4 tuổi mà người lạ không hiểu được một nửa thì đi đánh giá; nói mẫu lại cho đúng, không nhại, không chê.
 - [[Trẻ đau tai, viêm tai giữa và nghe kém]]: giảm đau trước, hỏi bác sĩ có theo dõi 2–3 ngày được không; sưng sau tai thì cấp cứu; hay hỏi lại, mở tivi to thì đo thính lực.
+- [[Bé sinh non, bú, tăng cân và vận động]]: ấp da kề da nhiều giờ mỗi ngày, theo dõi cân, tính tuổi hiệu chỉnh, không bỏ lịch khám mắt.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
