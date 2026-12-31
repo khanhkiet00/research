@@ -29,6 +29,7 @@ tags: [chu-de]
 - [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]: nếp 20–30 phút giống nhau mỗi tối, ngủ trưa sớm, tắt màn hình trước một giờ
 - [[Mồ hôi trộm, nóng trong người và ngủ hay tỉnh giữa đêm]]: thường do phòng nóng, rượu, stress; kèm sốt, sụt cân, ho lâu thì đi khám
 - [[Uống trà, cà phê buổi chiều và giấc ngủ của người đi làm]]: ngủ 23 giờ thì ly cà phê cuối trước 14 giờ, chiều uống trà nhạt
+- [[Đi ngủ sớm hơn 30 phút, cách dời giờ ngủ từ từ]]: dời 15 phút mỗi tuần, giữ giờ dậy, cất điện thoại trước 30 phút
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.
