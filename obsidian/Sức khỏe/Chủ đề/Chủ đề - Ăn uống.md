@@ -343,6 +343,7 @@ tags: [chu-de]
 - [[Vừa ăn vừa xem điện thoại, có làm ăn nhiều hơn không]]: thêm một chút, rõ nhất ở bữa sau, nên múc sẵn phần ăn
 - [[BCAA, EAA và glutamine, uống có tăng cơ và đỡ mỏi không]]: ăn đủ đạm thì không cần, BCAA chỉ có thể bớt đau cơ
 - [[CoQ10 cho tim, cơ bắp và người uống statin, có đáng mua không]]: người khỏe không cần, đau cơ do statin thì bằng chứng trái nhau
+- [[Củ đậu, củ năng và rau củ giòn mát, bổ gì]]: ít calo, chỉ ăn củ vì hạt củ đậu có độc, củ năng nên nấu chín
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
