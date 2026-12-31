@@ -145,6 +145,7 @@ tags: [chu-de]
 - [[Nhai kẹo cao su, nhai kỹ và sức khỏe hàm]]: kẹo cao su lợi gì, có làm đẹp hàm không
 - [[Lẩu, món cuốn và rau sống sao cho lành]]: đũa sống đũa chín, nước lẩu, rửa rau, sán lá gan
 - [[Bánh tráng, xôi và quà vặt vỉa hè]]: chọn món nào, nhìn quán trong 30 giây, xôi và đường huyết
+- [[Khô, mắm và thực phẩm ướp muối phơi khô]]: ăn bao nhiêu, bớt mặn, mua và cất
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Khô, mắm và thực phẩm ướp muối phơi khô
-2. Tập cổ, cẳng tay và nhóm cơ hay bỏ quên
-3. Tiếng cười, lòng biết ơn và làm việc thiện
-4. Gỏi, nộm, salad và nước trộn
-5. Hồi hộp trước khi thi đấu, thuyết trình và cách bình tĩnh
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập cổ, cẳng tay và nhóm cơ hay bỏ quên
+2. Tiếng cười, lòng biết ơn và làm việc thiện
+3. Gỏi, nộm, salad và nước trộn
+4. Hồi hộp trước khi thi đấu, thuyết trình và cách bình tĩnh
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -430,3 +429,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Sống chung nhiều thế hệ, ông bà chăm cháu]] (15 bài báo mới)
 - 31/12/2026: [[Lo lắng về bệnh và tra bệnh trên mạng]] (14 bài báo mới)
 - 31/12/2026: [[Quần áo tập, đồ lót và áo ngực thể thao]] (15 bài báo mới)
+- 31/12/2026: [[Khô, mắm và thực phẩm ướp muối phơi khô]] (12 bài báo mới)
