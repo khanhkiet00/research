@@ -58,6 +58,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Răng** xem [[Răng miệng và ăn uống]]
 - **Nhịp tập** xem [[Nhịp tim khi tập và zone 2]]
 
+- Tim bẩm sinh hay gặp ở: [[Trẻ có hội chứng Down, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Valve Disease in Athletes (Petek 2021)]]

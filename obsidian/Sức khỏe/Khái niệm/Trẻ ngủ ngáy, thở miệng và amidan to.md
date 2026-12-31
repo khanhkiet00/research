@@ -64,6 +64,8 @@ Sau mổ: đau họng khoảng 1–2 tuần, uống giảm đau đều theo đơ
 - [[Đái dầm, bỏ tã và tập đi vệ sinh cho trẻ]], [[Trẻ đau đầu, ngủ, uống nước và màn hình]], [[Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày]]
 - [[Trẻ đau tai, viêm tai giữa và nghe kém]], [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]
 
+- Rất hay gặp ở: [[Trẻ có hội chứng Down, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Tonsil Surgery or Waiting, CHAT Trial (Marcus 2013)]]

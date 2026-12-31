@@ -362,4 +362,5 @@ tags: [chu-de]
 - [[Nằm sấp, lẫy, bò, tập đi và vận động của bé dưới 2 tuổi]]: chơi sàn và nằm sấp khi thức, ngủ thì nằm ngửa; không cần xe tập đi; 18 tháng chưa tự đi thì khám.
 - [[Trẻ hen, khò khè và chơi thể thao]]: hen ổn thì chơi như bạn bè; thuốc phòng đều, xịt đúng cách qua buồng đệm, thuốc cắt cơn để ngay ở sân.
 - [[Trẻ đi nhón chân, chân vòng kiềng và khi nào cần khám]]: phần lớn tự hết; đau, lệch một bên hoặc nặng dần thì đi khám.
+- [[Trẻ có hội chứng Down, ăn uống và vận động]]: tập sớm giúp thăng bằng; khám tim, tuyến giáp, giấc ngủ đều; hỏi bác sĩ trước khi nhào lộn, bạt nhún.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
