@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Mền nặng, đồ ngủ và mang vớ khi ngủ, có giúp ngủ ngon không
-2. Hoa đậu biếc, lá cẩm và màu thực phẩm từ cây, an toàn tới đâu
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hoa đậu biếc, lá cẩm và màu thực phẩm từ cây, an toàn tới đâu
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -872,3 +871,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Lá vối, diệp hạ châu và xạ đen, uống hằng ngày có nên không]] (5 bài báo mới)
 - 31/12/2026: [[Trà táo đỏ, kỷ tử và long nhãn, uống hằng ngày được không]] (5 bài báo mới)
 - 31/12/2026: [[Kẹo dẻo vitamin và viên sủi, có nên dùng hằng ngày không]] (7 bài báo mới)
+- 31/12/2026: [[Mền nặng, đồ ngủ và mang vớ khi ngủ, có giúp ngủ ngon không]] (5 bài báo mới)
