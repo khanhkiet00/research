@@ -351,4 +351,5 @@ tags: [chu-de]
 - [[Sấm sét, mưa dông khi ở ngoài trời]]: Nghe sấm thì vào nhà hoặc ô tô kín, chờ 30 phút sau tiếng sấm cuối. Đừng trú dưới cây.
 - [[Trẻ em tập tạ và chơi thể thao năng khiếu]]: Tập tạ có người kèm chưa thấy làm lùn. Đừng chuyên một môn quá sớm, mỗi tuần có 1–2 ngày nghỉ.
 - [[Nghỉ hè của trẻ, giữ giờ ngủ, vận động và cân nặng]]: Hè giữ ba mốc mỗi ngày: giờ dậy, giờ ra ngoài chơi, giờ tắt màn hình.
+- [[Đi chơi xa cùng con nhỏ, ô tô và máy bay]]: ngồi ghế đúng cỡ, không để trẻ một mình trong xe
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
