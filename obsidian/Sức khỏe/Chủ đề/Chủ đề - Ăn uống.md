@@ -178,6 +178,7 @@ tags: [chu-de]
 - [[Khổ qua, măng, hoa chuối và món rau đắng, chát]]: măng tươi luộc 30 phút bỏ nước; khổ qua là món ăn, không thay thuốc
 - [[Đu đủ, ổi, thanh long và trái cây nhiều xơ]]: ăn nguyên miếng, ổi nhiều xơ và vitamin C nhất trong ba loại
 - [[Dưa hấu, nhãn, vải, chôm chôm và trái cây theo mùa]]: ăn theo phần; trẻ không ăn vải thay bữa tối; rửa vỏ dưa trước khi cắt
+- [[Cá nước ngọt, cá hộp và cách kho, chiên, hấp]]: cá đồng ít béo, cá mòi hộp nhiều omega-3; hấp hơn chiên; không ăn gỏi cá nước ngọt
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
