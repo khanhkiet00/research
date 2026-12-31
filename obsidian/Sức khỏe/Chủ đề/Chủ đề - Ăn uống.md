@@ -366,6 +366,7 @@ tags: [chu-de]
 - [[Cam thảo, trà và kẹo, vì sao làm tăng huyết áp]]: uống hằng ngày có thể tăng huyết áp và tụt kali
 - [[Hà thủ ô, có đen tóc không và hại gan ra sao]]: đen lông mới thấy ở chuột, hại gan ở người là có thật
 - [[Viên bền tĩnh mạch diosmin và hạt dẻ ngựa, có đỡ nặng chân không]]: có thể bớt nặng chân chút ít, không làm mất gân xanh
+- [[Đương quy và ích mẫu, có điều hòa kinh nguyệt không]]: chưa có bằng chứng tốt, trễ kinh thì thử thai trước
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
