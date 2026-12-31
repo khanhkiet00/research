@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Sữa chua, kim chi, dưa muối và món lên men
 2. Đi xem phim, bảo tàng, lễ hội và đời sống văn hóa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập chùng chân (lunge), split squat cho mông và đùi
+4. Cơm gà, cơm niêu, cơm cháy và món cơm ngoài quán
+5. Dã ngoại, picnic và cuối tuần ngoài trời cùng gia đình
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
