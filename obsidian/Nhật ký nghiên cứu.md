@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Dạy trẻ về cơ thể, vùng riêng tư và cách tự bảo vệ
 2. Tập xe đạp cho trẻ và đi xe đạp an toàn
 3. Con có điện thoại riêng và dùng mạng xã hội
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Viết tay, cầm bút và thuận tay trái ở trẻ
+5. Bé trai dậy thì, vệ sinh và những điều nên biết
+6. Vàng da sơ sinh và những tuần đầu của bé
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
