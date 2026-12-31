@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Khô, mắm và thực phẩm ướp muối phơi khô
 2. Tập cổ, cẳng tay và nhóm cơ hay bỏ quên
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tiếng cười, lòng biết ơn và làm việc thiện
+4. Đậu hũ, tàu hũ, tempeh và món chay quen thuộc
+5. Tập kéo giãn và thả lỏng trước khi thi đấu, xử lý hồi hộp
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
