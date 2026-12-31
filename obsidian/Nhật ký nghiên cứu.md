@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Mì Ý, nui và món Tây nấu tại nhà
 2. Cầm điện thoại khi vừa dậy và nếp buổi sáng yên tĩnh
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập ngực trên, hít đất dốc và ép ngực
+4. Rau dền, mồng tơi, rau ngót và canh rau mỗi ngày
+5. Tha thứ, xin lỗi và buông chuyện cũ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
