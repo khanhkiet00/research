@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tuần xả tải (deload), khi nào nên tập nhẹ lại
-2. Bánh chưng, bánh tét, bánh ít và món nếp
-3. Mang cơm nhà, giữ sức khi đi công trình và làm ngoài trời
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bánh chưng, bánh tét, bánh ít và món nếp
+2. Mang cơm nhà, giữ sức khi đi công trình và làm ngoài trời
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -658,3 +657,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập gập hông (hip hinge), good morning cho lưng và mông]] (5 bài báo mới)
 - 31/12/2026: [[Trồng nếp sống mới trong 30 ngày cho người mới bắt đầu]] (5 bài báo mới)
 - 31/12/2026: [[Món nhậu, mồi lai rai và cách ăn đỡ hại]] (3 bài báo mới)
+- 31/12/2026: [[Tuần xả tải (deload), khi nào nên tập nhẹ lại]] (2 bài báo mới)
