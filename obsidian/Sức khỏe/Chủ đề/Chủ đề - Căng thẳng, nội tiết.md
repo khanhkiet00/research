@@ -71,4 +71,5 @@ tags: [chu-de]
 - [[Mắt kính, đèn học và chỗ ngồi học ở nhà]]: kính đúng độ, sáng cả phòng, bàn ghế vừa người, nghỉ sau 30–40 phút
 - [[Tủ thuốc gia đình, hạn dùng và bỏ thuốc cũ]]: khô, mát, có khóa, không để phòng tắm, dọn mỗi 6 tháng, không trữ kháng sinh
 - [[Hay quên, đãng trí và nếp sống giúp nhớ tốt]]: hay quên ở người trẻ thường đi cùng ngủ kém, căng thẳng; đặt nhắc việc là cách tốt
+- [[Tối về mệt, nếp nghỉ ngơi sau giờ làm]]: dứt khỏi việc, vận động nhẹ, buổi tối mẫu
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
