@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập bơi cho người lớn mới học
 2. Cà phê sữa đá, sữa đặc và cách uống bớt ngọt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cơm chiên, cơm rang và cách dùng cơm nguội
+4. Giãn cơ sau khi ngồi và sau buổi tập, bao lâu là đủ
+5. Nghỉ lễ dài ngày mà không đảo lộn ăn ngủ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 

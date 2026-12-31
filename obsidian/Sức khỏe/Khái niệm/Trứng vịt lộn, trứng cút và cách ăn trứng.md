@@ -30,7 +30,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Theo dõi lâu năm:** kết quả lẫn lộn. Gộp 2,8 triệu người, mỗi quả thêm mỗi ngày **không** đi cùng tử vong tim mạch, nhưng đi cùng mất sớm nói chung cao hơn 7%.
 - **Đột quỵ:** 1–4 quả mỗi tuần đi cùng ít đột quỵ hơn, trên 10 quả thì nhiều hơn.
 - **Tiểu đường típ 2:** một số nghiên cứu thấy ăn nhiều trứng đi cùng bệnh tim.
-- Hai bài khen trứng nhất do **ngành trứng tài trợ**.
+- Hai bài tổng quan bên dưới (Carter, Myers) có tiền từ **ngành trứng**, nên đọc dè dặt.
 
 ## Ai ăn bao nhiêu
 
