@@ -213,4 +213,5 @@ tags: [chu-de]
 - [[Kết hợp cardio và tạ trong một tuần để giảm mỡ]]: tập cả hai giảm mỡ ngang cardio, giữ cơ ngang tạ; lịch 3 và 5 ngày
 - [[Tập mông tại nhà và hip thrust cho đúng]]: sáu bậc từ cầu mông tới đẩy hông; mỏi đùi hay mỏi lưng thì sửa sao
 - [[Tập bơi cho người lớn mới học]]: thở, nổi, lướt rồi mới bơi; 12 buổi mẫu, cách vượt nỗi sợ nước
+- [[Giãn cơ sau khi ngồi và sau buổi tập, bao lâu là đủ]]: giãn để dẻo, không phải để bớt đau cơ; liều cho người bận
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

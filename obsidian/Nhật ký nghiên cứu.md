@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Giãn cơ sau khi ngồi và sau buổi tập, bao lâu là đủ
-2. Nghỉ lễ dài ngày mà không đảo lộn ăn ngủ
-3. Bún bò, bún riêu, bò kho và món nước đậm đà
-4. Tập vai to, lưng rộng cho người vai hẹp
-5. Ngủ nướng, nằm lì trên giường và cách ra khỏi giường
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nghỉ lễ dài ngày mà không đảo lộn ăn ngủ
+2. Bún bò, bún riêu, bò kho và món nước đậm đà
+3. Tập vai to, lưng rộng cho người vai hẹp
+4. Ngủ nướng, nằm lì trên giường và cách ra khỏi giường
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -538,3 +537,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập bơi cho người lớn mới học]] (9 bài báo mới)
 - 31/12/2026: [[Cà phê sữa đá, sữa đặc và cách uống bớt ngọt]] (6 bài báo mới)
 - 31/12/2026: [[Cơm chiên, cơm rang và cách dùng cơm nguội]] (5 bài báo mới)
+- 31/12/2026: [[Giãn cơ sau khi ngồi và sau buổi tập, bao lâu là đủ]] (6 bài báo mới)
