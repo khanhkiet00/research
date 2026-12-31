@@ -231,4 +231,5 @@ tags: [chu-de]
 - [[Tập khớp cổ chân, bàn chân và bật nhẹ cho dẻo dai]]: tự đo cổ chân, bài 8 phút, khi nào thêm bật
 - [[Bố trí bếp, rửa chén, lau nhà sao cho đỡ đau lưng]]: bếp cao bao nhiêu, cách làm từng việc, chia lịch
 - [[Xách tạ đi bộ, đẩy và kéo tạ nặng]]: các kiểu xách, bắt đầu bao nhiêu kg, làm ở nhà
+- [[Tập với dây treo (TRX) tại nhà và ngoài công viên]]: treo ở đâu cho chắc, sáu bài, lịch 6 tuần
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
