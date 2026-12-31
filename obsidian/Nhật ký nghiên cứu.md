@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập hông, lưng trên và vai cho đỡ cứng mỗi ngày
 2. Chuẩn bị bữa sáng nhanh trong 10 phút
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Ăn uống cho học sinh tiểu học và hộp cơm mang đi học
+4. Tập thể dục cùng con và trò chơi vận động trong nhà
+5. Uống trà, cà phê buổi chiều và giấc ngủ của người đi làm
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
