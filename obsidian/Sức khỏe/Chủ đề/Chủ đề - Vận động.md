@@ -317,4 +317,5 @@ tags: [chu-de]
 - [[Giác hơi, cạo gió và châm cứu cho đau cơ, lợi tới đâu]]: đỡ đau ít và ngắn hạn, tránh trích máu
 - [[Đèn đỏ và đèn hồng ngoại cho cơ và đau, có tác dụng không]]: bớt đau một ít, không cần mua
 - [[Vòng từ, đá phong thủy và miếng dán giảm đau, có tác dụng không]]: vòng từ không hơn vòng giả, tránh vòng "ion âm"
+- [[Xe đạp điện và đạp xe đi làm, có tính là vận động không]]: loại phải đạp thì có, loại vặn ga thì không
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
