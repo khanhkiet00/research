@@ -251,6 +251,7 @@ tags: [chu-de]
 - [[Rau má, atiso, nhân trần và nước mát giải nhiệt]]: loại nào có gì, "nóng trong người", uống sao cho lành
 - [[Bánh hỏi, bánh ướt, gỏi cuốn và món cuốn nguội]]: so món, so nước chấm, cuốn sao cho no lâu, giữ cho lành
 - [[Yến sào, súp cua, súp bắp và món súp đặc]]: yến có gì, đạm theo tiền, nấu súp cua lành hơn
+- [[Bánh flan, rau câu, kem chuối và món lạnh tự làm]]: so từng món, công thức bớt ngọt, giữ an toàn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
