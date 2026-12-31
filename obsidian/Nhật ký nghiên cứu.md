@@ -11,8 +11,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Ăn một mình, ăn khi buồn miệng và bữa xế chiều
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+2. Tự đo thể lực tại nhà theo tuổi, bài thử và cách đọc kết quả
+3. Chà bông, xúc xích, thịt nguội và món đạm ăn liền
+4. Tham gia câu lạc bộ, làm tình nguyện và có nhóm để thuộc về
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
