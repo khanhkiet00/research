@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cơm gà, cơm niêu, cơm cháy và món cơm ngoài quán
-2. Dã ngoại, picnic và cuối tuần ngoài trời cùng gia đình
-3. Tập cầu vai, nhún vai và giữ bả vai khỏe
-4. Ngày sinh nhật, họp lớp, liên hoan và giữ nếp ăn ngủ
-5. Tự xoa bóp cổ, vai, tay chân tại nhà
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Dã ngoại, picnic và cuối tuần ngoài trời cùng gia đình
+2. Tập cầu vai, nhún vai và giữ bả vai khỏe
+3. Ngày sinh nhật, họp lớp, liên hoan và giữ nếp ăn ngủ
+4. Tự xoa bóp cổ, vai, tay chân tại nhà
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -628,3 +627,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Sữa chua, kim chi, dưa muối và món lên men]] (2 bài báo mới)
 - 31/12/2026: [[Đi xem phim, bảo tàng, lễ hội và đời sống văn hóa]] (7 bài báo mới)
 - 31/12/2026: [[Tập chùng chân (lunge), split squat cho mông và đùi]] (4 bài báo mới)
+- 31/12/2026: [[Cơm gà, cơm niêu, cơm cháy và món cơm ngoài quán]] (2 bài báo mới)
