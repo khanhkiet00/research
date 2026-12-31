@@ -31,7 +31,7 @@ Số là ước tính. Mức nên giữ là dưới **20 g béo bão hòa** mỗ
 ## Nghiên cứu nói gì, và vì sao trái nhau
 
 - **Nghiêng về mỡ:** hai nghiên cứu ở người Trung Quốc **cao tuổi** thấy nhóm nấu bằng mỡ heo ít chết vì tim, ít suy yếu hơn. Nhưng họ sống ở quê nhiều hơn, chỉ được hỏi **loại dầu chính**, và **tử vong chung không khác**.
-- **Nghiêng về dầu:** theo dõi **521.120 người Mỹ**, thay bơ và bơ thực vật cứng bằng dầu ô liu, dầu cải, dầu bắp đi cùng ít tử vong hơn.
+- **Nghiêng về dầu:** theo dõi **521.120 người Mỹ**, thay bơ và bơ thực vật cứng bằng dầu ô liu, dầu cải, dầu bắp đi cùng ít tử vong hơn. Người có dùng **mỡ heo** tử vong cao hơn khoảng **4%** so với người không dùng, mức chênh nhỏ.
 - **Thử nghiệm:** chín thử nghiệm giảm béo bão hòa **chưa cho thấy rõ** giảm tử vong. Vẫn chưa loại trừ có lợi.
 
 **Chưa tìm thấy** thử nghiệm dài ngày so mỡ heo với dầu thực vật rồi đếm bệnh tim. Ai nói chắc một chiều là **nói quá**.
