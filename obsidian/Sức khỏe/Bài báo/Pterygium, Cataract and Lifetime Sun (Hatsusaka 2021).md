@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Hatsusaka Natsuko và cộng sự
+tac_gia: Hatsusaka N. và cộng sự
 nam: 2021
 pmc: PMC8205177
 da_doc: false
