@@ -176,6 +176,7 @@ tags: [chu-de]
 - [[Đậu bắp, mướp, bí đao và rau quả nhiều nước]]: ít calo, dễ no; bầu bí đắng bất thường thì bỏ
 - [[Khoai môn, củ sen, hạt sen trong bữa ăn]]: tính là tinh bột, nấu chín kỹ, hạt sen chưa được chứng minh chữa mất ngủ
 - [[Khổ qua, măng, hoa chuối và món rau đắng, chát]]: măng tươi luộc 30 phút bỏ nước; khổ qua là món ăn, không thay thuốc
+- [[Đu đủ, ổi, thanh long và trái cây nhiều xơ]]: ăn nguyên miếng, ổi nhiều xơ và vitamin C nhất trong ba loại
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
