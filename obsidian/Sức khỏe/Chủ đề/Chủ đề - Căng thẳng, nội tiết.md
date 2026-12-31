@@ -159,4 +159,5 @@ tags: [chu-de]
 - [[Xếp hình, rubik và tô màu, có thư giãn và luyện trí nhớ không]]: tô màu giúp bớt lo, chưa chứng minh được là luyện trí nhớ
 - [[Hắt hơi, xì mũi và nhịn ho, làm sao cho đúng]]: đừng nín hắt hơi, xì nhẹ từng bên, đang bệnh thì đeo khẩu trang
 - [[Khó chịu vì tiếng nhai, tiếng gõ của người khác, vì sao và làm gì]]: có thật, bật tiếng nền, đổi chỗ, nặng thì trị liệu
+- [[Hôi chân, mồ hôi chân và chọn vớ, giữ chân khô]]: lau khô kẽ chân, thay vớ, cho giày nghỉ một ngày; lòng bàn chân lỗ chỗ thì khám.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
