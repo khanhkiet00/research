@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Thịt kho trứng, dưa giá và món kho để nhiều ngày
 2. Đi chơi xuân, đi bộ hội chợ hoa và giữ sức đầu năm
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập với vòng treo (rings) và parallettes tại nhà
+4. Thịt luộc, gà luộc, cuốn bánh tráng và món luộc
+5. Chăm sóc bàn tay, da tay khô và chai tay khi tập, làm việc nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
