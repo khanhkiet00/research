@@ -24,7 +24,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Răng:** 6 loại vitamin nhai cho trẻ đều chua, pH **2,99 tới 4,77**, phần lớn làm mòn men răng trong phòng thí nghiệm.
 - **Hàm lượng hay sai nhãn:** 23 trên 26 vitamin trẻ em có **mangan nhiều hơn ghi trên nhãn**.
 - **Đường:** mỗi viên thường 1 tới 3 g. Loại không đường ăn nhiều dễ tiêu chảy.
-- Thường **không có sắt**, nên không trị được thiếu máu.
+- Loại kẹo dẻo thường **không có sắt**, nên không trị được thiếu máu.
 
 ## Chọn loại nào nếu cần bổ sung
 
@@ -68,6 +68,6 @@ Thuộc [[Chủ đề - Ăn uống]]
 - [[Manganese in Childrens Multivitamins (Frisbie 2026)]]
 - [[Melatonin Supplement Risks (Nagl 2026)]]
 
-Phần cách chọn, cách dùng, lượng đường mỗi viên và xử trí trẻ ăn nhầm là lời khuyên chung. Các bài chủ yếu đọc tóm tắt. Chưa có số liệu viên sủi bán ở Việt Nam.
+Phần cách chọn, cách dùng, lượng đường mỗi viên, chuyện kẹo dẻo không có sắt và xử trí trẻ ăn nhầm là lời khuyên chung. Các bài chủ yếu đọc tóm tắt. Chưa có số liệu viên sủi bán ở Việt Nam.
 
 ## Ghi chú của tôi
