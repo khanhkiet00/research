@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Kiên nhẫn, chờ kết quả lâu và cách không nản
-2. Pa tê, đồ phết bánh mì và các loại xốt chấm béo
-3. Lạc quan, hy vọng và nhìn chuyện khó cho vừa phải
-4. Gánh tạ trước, goblet squat và chọn kiểu squat hợp mình
-5. Chả cá, cá nướng, cá chiên giòn và cách ăn cá ngoài tiệm
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Pa tê, đồ phết bánh mì và các loại xốt chấm béo
+2. Lạc quan, hy vọng và nhìn chuyện khó cho vừa phải
+3. Gánh tạ trước, goblet squat và chọn kiểu squat hợp mình
+4. Chả cá, cá nướng, cá chiên giòn và cách ăn cá ngoài tiệm
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -748,3 +747,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Khóc, buồn thoáng qua và cách để cảm xúc đi qua]] (7 bài báo mới)
 - 31/12/2026: [[Thịt dê, thịt trâu, thịt cừu và thịt rừng]] (5 bài báo mới)
 - 31/12/2026: [[Hiệp giảm tạ (drop set), nghỉ ngắn trong hiệp và khi nào dùng]] (1 bài báo mới)
+- 31/12/2026: [[Kiên nhẫn, chờ kết quả lâu và cách không nản]] (6 bài báo mới)
