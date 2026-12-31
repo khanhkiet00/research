@@ -42,7 +42,7 @@ Không có một môn tốt nhất cho mọi người. Chọn môn làm được
 
 ## Glucosamine có nên mua không
 
-**Lợi ích rất nhỏ**, thường dưới mức cảm nhận được. Tiền đó dành cho giày tốt hoặc buổi tập có người hướng dẫn thì đáng hơn. Người đang uống thuốc chống đông warfarin không tự dùng.
+**Lợi ích rất nhỏ**, thường dưới mức cảm nhận được. Tiền đó dành cho giày tốt hoặc buổi tập có người hướng dẫn thì đáng hơn. Người đang uống thuốc chống đông warfarin không tự dùng. Xem kỹ hơn ở [[Glucosamine, chondroitin và MSM cho khớp, có đáng uống không]].
 
 ## Khi nào đi khám
 

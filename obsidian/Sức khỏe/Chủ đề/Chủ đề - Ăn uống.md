@@ -295,6 +295,7 @@ tags: [chu-de]
 - [[Xét nghiệm gen để chọn món ăn và cách tập, có đáng tiền không]]: ăn đúng gen không hơn, khi nào gen có ích
 - [[Nha đam, chùm ngây và sữa non, lợi tới đâu]]: bỏ nhựa vàng, ca viêm gan, sữa non bò cho ai
 - [[NMN, resveratrol và viên chống lão hóa, có đáng tiền không]]: chưa ai chứng minh sống lâu hơn, truyền NAD+ và việc đáng làm trước
+- [[Glucosamine, chondroitin và MSM cho khớp, có đáng uống không]]: lợi ích nhỏ và chưa chắc, tập cơ đùi đáng làm trước
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
