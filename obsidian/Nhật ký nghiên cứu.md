@@ -11,7 +11,7 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Nước diệp lục (chlorophyll), có thải độc và khử mùi cơ thể không
-2. Vitamin C sủi và liều cao, có ngừa cảm và đẹp da không
+2. Ketone uống sẵn, có giúp giảm cân và tập khỏe hơn không
 3. Gel năng lượng và tinh bột khi chạy, đạp xe dài, ăn bao nhiêu
 4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
