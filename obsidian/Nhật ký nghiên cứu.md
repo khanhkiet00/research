@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hắt hơi, xì mũi và nhịn ho, làm sao cho đúng
-2. Tầm bóp và trà hoa vàng, có như lời đồn không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tầm bóp và trà hoa vàng, có như lời đồn không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1004,3 +1003,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Xếp hình, rubik và tô màu, có thư giãn và luyện trí nhớ không]] (6 bài báo mới)
 - 01/01/2027: [[Trần bì, vỏ quýt và vỏ bưởi, dùng sao cho lành]] (5 bài báo mới)
 - 01/01/2027: [[Hương thảo, cỏ xạ hương và lá oregano, thơm và có lợi gì]] (4 bài báo mới)
+- 01/01/2027: [[Hắt hơi, xì mũi và nhịn ho, làm sao cho đúng]] (6 bài báo mới)
