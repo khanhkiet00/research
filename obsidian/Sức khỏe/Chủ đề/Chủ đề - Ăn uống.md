@@ -143,6 +143,7 @@ tags: [chu-de]
 - [[Chè, bánh ngọt và món tráng miệng Việt]]: chọn món nào, nấu bớt ngọt, ăn lúc nào
 - [[Trà sữa, nước ngọt và cách bớt dần]]: trong ly có bao nhiêu đường, giảm từng bậc trong 6 tuần
 - [[Nhai kẹo cao su, nhai kỹ và sức khỏe hàm]]: kẹo cao su lợi gì, có làm đẹp hàm không
+- [[Lẩu, món cuốn và rau sống sao cho lành]]: đũa sống đũa chín, nước lẩu, rửa rau, sán lá gan
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
