@@ -19,7 +19,7 @@ Một loại đạm có trong **sữa mẹ, sữa non, sữa bò**, bám đượ
 | Nghiên cứu | Kết quả |
 |---|---|
 | **555 phụ nữ ở Bangladesh**, 12 tuần, mù đôi | Viên sắt: hemoglobin **tăng 1,1 g/dL**. Lactoferrin: **gần như không tăng** ([[Lactoferrin or Iron in Bangladesh (Huda 2026)]]) |
-| **Phụ nữ có thai, nhiều nước** | Còn thiếu máu hoặc phải truyền sắt: lactoferrin **57%**, viên sắt **38%** ([[Lactoferrin or Iron in Pregnancy (Said 2026)]]) |
+| **919 phụ nữ có thai** ở Úc và Pakistan, mù đôi | Còn thiếu máu hoặc phải truyền sắt: lactoferrin **57%**, viên sắt **38%** ([[Lactoferrin or Iron in Pregnancy (Said 2026)]]) |
 | Gộp các thử nghiệm cũ, nhỏ | Lactoferrin tốt hơn ([[Older Lactoferrin Trials Pooled (Christofi 2024)]]) |
 
 **Tin bên nào:** hai thử nghiệm mới lớn hơn, che giấu tốt hơn, nên đáng tin hơn. Quảng cáo thường chỉ dẫn các bài cũ.
