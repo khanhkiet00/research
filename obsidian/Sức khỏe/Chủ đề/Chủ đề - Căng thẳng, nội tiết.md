@@ -188,4 +188,5 @@ tags: [chu-de]
 - [[Kinh nguyệt lần đầu, băng vệ sinh và vận động ở tuổi dậy thì]]: Nói với con trước khi có kinh. Vẫn tắm gội, vận động được. Kinh quá nhiều thì đi khám và kiểm tra sắt.
 - [[Học hiệu quả, ôn ngắt quãng và tự kiểm tra]]: Gấp vở, tự nhớ lại rồi sửa. Ôn lại sau vài ngày. Ngủ đủ sau khi học.
 - [[Ngày đầu đi học và trẻ khóc khi xa cha mẹ]]: khóc lúc chia tay là thường, chào ngắn và giống nhau mỗi ngày
+- [[Đọc sách cho con nghe và chơi cùng con mỗi ngày]]: nói qua nói lại quan trọng hơn đọc hết sách
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
