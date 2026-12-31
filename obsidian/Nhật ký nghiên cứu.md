@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thở bằng mũi, thở bằng miệng khi ngủ và khi tập
-2. Pilates cho người mới, tập trên thảm tại nhà
-3. Tương ớt, mayonnaise, xì dầu và các loại sốt
-4. Tập dưới nước, đi bộ trong hồ bơi cho người đau khớp
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Pilates cho người mới, tập trên thảm tại nhà
+2. Tương ớt, mayonnaise, xì dầu và các loại sốt
+3. Tập dưới nước, đi bộ trong hồ bơi cho người đau khớp
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -562,3 +561,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ngủ khi bị đau lưng, đau vai và tư thế nằm]] (7 bài báo mới)
 - 31/12/2026: [[Đi bộ nhanh chậm xen kẽ kiểu Nhật]] (5 bài báo mới)
 - 31/12/2026: [[Cơm cuộn, sushi, cơm nắm và món ăn kiểu Nhật, Hàn]] (7 bài báo mới)
+- 31/12/2026: [[Thở bằng mũi, thở bằng miệng khi ngủ và khi tập]] (8 bài báo mới)
