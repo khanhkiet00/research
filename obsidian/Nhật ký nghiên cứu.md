@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Hít thở, uống nước và nghỉ giữa các hiệp cho người mới
 2. Buồn ngủ ban ngày, ngủ gật và cách tỉnh táo lại
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Dưa hấu, nhãn, vải, chôm chôm và trái cây theo mùa
+4. Tập với ghế, tường và khăn tại nhà
+5. Ngủ ở chỗ lạ, ngủ khách sạn và ngủ nhờ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
