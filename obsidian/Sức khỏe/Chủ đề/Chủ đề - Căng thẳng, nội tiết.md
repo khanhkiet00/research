@@ -120,4 +120,5 @@ tags: [chu-de]
 - [[Khóc, buồn thoáng qua và cách để cảm xúc đi qua]]: khóc xong bao lâu thì nhẹ, năm bước, buồn hay trầm cảm
 - [[Kiên nhẫn, chờ kết quả lâu và cách không nản]]: bảng mốc thật, đo thứ đổi sớm, ba câu trước khi bỏ
 - [[Lạc quan, hy vọng và nhìn chuyện khó cho vừa phải]]: ba kiểu nhìn, bài 10 phút, khi nào lạc quan có hại
+- [[Tự nói với mình, lời tự nhủ khi làm việc khó]]: bốn kiểu câu, bảng sửa câu, tập trong 2 tuần
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
