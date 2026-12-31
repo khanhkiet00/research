@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ăn uống theo mùa, chợ quê và thực phẩm địa phương
-2. Tập giữ thăng bằng và phối hợp tay chân cho trẻ mẫu giáo
-3. Mắt kính, đèn học và chỗ ngồi học ở nhà
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập giữ thăng bằng và phối hợp tay chân cho trẻ mẫu giáo
+2. Mắt kính, đèn học và chỗ ngồi học ở nhà
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -478,3 +477,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Gia vị thơm, quế, hồi, hành và nước dùng]] (12 bài báo mới)
 - 31/12/2026: [[Đi bộ sau ăn, đi bộ buổi sáng và đi bộ cùng nhau]] (12 bài báo mới)
 - 31/12/2026: [[Ở một mình, tự lo khi ốm và an toàn trong nhà]] (10 bài báo mới)
+- 31/12/2026: [[Ăn uống theo mùa, chợ quê và thực phẩm địa phương]] (12 bài báo mới)
