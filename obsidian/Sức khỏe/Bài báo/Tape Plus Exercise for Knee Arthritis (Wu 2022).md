@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Wu và cộng sự
+tac_gia: Wu Haiyang và cộng sự
 nam: 2022
 pmc: PMC9500481
 da_doc: false

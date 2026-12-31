@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Nấu ăn, làm bánh, làm đồ thủ công để thư giãn
 2. Táo, lê, nho, dâu và trái cây ôn đới
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập đùi trước, đạp đùi và duỗi gối cho gối khỏe
+4. Học kỹ năng mới, học ngoại ngữ khi đã lớn
+5. Hành tây, hành lá, hẹ và cách dùng hằng ngày
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 

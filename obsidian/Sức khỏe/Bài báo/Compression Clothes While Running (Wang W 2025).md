@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Mặc đồ bó, tất ép khi chạy không giúp chạy nhanh hơn hay bền hơn.
 
-**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Gộp các thử nghiệm ngẫu nhiên tới tháng 9/2024. Lời cảm ơn có nhắc một hãng đồ thể thao.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Gộp các thử nghiệm ngẫu nhiên tới tháng 9/2024. Có hãng đồ thể thao 361° hỗ trợ việc phát triển đồ bó, dù kết quả vẫn là không có lợi.
 
 Khái niệm: [[Đeo đai gối, băng quấn, tất ép khi tập và đi lại]]
 

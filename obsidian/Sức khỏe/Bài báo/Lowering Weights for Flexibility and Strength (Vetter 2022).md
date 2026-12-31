@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Vetter và cộng sự
+tac_gia: Vetter Sebastian và cộng sự
 nam: 2022
 pmc: PMC9100951
 da_doc: false
