@@ -180,4 +180,5 @@ tags: [chu-de]
 - [[Chạy trên máy, chạy ngoài đường và đi lùi]]: so hai cách, dùng máy an toàn, đi lùi cho gối
 - [[Tập nhanh nhẹn, phản xạ và đổi hướng]]: học hãm trước, thang dây, bước ô vuông cho người lớn tuổi
 - [[Trò chơi dân gian, kéo co và vận động cả nhà]]: chọn trò theo tuổi, kéo co an toàn, 40 phút cả nhà
+- [[Tập đẩy, kéo, gánh, chia buổi tập sao cho hợp]]: năm động tác gốc, chọn lịch theo số ngày rảnh
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
