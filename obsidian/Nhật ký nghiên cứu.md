@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sợ độ cao, sợ chỗ kín và cách tập quen dần
-2. Lá dứa, nước lá dứa, có hạ đường huyết và giảm đau khớp không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Lá dứa, nước lá dứa, có hạ đường huyết và giảm đau khớp không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1022,3 +1021,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: ngâm, ủ mầm, lên men đậu hạt, thêm vào [[Phytat, lectin, oxalat trong đậu và rau, có đáng sợ không]] (3 bài báo mới)
 - 01/01/2027: [[Tự bấm huyệt khi đau đầu, buồn nôn, mất ngủ, có đỡ không]] (7 bài báo mới)
 - 01/01/2027: [[Trái me, nước me và vị chua trong món Việt]] (6 bài báo mới)
+- 01/01/2027: [[Sợ độ cao, sợ chỗ kín và cách tập quen dần]] (8 bài báo mới)
