@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập với thanh đòn, tạ đĩa và khung tập cho người mới
-2. Viết nhật ký, viết ra nỗi lo và ngủ ngon
-3. Đường phèn, đường thốt nốt, mật ong và các loại đường
-4. Tập với dây cáp và máy kéo cho lưng, ngực, tay
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Viết nhật ký, viết ra nỗi lo và ngủ ngon
+2. Đường phèn, đường thốt nốt, mật ong và các loại đường
+3. Tập với dây cáp và máy kéo cho lưng, ngực, tay
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -574,3 +573,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ghi lại bữa ăn, chụp ảnh món và ứng dụng đếm calo]] (10 bài báo mới)
 - 31/12/2026: [[Tiếng ồn trắng, tiếng mưa và âm thanh dễ ngủ]] (4 bài báo mới)
 - 31/12/2026: [[Hạt chia, hạt lanh, hạt é và cách dùng]] (8 bài báo mới)
+- 31/12/2026: [[Tập với thanh đòn, tạ đĩa và khung tập cho người mới]] (4 bài báo mới)
