@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ thiếu sắt, thiếu vitamin D và còi xương
 2. Trẻ đi nhón chân, chân vòng kiềng và khi nào cần khám
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Chọn đồ chơi an toàn và hợp tuổi cho trẻ
+4. Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm
+5. Trẻ nhiễm trùng tiểu, uống nước và thói quen đi tiểu
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
