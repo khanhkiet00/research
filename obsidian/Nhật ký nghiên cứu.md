@@ -11,8 +11,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Ăn no lâu với ngân sách ít, bữa ăn dưới 30.000 đồng
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+2. Tập gym giờ đông người, hết máy thì đổi bài nào
+3. Tăng ca, làm thêm hai việc và giữ sức
+4. Bỏ bữa, ăn thất thường và cách ăn lại cho đều
+5. Đi công tác, tập trong phòng khách sạn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
