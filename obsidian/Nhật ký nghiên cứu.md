@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Vì sao người lên cơ nhanh, người lên cơ chậm
-2. Phytat, lectin, oxalat trong đậu và rau, có đáng sợ không
-3. Khó vứt đồ, tích trữ và dọn bớt đồ trong nhà
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Phytat, lectin, oxalat trong đậu và rau, có đáng sợ không
+2. Khó vứt đồ, tích trữ và dọn bớt đồ trong nhà
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -792,3 +791,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Bao lâu nên đổi bài tập, đổi nhiều hay giữ nguyên]] (1 bài báo mới)
 - 31/12/2026: [[Bớt bỏ phí đồ ăn, nấu vừa đủ và dùng hết tủ lạnh]] (4 bài báo mới)
 - 31/12/2026: [[Sống tiết kiệm điện nước, bớt rác và thấy nhẹ lòng]] (5 bài báo mới)
+- 31/12/2026: [[Vì sao người lên cơ nhanh, người lên cơ chậm]] (5 bài báo mới)
