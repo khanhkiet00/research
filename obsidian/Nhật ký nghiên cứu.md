@@ -10,14 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ganh đua, thi thố vui và áp lực phải hơn người
-2. Máy elip, máy leo thang và chọn máy cardio ở phòng gym
-3. Cháo trắng, cháo đậu, cháo dinh dưỡng bán sẵn
-4. Ngại nhờ vả, xin giúp đỡ và giúp nhau cho đúng cách
-5. Sống theo kế hoạch hay ngẫu hứng, chừa khoảng trống trong ngày
-6. Bài tạ một tay, một bên và cách giữ thân không xoay
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-8. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Máy elip, máy leo thang và chọn máy cardio ở phòng gym
+2. Cháo trắng, cháo đậu, cháo dinh dưỡng bán sẵn
+3. Ngại nhờ vả, xin giúp đỡ và giúp nhau cho đúng cách
+4. Sống theo kế hoạch hay ngẫu hứng, chừa khoảng trống trong ngày
+5. Bài tạ một tay, một bên và cách giữ thân không xoay
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -767,3 +766,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Đi thảm nghiêng (12-3-30) và bài cardio nhẹ gối]] (3 bài báo mới)
 - 31/12/2026: [[Đậu hũ nhồi, chả chay, nấm kho và món chay đậm đà]] (1 bài báo mới)
 - 31/12/2026: [[Ăn mừng thành công nhỏ và tự hào về mình]] (6 bài báo mới)
+- 31/12/2026: [[Ganh đua, thi thố vui và áp lực phải hơn người]] (7 bài báo mới)

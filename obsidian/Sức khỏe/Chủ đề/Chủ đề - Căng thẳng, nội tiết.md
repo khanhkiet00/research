@@ -125,4 +125,5 @@ tags: [chu-de]
 - [[Cái ôm, chạm tay và gần gũi người thân]]: kiểu gần gũi cho từng nhà, hỏi trước khi ôm, ở một mình thì sao
 - [[Nói thật, nói dối nhỏ và lòng tin trong nhà, bạn bè]]: bốn mức nói thật, câu thay lời dối, khi đã lỡ dối
 - [[Ăn mừng thành công nhỏ và tự hào về mình]]: ba bước 2 phút, thưởng theo cỡ việc, cách nghe tin vui
+- [[Ganh đua, thi thố vui và áp lực phải hơn người]]: mình đang đua kiểu nào, thi thố vui mà khỏe, khi áp lực
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
