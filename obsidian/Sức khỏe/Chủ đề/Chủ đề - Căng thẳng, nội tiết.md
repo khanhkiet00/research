@@ -158,4 +158,5 @@ tags: [chu-de]
 - [[Học đàn, học nhạc cụ khi đã lớn, lợi gì cho não và tay]]: vui là chính, lợi cho trí nhớ còn chưa chắc, tập ngắn để khỏi đau
 - [[Xếp hình, rubik và tô màu, có thư giãn và luyện trí nhớ không]]: tô màu giúp bớt lo, chưa chứng minh được là luyện trí nhớ
 - [[Hắt hơi, xì mũi và nhịn ho, làm sao cho đúng]]: đừng nín hắt hơi, xì nhẹ từng bên, đang bệnh thì đeo khẩu trang
+- [[Khó chịu vì tiếng nhai, tiếng gõ của người khác, vì sao và làm gì]]: có thật, bật tiếng nền, đổi chỗ, nặng thì trị liệu
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

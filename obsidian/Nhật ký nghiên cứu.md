@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Khó chịu vì tiếng nhai, tiếng gõ của người khác, vì sao và làm gì
-2. Đan sâm, hoắc hương và lá mơ, dùng sao cho lành
-3. Đi dây thăng bằng (slackline) và lướt sóng cho người mới
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đan sâm, hoắc hương và lá mơ, dùng sao cho lành
+2. Đi dây thăng bằng (slackline) và lướt sóng cho người mới
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1013,3 +1012,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Dế, nhộng tằm và côn trùng ăn được, bổ và an toàn tới đâu]] (7 bài báo mới)
 - 01/01/2027: [[Rung chân, nhịp chân khi ngồi, thói xấu hay có lợi]] (7 bài báo mới)
 - 01/01/2027: [[Râu mèo, mã đề và cỏ mần trầu, có lợi tiểu và mát gan không]] (6 bài báo mới)
+- 01/01/2027: [[Khó chịu vì tiếng nhai, tiếng gõ của người khác, vì sao và làm gì]] (5 bài báo mới)
