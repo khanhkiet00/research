@@ -392,6 +392,7 @@ tags: [chu-de]
 - [[Hạt diêm mạch (quinoa) và các loại hạt thay cơm]]: bổ hơn cơm trắng nhưng không giúp giảm cân hơn, kê và ý dĩ rẻ hơn
 - [[Nattokinase và viên quảng cáo tan cục máu đông, có nên uống không]]: hạ huyết áp chút ít, chưa chứng minh ngừa đột quỵ, không thay thuốc chống đông
 - [[Sâm Ngọc Linh và sâm bố chính, có đáng tiền không]]: chưa thấy thử nghiệm trên người, đắt và hay bị làm giả
+- [[Lactoferrin, có giúp thiếu sắt và ít ốm hơn không]]: kém viên sắt rõ, người lớn uống không ít ốm hơn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
