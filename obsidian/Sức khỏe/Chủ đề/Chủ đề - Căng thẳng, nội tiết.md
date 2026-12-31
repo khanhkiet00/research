@@ -170,4 +170,5 @@ tags: [chu-de]
 - [[Bình nước, bình giữ nhiệt, chọn sao và rửa thế nào]]: inox miệng rộng, rửa xà phòng mỗi ngày, để khô; bình nhôm không đựng đồ chua.
 - [[Mặc ấm, giữ ấm trong nhà những ngày lạnh]]: nhiều lớp mỏng, bịt khe gió, không sưởi than trong phòng.
 - [[Sợ gián, sợ nhện, sợ chó và cách bớt sợ]]: lại gần từng nấc, ở lại tới khi bớt sợ; bị cắn thì rửa 15 phút và tiêm ngừa.
+- [[Đo huyết áp tại nhà sao cho đúng]]: kê tay ngang tim, im lặng, đo hai lần, xem trung bình nhiều ngày.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
