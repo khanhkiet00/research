@@ -33,7 +33,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 |---|---|
 | **Ibuprofen, diclofenac, naproxen, aspirin tự mua** | Tăng chảy máu và loét dạ dày. Đau thì hỏi dược sĩ về **paracetamol** |
 | **Cao đơn hoàn tán, thuốc nam không rõ** | Có thể trộn corticoid, thuốc giảm đau |
-| **Đan sâm, đương quy, bạch quả, nhân sâm** | Có báo cáo làm thay đổi tác dụng của thuốc |
+| **Đan sâm, đương quy, bạch quả, nhân sâm** | Có báo cáo làm thay đổi tác dụng của thuốc. Riêng đan sâm: chảy máu gấp khoảng 4 lần trong 28 ngày đầu ([[Danshen With Blood Thinners (Liao Jian-An 2026)]]) |
 | **Viên tỏi, gừng, nghệ, dầu cá liều cao** | Có thể tăng chảy máu, bằng chứng chưa chắc. Dùng làm gia vị thì thường ổn |
 | **St John's wort** | Làm thuốc yếu đi. **Tránh** |
 | **Rượu bia** | Uống nhiều một lần làm INR dao động và dễ té. Hỏi bác sĩ, tốt nhất hạn chế |
