@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chuẩn bị bữa sáng nhanh trong 10 phút
-2. Ăn uống cho học sinh tiểu học và hộp cơm mang đi học
-3. Tập thể dục cùng con và trò chơi vận động trong nhà
-4. Uống trà, cà phê buổi chiều và giấc ngủ của người đi làm
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn uống cho học sinh tiểu học và hộp cơm mang đi học
+2. Tập thể dục cùng con và trò chơi vận động trong nhà
+3. Uống trà, cà phê buổi chiều và giấc ngủ của người đi làm
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -496,3 +495,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Mồ hôi trộm, nóng trong người và ngủ hay tỉnh giữa đêm]] (9 bài báo mới)
 - 31/12/2026: [[Sữa chua uống, sữa trái cây và đồ uống cho trẻ em]] (17 bài báo mới)
 - 31/12/2026: [[Tập hông, lưng trên và vai cho đỡ cứng mỗi ngày]] (9 bài báo mới)
+- 31/12/2026: [[Chuẩn bị bữa sáng nhanh trong 10 phút]] (10 bài báo mới)
