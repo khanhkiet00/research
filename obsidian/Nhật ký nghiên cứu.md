@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ tiêu chảy, nôn ói và cách pha oresol đúng
 2. Trẻ nói ngọng và tập phát âm ở nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Nằm sấp, lẫy, bò, tập đi và vận động của bé dưới 2 tuổi
+4. Trẻ đau đầu, ngủ, uống nước và màn hình
+5. Thay răng sữa, đánh răng và phòng sâu răng cho trẻ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
