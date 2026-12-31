@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bánh hỏi, bánh ướt, gỏi cuốn và món cuốn nguội
-2. Mua sắm theo cảm xúc, săn sale và giữ túi tiền, giữ tâm trạng
-3. Chỉ có một cặp tạ đơn, tập cả người trong 8 tuần
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Mua sắm theo cảm xúc, săn sale và giữ túi tiền, giữ tâm trạng
+2. Chỉ có một cặp tạ đơn, tập cả người trong 8 tuần
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -715,3 +714,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Rau má, atiso, nhân trần và nước mát giải nhiệt]] (6 bài báo mới)
 - 31/12/2026: [[Ghen tị, so đo trong bạn bè, họ hàng và cách nhẹ lòng]] (8 bài báo mới)
 - 31/12/2026: [[Tập với ghế nghiêng, tựa ngực cho lưng trên và vai]] (2 bài báo mới)
+- 31/12/2026: [[Bánh hỏi, bánh ướt, gỏi cuốn và món cuốn nguội]] (4 bài báo mới)

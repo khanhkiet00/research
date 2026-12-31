@@ -249,6 +249,7 @@ tags: [chu-de]
 - [[Mì xào, bún xào, phở xào và món xào chua ngọt]]: gọi món cho khéo, mì xào một chảo, sốt chua ngọt nhẹ hơn
 - [[Bánh giò, bánh tiêu, sữa đậu nành và đồ ăn sáng mang đi]]: so món mang đi, bốn combo, sữa đậu nành nấu kỹ
 - [[Rau má, atiso, nhân trần và nước mát giải nhiệt]]: loại nào có gì, "nóng trong người", uống sao cho lành
+- [[Bánh hỏi, bánh ướt, gỏi cuốn và món cuốn nguội]]: so món, so nước chấm, cuốn sao cho no lâu, giữ cho lành
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
