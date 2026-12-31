@@ -14,7 +14,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Xăm mình, xỏ khuyên và tập luyện
 3. Bánh tráng, xôi và quà vặt vỉa hè
 4. Sống chung nhiều thế hệ, ông bà chăm cháu
-5. Tập thể dục giữa giờ và vận động ở trường, ở cơ quan
+5. Lo lắng về bệnh và tra bệnh trên mạng
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
