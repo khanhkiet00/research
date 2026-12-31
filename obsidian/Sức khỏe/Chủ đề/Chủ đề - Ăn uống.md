@@ -383,6 +383,7 @@ tags: [chu-de]
 - [[Astaxanthin và hyaluronic acid dạng uống, có lợi cho da và sức bền không]]: da ẩm hơn chút, không tập khỏe hơn
 - [[Tinh bột kháng và inulin, có nuôi lợi khuẩn và no lâu không]]: nuôi lợi khuẩn, đỡ táo bón, dễ đầy hơi
 - [[Sữa dê và sữa cừu, có dễ tiêu hơn sữa bò không]]: không khác sữa bò, không dùng thay khi dị ứng
+- [[Dầu nhuyễn thể (krill) so với dầu cá, có đáng tiền hơn không]]: hấp thu có thể nhỉnh hơn, nhưng đắt, so theo mg EPA và DHA
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
