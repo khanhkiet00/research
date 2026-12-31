@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Fancourt Daisy và cộng sự
+tac_gia: Fancourt Daisy và Steptoe Andrew
 nam: 2019
 pmc: PMC7190042
 da_doc: false

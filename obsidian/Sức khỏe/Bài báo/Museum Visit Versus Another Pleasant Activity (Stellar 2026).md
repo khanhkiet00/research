@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Stellar và cộng sự
+tac_gia: Stellar Jennifer E. và cộng sự
 nam: 2026
 pmc: PMC12910538
 da_doc: false
