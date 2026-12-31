@@ -207,4 +207,5 @@ tags: [chu-de]
 - [[Học ép tim và dùng máy sốc tim cho người thường]]: không thở thì gọi 115, mở loa ngoài, ép giữa ngực; ở Việt Nam chỉ khoảng 1 trong 5 người được ép tim kịp.
 - [[Trẻ đi lạc và an toàn nơi đông người]]: chụp ảnh con trước khi vào chỗ đông; dạy con đứng yên, gọi to, nhờ nhân viên; tìm chỗ nguy hiểm trước.
 - [[Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày]]: ngủ đủ, vận động trước giờ học, dặn một việc một lần, khen ngay; kéo dài trên 6 tháng ở cả nhà lẫn trường thì khám.
+- [[Trẻ sốt, sốt co giật và cách hạ sốt tại nhà]]: co giật thì đặt nằm nghiêng, xem đồng hồ, không nhét gì vào miệng, từ 5 phút gọi 115; hạ sốt để con dễ chịu.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
