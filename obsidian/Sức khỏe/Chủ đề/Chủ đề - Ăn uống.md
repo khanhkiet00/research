@@ -149,6 +149,7 @@ tags: [chu-de]
 - [[Gỏi, nộm, salad và nước trộn]]: đổi món cho lành, công thức nước trộn, ăn đầu bữa
 - [[Chả giò, nem, chả lụa và món cuốn chiên]]: chiên ít ngấm dầu, nem chua sống, nghi hàn the
 - [[Nhịn tiểu, nhịn đi cầu và thói quen nhà vệ sinh]]: bao nhiêu lần là bình thường, tư thế ngồi, trẻ ngại nhà vệ sinh trường
+- [[Món kho, món xào và cách bớt mặn, bớt dầu]]: nêm cuối, đong dầu, cất nồi kho
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
