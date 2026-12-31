@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Biết nói không, đặt giới hạn và giữ thời gian cho mình
 2. Tập kéo, gập khi lưng mỏi, chọn bài thay thế nhẹ lưng
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bánh giò, bánh tiêu, sữa đậu nành và đồ ăn sáng mang đi
+4. Nghe góp ý, bị chê và giữ tinh thần vững
+5. Cảm nhận cơ, căng bơm cơ và điều gì thật sự làm cơ lớn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
