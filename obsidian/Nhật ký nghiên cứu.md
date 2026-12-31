@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hạt diêm mạch (quinoa) và các loại hạt thay cơm
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -968,3 +967,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Allulose và các loại đường hiếm, thay đường được không]] (7 bài báo mới)
 - 01/01/2027: [[Thở kiểu Wim Hof và nín thở, lợi gì và nguy hiểm gì]] (6 bài báo mới)
 - 01/01/2027: [[Nhún trên bạt lò xo và tập đi kiểu thú (animal flow)]] (5 bài báo mới)
+- 01/01/2027: [[Hạt diêm mạch (quinoa) và các loại hạt thay cơm]] (6 bài báo mới)

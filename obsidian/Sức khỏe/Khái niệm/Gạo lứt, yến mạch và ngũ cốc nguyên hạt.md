@@ -32,7 +32,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 | **Gạo tím, gạo huyết rồng** | Cũng là gạo còn cám |
 | **Yến mạch cán dẹt, cắt nhỏ** | Lành nhất trong các loại yến mạch |
 | **Yến mạch ăn liền có vị** | Hay thêm đường, muối. Đọc nhãn |
-| **Bắp luộc, kê, ý dĩ** | Đổi bữa cho đỡ ngán |
+| **Bắp luộc, kê, ý dĩ** | Đổi bữa cho đỡ ngán. Xem [[Hạt diêm mạch (quinoa) và các loại hạt thay cơm]] |
 | **Bánh mì nguyên cám** | Bột nguyên cám phải đứng đầu nhãn |
 | **Bánh gạo lứt, ngũ cốc lon** | Nhiều loại vẫn nhiều đường |
 
