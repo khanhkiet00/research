@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập khi ít thời gian ngủ và lịch tập cho người có con nhỏ
 2. Nằm sấp, nằm ngửa, nằm nghiêng và tư thế ngủ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Treo người trên xà, giãn vai và sức nắm tay
+4. Rau mầm, rau tự trồng trong thùng xốp và ăn sao cho lành
+5. Nghe podcast, sách nói khi đi bộ và làm việc nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 

@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: EFSA Panel on Food Additives và cộng sự
+tac_gia: EFSA Panel on Food Additives
 nam: 2017
 pmc: PMC7009848
 da_doc: false
