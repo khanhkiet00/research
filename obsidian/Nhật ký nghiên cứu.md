@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Cày phim, xem tivi và giải trí buổi tối
 2. Tập nhanh nhẹn, phản xạ và đổi hướng
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Thịt gà, thịt vịt và cách nấu ít mỡ
+4. Nhút nhát, ngại giao tiếp và tập tự tin
+5. Trò chơi dân gian, kéo co và vận động cả nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
