@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Lười tập, mất động lực và cách bắt đầu lại
 2. Dùng máy tập ở phòng gym cho người mới
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bánh cuốn, bánh xèo, bánh bao và bữa sáng ngoài hàng
+4. Sáng dậy mệt, khó dậy và cách tỉnh táo
+5. Kết hợp cardio và tạ trong một tuần để giảm mỡ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
