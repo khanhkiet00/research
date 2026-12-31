@@ -18,7 +18,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 |---|---|---|
 | Mũ giúp bao nhiêu? | Tính lại 900 vụ ở Mỹ: chấn thương đầu ít hơn **60%**, tử vong ít hơn **56%** | Quan sát, hướng rất nhất quán |
 | Mũ có làm gãy cổ không? | **Không.** Chấn thương cổ còn ít hơn. Ý cũ do phân tích sai | Tính lại dữ liệu gốc |
-| Loại nào tốt? | Mũ **trùm cả mặt** tốt hơn mũ nửa đầu, mũ hở mặt | Đài Loan, Thái Lan |
+| Loại nào tốt? | Mũ **trùm cả mặt** tốt hơn mũ nửa đầu, mũ hở mặt | Hai nghiên cứu quan sát |
 | Rượu và điện thoại | Đi kèm chấn thương đầu nhiều và nặng hơn | 725 người ở Đài Loan |
 | Trẻ em Việt Nam có đội không? | 36% trước chiến dịch, 69% ngay sau, rồi **57%** | 84.218 lượt quan sát, 2014–2016 |
 | Điều gì khiến trẻ đội? | **Người lớn chở có đội** | Cùng nghiên cứu |
