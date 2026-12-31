@@ -52,7 +52,7 @@ Nam giới tập tạ tăng trung bình khoảng 1,5 kg cơ trong các nghiên c
 
 - **Thuốc tăng cân không rõ nguồn gốc.** Có loại trộn corticoid, gây mặt tròn, loãng xương, suy tuyến thượng thận. Đã dùng lâu thì **không tự ngưng đột ngột**, đi khám.
 - Steroid tăng cơ.
-- Sữa tăng cân không bắt buộc. Đồ ăn thường là đủ.
+- Sữa tăng cân không bắt buộc. Đồ ăn thường là đủ. Xem [[Sữa tăng cân (mass gainer), ai cần và tự pha ở nhà ra sao]].
 
 ## Đi khám khi
 
