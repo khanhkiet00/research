@@ -189,4 +189,5 @@ tags: [chu-de]
 - [[Học hiệu quả, ôn ngắt quãng và tự kiểm tra]]: Gấp vở, tự nhớ lại rồi sửa. Ôn lại sau vài ngày. Ngủ đủ sau khi học.
 - [[Ngày đầu đi học và trẻ khóc khi xa cha mẹ]]: khóc lúc chia tay là thường, chào ngắn và giống nhau mỗi ngày
 - [[Đọc sách cho con nghe và chơi cùng con mỗi ngày]]: nói qua nói lại quan trọng hơn đọc hết sách
+- [[Anh chị em trong nhà, sinh thêm em và ganh tị]]: đừng so sánh, giải thích khi phải đối xử khác nhau
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Anh chị em trong nhà, sinh thêm em và ganh tị
-2. Trẻ sợ bóng tối, sợ ma và tập ngủ riêng
-3. Trẻ hay ốm vặt khi mới đi nhà trẻ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ sợ bóng tối, sợ ma và tập ngủ riêng
+2. Trẻ hay ốm vặt khi mới đi nhà trẻ
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1078,3 +1077,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Dạy con về tiền tiêu vặt và mua quà ăn]] (6 bài báo mới)
 - 01/01/2027: [[Ngày đầu đi học và trẻ khóc khi xa cha mẹ]] (7 bài báo mới)
 - 01/01/2027: [[Đọc sách cho con nghe và chơi cùng con mỗi ngày]] (7 bài báo mới)
+- 01/01/2027: [[Anh chị em trong nhà, sinh thêm em và ganh tị]] (9 bài báo mới)
