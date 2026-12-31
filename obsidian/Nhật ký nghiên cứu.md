@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trần bì, vỏ quýt và vỏ bưởi, dùng sao cho lành
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1001,3 +1000,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Thục địa, bạch truật và phục linh, thuốc thang bồi bổ có nên uống không]] (6 bài báo mới)
 - 01/01/2027: [[Muối hồng, muối biển và muối thảo mộc, có lành hơn muối thường không]] (5 bài báo mới)
 - 01/01/2027: [[Xếp hình, rubik và tô màu, có thư giãn và luyện trí nhớ không]] (6 bài báo mới)
+- 01/01/2027: [[Trần bì, vỏ quýt và vỏ bưởi, dùng sao cho lành]] (5 bài báo mới)
