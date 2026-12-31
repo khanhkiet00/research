@@ -163,4 +163,5 @@ tags: [chu-de]
 - [[Ngại đi khám, sợ bác sĩ, sợ kim tiêm và cách bớt sợ]]: nói trước là mình sợ, xin nằm, hay choáng thì gồng cơ đùi bụng.
 - [[Tự bấm huyệt khi đau đầu, buồn nôn, mất ngủ, có đỡ không]]: điểm cổ tay cho buồn nôn có bằng chứng khá nhất; mất ngủ, đau bụng kinh còn yếu.
 - [[Sợ độ cao, sợ chỗ kín và cách tập quen dần]]: tiếp xúc từng nấc nhỏ, lặp lại nhiều lần, ở chỗ có lan can chắc.
+- [[Cơn hoảng loạn, xử trí lúc lên cơn và cách bớt tái lại]]: cơn sẽ qua, thở chậm nhẹ, không thở vào túi; lần đầu bị thì đi khám.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

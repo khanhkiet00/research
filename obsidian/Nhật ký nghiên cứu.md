@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cơn hoảng loạn, xử trí lúc lên cơn và cách bớt tái lại
-2. Bơ thực vật, shortening và chất béo chuyển hóa
-3. Sơ ri, chùm ruột, trứng cá và trái vườn nhà nhiều vitamin C
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bơ thực vật, shortening và chất béo chuyển hóa
+2. Sơ ri, chùm ruột, trứng cá và trái vườn nhà nhiều vitamin C
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1025,3 +1024,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trái me, nước me và vị chua trong món Việt]] (6 bài báo mới)
 - 01/01/2027: [[Sợ độ cao, sợ chỗ kín và cách tập quen dần]] (8 bài báo mới)
 - 01/01/2027: [[Lá dứa, nước lá dứa, có hạ đường huyết và giảm đau khớp không]] (4 bài báo mới)
+- 01/01/2027: [[Cơn hoảng loạn, xử trí lúc lên cơn và cách bớt tái lại]] (8 bài báo mới)
