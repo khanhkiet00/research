@@ -152,4 +152,5 @@ tags: [chu-de]
 - [[SAM-e, có đỡ buồn và đau khớp không]]: tín hiệu có nhưng yếu, không uống chung thuốc chống trầm cảm
 - [[Ba kích, dâm dương hoắc và nhục thung dung, có bổ thận tráng dương không]]: chưa chứng minh được, coi chừng hại gan và trộn thuốc
 - [[Thở kiểu Wim Hof và nín thở, lợi gì và nguy hiểm gì]]: tỉnh ngay lúc đó, lợi lâu dài chưa rõ, không bao giờ làm dưới nước
+- [[Tắm khoáng nóng và tắm bùn, có đỡ đau nhức không]]: đỡ đau khớp vừa phải, ngâm 10–15 phút, coi chừng ngất và nhiễm khuẩn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
