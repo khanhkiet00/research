@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đọc tin tức, tin xấu và giữ đầu óc nhẹ nhàng
-2. Tập calisthenics, xà và các kỹ năng giữ người
-3. Thịt kho trứng, dưa giá và món kho để nhiều ngày
-4. Đi chơi xuân, đi bộ hội chợ hoa và giữ sức đầu năm
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập calisthenics, xà và các kỹ năng giữ người
+2. Thịt kho trứng, dưa giá và món kho để nhiều ngày
+3. Đi chơi xuân, đi bộ hội chợ hoa và giữ sức đầu năm
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -670,3 +669,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Đêm giao thừa, thức khuya một đêm và cách về lại nếp]] (6 bài báo mới)
 - 31/12/2026: [[Burpee, leo núi tại chỗ và bài tập toàn thân không dụng cụ]] (3 bài báo mới)
 - 31/12/2026: [[Bún cá, cháo cá, canh cá và món cá có nước]] (3 bài báo mới)
+- 31/12/2026: [[Đọc tin tức, tin xấu và giữ đầu óc nhẹ nhàng]] (5 bài báo mới)
