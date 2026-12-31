@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập đùi và mông bằng hack squat, leg press, bước lùi trên máy
 2. Đi phượt, chạy xe đường dài và nghỉ dọc đường
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Mì Quảng, cao lầu, cơm hến và món miền Trung
+4. Đi karaoke, giữ giọng và giữ tai
+5. Tập xoay hông, mở hông và ngồi xếp bằng cho dễ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
