@@ -350,6 +350,7 @@ tags: [chu-de]
 - [[Ketone uống sẵn, có giúp giảm cân và tập khỏe hơn không]]: không đáng mua, ketone từ ly nước không phải đốt mỡ
 - [[Baking soda trước buổi tập, có giúp tập khỏe hơn không]]: lợi nhỏ cho gắng sức ngắn, dễ đau bụng, rất nhiều natri
 - [[Dầu hoa anh thảo, có giúp đau ngực và bốc hỏa không]]: lợi nhỏ và còn cãi nhau, không phải thuốc nội tiết
+- [[Lecithin và phosphatidylserine, có bổ não không]]: chưa đủ bằng chứng, trứng và đậu nành đã có sẵn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
