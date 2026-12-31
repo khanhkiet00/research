@@ -13,8 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Thịt bằm, thịt viên, dồi trường và món băm nhỏ dễ ăn
 2. Hoài niệm, xem ảnh cũ và kể chuyện ngày xưa
 3. Tập gym khi đang học, đang thi và giữ sức cho đầu óc
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+4. Đùa vui, trêu chọc nhau và giới hạn của trò đùa
+5. Tôm rim, thịt rim, sườn chua ngọt và món áo sốt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
