@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Kẹt xe, chờ đợi và giữ bình tĩnh khi đi đường
-2. Sầu riêng, mãng cầu, sa-kê và trái cây béo, bột
-3. Nằm đẩy ngực (bench press) cho đúng và không đau vai
-4. Nằm võng, ngủ ghế và ngủ ngồi
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Sầu riêng, mãng cầu, sa-kê và trái cây béo, bột
+2. Nằm đẩy ngực (bench press) cho đúng và không đau vai
+3. Nằm võng, ngủ ghế và ngủ ngồi
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -595,3 +594,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Nghỉ sâu không ngủ, yoga nidra và nằm thả lỏng giữa ngày]] (8 bài báo mới)
 - 31/12/2026: [[Tàu hũ, sương sáo, rau câu và món thạch]] (6 bài báo mới)
 - 31/12/2026: [[Bước lên bục, leo cầu thang tại chỗ và step]] (4 bài báo mới)
+- 31/12/2026: [[Kẹt xe, chờ đợi và giữ bình tĩnh khi đi đường]] (9 bài báo mới)
