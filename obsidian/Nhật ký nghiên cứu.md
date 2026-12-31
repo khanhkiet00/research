@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ba kích, dâm dương hoắc và nhục thung dung, có bổ thận tráng dương không
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -953,3 +952,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[SAM-e, có đỡ buồn và đau khớp không]] (4 bài báo mới)
 - 01/01/2027: [[Sữa dê và sữa cừu, có dễ tiêu hơn sữa bò không]] (8 bài báo mới)
 - 01/01/2027: [[GABA, PQQ và spermidine dạng viên, có giúp ngủ và trẻ lâu không]] (6 bài báo mới)
+- 01/01/2027: [[Ba kích, dâm dương hoắc và nhục thung dung, có bổ thận tráng dương không]] (7 bài báo mới)
