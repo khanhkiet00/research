@@ -13,8 +13,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Ganh đua, thi thố vui và áp lực phải hơn người
 2. Máy elip, máy leo thang và chọn máy cardio ở phòng gym
 3. Cháo trắng, cháo đậu, cháo dinh dưỡng bán sẵn
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+4. Ngại nhờ vả, xin giúp đỡ và giúp nhau cho đúng cách
+5. Sống theo kế hoạch hay ngẫu hứng, chừa khoảng trống trong ngày
+6. Bài tạ một tay, một bên và cách giữ thân không xoay
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+8. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
