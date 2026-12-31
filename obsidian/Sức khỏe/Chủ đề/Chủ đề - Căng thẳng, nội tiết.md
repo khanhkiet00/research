@@ -126,4 +126,5 @@ tags: [chu-de]
 - [[Nói thật, nói dối nhỏ và lòng tin trong nhà, bạn bè]]: bốn mức nói thật, câu thay lời dối, khi đã lỡ dối
 - [[Ăn mừng thành công nhỏ và tự hào về mình]]: ba bước 2 phút, thưởng theo cỡ việc, cách nghe tin vui
 - [[Ganh đua, thi thố vui và áp lực phải hơn người]]: mình đang đua kiểu nào, thi thố vui mà khỏe, khi áp lực
+- [[Ngại nhờ vả, xin giúp đỡ và giúp nhau cho đúng cách]]: câu nhờ dễ được giúp, giúp người cho đúng, khi thấy mình là gánh nặng
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
