@@ -302,4 +302,5 @@ tags: [chu-de]
 - [[Tập chung với bạn không cùng trình độ, chia máy và chia bài]]: ba cách ghép, buổi mẫu cho hai người, đỡ tạ cho nhau
 - [[Bao lâu nên đổi bài tập, đổi nhiều hay giữ nguyên]]: giữ gì, đổi gì, bảng bài thay thế, ví dụ 12 tuần
 - [[Vì sao người lên cơ nhanh, người lên cơ chậm]]: gen, sai số đo, tám câu hỏi trước khi nói tại cơ địa
+- [[Gân có lên chậm hơn cơ không, tập sao cho gân khỏe]]: hai phía của bằng chứng, cách tăng tạ, bài cho gân gót và gối
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
