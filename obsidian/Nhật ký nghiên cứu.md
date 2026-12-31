@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hối tiếc, nghĩ hoài chuyện đã qua và cách bước tiếp
-2. Khởi động riêng cho từng buổi, ngực, lưng, chân trong 6 phút
-3. Vịt quay, heo quay, da giòn và món quay ngoài tiệm
-4. Tập gym một mình cho an toàn, khung chặn và cách thoát tạ
-5. Tặng quà, nhận quà và dịp lễ không áp lực
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Khởi động riêng cho từng buổi, ngực, lưng, chân trong 6 phút
+2. Vịt quay, heo quay, da giòn và món quay ngoài tiệm
+3. Tập gym một mình cho an toàn, khung chặn và cách thoát tạ
+4. Tặng quà, nhận quà và dịp lễ không áp lực
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -724,3 +723,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Buồn chán, không biết làm gì và cách lấp thời gian rảnh]] (6 bài báo mới)
 - 31/12/2026: [[Tập khi chỉ có 20 phút mỗi ngày, lịch cả tuần]] (5 bài báo mới)
 - 31/12/2026: [[Bánh flan, rau câu, kem chuối và món lạnh tự làm]] (3 bài báo mới)
+- 31/12/2026: [[Hối tiếc, nghĩ hoài chuyện đã qua và cách bước tiếp]] (6 bài báo mới)

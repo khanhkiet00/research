@@ -110,4 +110,5 @@ tags: [chu-de]
 - [[Ghen tị, so đo trong bạn bè, họ hàng và cách nhẹ lòng]]: hai kiểu ghen, năm bước khi thấy nhói, câu đáp họ hàng
 - [[Mua sắm theo cảm xúc, săn sale và giữ túi tiền, giữ tâm trạng]]: bốn câu hỏi trước khi trả tiền, gỡ mẹo của sàn, ngày sale lớn
 - [[Buồn chán, không biết làm gì và cách lấp thời gian rảnh]]: chán kiểu nào, thực đơn chống chán, quy tắc 10 phút
+- [[Hối tiếc, nghĩ hoài chuyện đã qua và cách bước tiếp]]: rút kinh nghiệm hay nghĩ quẩn, bốn bước viết giấy, thư cho mình ngày trước
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
