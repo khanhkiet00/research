@@ -133,4 +133,5 @@ tags: [chu-de]
 - [[Chờ tin, chờ kết quả và sống qua những ngày chưa biết]]: chuẩn bị một lần, trong những ngày chờ, lúc nhận tin
 - [[Giữ lời hứa, hẹn nhau và sống có uy tín]]: trước khi nhận lời, khi sắp thất hứa, hứa với chính mình
 - [[Bất đồng ý kiến, tranh luận mà không mất lòng]]: nói hay nhắn, bốn bước, với người lớn tuổi, trong nhóm chat
+- [[Dạy lại người khác, chia sẻ điều mình biết và thấy mình có ích]]: học bằng cách dạy, chỉ người mới, mười việc nhỏ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
