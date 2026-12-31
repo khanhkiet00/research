@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ đi nhón chân, chân vòng kiềng và khi nào cần khám
-2. Chọn đồ chơi an toàn và hợp tuổi cho trẻ
-3. Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm
-4. Trẻ nhiễm trùng tiểu, uống nước và thói quen đi tiểu
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Chọn đồ chơi an toàn và hợp tuổi cho trẻ
+2. Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm
+3. Trẻ nhiễm trùng tiểu, uống nước và thói quen đi tiểu
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1123,3 +1122,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ bị chàm, tắm và dưỡng ẩm mỗi ngày]] (7 bài báo mới)
 - 01/01/2027: [[Bé nôn trớ, trào ngược và dị ứng đạm sữa bò]] (9 bài báo mới)
 - 01/01/2027: [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]] (8 bài báo mới)
+- 01/01/2027: [[Trẻ đi nhón chân, chân vòng kiềng và khi nào cần khám]] (7 bài báo mới)

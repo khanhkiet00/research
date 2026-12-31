@@ -78,6 +78,8 @@ Chạy trên cỏ, cát sạch, leo trèo, nhón gót lấy đồ, gắp khăn b
 - Ngón chân: [[Ngón chân cái vẹo, móng quặp và chai chân]], [[Hôi chân, mồ hôi chân và chọn vớ, giữ chân khô]]
 - Trẻ chơi: [[Vận động cho trẻ em và thiếu niên]], [[Tập giữ thăng bằng và phối hợp tay chân cho trẻ mẫu giáo]]
 
+- Đi nhón chân, chụm mũi chân: [[Trẻ đi nhón chân, chân vòng kiềng và khi nào cần khám]]
+
 ## Bài báo
 
 - [[Short Shoes and the Big Toe (Klein 2009)]]

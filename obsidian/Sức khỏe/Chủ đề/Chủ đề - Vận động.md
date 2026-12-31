@@ -361,4 +361,5 @@ tags: [chu-de]
 - [[Đi bộ trên phố, sang đường và an toàn cho người đi bộ]]: cất điện thoại trước khi sang đường, đi đều không chạy không lùi; dạy con bằng cách tập thật bên đường.
 - [[Nằm sấp, lẫy, bò, tập đi và vận động của bé dưới 2 tuổi]]: chơi sàn và nằm sấp khi thức, ngủ thì nằm ngửa; không cần xe tập đi; 18 tháng chưa tự đi thì khám.
 - [[Trẻ hen, khò khè và chơi thể thao]]: hen ổn thì chơi như bạn bè; thuốc phòng đều, xịt đúng cách qua buồng đệm, thuốc cắt cơn để ngay ở sân.
+- [[Trẻ đi nhón chân, chân vòng kiềng và khi nào cần khám]]: phần lớn tự hết; đau, lệch một bên hoặc nặng dần thì đi khám.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
