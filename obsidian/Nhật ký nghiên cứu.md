@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bất đồng ý kiến, tranh luận mà không mất lòng
 2. Tập hai buổi trong một ngày, tách tạ và cardio
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Nui, mì Ý và món Tây nấu ở nhà
+4. Dạy lại người khác, chia sẻ điều mình biết và thấy mình có ích
+5. Tập chung với bạn không cùng trình độ, chia máy và chia bài
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
