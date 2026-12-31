@@ -68,4 +68,5 @@ tags: [chu-de]
 - [[Hàng xóm, tiếng ồn khu trọ và sống chung đông người]]: nút tai cho đêm nay, nói chuyện nhẹ nhàng cho đêm sau, thỏa thuận phòng ngay tuần đầu
 - [[Chăn, ga, giặt đồ và phơi quần áo]]: ga gối mỗi tuần, phơi khô nhanh, khăn bếp giặt nóng, viên giặt để xa trẻ
 - [[Ở một mình, tự lo khi ốm và an toàn trong nhà]]: hai người biết tin mình mỗi ngày, túi đồ ốm có sẵn, nhà ít chỗ dễ té dễ cháy
+- [[Mắt kính, đèn học và chỗ ngồi học ở nhà]]: kính đúng độ, sáng cả phòng, bàn ghế vừa người, nghỉ sau 30–40 phút
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
