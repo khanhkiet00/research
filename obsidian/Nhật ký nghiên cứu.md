@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tryptophan và 5-HTP, có giúp ngủ và vui vẻ hơn không
-2. Rễ vàng rhodiola, có bớt mệt và tập khỏe hơn không
-3. Viên quercetin, có giúp dị ứng và huyết áp không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Rễ vàng rhodiola, có bớt mệt và tập khỏe hơn không
+2. Viên quercetin, có giúp dị ứng và huyết áp không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -917,3 +916,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Dầu hoa anh thảo, có giúp đau ngực và bốc hỏa không]] (6 bài báo mới)
 - 31/12/2026: [[Lecithin và phosphatidylserine, có bổ não không]] (9 bài báo mới)
 - 31/12/2026: [[Inositol, có giúp buồng trứng đa nang và ngủ ngon không]] (7 bài báo mới)
+- 31/12/2026: [[Tryptophan và 5-HTP, có giúp ngủ và vui vẻ hơn không]] (7 bài báo mới)
