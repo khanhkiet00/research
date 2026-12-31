@@ -267,4 +267,5 @@ tags: [chu-de]
 - [[Tập với bao cát, bóng tạ (medicine ball) và ném, đập bóng]]: chọn bóng, bài ném, bài vác, buổi 30 phút
 - [[Tập với dây thừng nặng (battle ropes), kéo và đẩy xe trượt]]: chọn dây, bốn bài, đẩy và kéo xe, lịch 6 tuần
 - [[Máy tập công cộng ở công viên, dùng sao cho đúng]]: máy đáng dùng, làm nặng hơn, buổi 35 phút
+- [[Đá cầu, cầu mây và ném đĩa ngoài công viên]]: so năm kiểu chơi, tâng cầu, ném đĩa, buổi 40 phút
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
