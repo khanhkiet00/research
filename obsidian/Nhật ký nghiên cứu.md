@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Kiểu ăn Địa Trung Hải với nguyên liệu Việt
-2. Đồng hồ thông minh đo giấc ngủ và nhịp tim, tin tới đâu
-3. Món Hoa, món Thái, dimsum và ăn nhà hàng châu Á
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đồng hồ thông minh đo giấc ngủ và nhịp tim, tin tới đâu
+2. Món Hoa, món Thái, dimsum và ăn nhà hàng châu Á
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -565,3 +564,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Pilates cho người mới, tập trên thảm tại nhà]] (7 bài báo mới)
 - 31/12/2026: [[Tương ớt, mayonnaise, xì dầu và các loại sốt]] (6 bài báo mới)
 - 31/12/2026: [[Tập dưới nước, đi bộ trong hồ bơi cho người đau khớp]] (7 bài báo mới)
+- 31/12/2026: [[Kiểu ăn Địa Trung Hải với nguyên liệu Việt]] (6 bài báo mới)
