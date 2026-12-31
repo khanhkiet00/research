@@ -129,4 +129,5 @@ tags: [chu-de]
 - [[Ngại nhờ vả, xin giúp đỡ và giúp nhau cho đúng cách]]: câu nhờ dễ được giúp, giúp người cho đúng, khi thấy mình là gánh nặng
 - [[Sống theo kế hoạch hay ngẫu hứng, chừa khoảng trống trong ngày]]: khung cứng ruột mềm, ngày mẫu còn chỗ thở, bạn là kiểu nào
 - [[Hoài niệm, xem ảnh cũ và kể chuyện ngày xưa]]: hoài niệm ấm hay kéo xuống, buổi kể chuyện với ông bà, giữ ảnh cho gọn
+- [[Đùa vui, trêu chọc nhau và giới hạn của trò đùa]]: bốn kiểu đùa, kiểm tra nhanh trước khi đùa, khi bị trêu
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

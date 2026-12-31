@@ -10,14 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đùa vui, trêu chọc nhau và giới hạn của trò đùa
-2. Tôm rim, thịt rim, sườn chua ngọt và món áo sốt
-3. Người nặng ký mới vào phòng gym, bài nào dễ chịu cho khớp
-4. Chờ tin, chờ kết quả và sống qua những ngày chưa biết
-5. Ốc, sò, nghêu hấp và bữa ăn quán ốc
-6. Tự quay phim buổi tập, xem lại kỹ thuật và tập với gương
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-8. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tôm rim, thịt rim, sườn chua ngọt và món áo sốt
+2. Người nặng ký mới vào phòng gym, bài nào dễ chịu cho khớp
+3. Chờ tin, chờ kết quả và sống qua những ngày chưa biết
+4. Ốc, sò, nghêu hấp và bữa ăn quán ốc
+5. Tự quay phim buổi tập, xem lại kỹ thuật và tập với gương
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -776,3 +775,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Thịt bằm, thịt viên, dồi trường và món băm nhỏ dễ ăn]] (3 bài báo mới)
 - 31/12/2026: [[Hoài niệm, xem ảnh cũ và kể chuyện ngày xưa]] (5 bài báo mới)
 - 31/12/2026: [[Tập gym khi đang học, đang thi và giữ sức cho đầu óc]] (6 bài báo mới)
+- 31/12/2026: [[Đùa vui, trêu chọc nhau và giới hạn của trò đùa]] (5 bài báo mới)
