@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bố trí bếp, rửa chén, lau nhà sao cho đỡ đau lưng
 2. Xách tạ đi bộ, đẩy và kéo tạ nặng
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cỡ chén, dĩa, muỗng và khẩu phần nhìn bằng mắt
+4. Tập với dây treo (TRX) tại nhà và ngoài công viên
+5. Nghỉ sâu không ngủ, yoga nidra và nằm thả lỏng giữa ngày
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
