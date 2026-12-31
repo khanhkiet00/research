@@ -62,6 +62,7 @@ tags: [chu-de]
 - [[Ngáp nhiều trong ngày, vì sao và khi nào cần khám]]: thường do thiếu ngủ, coi lại thuốc, kèm yếu liệt thì cấp cứu
 - [[Bóng đè khi ngủ, vì sao và làm gì]]: đầu tỉnh trước, cơ thể tỉnh sau; ngủ đủ và nằm nghiêng thì bớt.
 - [[Đái dầm, bỏ tã và tập đi vệ sinh cho trẻ]]: Dưới 5 tuổi là bình thường. Chữa táo bón trước, không phạt. Chuông báo ít tái phát hơn thuốc.
+- [[Mút tay, ngậm núm vú giả và bú bình ban đêm]]: Không để bé ngậm bình ngủ. Mút tay thì bỏ dần trước 3–4 tuổi, không la, không bôi ớt.
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.

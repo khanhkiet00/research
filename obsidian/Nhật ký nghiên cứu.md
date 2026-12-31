@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Mút tay, ngậm núm vú giả và bú bình ban đêm
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1061,3 +1060,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ té ngã trong nhà, cửa sổ, cầu thang và ban công]] (7 bài báo mới)
 - 01/01/2027: [[Đái dầm, bỏ tã và tập đi vệ sinh cho trẻ]] (5 bài báo mới)
 - 01/01/2027: [[Trẻ nhỏ xem điện thoại, tivi và chậm nói]] (6 bài báo mới)
+- 01/01/2027: [[Mút tay, ngậm núm vú giả và bú bình ban đêm]] (5 bài báo mới)
