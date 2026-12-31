@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đo sức tối đa (1RM) và ước tính mức tạ cho an toàn
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -959,3 +958,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Lá ổi, lá lốt và diếp cá, dùng chữa bệnh tới đâu]] (6 bài báo mới)
 - 01/01/2027: [[Tập gồng tĩnh, ngồi dựa tường và giữ tư thế]] (3 bài báo mới, bổ sung ghi chú cũ)
 - 01/01/2027: [[Sữa tăng cân (mass gainer), ai cần và tự pha ở nhà ra sao]] (5 bài báo mới)
+- 01/01/2027: [[Đo sức tối đa (1RM) và ước tính mức tạ cho an toàn]] (7 bài báo mới)

@@ -330,4 +330,5 @@ tags: [chu-de]
 - [[Mặt nạ tập thở và phòng tập thiếu oxy, có đáng tiền không]]: không hơn tập thường, chỉ làm khó thở và yếu đi trong buổi
 - [[Tạ đeo cổ chân, cổ tay khi đi bộ và tập, lợi gì và coi chừng gì]]: để tập chậm từng động tác, không đeo khi chạy hay cả ngày
 - [[Dầu gió, cao dán và miếng dán nóng, dùng sao cho an toàn]]: dễ chịu vài giờ, không chữa gốc, cất xa trẻ em
+- [[Đo sức tối đa (1RM) và ước tính mức tạ cho an toàn]]: tính từ hiệp 3–6 lần, ai không nên đo thật
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
