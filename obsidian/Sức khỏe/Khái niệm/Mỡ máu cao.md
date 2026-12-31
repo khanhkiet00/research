@@ -37,7 +37,7 @@ Mục tiêu của mỗi người khác nhau, tùy tuổi, huyết áp, tiểu đ
 
 ## Cẩn thận với thực phẩm chức năng
 
-**Men gạo đỏ** chứa chất giống statin, liều không đều, từng gây hại cơ và gan. Không dùng chung với statin. Đừng tự ngưng statin; đau cơ nhiều hoặc nước tiểu sẫm màu thì đi khám.
+**Men gạo đỏ** chứa chất giống statin, liều không đều, từng gây hại cơ và gan. Không dùng chung với statin. Xem kỹ hơn ở [[Men gạo đỏ và viên hạ mỡ máu không kê đơn, có an toàn không]]. Đừng tự ngưng statin; đau cơ nhiều hoặc nước tiểu sẫm màu thì đi khám.
 
 ## Quan hệ
 

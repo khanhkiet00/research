@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Men gạo đỏ và viên hạ mỡ máu không kê đơn, có an toàn không
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -834,3 +833,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ghế massage, bàn treo ngược và thảm gai, có ích gì cho cơ thể]] (7 bài báo mới)
 - 31/12/2026: [[Giác hơi, cạo gió và châm cứu cho đau cơ, lợi tới đâu]] (10 bài báo mới)
 - 31/12/2026: [[Bột thay bữa và thanh đạm, dùng hằng ngày có ổn không]] (7 bài báo mới)
+- 31/12/2026: [[Men gạo đỏ và viên hạ mỡ máu không kê đơn, có an toàn không]] (11 bài báo mới)
