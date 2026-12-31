@@ -3,17 +3,18 @@ tags: [khai-niem, giac-ngu]
 ---
 # Bóng đè khi ngủ, vì sao và làm gì
 
-**Bóng đè là lúc đầu óc tỉnh trước, còn cơ thể vẫn đang ở chế độ nằm im của giấc mơ. Đáng sợ nhưng không nguy hiểm, tự hết sau vài giây tới vài phút. Ngủ đủ, đúng giờ và đừng nằm ngửa thì bớt.**
+**Bóng đè là lúc đầu óc tỉnh trước, còn cơ thể vẫn đang ở chế độ nằm im của giấc mơ. Đáng sợ nhưng không nguy hiểm, tự hết, thường sau vài giây tới vài phút. Ngủ đủ, đúng giờ và đừng nằm ngửa thì bớt.**
 
 Thuộc [[Chủ đề - Giấc ngủ]]
 
-> **Không phải bóng đè, gọi 115:** yếu hoặc liệt **một bên**, méo miệng, nói khó, hoặc không cử động được mà **kéo dài hơn vài phút sau khi đã tỉnh hẳn**. Co giật, cắn lưỡi cũng vậy.
+> **Không phải bóng đè, gọi 115:** yếu hoặc liệt **một bên**, méo miệng, nói khó, hoặc đã tỉnh hẳn, nói chuyện được mà **tay chân vẫn yếu, không cử động được**. Co giật, cắn lưỡi cũng vậy.
 > **Đau ngực, khó thở vẫn còn khi đã ngồi dậy:** gọi **115**.
 > **Đang cười, đang giận mà khuỵu gối, ban ngày buồn ngủ không cưỡng được:** đi khám chuyên khoa giấc ngủ. **Đừng lái xe.**
 
 ## Chuyện gì đang xảy ra
 
 - Lúc mơ, não **khóa cơ** để ta không làm theo giấc mơ. Tỉnh khi khóa chưa mở thì nhúc nhích không được.
+- **Bao lâu:** từ vài giây tới 20 phút, trung bình khoảng 6 phút theo một bài tổng quan. Lúc sợ thì thấy dài hơn.
 - **Nặng ngực, khó thở:** cơ hoành vẫn chạy, bạn vẫn thở đủ. Chỉ là không tự hít sâu được.
 - **Thấy bóng người, nghe tiếng bước chân:** giấc mơ chồng lên phòng thật. **Không phải ma, cũng không phải bị điên.**
 
