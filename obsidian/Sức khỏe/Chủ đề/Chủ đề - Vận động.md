@@ -336,4 +336,5 @@ tags: [chu-de]
 - [[Nhún trên bạt lò xo và tập đi kiểu thú (animal flow)]]: vui, tốt cho thăng bằng, khu bạt lớn thì mỗi ô một trẻ
 - [[Chạy địa hình (trail), khác chạy đường phố chỗ nào]]: tính theo thời gian, dốc thì đi bộ, xuống dốc bước ngắn
 - [[Lật lốp xe và vung chùy (macebell), có đáng tập không]]: vui nhưng không cần có, lật lốp giữ tay thẳng, đẩy bằng chân
+- [[Cưỡi ngựa và máy tập cưỡi ngựa, lợi gì và coi chừng gì]]: máy tập giúp thăng bằng chút ít, ngựa thật phải đội mũ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
