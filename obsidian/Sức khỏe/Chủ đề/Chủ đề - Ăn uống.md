@@ -181,6 +181,7 @@ tags: [chu-de]
 - [[Cá nước ngọt, cá hộp và cách kho, chiên, hấp]]: cá đồng ít béo, cá mòi hộp nhiều omega-3; hấp hơn chiên; không ăn gỏi cá nước ngọt
 - [[Đậu xanh, đậu đen, đậu đỏ và các món từ đậu]]: nửa chén đậu chín mỗi ngày, ngâm rồi đun sôi kỹ; giá đỗ nên trụng; chưa có bằng chứng thải độc
 - [[Miến, hủ tiếu, bánh canh và các loại sợi]]: sợi nào cũng là tinh bột; ăn rau, thịt trước; chừa nửa tô nước dùng
+- [[Bánh cuốn, bánh xèo, bánh bao và bữa sáng ngoài hàng]]: thêm trứng, rau, chấm nhẹ tay; cách chọn hàng sạch
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

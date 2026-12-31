@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bánh cuốn, bánh xèo, bánh bao và bữa sáng ngoài hàng
-2. Sáng dậy mệt, khó dậy và cách tỉnh táo
-3. Kết hợp cardio và tạ trong một tuần để giảm mỡ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Sáng dậy mệt, khó dậy và cách tỉnh táo
+2. Kết hợp cardio và tạ trong một tuần để giảm mỡ
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -526,3 +525,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Miến, hủ tiếu, bánh canh và các loại sợi]] (9 bài báo mới)
 - 31/12/2026: [[Lười tập, mất động lực và cách bắt đầu lại]] (13 bài báo mới)
 - 31/12/2026: [[Dùng máy tập ở phòng gym cho người mới]] (6 bài báo mới)
+- 31/12/2026: [[Bánh cuốn, bánh xèo, bánh bao và bữa sáng ngoài hàng]] (6 bài báo mới)
