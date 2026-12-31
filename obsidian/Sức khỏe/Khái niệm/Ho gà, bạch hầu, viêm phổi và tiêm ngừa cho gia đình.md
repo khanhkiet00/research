@@ -53,6 +53,8 @@ Người lớn bị ho gà thường chỉ ho dai vài tuần, nên dễ lây ch
 - **Viêm phổi** hay gặp khi [[Ăn uống khi khó nuốt, dễ sặc|dễ sặc]]
 - **Bệnh trẻ em** khác xem [[Thủy đậu, sởi, tay chân miệng và chăm trẻ ốm]]
 
+- Đưa con đi tiêm, bớt đau: [[Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm]]
+
 ## Bài báo
 
 - [[Whooping Cough Vaccine in Pregnancy (Skoff 2017)]]
