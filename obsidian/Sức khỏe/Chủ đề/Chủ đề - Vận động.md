@@ -285,4 +285,5 @@ tags: [chu-de]
 - [[Thứ tự bài trong buổi tập, bài nào làm trước]]: bài lớn hay bài nhỏ trước, khi nào nên phá luật, buổi mẫu
 - [[Lịch thân trên, thân dưới 4 buổi mỗi tuần]]: ai hợp, bốn buổi mẫu, tăng dần 8 tuần, lỡ buổi thì sao
 - [[Lịch đẩy, kéo, chân 6 buổi và khi nào nên dùng]]: bốn câu hỏi trước khi chọn, sáu buổi mẫu, khi nào nên lùi lại
+- [[Tập chuyên một nhóm cơ yếu trong 6 tuần]]: có thật là yếu không, tăng hiệp từng tuần, bài mẫu
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
