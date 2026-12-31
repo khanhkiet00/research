@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trà đá, nước mía và đồ uống vỉa hè
 2. Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập chân tại nhà không tạ và lịch 8 tuần
+4. Tủ thuốc gia đình, hạn dùng và bỏ thuốc cũ
+5. Ăn cơm bụi, cơm tấm và cơm phần sao cho đủ chất
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
