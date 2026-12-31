@@ -253,4 +253,5 @@ tags: [chu-de]
 - [[Tập xà kép (dips), chống đẩy ghế cho ngực dưới và tay sau]]: khi nào nên tập, lịch 8 tuần, vì sao cẩn thận với chống đẩy ghế
 - [[Cử tạ (giật, đẩy) và tập sức bật với tạ cho người mới]]: sức bật 6 tuần, bốn bước học cử tạ, ai nên cẩn thận
 - [[Tập gồng tĩnh, ngồi dựa tường và giữ tư thế]]: bài hạ huyết áp 14 phút, bộ 12 phút tại nhà, ai cần hỏi bác sĩ
+- [[Tập toàn thân 2 buổi mỗi tuần cho người bận]]: hai buổi mẫu ở gym và ở nhà, rút xuống 35 phút, lỡ buổi thì sao
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
