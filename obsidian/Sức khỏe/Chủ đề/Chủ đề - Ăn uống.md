@@ -286,6 +286,7 @@ tags: [chu-de]
 - [[Viên vitamin K2 và D3 K2 cho xương, mạch máu, có cần không]]: nghiên cứu về xương, mạch máu, D3 có cần kèm K2
 - [[Tảo xoắn spirulina, có đáng tiền không]]: mỡ máu, B12 giả, độ sạch, so với trứng và đậu hũ
 - [[L-carnitine và CLA, viên đốt mỡ có đốt thật không]]: từng chất thấy gì thật, garcinia và gan, viên nên tránh
+- [[Nhân sâm, hồng sâm và đông trùng hạ thảo, lợi tới đâu]]: đỡ mệt tới đâu, có khỏe hơn khi tập không, thạch tín, ai nên tránh
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
