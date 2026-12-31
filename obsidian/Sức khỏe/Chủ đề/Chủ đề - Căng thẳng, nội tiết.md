@@ -184,4 +184,5 @@ tags: [chu-de]
 - [[Bé khóc dạ đề, mọc răng và hăm tã]]: Dạ đề tự hết khoảng 3–4 tháng. Mọc răng không gây sốt cao. Hăm thì để mông khô, thoa kem dày.
 - [[Tắm bé, dưỡng da và chăm bé hằng ngày]]: Bày sẵn khăn, tã trước khi tắm. Rời đi thì bế bé theo. Kem dưỡng phòng chàm còn tranh cãi.
 - [[Bắt nạt ở trường và sức khỏe của trẻ]]: Đau bụng, đau đầu sáng ngày đi học thì hỏi nhẹ chuyện ở trường. Nghe, ghi lại, gặp thầy cô.
+- [[Dạy con không đòn roi, cơn ăn vạ và khi cha mẹ nóng giận]]: Con ăn vạ thì giữ an toàn, nói ít, không nhượng bộ, không đánh. Dạy khi con đã dịu.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
