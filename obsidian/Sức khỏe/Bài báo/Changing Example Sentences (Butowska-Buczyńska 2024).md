@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Sáu thí nghiệm học từ vựng: mỗi lần ôn gặp từ trong một câu khác thì nhớ tốt hơn gặp lại đúng câu cũ, khi người học phải tự nhớ ra nghĩa.
 
-**Loại bằng chứng và giới hạn:** Chỉ từ vựng, trong phòng thí nghiệm. Mới đọc phần đầu tóm tắt.
+**Loại bằng chứng và giới hạn:** Chỉ từ vựng, trong phòng thí nghiệm. Mới đọc tóm tắt.
 
 Khái niệm: [[Học hiệu quả, ôn ngắt quãng và tự kiểm tra]]
 

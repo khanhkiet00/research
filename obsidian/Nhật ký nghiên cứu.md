@@ -15,7 +15,6 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 3. Dạy con về tiền tiêu vặt và mua quà ăn
 4. Ngày đầu đi học và trẻ khóc khi xa cha mẹ
 5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1074,3 +1073,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Bữa ăn bán trú, căng tin và hộp cơm cho học sinh]] (6 bài báo mới)
 - 01/01/2027: [[Kinh nguyệt lần đầu, băng vệ sinh và vận động ở tuổi dậy thì]] (8 bài báo mới)
 - 01/01/2027: Cặp sách nặng của học sinh, đã có sẵn trong [[Chọn ghế, bàn đứng và đeo ba lô, túi xách sao cho đỡ đau]] (không thêm bài mới)
+- 01/01/2027: [[Học hiệu quả, ôn ngắt quãng và tự kiểm tra]] (8 bài báo mới)

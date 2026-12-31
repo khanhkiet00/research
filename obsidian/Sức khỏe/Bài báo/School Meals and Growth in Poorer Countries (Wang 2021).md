@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Wang và cộng sự
+tac_gia: Wang Dongqing và cộng sự
 nam: 2021
 pmc: PMC8442580
 da_doc: false
