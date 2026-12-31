@@ -123,4 +123,5 @@ tags: [chu-de]
 - [[Tự nói với mình, lời tự nhủ khi làm việc khó]]: bốn kiểu câu, bảng sửa câu, tập trong 2 tuần
 - [[Tò mò, thử điều mới nhỏ mỗi tuần và đời sống đỡ nhàm]]: danh sách điều mới rẻ, cách làm cho dễ, đừng nhầm với lướt mạng
 - [[Cái ôm, chạm tay và gần gũi người thân]]: kiểu gần gũi cho từng nhà, hỏi trước khi ôm, ở một mình thì sao
+- [[Nói thật, nói dối nhỏ và lòng tin trong nhà, bạn bè]]: bốn mức nói thật, câu thay lời dối, khi đã lỡ dối
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
