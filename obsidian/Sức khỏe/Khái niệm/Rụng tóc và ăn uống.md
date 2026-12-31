@@ -39,6 +39,12 @@ Rụng khoảng **50–100 sợi mỗi ngày** là bình thường.
 - **Biotin:** chưa có bằng chứng tốt cho người không thiếu. Còn **làm sai xét nghiệm tuyến giáp và men tim troponin**. Cơ quan quản lý Mỹ từng ghi nhận một ca nhồi máu cơ tim bị bỏ sót vì thế. **Ngưng ít nhất 48 giờ trước khi lấy máu và báo bác sĩ.**
 - **Thừa vitamin A, vitamin E, selen có thể làm rụng tóc thêm.** Đừng uống chồng nhiều loại. Đang mang thai hoặc định có thai thì tránh vitamin A liều cao.
 - **Viên sắt:** chỉ uống khi xét nghiệm thấy thiếu. Thừa sắt gây hại.
+- **Viên hỗn hợp, dầu hạt bí, cọ lùn:** 19 thử nghiệm ở người hói di truyền thấy vài loại làm tóc dày hơn chút. Mỗi loại chỉ có một, hai nghiên cứu nên chưa chắc. Đừng dùng thay minoxidil.
+- **Móng giòn, dễ tách lớp:** biotin mới chỉ có vài báo cáo ca nhỏ, tôi chỉ biết qua phần tìm kiếm. Việc nên làm trước: **đeo găng khi rửa chén**, thoa kem dưỡng móng, cắt ngắn, bớt sơn gel và nước tẩy sơn.
+
+**Biotin và xét nghiệm:** uống 5 mg mỗi ngày thì kết quả tuyến giáp có thể sai tới 8 giờ sau khi ngưng, 10 mg thì tới 1–2 ngày. Bệnh thận thì lâu hơn. **Vào cấp cứu vì đau ngực, nói ngay là đang uống biotin.**
+
+**Móng có sọc đen mới, lan rộng, hoặc móng tróc kèm đau, mủ:** đi khám.
 
 ## Nên xét nghiệm gì
 
@@ -78,6 +84,9 @@ Tóc dài khoảng 1 cm mỗi tháng, nên **cần 3–6 tháng mới thấy k�
 - [[Sleep and Hair Loss (Boghosian 2026)]]
 - [[Weight-Loss Injections and Hair Loss (Gupta 2026)]]
 - [[Hair Loss After Weight-Loss Surgery (Cohen-Kurzrock 2021)]]
+- [[Biotin and Thyroid Tests (Zhang Youjia 2020)]]
+- [[Biotin and Heart Enzyme Test (Schrapp 2018)]]
+- [[Hair Supplements for Pattern Hair Loss (Zhou Lei 2026)]]
 
 Số sợi rụng mỗi ngày, thời gian mọc lại, bảng món ăn, tốc độ giảm cân, danh sách xét nghiệm và cách chăm tóc là hướng dẫn chung. Tôi chỉ đọc phần chính của các bài.
 

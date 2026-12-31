@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Biotin và viên uống cho tóc, móng, có tác dụng không
-2. Lá vối, diệp hạ châu và xạ đen, uống hằng ngày có nên không
-3. Trà táo đỏ, kỷ tử và long nhãn, uống hằng ngày được không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Lá vối, diệp hạ châu và xạ đen, uống hằng ngày có nên không
+2. Trà táo đỏ, kỷ tử và long nhãn, uống hằng ngày được không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -869,3 +868,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tam thất, đinh lăng và cà gai leo, có bổ như lời đồn không]] (5 bài báo mới)
 - 31/12/2026: [[Nước ép cần tây, bột sắn dây và nước lá sen, có lợi gì]] (7 bài báo mới)
 - 31/12/2026: [[Uống dầu ô liu buổi sáng, có đáng làm không]] (6 bài báo mới)
+- 31/12/2026: bổ sung biotin, móng vào [[Rụng tóc và ăn uống]] (3 bài báo mới)
