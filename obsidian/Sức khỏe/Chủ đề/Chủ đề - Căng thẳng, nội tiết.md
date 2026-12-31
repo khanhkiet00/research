@@ -87,4 +87,5 @@ tags: [chu-de]
 - [[Đi phượt, chạy xe đường dài và nghỉ dọc đường]]: lịch một ngày, dấu hiệu phải dừng, đổ đèo, túi thuốc
 - [[Đi karaoke, giữ giọng và giữ tai]]: phòng ồn ở được bao lâu, khởi động giọng, chọn quán an toàn
 - [[Gội đầu dưỡng sinh, spa và thư giãn an toàn]]: nằm gội đỡ cổ, dịch vụ nên và bỏ, dụng cụ sạch
+- [[Ngồi quán cà phê làm việc, học bài sao cho khỏe]]: việc nào hợp với quán, nhạc có lời, nhịp 2 tiếng, uống gì
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

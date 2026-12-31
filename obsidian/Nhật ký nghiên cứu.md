@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ngồi quán cà phê làm việc, học bài sao cho khỏe
-2. Cử tạ (giật, đẩy) và tập sức bật với tạ cho người mới
-3. Đi dạo phố, đi mua sắm và đi bộ trong trung tâm thương mại
-4. Cơm lam, gà nướng, thịt gác bếp và món vùng cao
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Cử tạ (giật, đẩy) và tập sức bật với tạ cho người mới
+2. Đi dạo phố, đi mua sắm và đi bộ trong trung tâm thương mại
+3. Cơm lam, gà nướng, thịt gác bếp và món vùng cao
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -646,3 +645,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Gội đầu dưỡng sinh, spa và thư giãn an toàn]] (5 bài báo mới)
 - 31/12/2026: [[Bún mắm, lẩu mắm, bánh khọt và món miền Tây]] (4 bài báo mới)
 - 31/12/2026: [[Tập xà kép (dips), chống đẩy ghế cho ngực dưới và tay sau]] (3 bài báo mới)
+- 31/12/2026: [[Ngồi quán cà phê làm việc, học bài sao cho khỏe]] (5 bài báo mới)
