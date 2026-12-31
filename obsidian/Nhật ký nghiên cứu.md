@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nấm, rong biển, giá đỗ và món rau ít calo no lâu
-2. Tập trước và sau khi đi làm, ghép buổi tập vào giờ đi lại
-3. Ngủ khi bị đau lưng, đau vai và tư thế nằm
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập trước và sau khi đi làm, ghép buổi tập vào giờ đi lại
+2. Ngủ khi bị đau lưng, đau vai và tư thế nằm
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -556,3 +555,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Đi siêu thị, lên danh sách mua đồ ăn cho một tuần]] (6 bài báo mới)
 - 31/12/2026: [[Tập phối hợp với bạn đời hoặc bạn thân, bài tập đôi]] (6 bài báo mới)
 - 31/12/2026: [[Uống nước ấm, nước chanh buổi sáng và lời đồn]] (3 bài báo mới)
+- 31/12/2026: [[Nấm, rong biển, giá đỗ và món rau ít calo no lâu]] (7 bài báo mới)
