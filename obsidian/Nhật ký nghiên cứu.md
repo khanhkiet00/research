@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hạt dưa, hạt hướng dương, hạt bí và thói quen cắn hạt
-2. Sợ gián, sợ nhện, sợ chó và cách bớt sợ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Sợ gián, sợ nhện, sợ chó và cách bớt sợ
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1043,3 +1042,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: bổ sung [[Cày phim, xem tivi và giải trí buổi tối]] (4 bài báo mới, ghi chú đã có sẵn)
 - 01/01/2027: [[Mặc ấm, giữ ấm trong nhà những ngày lạnh]] (5 bài báo mới)
 - 01/01/2027: [[Đeo khẩu trang khi tập và khi đi đường]] (7 bài báo mới)
+- 01/01/2027: [[Hạt dưa, hạt hướng dương, hạt bí và thói quen cắn hạt]] (4 bài báo mới)
