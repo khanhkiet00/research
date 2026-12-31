@@ -177,4 +177,5 @@ tags: [chu-de]
 - [[Quần áo tập, đồ lót và áo ngực thể thao]]: chọn vải, thử áo ngực, đồ bó, giặt hết hôi
 - [[Tập cổ, cẳng tay và nhóm cơ hay bỏ quên]]: bài 10 phút, tập cổ an toàn, cẳng tay to hơn
 - [[Chọn ghế, bàn đứng và đeo ba lô, túi xách sao cho đỡ đau]]: chỉnh chỗ ngồi, mua gì trước, cặp nặng bao nhiêu
+- [[Chạy trên máy, chạy ngoài đường và đi lùi]]: so hai cách, dùng máy an toàn, đi lùi cho gối
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
