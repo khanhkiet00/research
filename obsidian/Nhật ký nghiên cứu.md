@@ -11,8 +11,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Lẩu chay, bún chay, hủ tiếu chay và nước dùng rau củ
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+2. Cái ôm, chạm tay và gần gũi người thân
+3. Nói thật, nói dối nhỏ và lòng tin trong nhà, bạn bè
+4. Tập phản xạ có tải, đi thảm nghiêng và bài cardio ít hại gối
+5. Đậu hũ nhồi, chả chay, nấm kho và món chay đậm đà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
