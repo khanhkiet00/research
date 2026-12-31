@@ -34,6 +34,20 @@ Bằng chứng về món ăn còn **chưa thống nhất**. Một khảo sát �
 | Mì xào, cơm chiên | Bún thịt nướng nhiều rau, phở gà |
 | Trà sữa lúc 2 giờ | Trà không đường, sữa chua, trái cây |
 
+## Cơm nhà, bếp ăn cơ quan hay quán
+
+| Chọn | Nghiên cứu nói gì | Để ý |
+|---|---|---|
+| **Cơm nhà** | Ở Ý, nhiều người mang cơm nhà nhưng **đa số hộp thiếu rau**, mà ai cũng tưởng đủ | Nhìn hộp: rau có được nửa không |
+| **Bếp ăn cơ quan** | Hai nghiên cứu ở Hàn Quốc: **đủ chất hơn ăn quán** | Dễ ăn nhiều hơn, đừng xin thêm cơm theo thói quen |
+| **Quán** | Kém đủ chất hơn bếp ăn cơ quan | Gọi thêm rau, chừa nước |
+
+**Cả bếp ăn lẫn quán đều mặn:** ở Hàn Quốc, riêng bữa trưa đã hơn 2.000 mg natri, bằng mức nên ăn cả ngày. Chan ít nước kho, để lại nước lèo.
+
+**Đừng ăn trước máy tính.** 43 người ăn cùng một món: vừa làm vừa ăn thì không ăn nhiều hơn, nhưng căng thẳng hơn và **ăn xong vẫn thấy đói hơn**.
+
+**Mang cơm cho an toàn:** để nguội bớt rồi cất tủ lạnh trong 2 giờ. Sáng mang đi có túi giữ lạnh, tới nơi cho vào tủ lạnh. Hâm **nóng bốc hơi đều**, khuấy giữa chừng. Để ngoài từ sáng tới trưa trời nóng mà không giữ lạnh thì bỏ.
+
 ## Đặt đồ ăn qua mạng
 
 Món kém lành mạnh **hay được đưa lên đầu và khuyến mãi**. Ở Anh, người dùng ứng dụng giao đồ ăn có khả năng béo phì cao hơn, nhưng chưa biết cái nào có trước.
@@ -55,6 +69,7 @@ Món kém lành mạnh **hay được đưa lên đầu và khuyến mãi**. Ở
 | Sau đó | Rửa mặt, làm việc dễ trước |
 
 - Cà phê nhỏ **ngay trước khi chợp mắt** rồi dậy sau 20 phút cũng được, miễn trước 14 giờ.
+- Không chợp mắt được thì **đi bộ hoặc tập nhẹ**: 94 nhân viên tập giờ trưa 5 tuần thấy bớt căng thẳng, khá hơn nhóm ngồi thiền.
 - Việc khó, họp quan trọng: xếp buổi sáng.
 - **Buồn ngủ thì không lái xe.**
 
@@ -83,6 +98,11 @@ Món kém lành mạnh **hay được đưa lên đầu và khuyến mãi**. Ở
 - [[Junk Food Promotions on Delivery Apps (Morrison 2026)]]
 - [[Delivery Apps and Weight in the UK (Cummins 2024)]]
 - [[Short Nap and Thinking (Dutheil 2021)]]
+- [[Workplace Lunches in Turin (Ferraris 2025)]]
+- [[Workplace Canteens and Nutrition in Korea (Shin 2022)]]
+- [[Canteen or Restaurant Lunch in Korea (Kim 2016)]]
+- [[Eating While Working at a Computer (Ding 2019)]]
+- [[Mindfulness or Exercise at Lunch (Diaz-Silveira 2020)]]
 
 Tôi chưa tìm thấy thử nghiệm nào so các cỡ bữa trưa ở người làm văn phòng. Đĩa cơm, bảng đổi món, mẹo đặt đồ ăn và quy trình giờ trưa là lời khuyên chung.
 
