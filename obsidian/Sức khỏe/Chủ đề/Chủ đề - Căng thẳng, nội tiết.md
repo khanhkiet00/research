@@ -146,4 +146,5 @@ tags: [chu-de]
 - [[Thuốc lá điện tử, thuốc lá nung nóng và shisha, có đỡ hại không]]: không loại nào an toàn, shisha dễ ngộ độc khí CO
 - [[Nhuộm tóc, uốn duỗi tóc và hóa chất ở tiệm tóc, an toàn tới đâu]]: thử dị ứng trước 48 giờ, tránh thuốc duỗi có axit glyoxylic
 - [[Lăn khử mùi, nước hoa và đồ thơm, có hại không]]: chưa có bằng chứng rõ gây ung thư vú, dị ứng hương liệu mới hay gặp
+- [[Sơn gel, đèn hơ móng và móng giả, có hại không]]: đừng cạy gel, đừng để gel chạm da, đèn hơ nguy cơ thấp
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
