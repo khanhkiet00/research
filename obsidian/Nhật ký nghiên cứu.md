@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Lo lắng về bệnh và tra bệnh trên mạng
-2. Quần áo tập, đồ lót và áo ngực thể thao
-3. Khô, mắm và thực phẩm ướp muối phơi khô
-4. Tập cổ, cẳng tay và nhóm cơ hay bỏ quên
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Quần áo tập, đồ lót và áo ngực thể thao
+2. Khô, mắm và thực phẩm ướp muối phơi khô
+3. Tập cổ, cẳng tay và nhóm cơ hay bỏ quên
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -427,3 +426,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Xăm mình, xỏ khuyên và tập luyện]] (14 bài báo mới)
 - 31/12/2026: [[Bánh tráng, xôi và quà vặt vỉa hè]] (10 bài báo mới)
 - 31/12/2026: [[Sống chung nhiều thế hệ, ông bà chăm cháu]] (15 bài báo mới)
+- 31/12/2026: [[Lo lắng về bệnh và tra bệnh trên mạng]] (14 bài báo mới)
