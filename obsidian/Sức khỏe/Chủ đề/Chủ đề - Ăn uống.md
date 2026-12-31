@@ -424,6 +424,7 @@ tags: [chu-de]
 - [[Hạt mít, hạt sầu riêng và các loại hạt trái cây ăn được]]: hạt mít luộc chín tính như khoai; hạt vải, nhãn, mơ, mận thì bỏ.
 - [[Vỏ trái cây, vỏ rau củ, vỏ nào ăn được]]: vỏ mềm rửa sạch thì ăn; khoai tây xanh vỏ, khoai mì thì không.
 - [[Hạt dưa, hạt hướng dương, hạt bí và thói quen cắn hạt]]: một nắm nhỏ, không muối, bóc tay thay vì cắn, không cho trẻ nhỏ.
+- [[Trà nóng, canh nóng và thói quen ăn uống quá nóng]]: rót ra chờ khoảng 5 phút; để đồ nóng xa trẻ nhỏ.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
