@@ -429,6 +429,7 @@ tags: [chu-de]
 - [[Pha sữa công thức, trữ sữa mẹ và vệ sinh bình]]: Nước trước, bột sau, gạt ngang muỗng. Pha quá 2 giờ thì bỏ. Sữa mẹ để ngăn mát tới 4 ngày.
 - [[Bữa ăn bán trú, căng tin và hộp cơm cho học sinh]]: Hỏi con còn thừa món gì và có đủ giờ ăn không, rồi bù ở bữa tối.
 - [[Dạy con về tiền tiêu vặt và mua quà ăn]]: Cho ít, đều, có thỏa thuận quà ăn trước. Đừng cho tiền thay bữa sáng.
+- [[Táo bón ở trẻ nhỏ, ăn uống và thói quen đi vệ sinh]]: làm phân mềm và làm trẻ hết sợ, kê ghế dưới chân
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
