@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bỏ bữa, ăn thất thường và cách ăn lại cho đều
 2. Đi công tác, tập trong phòng khách sạn
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập theo video và ứng dụng, chọn sao cho đúng
+4. Chọn huấn luyện viên và lớp tập nhóm
+5. Tối chủ nhật bồn chồn và vào tuần mới nhẹ nhàng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
