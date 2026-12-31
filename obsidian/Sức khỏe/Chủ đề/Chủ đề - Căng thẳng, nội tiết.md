@@ -182,4 +182,5 @@ tags: [chu-de]
 - [[Trẻ té ngã trong nhà, cửa sổ, cầu thang và ban công]]: Song chắn, cổng cầu thang, không kê đồ dưới cửa sổ. Bỏ xe tập đi có bánh.
 - [[Trẻ nhỏ xem điện thoại, tivi và chậm nói]]: Tắt tivi trong bữa ăn, xem thì ngồi cùng và trò chuyện. Chậm nói thì đi khám, đừng chờ.
 - [[Bé khóc dạ đề, mọc răng và hăm tã]]: Dạ đề tự hết khoảng 3–4 tháng. Mọc răng không gây sốt cao. Hăm thì để mông khô, thoa kem dày.
+- [[Tắm bé, dưỡng da và chăm bé hằng ngày]]: Bày sẵn khăn, tã trước khi tắm. Rời đi thì bế bé theo. Kem dưỡng phòng chàm còn tranh cãi.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
