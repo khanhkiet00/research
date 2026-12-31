@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ghi lại bữa ăn, chụp ảnh món và ứng dụng đếm calo
-2. Tiếng ồn trắng, tiếng mưa và âm thanh dễ ngủ
-3. Hạt chia, hạt lanh, hạt é và cách dùng
-4. Tập với thanh đòn, tạ đĩa và khung tập cho người mới
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tiếng ồn trắng, tiếng mưa và âm thanh dễ ngủ
+2. Hạt chia, hạt lanh, hạt é và cách dùng
+3. Tập với thanh đòn, tạ đĩa và khung tập cho người mới
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -571,3 +570,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Món Hoa, món Thái, dimsum và ăn nhà hàng châu Á]] (3 bài báo mới)
 - 31/12/2026: [[Nước khoáng, soda và nước có ga không đường]] (9 bài báo mới)
 - 31/12/2026: [[Ăn chay mà vẫn tăng cơ]] (6 bài báo mới)
+- 31/12/2026: [[Ghi lại bữa ăn, chụp ảnh món và ứng dụng đếm calo]] (10 bài báo mới)

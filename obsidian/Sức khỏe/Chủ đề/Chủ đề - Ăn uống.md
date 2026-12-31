@@ -201,6 +201,7 @@ tags: [chu-de]
 - [[Món Hoa, món Thái, dimsum và ăn nhà hàng châu Á]]: gọi món nào, bốn câu nói khi gọi món
 - [[Nước khoáng, soda và nước có ga không đường]]: đọc nhãn natri, thay nước ngọt
 - [[Ăn chay mà vẫn tăng cơ]]: cần bao nhiêu đạm, một ngày mẫu 100 g đạm
+- [[Ghi lại bữa ăn, chụp ảnh món và ứng dụng đếm calo]]: chụp ảnh 7 ngày, năm câu hỏi cuối tuần, khi nào nên dừng
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
