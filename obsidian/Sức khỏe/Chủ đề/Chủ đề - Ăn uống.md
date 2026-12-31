@@ -436,6 +436,7 @@ tags: [chu-de]
 - [[Thay răng sữa, đánh răng và phòng sâu răng cho trẻ]]: người lớn chải cho con ngày hai lần, kem từ 1.000 ppm fluor, sau khi chải tối chỉ uống nước; răng vĩnh viễn rơi ra thì ngâm sữa và tới nha sĩ trong 1 giờ.
 - [[Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp]]: chấm lên biểu đồ trước, cho ăn đậm hơn bằng dầu, trứng, thịt cá và thêm bữa; phù chân thì đi viện.
 - [[Bé nôn trớ, trào ngược và dị ứng đạm sữa bò]]: trớ mà vẫn vui, vẫn lên cân thì chỉnh cách bú; kiêng sữa bò 2–4 tuần phải thử lại mới chắc.
+- [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]]: bé dưới 1 tuổi thường cần 400 IU vitamin D mỗi ngày; xét nghiệm trước khi uống sắt liều chữa.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

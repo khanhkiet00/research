@@ -47,6 +47,8 @@ Phụ nữ từ 65 tuổi, nam từ 70 tuổi, hoặc sớm hơn nếu từng g�
 - **Canxi, vitamin D và xương** đi cùng [[Tập sức mạnh sau 60 tuổi]]
 - **Canxi, vitamin D và xương** cần [[Đạm cho người lớn tuổi]]
 
+- Riêng cho trẻ em: [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]]
+
 ## Bài báo
 
 - [[Calcium Plus Vitamin D and Fractures (Weaver 2015)]]

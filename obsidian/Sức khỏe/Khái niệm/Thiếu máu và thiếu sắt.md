@@ -53,6 +53,8 @@ Người bị thalassemia có thể thừa sắt, nên không tự uống sắt.
 - **Thiếu máu và thiếu sắt** liên quan tới [[Uống gì mỗi ngày]]
 - **Thiếu máu và thiếu sắt** làm giảm sức khi [[Vận động]]
 
+- Riêng cho trẻ em: [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]]
+
 ## Bài báo
 
 - [[Iron Deficiency Expert Recommendations (Benson 2025)]]
