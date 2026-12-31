@@ -116,4 +116,5 @@ tags: [chu-de]
 - [[Than phiền, nghe người khác than và giữ năng lượng]]: than có ích và than vòng tròn, cách nghe, cách giữ sức
 - [[Hay trễ giờ, đi vội và cách ra khỏi nhà đúng giờ]]: tính ngược từ giờ hẹn, soạn từ tối trước, lỡ trễ thì làm gì
 - [[Khen người khác, nhận lời khen và lòng tự tin]]: khen cụ thể, đáp lại lời khen, tự tin từ việc nhỏ
+- [[Việc dở dang, danh sách việc cần làm và đầu óc nhẹ]]: dọn đầu 15 phút, ba việc mỗi ngày, đóng ngày 5 phút
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
