@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Chó mèo cắn, tiêm phòng dại và dạy trẻ chơi với chó
 2. Thể dục giữa giờ và vận động trong lớp học
 3. Thuốc nhỏ mắt, nước muối và chăm mắt hằng ngày
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Trẻ nói lắp và cách nói chuyện cùng con
+5. Trẻ chơi một mình, bạn tưởng tượng và chơi giả vờ
+6. Tập luyện trước và sau khi tiêm vắc xin
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
