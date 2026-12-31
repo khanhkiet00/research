@@ -52,7 +52,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 - Tuần thử **2–3 lần**, đổi cách nấu: luộc, nướng, cuốn, nấu canh.
 - **Từ món quen sang món lạ:** khoai tây chiên → khoai lang chiên → khoai lang nướng → cà rốt nướng.
 - Cho con chọn rau ở chợ, rửa, xé, rắc mè. Đọc sách về rau.
-- Thưởng bằng **nhãn dán vì đã nếm**, không thưởng bằng bánh kẹo.
+- Thưởng bằng **nhãn dán vì đã nếm**, không thưởng bằng bánh kẹo. Có nghiên cứu ủng hộ nhãn dán, nhưng thưởng để con ăn hết cũng hay đi cùng kén ăn, nên dùng ít thôi.
 
 ## Sữa dinh dưỡng, men, thuốc bổ
 
