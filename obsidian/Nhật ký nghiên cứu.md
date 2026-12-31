@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Vợ chồng, đời sống gia đình và sức khỏe
-2. Hiến máu, ăn uống và tập luyện quanh ngày hiến
-3. Trà sữa, nước ngọt và cách bớt dần
-4. Nhai kẹo cao su, nhai kỹ và sức khỏe hàm
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hiến máu, ăn uống và tập luyện quanh ngày hiến
+2. Trà sữa, nước ngọt và cách bớt dần
+3. Nhai kẹo cao su, nhai kỹ và sức khỏe hàm
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -418,3 +417,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Mất người thân, đau buồn và chăm lại bản thân]] (12 bài báo mới)
 - 31/12/2026: [[Cuối tuần, ngủ bù, tập dồn và ăn uống]] (12 bài báo mới)
 - 31/12/2026: [[Chè, bánh ngọt và món tráng miệng Việt]] (12 bài báo mới)
+- 31/12/2026: [[Vợ chồng, đời sống gia đình và sức khỏe]] (15 bài báo mới)
