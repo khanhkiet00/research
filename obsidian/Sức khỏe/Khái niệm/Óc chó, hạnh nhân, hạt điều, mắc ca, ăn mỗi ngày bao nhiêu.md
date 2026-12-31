@@ -30,6 +30,21 @@ Số dưới là **ước tính** cho 28 g, khoảng một nắm nhỏ.
 - **Mắc ca:** 35 người ăn 8 tuần, không tăng cân, mỡ máu chưa giảm rõ ([[Macadamia Nuts for Eight Weeks (Jones 2023)]]).
 - **Bổ não vì óc chó giống não:** **chưa tìm thấy** bằng chứng trong các bài đã đọc.
 
+## Hồ đào và hạt dẻ
+
+**Hồ đào (pecan)**, họ hàng của óc chó, béo và mềm hơn:
+
+- 102 người dư cân hoặc mỡ máu cao: ăn **khoảng 45 g mỗi ngày trở lên** thì LDL giảm chừng **12–13 mg/dL**. Ăn ít hơn thì không giảm ([[Pecan Dose and Cholesterol (Guadagni 2026)]]).
+- 138 người đổi đồ ăn vặt thành **57 g** hồ đào trong 12 tuần: mỡ máu xấu giảm nhẹ ([[Pecans Instead of Snacks (Hart 2025)]]).
+- 45–57 g là **300–400 kcal**. Phải ăn **thay** bánh kẹo, đừng ăn thêm. Hồ đào tẩm đường thì không tính.
+
+**Hạt dẻ (chestnut, loại rang, luộc)** khác hẳn các hạt trên, và khác **hạt dẻ cười**:
+
+- **Nhiều tinh bột, ít béo**, giống khoai hơn là giống hạt. Ăn 8–10 hạt thì **bớt cơm**.
+- Trong ống nghiệm, hạt dẻ **hấp** có chỉ số đường huyết ước tính khoảng **85**, sống **52**, nướng nằm giữa ([[Cooking Chestnuts and Glycemic Index (Song 2025)]]). **Chưa tìm thấy** thử nghiệm đo trên người.
+- Có thể gây dị ứng: 3,2% trong 1.738 người bị dị ứng hô hấp ở Hàn Quốc phản ứng khi thử da ([[Chestnut Allergy in Korea (Lee 2005)]]). Người dị ứng **mủ cao su** nên hỏi bác sĩ trước.
+- Rang tại nhà: **khía vỏ** trước để khỏi nổ. Hạt có mốc, lỗ sâu, vị đắng thì bỏ.
+
 ## Ăn hạt có mập không
 
 - 105 thử nghiệm: **không** ([[Which Nut for Waist and Weight (Fernandez-Rodriguez 2021)]], [[Nuts and Weight Meta-Analysis (Nishi 2021)]]).
@@ -71,6 +86,10 @@ Số dưới là **ước tính** cho 28 g, khoảng một nắm nhỏ.
 - [[Tree Nuts, Peanuts and Heart Risk Trials (Houston 2023)]]
 - [[Walnuts and Blood Fats, 49 Trials (Mashayekhi 2026)]]
 - [[Macadamia Nuts for Eight Weeks (Jones 2023)]]
+- [[Pecan Dose and Cholesterol (Guadagni 2026)]]
+- [[Pecans Instead of Snacks (Hart 2025)]]
+- [[Cooking Chestnuts and Glycemic Index (Song 2025)]]
+- [[Chestnut Allergy in Korea (Lee 2005)]]
 - [[Real Calories in Cashews (Baer 2018)]]
 - [[Cashews While Losing Weight (Meneguelli 2024)]]
 - [[Which Nut for Waist and Weight (Fernandez-Rodriguez 2021)]]

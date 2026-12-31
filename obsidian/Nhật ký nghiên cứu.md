@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hạt macca, hồ đào và hạt dẻ, ăn bao nhiêu là vừa
-2. Bắn cung, phi tiêu và bi sắt, môn nhẹ cần tập trung có lợi gì
-3. Thục địa, bạch truật và phục linh, thuốc thang bồi bổ có nên uống không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bắn cung, phi tiêu và bi sắt, môn nhẹ cần tập trung có lợi gì
+2. Thục địa, bạch truật và phục linh, thuốc thang bồi bổ có nên uống không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -998,3 +997,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: thêm phần khéo tay và đan len vào [[Nấu ăn, làm bánh, làm đồ thủ công để thư giãn]] (5 bài báo mới; ghi chú đã có sẵn nên không tạo ghi chú trùng)
 - 01/01/2027: [[Chan canh, uống nước và nói chuyện khi ăn, có hại tiêu hóa không]] (5 bài báo mới)
 - 01/01/2027: [[Thổ phục linh, hoài sơn và đẳng sâm, ăn uống sao cho lành]] (4 bài báo mới)
+- 01/01/2027: thêm phần hồ đào và hạt dẻ vào [[Óc chó, hạnh nhân, hạt điều, mắc ca, ăn mỗi ngày bao nhiêu]] (4 bài báo mới; mắc ca đã có sẵn nên không tạo ghi chú trùng)
