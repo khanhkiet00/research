@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Lenz và cộng sự
+tac_gia: Lenz Julia Elisabeth và cộng sự
 nam: 2024
 pmc: PMC11321354
 da_doc: false
