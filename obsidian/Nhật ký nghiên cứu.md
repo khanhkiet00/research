@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Khóc, buồn thoáng qua và cách để cảm xúc đi qua
 2. Thịt dê, thịt trâu, thịt cừu và thịt rừng
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Hiệp giảm tạ (drop set), nghỉ ngắn trong hiệp và khi nào dùng
+4. Kiên nhẫn, chờ kết quả lâu và cách không nản
+5. Pa tê, đồ phết bánh mì và các loại xốt chấm béo
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
