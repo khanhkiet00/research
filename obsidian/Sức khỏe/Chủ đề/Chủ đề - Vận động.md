@@ -296,4 +296,5 @@ tags: [chu-de]
 - [[Bài tạ một tay, một bên và cách giữ thân không xoay]]: sáu bài một tay, chọn tạ, giữ thân không xoay
 - [[Tập gym khi đang học, đang thi và giữ sức cho đầu óc]]: tập trước hay sau khi học, lịch mùa thi, buổi 30 phút
 - [[Người nặng ký mới vào phòng gym, bài nào dễ chịu cho khớp]]: bài dễ chịu cho khớp, 8 tuần đầu, cho đỡ ngại
+- [[Tự quay phim buổi tập, xem lại kỹ thuật và tập với gương]]: quay góc nào, xem gì trong 20 giây, dùng gương sao cho lợi
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
