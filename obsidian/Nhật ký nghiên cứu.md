@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chạy, đi bộ và tập trên cát, bãi biển, lợi gì và coi chừng gì
-2. Bắp rang, snack khoai tây và món nhấm giòn, chọn sao cho đỡ hại
-3. Trái bơ, ăn mỗi ngày có tốt không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bắp rang, snack khoai tây và món nhấm giòn, chọn sao cho đỡ hại
+2. Trái bơ, ăn mỗi ngày có tốt không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -881,3 +880,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Quấn dây hạn chế máu khi tập (BFR), có giúp to cơ và có an toàn không]] (9 bài báo mới)
 - 31/12/2026: [[Nồi nhôm, gang, inox và giấy bạc, chọn đồ nấu sao cho lành]] (9 bài báo mới)
 - 31/12/2026: [[Xí muội, ô mai, chanh muối và trái cây ngâm, ăn sao cho vừa]] (5 bài báo mới)
+- 31/12/2026: [[Chạy, đi bộ và tập trên cát, bãi biển, lợi gì và coi chừng gì]] (7 bài báo mới)

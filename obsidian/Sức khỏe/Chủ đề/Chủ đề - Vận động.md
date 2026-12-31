@@ -321,4 +321,5 @@ tags: [chu-de]
 - [[Tự bẻ cổ, bẻ lưng và nắn khớp, có nguy hiểm không]]: bỏ bẻ cổ mạnh, tiếng "rắc" không phải là nắn đúng khớp
 - [[Bóng tập, bosu và đệm mất thăng bằng, có đáng dùng không]]: tốt cho thăng bằng, không làm cơ to nhanh hơn
 - [[Quấn dây hạn chế máu khi tập (BFR), có giúp to cơ và có an toàn không]]: cơ to gần bằng tạ nặng, nhưng hầu hết người tập không cần
+- [[Chạy, đi bộ và tập trên cát, bãi biển, lợi gì và coi chừng gì]]: tốn sức hơn đường thường, bắt đầu trên cát ẩm 10 tới 15 phút
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
