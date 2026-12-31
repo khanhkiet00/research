@@ -323,4 +323,5 @@ tags: [chu-de]
 - [[Quấn dây hạn chế máu khi tập (BFR), có giúp to cơ và có an toàn không]]: cơ to gần bằng tạ nặng, nhưng hầu hết người tập không cần
 - [[Chạy, đi bộ và tập trên cát, bãi biển, lợi gì và coi chừng gì]]: tốn sức hơn đường thường, bắt đầu trên cát ẩm 10 tới 15 phút
 - [[Dáng đi, tốc độ đi và cách bước cho đỡ mỏi]]: muốn nhanh thì bước dày hơn, đừng sải dài hơn
+- [[Chóng mặt, buồn nôn và đau đầu khi tập gym, xử trí sao]]: đừng đứng im ngay sau khi dừng, ngất trong lúc tập phải khám tim
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chóng mặt, buồn nôn và đau đầu khi tập gym, xử trí sao
-2. Tương hột, chao, natto và đậu nành lên men, ăn sao cho lành
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tương hột, chao, natto và đậu nành lên men, ăn sao cho lành
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -887,3 +886,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Dáng đi, tốc độ đi và cách bước cho đỡ mỏi]] (7 bài báo mới)
 - 31/12/2026: [[Mỡ heo, tóp mỡ và da gà, ăn được tới đâu]] (3 bài báo mới)
 - 31/12/2026: [[Kombucha và trà lên men tại nhà, lợi gì và ai nên tránh]] (8 bài báo mới)
+- 31/12/2026: [[Chóng mặt, buồn nôn và đau đầu khi tập gym, xử trí sao]] (6 bài báo mới)
