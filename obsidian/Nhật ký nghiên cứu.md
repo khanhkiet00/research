@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Si-rô bắp (HFCS) và đường mía, loại nào hại hơn
-2. Parkour và múa cột cho người mới, tập sao cho an toàn
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Parkour và múa cột cho người mới, tập sao cho an toàn
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -980,3 +979,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Bơ ghee và bơ lạt, có lành hơn dầu ăn không]] (5 bài báo mới)
 - 01/01/2027: [[Hạt nho, vỏ thông (pycnogenol), có bền mạch và đẹp da không]] (7 bài báo mới)
 - 01/01/2027: [[Phòng muối và liệu pháp muối, có đỡ ho và dễ thở không]] (5 bài báo mới)
+- 01/01/2027: [[Si-rô bắp (HFCS) và đường mía, loại nào hại hơn]] (5 bài báo mới)
