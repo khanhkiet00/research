@@ -339,6 +339,7 @@ tags: [chu-de]
 - [[Thớt, dao, đũa và miếng rửa chén, giữ bếp sạch sao cho đúng]]: tách thớt sống và chín, phơi khô, thay miếng rửa chén
 - [[Trái gấc, dầu gấc và xôi gấc, bổ mắt tới đâu]]: phòng thiếu vitamin A, không chữa cận thị
 - [[Óc chó, hạnh nhân, hạt điều, mắc ca, ăn mỗi ngày bao nhiêu]]: một nắm nhỏ mỗi ngày, hạt đắt không hơn hẳn đậu phộng
+- [[Bàn chải điện, kem than hoạt tính và miếng trắng răng, có đáng mua không]]: kem than không cần, fluor và kẽ răng quan trọng hơn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

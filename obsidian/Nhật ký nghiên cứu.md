@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bàn chải điện, kem than hoạt tính và miếng trắng răng, có đáng mua không
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -893,3 +892,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Trái gấc, dầu gấc và xôi gấc, bổ mắt tới đâu]] (6 bài báo mới)
 - 31/12/2026: [[Óc chó, hạnh nhân, hạt điều, mắc ca, ăn mỗi ngày bao nhiêu]] (6 bài báo mới)
 - 31/12/2026: [[Giày cao gót, giày mũi nhọn và đau bàn chân, đau gối]] (7 bài báo mới)
+- 31/12/2026: [[Bàn chải điện, kem than hoạt tính và miếng trắng răng, có đáng mua không]] (7 bài báo mới)
