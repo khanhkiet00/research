@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ghen tị, so đo trong bạn bè, họ hàng và cách nhẹ lòng
 2. Tập với ghế nghiêng, tựa ngực cho lưng trên và vai
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bánh hỏi, bánh ướt, gỏi cuốn và món cuốn nguội
+4. Mua sắm theo cảm xúc, săn sale và giữ túi tiền, giữ tâm trạng
+5. Chỉ có một cặp tạ đơn, tập cả người trong 8 tuần
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
