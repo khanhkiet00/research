@@ -39,6 +39,8 @@ Thuộc [[Chủ đề - Vận động]]
 Lớp trên thảm là đủ, máy reformer không bắt buộc. Thêm **2 buổi tập tạ** vì Pilates khó thay được bài kéo và chân nặng.
 
 ### CrossFit, HYROX
+Chi tiết xem [[CrossFit và HYROX, tập cường độ cao có an toàn không]].
+
 - Học kỹ thuật squat, deadlift, đẩy vai trước. Chọn nơi có huấn luyện viên sửa động tác.
 - Bắt đầu 2 buổi mỗi tuần với tạ nhẹ. **Đừng chạy theo đồng hồ khi động tác đã hỏng.**
 - HYROX chạy nhiều: chấn thương phần lớn do **quá tải ở gối**, nên tăng quãng chạy từ từ.

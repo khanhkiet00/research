@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. CrossFit và HYROX, tập cường độ cao có an toàn không
-2. Nhũ hương (boswellia) và bromelain, có bớt đau khớp không
-3. Allulose và các loại đường hiếm, thay đường được không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nhũ hương (boswellia) và bromelain, có bớt đau khớp không
+2. Allulose và các loại đường hiếm, thay đường được không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -965,3 +964,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Hiệp cụm (cluster set), nghỉ ngắn giữa các lần nâng có lợi gì]] (7 bài báo mới)
 - 01/01/2027: [[Tập ngực trên, hít đất dốc và ép ngực]] (1 bài báo mới, bổ sung ghi chú cũ)
 - 01/01/2027: [[Ngủ không gối, có tốt cho cổ và lưng không]] (6 bài báo mới)
+- 01/01/2027: [[CrossFit và HYROX, tập cường độ cao có an toàn không]] (7 bài báo mới)
