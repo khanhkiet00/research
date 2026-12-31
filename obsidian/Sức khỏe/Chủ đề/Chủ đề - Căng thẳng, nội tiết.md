@@ -197,4 +197,5 @@ tags: [chu-de]
 - [[Con có điện thoại riêng và dùng mạng xã hội]]: máy sạc ngoài phòng ngủ, đặt quy định sớm
 - [[Viết tay, cầm bút và thuận tay trái ở trẻ]]: bút trên giấy khi mới học chữ, không ép đổi tay
 - [[Bé trai dậy thì, vệ sinh và những điều nên biết]]: nói trước với con; đau bìu đột ngột thì đi cấp cứu ngay
+- [[Vàng da sơ sinh và những tuần đầu của bé]]: nhìn bé dưới ánh sáng ban ngày, bú đủ, không dựa vào phơi nắng
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
