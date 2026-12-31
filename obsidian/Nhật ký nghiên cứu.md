@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chèo tạ, kéo xô và các bài kéo cho lưng khỏe
 2. Đèn ngủ, rèm cửa và phòng tối để ngủ ngon
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Dưa leo, xà lách, ớt chuông và rau ăn sống
+4. Đeo đai gối, băng quấn, tất ép khi tập và đi lại
+5. Dậy giữa đêm, nhìn đồng hồ và cách ngủ lại
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
