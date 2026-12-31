@@ -70,4 +70,5 @@ tags: [chu-de]
 - [[Ở một mình, tự lo khi ốm và an toàn trong nhà]]: hai người biết tin mình mỗi ngày, túi đồ ốm có sẵn, nhà ít chỗ dễ té dễ cháy
 - [[Mắt kính, đèn học và chỗ ngồi học ở nhà]]: kính đúng độ, sáng cả phòng, bàn ghế vừa người, nghỉ sau 30–40 phút
 - [[Tủ thuốc gia đình, hạn dùng và bỏ thuốc cũ]]: khô, mát, có khóa, không để phòng tắm, dọn mỗi 6 tháng, không trữ kháng sinh
+- [[Hay quên, đãng trí và nếp sống giúp nhớ tốt]]: hay quên ở người trẻ thường đi cùng ngủ kém, căng thẳng; đặt nhắc việc là cách tốt
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
