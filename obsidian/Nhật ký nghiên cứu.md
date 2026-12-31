@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ bị tiểu đường típ 1, ăn uống và chơi thể thao
 2. Trẻ học nhạc, vẽ và chơi nghệ thuật, lợi gì cho con
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ bại não, tập vận động và ăn uống
+4. Tuổi teen thiếu ngủ, giờ vào học và điện thoại ban đêm
+5. Trẻ sứt môi, hở hàm ếch, bú và ăn uống
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
