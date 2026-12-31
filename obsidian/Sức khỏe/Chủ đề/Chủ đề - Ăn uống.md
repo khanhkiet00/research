@@ -353,6 +353,7 @@ tags: [chu-de]
 - [[Lecithin và phosphatidylserine, có bổ não không]]: chưa đủ bằng chứng, trứng và đậu nành đã có sẵn
 - [[Inositol, có giúp buồng trứng đa nang và ngủ ngon không]]: có thể giúp kinh đều hơn, chưa nên mua để ngủ
 - [[Tryptophan và 5-HTP, có giúp ngủ và vui vẻ hơn không]]: lợi nhỏ, chưa chắc, không dùng chung thuốc trầm cảm
+- [[Rễ vàng rhodiola, có bớt mệt và tập khỏe hơn không]]: bằng chứng trái nhau, hàng hay sai nhãn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
