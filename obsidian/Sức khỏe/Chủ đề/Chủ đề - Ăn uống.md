@@ -297,6 +297,7 @@ tags: [chu-de]
 - [[NMN, resveratrol và viên chống lão hóa, có đáng tiền không]]: chưa ai chứng minh sống lâu hơn, truyền NAD+ và việc đáng làm trước
 - [[Glucosamine, chondroitin và MSM cho khớp, có đáng uống không]]: lợi ích nhỏ và chưa chắc, tập cơ đùi đáng làm trước
 - [[Sữa ong chúa, phấn hoa và nấm linh chi, lợi tới đâu]]: quà biếu đắt, chưa phải thuốc bổ; người dị ứng nên tránh
+- [[Bột thay bữa và thanh đạm, dùng hằng ngày có ổn không]]: tiện khi bận, đừng thay cả ba bữa
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
