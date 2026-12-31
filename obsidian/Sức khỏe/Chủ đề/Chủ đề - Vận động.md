@@ -294,4 +294,5 @@ tags: [chu-de]
 - [[Đi thảm nghiêng (12-3-30) và bài cardio nhẹ gối]]: tốn bao nhiêu, lên dần 6 tuần, chọn cardio nhẹ gối
 - [[Máy elip, máy leo thang và chọn máy cardio ở phòng gym]]: bảy máy so kcal, chọn theo người, dùng cho đúng
 - [[Bài tạ một tay, một bên và cách giữ thân không xoay]]: sáu bài một tay, chọn tạ, giữ thân không xoay
+- [[Tập gym khi đang học, đang thi và giữ sức cho đầu óc]]: tập trước hay sau khi học, lịch mùa thi, buổi 30 phút
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
