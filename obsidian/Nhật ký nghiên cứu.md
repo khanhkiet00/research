@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nam việt quất và D-mannose, có phòng nhiễm trùng tiểu không
-2. Trà bụp giấm (hibiscus), có hạ huyết áp không
-3. Cọ lùn và hạt bí, có đỡ tiểu đêm do tuyến tiền liệt không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Trà bụp giấm (hibiscus), có hạ huyết áp không
+2. Cọ lùn và hạt bí, có đỡ tiểu đêm do tuyến tiền liệt không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -938,3 +937,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Cỏ ngọt và la hán quả, thay đường có tốt không]] (7 bài báo mới)
 - 01/01/2027: [[Maca, có tăng sinh lực và ham muốn không]] (8 bài báo mới)
 - 01/01/2027: [[Nước ép anh đào chua, có đỡ đau cơ và ngủ ngon không]] (7 bài báo mới)
+- 01/01/2027: [[Nam việt quất và D-mannose, có phòng nhiễm trùng tiểu không]] (4 bài báo mới)
