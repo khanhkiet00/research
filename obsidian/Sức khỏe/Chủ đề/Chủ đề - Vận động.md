@@ -238,4 +238,5 @@ tags: [chu-de]
 - [[Chèo tạ, kéo xô và các bài kéo cho lưng khỏe]]: hai kiểu kéo, chọn bài khi lưng dưới hay mỏi, buổi 30 phút
 - [[Đeo đai gối, băng quấn, tất ép khi tập và đi lại]]: món nào đáng dùng, đo và đeo đúng, khi nào không nên
 - [[Tập đùi sau, gân kheo cho khỏe và ít căng cơ]]: gập hông và gập gối, bài theo mức, căng đùi sau suốt ngày
+- [[Tập đùi trước, đạp đùi và duỗi gối cho gối khỏe]]: đạp đùi hay đá đùi, cách chỉnh máy, khi gối hay đau
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
