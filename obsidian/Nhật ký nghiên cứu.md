@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Mua sắm theo cảm xúc, săn sale và giữ túi tiền, giữ tâm trạng
 2. Chỉ có một cặp tạ đơn, tập cả người trong 8 tuần
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Yến sào, súp cua, súp bắp và món súp đặc
+4. Buồn chán, không biết làm gì và cách lấp thời gian rảnh
+5. Tập khi chỉ có 20 phút mỗi ngày, lịch cả tuần
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
