@@ -45,6 +45,7 @@ tags: [chu-de]
 - [[Tiếng ồn trắng, tiếng mưa và âm thanh dễ ngủ]]: loại nào hợp với ai, mở sao cho an toàn
 - [[Viết nhật ký, viết ra nỗi lo và ngủ ngon]]: 5 phút viết việc ngày mai, bảng hai cột cho nỗi lo
 - [[Nằm sấp, nằm ngửa, nằm nghiêng và tư thế ngủ]]: ai nên nằm thế nào, chọn gối, ba lời đồn
+- [[Ngâm chân, chườm nóng, chườm lạnh trước khi ngủ và sau khi tập]]: khi nào nóng, khi nào lạnh, cách ngâm chân an toàn
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.
