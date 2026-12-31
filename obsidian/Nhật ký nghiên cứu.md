@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chuyển nhà, đổi việc và giữ nếp sống khi có thay đổi lớn
 2. Tập sức bền tim phổi, VO2max và cách đo tại nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cà chua, bí đỏ, cà rốt và củ quả màu cam đỏ
+4. Chạy nước rút và chạy biến tốc cho người mới
+5. Đi chùa, đi lễ, niềm tin và sức khỏe tinh thần
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
