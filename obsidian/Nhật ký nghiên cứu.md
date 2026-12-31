@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Gà rán, pizza, bánh mì kẹp và ăn nhanh cuối tuần
-2. Tập đùi trong, đùi ngoài và chuyện đùi to, đùi nhỏ
-3. Vợ chồng ngủ chung, ngủ riêng và lệch giờ ngủ
-4. Bắp cải, cải thảo, bông cải và rau họ cải
-5. Tập lưng dưới, cơ dựng sống cho lưng khỏe
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập đùi trong, đùi ngoài và chuyện đùi to, đùi nhỏ
+2. Vợ chồng ngủ chung, ngủ riêng và lệch giờ ngủ
+3. Bắp cải, cải thảo, bông cải và rau họ cải
+4. Tập lưng dưới, cơ dựng sống cho lưng khỏe
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -550,3 +549,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ngại phòng gym, sợ bị nhìn và cách vượt qua]] (4 bài báo mới)
 - 31/12/2026: [[Cây trong nhà, chăm cây và góc xanh để thư giãn]] (7 bài báo mới)
 - 31/12/2026: [[Cà ri, món cay có nước cốt dừa và cách nấu nhẹ]] (4 bài báo mới)
+- 31/12/2026: [[Gà rán, pizza, bánh mì kẹp và ăn nhanh cuối tuần]] (4 bài báo mới)

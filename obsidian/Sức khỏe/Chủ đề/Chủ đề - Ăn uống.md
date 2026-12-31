@@ -190,6 +190,7 @@ tags: [chu-de]
 - [[Sô cô la, kẹo và đồ ngọt cầm tay, ăn sao cho vừa]]: một phần là bao nhiêu; sô cô la đen không phải thuốc
 - [[Khoai tây, nấu và ăn sao cho đỡ lên đường huyết]]: ăn thay cơm, tránh chiên, bỏ khoai xanh và mọc mầm
 - [[Cà ri, món cay có nước cốt dừa và cách nấu nhẹ]]: bớt nửa nước cốt dừa, thêm rau củ, gia vị không phải thuốc
+- [[Gà rán, pizza, bánh mì kẹp và ăn nhanh cuối tuần]]: gọi lẻ, đổi nước ngọt, tối đa khoảng 1 lần mỗi tuần
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
