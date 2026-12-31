@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đi siêu thị, lên danh sách mua đồ ăn cho một tuần
-2. Tập phối hợp với bạn đời hoặc bạn thân, bài tập đôi
-3. Uống nước ấm, nước chanh buổi sáng và lời đồn
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập phối hợp với bạn đời hoặc bạn thân, bài tập đôi
+2. Uống nước ấm, nước chanh buổi sáng và lời đồn
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -553,3 +552,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Vợ chồng ngủ chung, ngủ riêng và lệch giờ ngủ]] (8 bài báo mới)
 - 31/12/2026: [[Bắp cải, cải thảo, bông cải và rau họ cải]] (6 bài báo mới)
 - 31/12/2026: [[Tập lưng dưới, cơ dựng sống cho lưng khỏe]] (7 bài báo mới)
+- 31/12/2026: [[Đi siêu thị, lên danh sách mua đồ ăn cho một tuần]] (6 bài báo mới)
