@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ác mộng, nằm mơ và nói mớ khi ngủ
-2. Ghép hai bài tập (superset) để rút ngắn buổi tập
-3. Khổ qua, măng, hoa chuối và món rau đắng, chát
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ghép hai bài tập (superset) để rút ngắn buổi tập
+2. Khổ qua, măng, hoa chuối và món rau đắng, chát
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -508,3 +507,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Đậu bắp, mướp, bí đao và rau quả nhiều nước]] (12 bài báo mới)
 - 31/12/2026: [[Đi bộ giờ nghỉ trưa và vận động cùng đồng nghiệp]] (14 bài báo mới)
 - 31/12/2026: [[Khoai môn, củ sen, hạt sen trong bữa ăn]] (12 bài báo mới)
+- 31/12/2026: [[Ác mộng, nằm mơ và nói mớ khi ngủ]] (13 bài báo mới)
