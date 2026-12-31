@@ -158,6 +158,7 @@ tags: [chu-de]
 - [[Cà chua, bí đỏ, cà rốt và củ quả màu cam đỏ]]: nấu với chút dầu, vàng da vì nước ép, gấc
 - [[Cam, bưởi, chanh và ăn trái cây cùng thuốc]]: ăn cả múi, uống thuốc với nước lọc, hỏi dược sĩ trước khi ăn bưởi
 - [[Xoài, dứa, mít và trái cây nhiệt đới ngọt]]: ăn tươi, phần nhỏ, sầu riêng tính như tinh bột, trẻ không ăn nhiều vải khi đói
+- [[Rau thơm, sả, tía tô, tiêu và ăn ngon mà ít muối]]: rau thơm giúp món giảm nửa muối vẫn ngon, rửa kỹ vì hay ăn sống
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
