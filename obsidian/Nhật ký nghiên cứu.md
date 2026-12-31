@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Canxi từ món Việt không cần sữa
-2. Giảm đau lưng bằng bài tập ngắn cho người đứng nhiều
-3. Đi ngủ sớm hơn 30 phút, cách dời giờ ngủ từ từ
-4. Đạm trong từng bữa, chia sao cho đều
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Giảm đau lưng bằng bài tập ngắn cho người đứng nhiều
+2. Đi ngủ sớm hơn 30 phút, cách dời giờ ngủ từ từ
+3. Đạm trong từng bữa, chia sao cho đều
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -502,3 +501,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Uống trà, cà phê buổi chiều và giấc ngủ của người đi làm]] (11 bài báo mới)
 - 31/12/2026: [[Bữa tối nhẹ, ăn tối mấy giờ và ngủ ngon]] (10 bài báo mới)
 - 31/12/2026: [[Tập gym buổi sáng khi đói và ăn gì trước, sau]] (14 bài báo mới)
+- 31/12/2026: [[Canxi từ món Việt không cần sữa]] (9 bài báo mới)
