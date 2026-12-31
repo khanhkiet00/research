@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đi bộ sau ăn, đi bộ buổi sáng và đi bộ cùng nhau
 2. Ở một mình, tự lo khi ốm và an toàn trong nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Ăn uống theo mùa, chợ quê và thực phẩm địa phương
+4. Tập giữ thăng bằng và phối hợp tay chân cho trẻ mẫu giáo
+5. Mắt kính, đèn học và chỗ ngồi học ở nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
