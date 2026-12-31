@@ -276,6 +276,7 @@ tags: [chu-de]
 - [[Phytat, lectin, oxalat trong đậu và rau, có đáng sợ không]]: ba chất là gì, ai cần để ý, nấu đậu cho an toàn, ghép bữa
 - [[Dầu hạt, omega-6 và tin đồn gây viêm]]: nghiên cứu hai phía, ai trả tiền, dùng dầu nào trong bếp Việt
 - [[Chuyển hóa nhanh hay chậm, cơ thể đốt calo thế nào]]: tuổi nào mới chậm, giảm cân xong hụt bao nhiêu, việc đáng làm
+- [[Đường huyết vọt sau ăn và máy đo đeo tay ở người khỏe]]: người khỏe cũng vượt 140, có cần đeo máy không, xét nghiệm nào đáng tin
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

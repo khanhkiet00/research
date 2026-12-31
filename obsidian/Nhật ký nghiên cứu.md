@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đường huyết vọt sau ăn và máy đo đeo tay ở người khỏe
-2. Vi nhựa trong nước uống, hộp nhựa và đồ ăn
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Vi nhựa trong nước uống, hộp nhựa và đồ ăn
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -797,3 +796,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Dầu hạt, omega-6 và tin đồn gây viêm]] (4 bài báo mới)
 - 31/12/2026: [[Chuyển hóa nhanh hay chậm, cơ thể đốt calo thế nào]] (6 bài báo mới)
 - 31/12/2026: [[Gân có lên chậm hơn cơ không, tập sao cho gân khỏe]] (5 bài báo mới)
+- 31/12/2026: [[Đường huyết vọt sau ăn và máy đo đeo tay ở người khỏe]] (5 bài báo mới)
