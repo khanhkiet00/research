@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ergothioneine và carnosine, viên chống oxy hóa mới, có đáng uống không
-2. Dầu sachi, dầu lanh và dầu hạt giàu omega-3, chọn sao cho đúng
-3. Dù lượn, đu dây zipline và trò mạo hiểm khi du lịch, đi sao cho an toàn
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Dầu sachi, dầu lanh và dầu hạt giàu omega-3, chọn sao cho đúng
+2. Dù lượn, đu dây zipline và trò mạo hiểm khi du lịch, đi sao cho an toàn
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -989,3 +988,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Urolithin A và nước ép lựu, có giúp cơ khỏe và trẻ lâu không]] (4 bài báo mới; phần spermidine đã có ở [[GABA, PQQ và spermidine dạng viên, có giúp ngủ và trẻ lâu không]])
 - 01/01/2027: [[Trượt băng và đấu kiếm cho người mới, lợi gì và coi chừng gì]] (4 bài báo mới)
 - 01/01/2027: [[Ăn bằng tay, ăn bốc, có hại hay có lợi]] (3 bài báo mới)
+- 01/01/2027: [[Ergothioneine và carnosine, viên chống oxy hóa mới, có đáng uống không]] (5 bài báo mới)

@@ -399,6 +399,7 @@ tags: [chu-de]
 - [[Lycopene, có tốt cho tim và tuyến tiền liệt không]]: ăn cà chua nấu chín thì nên, viên uống chưa đáng
 - [[Urolithin A và nước ép lựu, có giúp cơ khỏe và trẻ lâu không]]: cơ lâu mỏi hơn chút, mục tiêu chính không đạt, tập tạ và đủ đạm vẫn hơn
 - [[Ăn bằng tay, ăn bốc, có hại hay có lợi]]: tay sạch, móng ngắn thì không hại, đũa giúp ăn chậm hơn
+- [[Ergothioneine và carnosine, viên chống oxy hóa mới, có đáng uống không]]: nấm và thịt cá đã có sẵn, viên uống bằng chứng còn mỏng
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
