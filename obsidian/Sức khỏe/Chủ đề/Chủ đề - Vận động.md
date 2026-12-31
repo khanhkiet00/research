@@ -227,4 +227,5 @@ tags: [chu-de]
 - [[Tập với thanh đòn, tạ đĩa và khung tập cho người mới]]: cài khung, đẩy ngực một mình, lịch 8 tuần
 - [[Tập với dây cáp và máy kéo cho lưng, ngực, tay]]: tám bài đáng tập, buổi thân trên 40 phút
 - [[Tập khi ít thời gian ngủ và lịch tập cho người có con nhỏ]]: đêm ngủ mấy giờ thì tập thế nào, bài 20 phút
+- [[Treo người trên xà, giãn vai và sức nắm tay]]: cách treo, lịch 6 tuần, ba lời đồn
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

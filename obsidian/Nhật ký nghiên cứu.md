@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Treo người trên xà, giãn vai và sức nắm tay
-2. Rau mầm, rau tự trồng trong thùng xốp và ăn sao cho lành
-3. Nghe podcast, sách nói khi đi bộ và làm việc nhà
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Rau mầm, rau tự trồng trong thùng xốp và ăn sao cho lành
+2. Nghe podcast, sách nói khi đi bộ và làm việc nhà
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -580,3 +579,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Bột ngọt, hạt nêm và bột nêm nấm]] (7 bài báo mới)
 - 31/12/2026: [[Tập khi ít thời gian ngủ và lịch tập cho người có con nhỏ]] (5 bài báo mới)
 - 31/12/2026: [[Nằm sấp, nằm ngửa, nằm nghiêng và tư thế ngủ]] (8 bài báo mới)
+- 31/12/2026: [[Treo người trên xà, giãn vai và sức nắm tay]] (7 bài báo mới)
