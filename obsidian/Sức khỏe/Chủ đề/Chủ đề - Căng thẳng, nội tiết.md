@@ -93,4 +93,5 @@ tags: [chu-de]
 - [[Ở trọ, ở ghép, ký túc xá và giữ nếp ăn ngủ]]: xem phòng trước khi thuê, năm thỏa thuận tuần đầu, lệch giờ ngủ, ăn khi chỉ có nồi cơm
 - [[Trồng nếp sống mới trong 30 ngày cho người mới bắt đầu]]: chọn một việc nhỏ, lịch từng tuần, bản một phút cho ngày tệ
 - [[Mang cơm nhà, giữ sức khi đi công trình và làm ngoài trời]]: hộp cơm người làm nặng, giữ cơm khỏi thiu, nước theo giờ, lịch ngày nắng
+- [[Họp mặt gia đình cuối năm, dọn nhà đón Tết không kiệt sức]]: dọn trong ba tuần, chia việc lo tính, tránh té thang, câu hỏi khó chịu
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
