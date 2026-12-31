@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ngâm chân, chườm nóng, chườm lạnh trước khi ngủ và sau khi tập
 2. Tập khớp cổ chân, bàn chân và bật nhẹ cho dẻo dai
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Nước hầm xương, nước dùng và chuyện canxi, collagen
+4. Bố trí bếp, rửa chén, lau nhà sao cho đỡ đau lưng
+5. Xách tạ đi bộ, đẩy và kéo tạ nặng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
