@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bắp cải, cải thảo, bông cải và rau họ cải
 2. Tập lưng dưới, cơ dựng sống cho lưng khỏe
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Đi siêu thị, lên danh sách mua đồ ăn cho một tuần
+4. Tập phối hợp với bạn đời hoặc bạn thân, bài tập đôi
+5. Uống nước ấm, nước chanh buổi sáng và lời đồn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
