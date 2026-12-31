@@ -223,4 +223,5 @@ tags: [chu-de]
 - [[Tập trước và sau khi đi làm, ghép buổi tập vào giờ đi lại]]: chọn một khung giờ, tập trên đường về
 - [[Đi bộ nhanh chậm xen kẽ kiểu Nhật]]: 3 phút nhanh, 3 phút chậm, 5 lượt, 4 ngày mỗi tuần
 - [[Pilates cho người mới, tập trên thảm tại nhà]]: bài 20 phút, lịch 6 tuần, ai cần đổi bài
+- [[Tập dưới nước, đi bộ trong hồ bơi cho người đau khớp]]: chọn mực nước, buổi 30 phút, an toàn ở hồ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
