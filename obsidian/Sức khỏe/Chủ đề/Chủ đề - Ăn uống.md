@@ -368,6 +368,7 @@ tags: [chu-de]
 - [[Viên bền tĩnh mạch diosmin và hạt dẻ ngựa, có đỡ nặng chân không]]: có thể bớt nặng chân chút ít, không làm mất gân xanh
 - [[Đương quy và ích mẫu, có điều hòa kinh nguyệt không]]: chưa có bằng chứng tốt, trễ kinh thì thử thai trước
 - [[Cỏ ngọt và la hán quả, thay đường có tốt không]]: có ích vì bớt được đường, bản thân nó không trị tiểu đường
+- [[Maca, có tăng sinh lực và ham muốn không]]: bằng chứng yếu, coi chừng viên trộn thuốc tây
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

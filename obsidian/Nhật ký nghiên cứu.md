@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Maca, có tăng sinh lực và ham muốn không
-2. Nước ép anh đào chua, có đỡ đau cơ và ngủ ngon không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nước ép anh đào chua, có đỡ đau cơ và ngủ ngon không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -935,3 +934,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Viên bền tĩnh mạch diosmin và hạt dẻ ngựa, có đỡ nặng chân không]] (5 bài báo mới)
 - 01/01/2027: [[Đương quy và ích mẫu, có điều hòa kinh nguyệt không]] (7 bài báo mới)
 - 01/01/2027: [[Cỏ ngọt và la hán quả, thay đường có tốt không]] (7 bài báo mới)
+- 01/01/2027: [[Maca, có tăng sinh lực và ham muốn không]] (8 bài báo mới)
