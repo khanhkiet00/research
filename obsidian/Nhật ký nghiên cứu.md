@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm
 2. Trẻ nhiễm trùng tiểu, uống nước và thói quen đi tiểu
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ có hội chứng Down, ăn uống và vận động
+4. Trẻ bị tiểu đường típ 1, ăn uống và chơi thể thao
+5. Trẻ học nhạc, vẽ và chơi nghệ thuật, lợi gì cho con
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
