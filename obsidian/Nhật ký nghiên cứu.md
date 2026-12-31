@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nghỉ hè của trẻ, giữ giờ ngủ, vận động và cân nặng
-2. Dạy con về tiền tiêu vặt và mua quà ăn
-3. Ngày đầu đi học và trẻ khóc khi xa cha mẹ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Dạy con về tiền tiêu vặt và mua quà ăn
+2. Ngày đầu đi học và trẻ khóc khi xa cha mẹ
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1074,3 +1073,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: Cặp sách nặng của học sinh, đã có sẵn trong [[Chọn ghế, bàn đứng và đeo ba lô, túi xách sao cho đỡ đau]] (không thêm bài mới)
 - 01/01/2027: [[Học hiệu quả, ôn ngắt quãng và tự kiểm tra]] (8 bài báo mới)
 - 01/01/2027: [[Trẻ em tập tạ và chơi thể thao năng khiếu]] (4 bài báo mới)
+- 01/01/2027: [[Nghỉ hè của trẻ, giữ giờ ngủ, vận động và cân nặng]] (6 bài báo mới)
