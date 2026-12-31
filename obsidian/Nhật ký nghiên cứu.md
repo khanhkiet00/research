@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Rau thơm, sả, tía tô, tiêu và ăn ngon mà ít muối
 2. Tập bật cóc, plank và thử thách 30 ngày, nên hay không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Khói nhang, khói bếp và thông gió trong nhà
+4. Muỗi, diệt muỗi và ngủ mùng an toàn
+5. Câu cá, chụp ảnh và thú vui ngoài trời nhẹ nhàng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
