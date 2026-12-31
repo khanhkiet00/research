@@ -10,8 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ergothioneine và carnosine, viên chống oxy hóa mới, có đáng uống không
+2. Dầu sachi, dầu lanh và dầu hạt giàu omega-3, chọn sao cho đúng
+3. Dù lượn, đu dây zipline và trò mạo hiểm khi du lịch, đi sao cho an toàn
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
