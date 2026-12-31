@@ -96,4 +96,5 @@ tags: [chu-de]
 - [[Họp mặt gia đình cuối năm, dọn nhà đón Tết không kiệt sức]]: dọn trong ba tuần, chia việc lo tính, tránh té thang, câu hỏi khó chịu
 - [[Đọc tin tức, tin xấu và giữ đầu óc nhẹ nhàng]]: nếp đọc 15 phút, khi có chuyện lớn, kiểm tin, nói với trẻ
 - [[Trở lại nếp ăn ngủ và đi làm sau Tết]]: kéo giờ dậy về, ăn thường, tập lại, ngày đầu đi làm
+- [[Hẹn hò, quen bạn mới và giữ nếp sống khỏe]]: ứng dụng hẹn hò, an toàn buổi gặp đầu, giữ nếp khi yêu
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
