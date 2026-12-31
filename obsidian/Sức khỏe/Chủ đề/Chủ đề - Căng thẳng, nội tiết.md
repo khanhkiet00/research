@@ -172,4 +172,5 @@ tags: [chu-de]
 - [[Sợ gián, sợ nhện, sợ chó và cách bớt sợ]]: lại gần từng nấc, ở lại tới khi bớt sợ; bị cắn thì rửa 15 phút và tiêm ngừa.
 - [[Đo huyết áp tại nhà sao cho đúng]]: kê tay ngang tim, im lặng, đo hai lần, xem trung bình nhiều ngày.
 - [[Uống thuốc đúng giờ, quên liều và cách nhớ]]: Quên là lỗi hay gặp nhất. Gắn với thói quen có sẵn, lỡ quên thì đừng uống gấp đôi.
+- [[Đo nhiệt độ, sốt ở nhà và chọn nhiệt kế]]: Nhìn người bệnh trước, nhìn số sau. Trẻ dưới 3 tháng sốt từ 38 độ thì đi khám ngay.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

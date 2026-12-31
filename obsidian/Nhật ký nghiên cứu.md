@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đo nhiệt độ, sốt ở nhà và chọn nhiệt kế
-2. Đuối nước, học bơi và an toàn khi ra sông biển
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đuối nước, học bơi và an toàn khi ra sông biển
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1049,3 +1048,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trà nóng, canh nóng và thói quen ăn uống quá nóng]] (4 bài báo mới)
 - 01/01/2027: [[Bóng đè khi ngủ, vì sao và làm gì]] (4 bài báo mới)
 - 01/01/2027: [[Uống thuốc đúng giờ, quên liều và cách nhớ]] (8 bài báo mới)
+- 01/01/2027: [[Đo nhiệt độ, sốt ở nhà và chọn nhiệt kế]] (7 bài báo mới)
