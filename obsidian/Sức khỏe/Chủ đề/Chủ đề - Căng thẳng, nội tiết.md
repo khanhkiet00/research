@@ -99,4 +99,5 @@ tags: [chu-de]
 - [[Hẹn hò, quen bạn mới và giữ nếp sống khỏe]]: ứng dụng hẹn hò, an toàn buổi gặp đầu, giữ nếp khi yêu
 - [[Tham gia câu lạc bộ, làm tình nguyện và có nhóm để thuộc về]]: chọn nhóm, bốn buổi đầu, tình nguyện mà không kiệt sức
 - [[Chào hỏi, nói chuyện với người lạ và những mối quen nhẹ mỗi ngày]]: bậc thang bảy ngày, câu mở, biết khi nào dừng
+- [[Tăng ca, làm thêm hai việc và giữ sức]]: tính giờ thật, ngày tăng ca, chọn việc phụ, dấu hiệu phải giảm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
