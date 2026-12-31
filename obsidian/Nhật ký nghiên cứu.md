@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chà bông, xúc xích, thịt nguội và món đạm ăn liền
-2. Tham gia câu lạc bộ, làm tình nguyện và có nhóm để thuộc về
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tham gia câu lạc bộ, làm tình nguyện và có nhóm để thuộc về
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -684,3 +683,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Bánh trung thu, bánh kem và bánh nướng ngày lễ]] (4 bài báo mới)
 - 31/12/2026: [[Ăn một mình, ăn khi buồn miệng và bữa xế chiều]] (6 bài báo mới)
 - 31/12/2026: [[Tập với dây thừng nặng (battle ropes), kéo và đẩy xe trượt]] (2 bài báo mới)
+- 31/12/2026: [[Chà bông, xúc xích, thịt nguội và món đạm ăn liền]] (4 bài báo mới)
