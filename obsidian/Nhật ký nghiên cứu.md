@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cà chua, bí đỏ, cà rốt và củ quả màu cam đỏ
-2. Chạy nước rút và chạy biến tốc cho người mới
-3. Đi chùa, đi lễ, niềm tin và sức khỏe tinh thần
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Chạy nước rút và chạy biến tốc cho người mới
+2. Đi chùa, đi lễ, niềm tin và sức khỏe tinh thần
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -454,3 +453,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tôm, cua, mực và hải sản, ăn bao nhiêu là vừa]] (14 bài báo mới)
 - 31/12/2026: [[Chuyển nhà, đổi việc và giữ nếp sống khi có thay đổi lớn]] (12 bài báo mới)
 - 31/12/2026: [[Tập sức bền tim phổi, VO2max và cách đo tại nhà]] (10 bài báo mới)
+- 31/12/2026: [[Cà chua, bí đỏ, cà rốt và củ quả màu cam đỏ]] (13 bài báo mới)

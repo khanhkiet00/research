@@ -155,6 +155,7 @@ tags: [chu-de]
 - [[Thịt heo, thịt bò, chọn phần nào và ăn bao nhiêu]]: phần nào nạc, bao nhiêu mỗi tuần, chín tới đâu
 - [[Rau muống, rau lá xanh và cách luộc, xào giữ chất]]: luộc, hấp hay xào, vì sao không ăn rau muống sống
 - [[Tôm, cua, mực và hải sản, ăn bao nhiêu là vừa]]: cholesterol, gút, Vibrio, lời đồn tôm với vitamin C
+- [[Cà chua, bí đỏ, cà rốt và củ quả màu cam đỏ]]: nấu với chút dầu, vàng da vì nước ép, gấc
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
