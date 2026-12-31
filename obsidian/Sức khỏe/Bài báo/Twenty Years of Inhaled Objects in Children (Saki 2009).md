@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** 1.015 trẻ hít dị vật ở Iran trong 20 năm: phần lớn dị vật là các loại hạt. Trẻ dưới 3 tuổi chưa đủ răng hàm để nhai hạt.
 
-**Loại bằng chứng và giới hạn:** Đọc vài đoạn. Một bệnh viện, tùy thói quen ăn của từng nơi.
+**Loại bằng chứng và giới hạn:** Đọc vài đoạn. Tựa đề ghi 20 năm nhưng phần phương pháp ghi 1998 đến 2008. Tùy thói quen ăn của từng nơi.
 
 Khái niệm: [[Hạt dưa, hạt hướng dương, hạt bí và thói quen cắn hạt]]
 
