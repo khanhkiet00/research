@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Muỗi, diệt muỗi và ngủ mùng an toàn
-2. Câu cá, chụp ảnh và thú vui ngoài trời nhẹ nhàng
-3. Dừa, mè, đậu phộng và chất béo trong món Việt
-4. Hàng xóm, tiếng ồn khu trọ và sống chung đông người
-5. Tập với bóng, vòng lắc eo và dụng cụ rẻ tiền
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Câu cá, chụp ảnh và thú vui ngoài trời nhẹ nhàng
+2. Dừa, mè, đậu phộng và chất béo trong món Việt
+3. Hàng xóm, tiếng ồn khu trọ và sống chung đông người
+4. Tập với bóng, vòng lắc eo và dụng cụ rẻ tiền
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -469,3 +468,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Rau thơm, sả, tía tô, tiêu và ăn ngon mà ít muối]] (9 bài báo mới)
 - 31/12/2026: [[Tập bật cóc, plank và thử thách 30 ngày, nên hay không]] (9 bài báo mới)
 - 31/12/2026: [[Khói nhang, khói bếp và thông gió trong nhà]] (14 bài báo mới)
+- 31/12/2026: [[Muỗi, diệt muỗi và ngủ mùng an toàn]] (15 bài báo mới)

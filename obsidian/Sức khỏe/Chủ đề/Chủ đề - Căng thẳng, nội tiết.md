@@ -63,4 +63,5 @@ tags: [chu-de]
 - [[Đi chùa, đi lễ, niềm tin và sức khỏe tinh thần]]: có cộng đồng và nếp sống đều là phần có ích, nghiên cứu còn trái nhau, bớt khói nhang
 - [[Nói chuyện, lắng nghe và giảm xung đột trong nhà]]: nói lại ý người kia trước khi trả lời, tạm dừng khi nóng, bạo lực thì gọi 113 hoặc 111
 - [[Khói nhang, khói bếp và thông gió trong nhà]]: thắp một cây nơi thoáng, bật hút mùi trước khi nấu, không đốt than trong phòng kín
+- [[Muỗi, diệt muỗi và ngủ mùng an toàn]]: đổ nước đọng mỗi tuần, gắn lưới cửa, ngủ mùng cả trưa, bôi DEET hoặc picaridin
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
