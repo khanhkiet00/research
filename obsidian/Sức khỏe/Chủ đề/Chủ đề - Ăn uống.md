@@ -234,6 +234,7 @@ tags: [chu-de]
 - [[Cháo lòng, phá lấu, bò né và món ăn sáng nhiều mỡ]]: so bảy món sáng, gọi sao cho nhẹ, liên cầu lợn và tiết canh
 - [[Trứng chiên, đậu hũ sốt cà và món nhanh sau giờ làm]]: bốn món 15 phút, lịch 30 phút, so calo, tủ luôn có
 - [[Bún cá, cháo cá, canh cá và món cá có nước]]: cái bổ ở miếng cá, gọi ở quán, gỡ xương, không nuốt mật cá
+- [[Thịt kho trứng, dưa giá và món kho để nhiều ngày]]: kho cho nhẹ, vớt mỡ, giữ nồi kho mấy ngày, dưa giá an toàn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
