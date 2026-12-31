@@ -178,4 +178,5 @@ tags: [chu-de]
 - [[Phòng cháy trong nhà, rò gas và sạc xe điện]]: Không sạc xe điện qua đêm ở lối ra. Gắn báo khói và có lối thoát thứ hai.
 - [[Điện giật và an toàn điện trong nhà]]: Ngắt điện trước, chạm vào người sau. Lắp thiết bị chống giật và bấm thử mỗi tháng.
 - [[Mũ bảo hiểm, chở trẻ em và đi xe máy an toàn]]: Mũ thật, cài quai, cho cả trẻ ngồi sau. Người lớn đội thì trẻ mới đội.
+- [[Trẻ nuốt pin cúc áo, nam châm và ngộ độc tại nhà]]: Nghi nuốt pin cúc áo thì đi cấp cứu ngay, không chờ triệu chứng. Đừng móc họng.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
