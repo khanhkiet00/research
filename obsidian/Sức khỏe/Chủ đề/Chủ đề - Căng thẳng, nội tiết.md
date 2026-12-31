@@ -166,4 +166,5 @@ tags: [chu-de]
 - [[Cơn hoảng loạn, xử trí lúc lên cơn và cách bớt tái lại]]: cơn sẽ qua, thở chậm nhẹ, không thở vào túi; lần đầu bị thì đi khám.
 - [[Vừa đi vừa bấm điện thoại và làm nhiều việc cùng lúc]]: muốn bấm máy thì đứng lại sát lề; ghép việc tay chân với việc nghe.
 - [[Trở trời đau nhức, thời tiết có làm đau khớp không]]: có ở một số người nhưng nhẹ; giữ ấm và vẫn đi lại trong nhà.
+- [[Mồ hôi tay, ra nhiều mồ hôi và cách sống chung]]: ướt hai bên từ nhỏ, ngủ thì khô thường là cơ địa; mới ra ướt áo ban đêm thì đi khám.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
