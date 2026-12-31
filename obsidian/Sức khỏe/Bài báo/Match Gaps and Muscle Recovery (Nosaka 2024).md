@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Nosaka Kazunori và Chen Trevor C., cùng cộng sự
+tac_gia: Nosaka Kazunori và Chen Trevor C.
 nam: 2024
 pmc: PMC11288855
 da_doc: false
