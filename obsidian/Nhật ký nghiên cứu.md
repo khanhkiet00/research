@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Thịt luộc, gà luộc, cuốn bánh tráng và món luộc
 2. Chăm sóc bàn tay, da tay khô và chai tay khi tập, làm việc nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Tập với con lăn bụng (ab wheel) và bài chống duỗi lưng
+4. Trở lại nếp ăn ngủ và đi làm sau Tết
+5. Sườn nướng, thịt xiên và món nướng tại nhà cho lành
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
