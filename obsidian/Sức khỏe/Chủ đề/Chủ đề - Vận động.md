@@ -291,4 +291,5 @@ tags: [chu-de]
 - [[Kiểu deadlift, sumo, trap bar, Romania và chọn kiểu nào]]: bảng bảy kiểu, Romania từng bước, lộ trình 8 tuần
 - [[Buổi tập gym nên dài bao lâu, 30, 60 hay 90 phút]]: bao lâu cho ai, chia một buổi 50 phút, cách rút ngắn
 - [[Bay ngực (fly), kéo tạ qua đầu (pullover) và bài cô lập ngực, lưng]]: chọn bài phụ, làm cho đúng, ai nên tránh
+- [[Đi thảm nghiêng (12-3-30) và bài cardio nhẹ gối]]: tốn bao nhiêu, lên dần 6 tuần, chọn cardio nhẹ gối
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
