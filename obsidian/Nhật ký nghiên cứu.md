@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đi bộ trên phố, sang đường và an toàn cho người đi bộ
 2. Trẻ sốt, sốt co giật và cách hạ sốt tại nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ đau bụng hay tái lại, ăn uống và khi nào cần lo
+4. Trẻ tiêu chảy, nôn ói và cách pha oresol đúng
+5. Trẻ nói ngọng và tập phát âm ở nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
