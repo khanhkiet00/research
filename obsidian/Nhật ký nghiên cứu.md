@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đạm trong từng bữa, chia sao cho đều
-2. Đậu bắp, mướp, bí đao và rau quả nhiều nước
-3. Đi bộ giờ nghỉ trưa và vận động cùng đồng nghiệp
-4. Khoai môn, củ sen, hạt sen trong bữa ăn
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Đậu bắp, mướp, bí đao và rau quả nhiều nước
+2. Đi bộ giờ nghỉ trưa và vận động cùng đồng nghiệp
+3. Khoai môn, củ sen, hạt sen trong bữa ăn
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -505,3 +504,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Canxi từ món Việt không cần sữa]] (9 bài báo mới)
 - 31/12/2026: [[Giảm đau lưng bằng bài tập ngắn cho người đứng nhiều]] (8 bài báo mới)
 - 31/12/2026: [[Đi ngủ sớm hơn 30 phút, cách dời giờ ngủ từ từ]] (15 bài báo mới)
+- 31/12/2026: [[Đạm trong từng bữa, chia sao cho đều]] (14 bài báo mới)
