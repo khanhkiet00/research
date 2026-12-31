@@ -221,4 +221,5 @@ tags: [chu-de]
 - [[Tập lưng dưới, cơ dựng sống cho lưng khỏe]]: chương trình 12 tuần từ bird dog tới gập hông có tạ
 - [[Tập phối hợp với bạn đời hoặc bạn thân, bài tập đôi]]: buổi tập đôi 30 phút không cần dụng cụ
 - [[Tập trước và sau khi đi làm, ghép buổi tập vào giờ đi lại]]: chọn một khung giờ, tập trên đường về
+- [[Đi bộ nhanh chậm xen kẽ kiểu Nhật]]: 3 phút nhanh, 3 phút chậm, 5 lượt, 4 ngày mỗi tuần
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
