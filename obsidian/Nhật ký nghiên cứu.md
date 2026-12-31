@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đồng hồ thông minh đo giấc ngủ và nhịp tim, tin tới đâu
 2. Món Hoa, món Thái, dimsum và ăn nhà hàng châu Á
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Nước khoáng, soda và nước có ga không đường
+4. Ăn chay mà vẫn tăng cơ
+5. Ghi lại bữa ăn, chụp ảnh món và ứng dụng đếm calo
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 

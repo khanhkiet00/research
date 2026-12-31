@@ -28,7 +28,7 @@ Mức muối nên dưới **5 g mỗi ngày**. Chai mỗi hãng mỗi khác, đ�
 ## Nghiên cứu nói gì
 
 - Ở Malaysia, **một nửa** số chai sốt không ghi natri.
-- Người **luôn rắc thêm muối ở bàn ăn** mắc bệnh tim và chết sớm nhiều hơn. Đây là quan sát.
+- Người **luôn rắc thêm muối ở bàn ăn** mắc bệnh tim và chết sớm nhiều hơn khoảng 21–22%. Đây là quan sát.
 - Xì dầu bớt muối vẫn được khen ngon trong một thử nghiệm nếm.
 - **Bột ngọt** có thể giúp bớt muối, nếu dùng **thay** chứ không **cộng thêm**.
 

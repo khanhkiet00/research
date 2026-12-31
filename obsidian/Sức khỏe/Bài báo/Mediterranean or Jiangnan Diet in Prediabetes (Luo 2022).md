@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** Ăn kiểu Giang Nam nhiều rau, đậu nành, cá sông, không dầu ô liu, giảm cân và đường huyết ngang Địa Trung Hải.
 
-**Loại bằng chứng và giới hạn:** Đọc tóm tắt và vài đoạn. 253 người Trung Quốc, 6 tháng, cùng cắt 25% năng lượng, có phát đồ ăn.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt và vài đoạn. 253 người Trung Quốc, 6 tháng, cùng cắt 25% năng lượng, có phát đồ ăn. Nhóm ăn ít rau cũng giảm cân tương đương, nhưng dễ tụt đường huyết hơn.
 
 Khái niệm: [[Kiểu ăn Địa Trung Hải với nguyên liệu Việt]]
 

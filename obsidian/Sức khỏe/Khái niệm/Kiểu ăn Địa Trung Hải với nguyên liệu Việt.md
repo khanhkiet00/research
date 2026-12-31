@@ -12,7 +12,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 ## Nghiên cứu nói gì
 
-- **Người Trung Quốc tiền tiểu đường, 6 tháng:** kiểu Địa Trung Hải giảm 5,7 kg, kiểu **Giang Nam** giảm 5,1 kg. Đường huyết lúc đói cũng tương đương. Bữa Giang Nam nhiều rau, đậu nành, cá sông, **không dùng dầu ô liu**.
+- **Người Trung Quốc tiền tiểu đường, 6 tháng:** kiểu Địa Trung Hải giảm 5,7 kg, kiểu **Giang Nam** giảm 5,1 kg. Đường huyết lúc đói cũng tương đương. Nhóm đối chứng ít rau cũng giảm 5,4 kg, vì cả ba đều cắt 25% năng lượng. Bữa Giang Nam nhiều rau, đậu nành, cá sông, **không dùng dầu ô liu**.
 - Gộp các thử nghiệm ở người Hoa: **BMI giảm khoảng 0,9**, độ chắc chắn thấp.
 - Theo càng sát càng ít mắc tiểu đường trong một nghiên cứu theo dõi 9 năm.
 - **Chưa có** thử nghiệm nào ở người Việt mà tôi tìm được.
