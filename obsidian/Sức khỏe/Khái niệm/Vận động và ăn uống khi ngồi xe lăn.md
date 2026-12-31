@@ -68,6 +68,8 @@ Sốt, nước tiểu đục hôi, da rách hoặc đen, chân sưng, co cứng 
 - **Trời nóng** xem [[Tập khi trời nóng]]
 - **Táo bón** xem [[Táo bón, đầy hơi và đường ruột]]
 
+- Trẻ em: [[Trẻ bại não, tập vận động và ăn uống]]
+
 ## Bài báo
 
 - [[Exercise After Spinal Cord Injury (Hodgkiss 2023)]]

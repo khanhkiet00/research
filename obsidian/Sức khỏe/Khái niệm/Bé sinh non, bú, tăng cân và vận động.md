@@ -80,6 +80,8 @@ Sợ, buồn, thấy có lỗi là chuyện hay gặp, và **không phải lỗi
 - [[Ngủ khi có con nhỏ và ngủ chung giường]], [[Ăn dặm cho bé 6 đến 12 tháng]]
 - [[Lần đầu làm cha mẹ, chăm con và chăm mình]], [[Bế con, cõng con và đau lưng, đau cổ tay của cha mẹ]]
 
+- Khi bé có dấu hiệu bại não: [[Trẻ bại não, tập vận động và ăn uống]]
+
 ## Bài báo
 
 - [[Skin-to-Skin Care Saves Small Babies (Sivanandan 2023)]]
