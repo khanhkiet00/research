@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dạy trẻ về cơ thể, vùng riêng tư và cách tự bảo vệ
-2. Tập xe đạp cho trẻ và đi xe đạp an toàn
-3. Con có điện thoại riêng và dùng mạng xã hội
-4. Viết tay, cầm bút và thuận tay trái ở trẻ
-5. Bé trai dậy thì, vệ sinh và những điều nên biết
-6. Vàng da sơ sinh và những tuần đầu của bé
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Tập xe đạp cho trẻ và đi xe đạp an toàn
+2. Con có điện thoại riêng và dùng mạng xã hội
+3. Viết tay, cầm bút và thuận tay trái ở trẻ
+4. Bé trai dậy thì, vệ sinh và những điều nên biết
+5. Vàng da sơ sinh và những tuần đầu của bé
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1088,3 +1087,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Đi chơi xa cùng con nhỏ, ô tô và máy bay]] (5 bài báo mới)
 - 01/01/2027: [[Táo bón ở trẻ nhỏ, ăn uống và thói quen đi vệ sinh]] (5 bài báo mới)
 - 01/01/2027: [[Cha mẹ ly hôn và cách đỡ con]] (7 bài báo mới)
+- 01/01/2027: [[Dạy trẻ về cơ thể, vùng riêng tư và cách tự bảo vệ]] (5 bài báo mới)
