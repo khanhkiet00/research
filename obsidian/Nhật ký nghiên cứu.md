@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ăn lặp lại vài món mỗi ngày, lợi gì và thiếu gì
-2. Cắn móng, ăn vặt vô thức và cách bỏ một thói quen
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Cắn móng, ăn vặt vô thức và cách bỏ một thói quen
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -803,3 +802,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Uống quá nhiều nước và hạ natri khi vận động]] (3 bài báo mới)
 - 31/12/2026: [[Nhịp tim lúc nghỉ và biến thiên nhịp tim (HRV) nói gì]] (6 bài báo mới)
 - 31/12/2026: [[Choline trong trứng, gan, đậu nành và trí não]] (5 bài báo mới)
+- 31/12/2026: [[Ăn lặp lại vài món mỗi ngày, lợi gì và thiếu gì]] (4 bài báo mới)
