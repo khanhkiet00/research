@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chạy nước rút và chạy biến tốc cho người mới
 2. Đi chùa, đi lễ, niềm tin và sức khỏe tinh thần
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cam, bưởi, chanh và ăn trái cây cùng thuốc
+4. Bài tập cho người quá cân mới bắt đầu
+5. Nói chuyện, lắng nghe và giảm xung đột trong nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
