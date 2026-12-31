@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trở lại nếp ăn ngủ và đi làm sau Tết
-2. Sườn nướng, thịt xiên và món nướng tại nhà cho lành
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Sườn nướng, thịt xiên và món nướng tại nhà cho lành
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -675,3 +674,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập với vòng treo (rings) và parallettes tại nhà]] (4 bài báo mới)
 - 31/12/2026: [[Thịt luộc, gà luộc, cuốn bánh tráng và món luộc]] (4 bài báo mới)
 - 31/12/2026: [[Tập với con lăn bụng (ab wheel) và bài chống duỗi lưng]] (1 bài báo mới)
+- 31/12/2026: [[Trở lại nếp ăn ngủ và đi làm sau Tết]] (3 bài báo mới)

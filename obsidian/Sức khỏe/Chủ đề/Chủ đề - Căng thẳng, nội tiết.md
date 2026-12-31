@@ -95,4 +95,5 @@ tags: [chu-de]
 - [[Mang cơm nhà, giữ sức khi đi công trình và làm ngoài trời]]: hộp cơm người làm nặng, giữ cơm khỏi thiu, nước theo giờ, lịch ngày nắng
 - [[Họp mặt gia đình cuối năm, dọn nhà đón Tết không kiệt sức]]: dọn trong ba tuần, chia việc lo tính, tránh té thang, câu hỏi khó chịu
 - [[Đọc tin tức, tin xấu và giữ đầu óc nhẹ nhàng]]: nếp đọc 15 phút, khi có chuyện lớn, kiểm tin, nói với trẻ
+- [[Trở lại nếp ăn ngủ và đi làm sau Tết]]: kéo giờ dậy về, ăn thường, tập lại, ngày đầu đi làm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
