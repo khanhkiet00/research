@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** 56 người thừa cân uống viên rau quả 8 tuần: LDL và một chất viêm giảm.
 
-**Loại bằng chứng và giới hạn:** Đọc tóm tắt. Nhóm nhỏ, 8 tuần.
+**Loại bằng chứng và giới hạn:** Đọc tóm tắt và phần tài trợ. Nhóm nhỏ, 8 tuần. Hãng bán viên rau quả trả tiền và cho sản phẩm.
 
 Khái niệm: [[Bột rau xanh và nước ép xanh có thay được rau không]]
 

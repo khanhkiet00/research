@@ -15,7 +15,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 ## Nghiên cứu nói gì
 
 - **Viên bột rau quả 5 tháng:** 57 phụ nữ, mỡ máu và đường huyết **không đổi**. Thêm **chất xơ** mới thấy lợi cho ruột.
-- **Hai thử nghiệm nhỏ khác** thấy LDL hoặc huyết áp giảm. Một bài không có giả dược.
+- **Hai thử nghiệm nhỏ khác** thấy LDL hoặc huyết áp giảm. Một bài không có giả dược, bài kia do hãng bán viên rau quả trả tiền.
 - **Bột rau trộn ngũ cốc nguyên hạt**, 60 g mỗi ngày: đỡ táo bón. Đó là ăn **nhiều chất xơ**, không phải một muỗng bột.
 - **Chính người làm nghiên cứu cho hãng** cũng viết: bột không thay được việc ăn rau quả.
 - **Thận:** một người 68 tuổi uống khoảng 1 lít nước rau nhiều cải bó xôi mỗi ngày suốt 6 tháng, **phải chạy thận**. Người này có sẵn tiểu đường và cao huyết áp.
