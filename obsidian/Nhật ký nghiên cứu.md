@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dầu MCT, dầu dừa và cà phê bơ, có giúp giảm cân không
-2. Vòng từ, đá phong thủy và miếng dán giảm đau, có tác dụng không
-3. Chất xơ psyllium và thuốc nhuận tràng, dùng sao cho an toàn
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Vòng từ, đá phong thủy và miếng dán giảm đau, có tác dụng không
+2. Chất xơ psyllium và thuốc nhuận tràng, dùng sao cho an toàn
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -855,3 +854,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Men vi sinh và men tiêu hóa, khi nào nên uống]] (9 bài báo mới)
 - 31/12/2026: [[Viên mầm đậu nành và nội tiết nữ, uống có ích không]] (6 bài báo mới)
 - 31/12/2026: [[Kim loại nặng trong gạo, cá, rau và cách ăn cho bớt lo]] (6 bài báo mới)
+- 31/12/2026: [[Dầu MCT, dầu dừa và cà phê bơ, có giúp giảm cân không]] (5 bài báo mới)

@@ -313,6 +313,7 @@ tags: [chu-de]
 - [[Men vi sinh và men tiêu hóa, khi nào nên uống]]: đáng thử khi đang uống kháng sinh, người khỏe không cần
 - [[Viên mầm đậu nành và nội tiết nữ, uống có ích không]]: ăn đậu hũ thì yên tâm, viên uống chưa chắc có ích
 - [[Kim loại nặng trong gạo, cá, rau và cách ăn cho bớt lo]]: đổi món, chọn cá nhỏ, đừng uống nước giếng chưa kiểm
+- [[Dầu MCT, dầu dừa và cà phê bơ, có giúp giảm cân không]]: cà phê bơ nhiều calo như một bữa ăn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
