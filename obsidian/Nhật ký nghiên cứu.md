@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dầu gió, cao dán và miếng dán nóng, dùng sao cho an toàn
-2. Viên bền tĩnh mạch diosmin và hạt dẻ ngựa, có đỡ nặng chân không
-3. Đương quy và ích mẫu, có điều hòa kinh nguyệt không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Viên bền tĩnh mạch diosmin và hạt dẻ ngựa, có đỡ nặng chân không
+2. Đương quy và ích mẫu, có điều hòa kinh nguyệt không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -932,3 +931,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Bột konjac và glucomannan, có no lâu và giảm cân không]] (5 bài báo mới)
 - 01/01/2027: [[Cam thảo, trà và kẹo, vì sao làm tăng huyết áp]] (6 bài báo mới)
 - 01/01/2027: [[Hà thủ ô, có đen tóc không và hại gan ra sao]] (7 bài báo mới)
+- 01/01/2027: [[Dầu gió, cao dán và miếng dán nóng, dùng sao cho an toàn]] (6 bài báo mới)
