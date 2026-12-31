@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thịt gà, thịt vịt và cách nấu ít mỡ
-2. Nhút nhát, ngại giao tiếp và tập tự tin
-3. Trò chơi dân gian, kéo co và vận động cả nhà
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nhút nhát, ngại giao tiếp và tập tự tin
+2. Trò chơi dân gian, kéo co và vận động cả nhà
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -442,3 +441,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Bơ, phô mai và bơ đậu phộng]] (13 bài báo mới)
 - 31/12/2026: [[Cày phim, xem tivi và giải trí buổi tối]] (13 bài báo mới)
 - 31/12/2026: [[Tập nhanh nhẹn, phản xạ và đổi hướng]] (13 bài báo mới)
+- 31/12/2026: [[Thịt gà, thịt vịt và cách nấu ít mỡ]] (13 bài báo mới)
