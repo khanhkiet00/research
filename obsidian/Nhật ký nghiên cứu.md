@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Sống chung nhiều thế hệ, ông bà chăm cháu
 2. Lo lắng về bệnh và tra bệnh trên mạng
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Quần áo tập, đồ lót và áo ngực thể thao
+4. Khô, mắm và thực phẩm ướp muối phơi khô
+5. Tập cổ, cẳng tay và nhóm cơ hay bỏ quên
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
