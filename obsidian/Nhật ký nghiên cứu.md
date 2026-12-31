@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chia việc nhà cho công bằng và phần việc không ai thấy
 2. Bao lâu nên đổi bài tập, đổi nhiều hay giữ nguyên
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bớt bỏ phí đồ ăn, nấu vừa đủ và dùng hết tủ lạnh
+4. Sống tiết kiệm điện nước, bớt rác và thấy nhẹ lòng
+5. Tập tạ theo vòng, ít nghỉ để vừa khỏe vừa bền
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
