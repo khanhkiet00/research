@@ -12,7 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ sợ bóng tối, sợ ma và tập ngủ riêng
 2. Trẻ hay ốm vặt khi mới đi nhà trẻ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ làm việc nhà và tập tự lập
+4. Đi chơi xa cùng con nhỏ, ô tô và máy bay
+5. Táo bón ở trẻ nhỏ, ăn uống và thói quen đi vệ sinh
+6. Cha mẹ ly hôn và cách đỡ con
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
