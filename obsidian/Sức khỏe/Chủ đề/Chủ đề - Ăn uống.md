@@ -380,6 +380,7 @@ tags: [chu-de]
 - [[Chitosan và viên chặn mỡ, có giảm cân không]]: giảm thêm khoảng 1 kg, không đáng mua
 - [[Xuyên tâm liên, cúc dại và quả cơm cháy, có đỡ cảm không]]: đỡ được chút triệu chứng, không ngăn chắc được cảm
 - [[Keo ong, có đỡ viêm họng và lở miệng không]]: giúp chút cho nhiệt miệng, đau họng, coi chừng dị ứng
+- [[Astaxanthin và hyaluronic acid dạng uống, có lợi cho da và sức bền không]]: da ẩm hơn chút, không tập khỏe hơn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
