@@ -397,6 +397,7 @@ tags: [chu-de]
 - [[Hạt nho, vỏ thông (pycnogenol), có bền mạch và đẹp da không]]: hạt nho hạ huyết áp chút ít, vỏ thông chưa chắc, không thay thuốc
 - [[Si-rô bắp (HFCS) và đường mía, loại nào hại hơn]]: gần như nhau, quan trọng là lượng, bỏ nước ngọt trước
 - [[Lycopene, có tốt cho tim và tuyến tiền liệt không]]: ăn cà chua nấu chín thì nên, viên uống chưa đáng
+- [[Urolithin A và nước ép lựu, có giúp cơ khỏe và trẻ lâu không]]: cơ lâu mỏi hơn chút, mục tiêu chính không đạt, tập tạ và đủ đạm vẫn hơn
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
