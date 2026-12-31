@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thổ phục linh, hoài sơn và đẳng sâm, ăn uống sao cho lành
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -995,3 +994,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Cỏ mực, lược vàng và trinh nữ hoàng cung, có đáng tin không]] (5 bài báo mới)
 - 01/01/2027: thêm phần khéo tay và đan len vào [[Nấu ăn, làm bánh, làm đồ thủ công để thư giãn]] (5 bài báo mới; ghi chú đã có sẵn nên không tạo ghi chú trùng)
 - 01/01/2027: [[Chan canh, uống nước và nói chuyện khi ăn, có hại tiêu hóa không]] (5 bài báo mới)
+- 01/01/2027: [[Thổ phục linh, hoài sơn và đẳng sâm, ăn uống sao cho lành]] (4 bài báo mới)
