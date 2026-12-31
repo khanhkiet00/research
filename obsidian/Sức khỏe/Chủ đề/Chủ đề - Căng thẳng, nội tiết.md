@@ -139,4 +139,5 @@ tags: [chu-de]
 - [[Khó vứt đồ, tích trữ và dọn bớt đồ trong nhà]]: bừa bình thường hay đáng lo, dọn 15 phút, giúp cha mẹ dọn nhà
 - [[Cắn móng, ăn vặt vô thức và cách bỏ một thói quen]]: tập đảo thói quen từng bước, làm cho khó, thay bằng gì
 - [[Ashwagandha (sâm Ấn Độ) cho ngủ, căng thẳng và tập tạ]]: giúp được chừng nào, chuyện hại gan, ai không nên uống
+- [[Nối đất và tắm nắng, có lợi thật không]]: ra ngoài trời có lợi, thảm nối đất đừng mua
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
