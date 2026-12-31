@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Viết tay, cầm bút và thuận tay trái ở trẻ
 2. Bé trai dậy thì, vệ sinh và những điều nên biết
 3. Vàng da sơ sinh và những tuần đầu của bé
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Cha mẹ đi làm xa và trẻ ở với ông bà
+5. Trẻ nói dối và cách dạy con nói thật
+6. Trẻ ăn chay và cách ăn cho đủ chất
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
