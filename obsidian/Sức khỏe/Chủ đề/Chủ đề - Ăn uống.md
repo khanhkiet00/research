@@ -253,6 +253,7 @@ tags: [chu-de]
 - [[Yến sào, súp cua, súp bắp và món súp đặc]]: yến có gì, đạm theo tiền, nấu súp cua lành hơn
 - [[Bánh flan, rau câu, kem chuối và món lạnh tự làm]]: so từng món, công thức bớt ngọt, giữ an toàn
 - [[Vịt quay, heo quay, da giòn và món quay ngoài tiệm]]: da và thịt khác nhau ra sao, chọn tiệm, đem về ăn sao cho an toàn
+- [[Cà phê trứng, trà chanh, trà tắc và đồ uống quán vỉa hè đêm]]: đường và caffeine từng ly, cà phê trứng an toàn hơn, uống lúc nào
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
