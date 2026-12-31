@@ -358,6 +358,7 @@ tags: [chu-de]
 - [[Nấm hầu thủ và nấm vân chi, có bổ não và tăng đề kháng không]]: món ngon, bằng chứng bổ não còn mỏng, không thay điều trị ung thư
 - [[Trà gạo lứt, trà đậu đen và trà ngưu bàng, lợi tới đâu]]: thay nước ngọt tốt, nhưng chất xơ nằm lại trong bã
 - [[Trái nhàu và nước nhàu, có bớt đau nhức và hạ huyết áp không]]: bằng chứng yếu, hiếm khi hại gan, bệnh thận nên tránh
+- [[Hoa hòe và rutin, có bền mạch và hạ huyết áp không]]: rutin liều cao hạ huyết áp trong một thử nghiệm nhỏ, trà thì chưa ai thử
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
