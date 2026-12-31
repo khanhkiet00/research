@@ -61,4 +61,5 @@ tags: [chu-de]
 - [[Quản lý thời gian, nghỉ giữa giờ và làm việc tập trung]]: Pomodoro có hơn không, nghỉ kiểu gì, điện thoại
 - [[Chuyển nhà, đổi việc và giữ nếp sống khi có thay đổi lớn]]: giữ ba mốc, chọn nơi ở, khi mất việc
 - [[Đi chùa, đi lễ, niềm tin và sức khỏe tinh thần]]: có cộng đồng và nếp sống đều là phần có ích, nghiên cứu còn trái nhau, bớt khói nhang
+- [[Nói chuyện, lắng nghe và giảm xung đột trong nhà]]: nói lại ý người kia trước khi trả lời, tạm dừng khi nóng, bạo lực thì gọi 113 hoặc 111
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

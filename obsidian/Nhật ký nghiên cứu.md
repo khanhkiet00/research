@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nói chuyện, lắng nghe và giảm xung đột trong nhà
-2. Xoài, dứa, mít và trái cây nhiệt đới ngọt
-3. Khí công, dưỡng sinh và bài tập nhẹ buổi sáng ở công viên
-4. Ngồi lâu trên xe khách, máy bay và cách vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Xoài, dứa, mít và trái cây nhiệt đới ngọt
+2. Khí công, dưỡng sinh và bài tập nhẹ buổi sáng ở công viên
+3. Ngồi lâu trên xe khách, máy bay và cách vận động
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -460,3 +459,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Đi chùa, đi lễ, niềm tin và sức khỏe tinh thần]] (14 bài báo mới)
 - 31/12/2026: [[Cam, bưởi, chanh và ăn trái cây cùng thuốc]] (10 bài báo mới)
 - 31/12/2026: [[Bài tập cho người quá cân mới bắt đầu]] (12 bài báo mới)
+- 31/12/2026: [[Nói chuyện, lắng nghe và giảm xung đột trong nhà]] (13 bài báo mới)
