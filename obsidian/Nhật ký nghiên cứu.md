@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tăng tạ thế nào cho đúng và khi bị chững
 2. Hay quên, đãng trí và nếp sống giúp nhớ tốt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Đậu xanh, đậu đen, đậu đỏ và các món từ đậu
+4. Squat và deadlift sao cho an toàn lưng, gối
+5. Thức khuya, cú đêm và cách giảm hại
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
