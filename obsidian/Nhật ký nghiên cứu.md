@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chọn giày cho trẻ, chân bẹt và dáng đi của bé
 2. Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ đau chân ban đêm và đau tuổi lớn
+4. Đi bộ trên phố, sang đường và an toàn cho người đi bộ
+5. Trẻ sốt, sốt co giật và cách hạ sốt tại nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
