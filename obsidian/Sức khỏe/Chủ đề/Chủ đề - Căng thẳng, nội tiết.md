@@ -140,4 +140,5 @@ tags: [chu-de]
 - [[Cắn móng, ăn vặt vô thức và cách bỏ một thói quen]]: tập đảo thói quen từng bước, làm cho khó, thay bằng gì
 - [[Ashwagandha (sâm Ấn Độ) cho ngủ, căng thẳng và tập tạ]]: giúp được chừng nào, chuyện hại gan, ai không nên uống
 - [[Nối đất và tắm nắng, có lợi thật không]]: ra ngoài trời có lợi, thảm nối đất đừng mua
+- [[Sóng điện thoại, wifi và sức khỏe, có đáng lo không]]: sóng chưa thấy hại rõ, thức khuya và bấm máy khi đi xe mới đáng lo
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
