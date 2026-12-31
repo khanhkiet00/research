@@ -208,6 +208,7 @@ tags: [chu-de]
 - [[Rau mầm, rau tự trồng trong thùng xốp và ăn sao cho lành]]: giá, rau mầm lá, cách trồng ở ban công
 - [[Trái cây sấy, mứt, hạt rang và khay bánh kẹo]]: so từng món, ăn bao nhiêu, trẻ nhỏ và chuyện hóc hạt
 - [[Nước hầm xương, nước dùng và chuyện canxi, collagen]]: trong tô có gì, lời đồn, cách nấu nhẹ
+- [[Cỡ chén, dĩa, muỗng và khẩu phần nhìn bằng mắt]]: dĩa nhỏ có ích không, chia dĩa cơm Việt, mốc để nhớ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

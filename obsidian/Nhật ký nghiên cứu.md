@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cỡ chén, dĩa, muỗng và khẩu phần nhìn bằng mắt
-2. Tập với dây treo (TRX) tại nhà và ngoài công viên
-3. Nghỉ sâu không ngủ, yoga nidra và nằm thả lỏng giữa ngày
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập với dây treo (TRX) tại nhà và ngoài công viên
+2. Nghỉ sâu không ngủ, yoga nidra và nằm thả lỏng giữa ngày
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -589,3 +588,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Nước hầm xương, nước dùng và chuyện canxi, collagen]] (3 bài báo mới)
 - 31/12/2026: [[Bố trí bếp, rửa chén, lau nhà sao cho đỡ đau lưng]] (7 bài báo mới)
 - 31/12/2026: [[Xách tạ đi bộ, đẩy và kéo tạ nặng]] (5 bài báo mới)
+- 31/12/2026: [[Cỡ chén, dĩa, muỗng và khẩu phần nhìn bằng mắt]] (10 bài báo mới)
