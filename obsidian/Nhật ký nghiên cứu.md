@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chăn, ga, giặt đồ và phơi quần áo
-2. Tập thể lực cho người mang vác, đi chợ và việc nặng trong nhà
-3. Gia vị thơm: quế, hồi, hành, ngò và nước dùng
-4. Đi bộ sau ăn, đi bộ buổi sáng và đi bộ cùng nhau
-5. Ở một mình, tự lo khi ốm và an toàn trong nhà
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập thể lực cho người mang vác, đi chợ và việc nặng trong nhà
+2. Gia vị thơm: quế, hồi, hành, ngò và nước dùng
+3. Đi bộ sau ăn, đi bộ buổi sáng và đi bộ cùng nhau
+4. Ở một mình, tự lo khi ốm và an toàn trong nhà
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -475,3 +474,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Hàng xóm, tiếng ồn khu trọ và sống chung đông người]] (16 bài báo mới)
 - 31/12/2026: [[Tập với bóng, vòng lắc eo và dụng cụ rẻ tiền]] (12 bài báo mới)
 - 31/12/2026: [[Tủ lạnh, thức ăn thừa và hâm nóng lại]] (12 bài báo mới)
+- 31/12/2026: [[Chăn, ga, giặt đồ và phơi quần áo]] (11 bài báo mới)
