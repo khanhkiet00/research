@@ -274,4 +274,5 @@ tags: [chu-de]
 - [[Chọn huấn luyện viên và lớp tập nhóm]]: tám câu hỏi trước khi trả tiền, khi nào đổi người, hợp đồng
 - [[Chia giai đoạn tập trong năm, lúc tăng cơ, lúc giữ sức]]: ba kiểu giai đoạn, một năm mẫu, đợt 8 tuần
 - [[Tập kéo, gập khi lưng mỏi, chọn bài thay thế nhẹ lưng]]: đổi bài có chỗ tựa, xếp lại buổi, buổi nhẹ lưng 40 phút
+- [[Cảm nhận cơ, căng bơm cơ và điều gì thật sự làm cơ lớn]]: dấu hiệu nào đáng tin, khi nào nghĩ vào cơ, tập mà không thấy cơ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
