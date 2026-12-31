@@ -218,4 +218,5 @@ tags: [chu-de]
 - [[Tập bắp tay, bắp sau trong 15 phút tại nhà]]: hai cặp bài với balo và hít đất tay hẹp
 - [[Ngại phòng gym, sợ bị nhìn và cách vượt qua]]: buổi đầu 30 phút, bốn tuần quen dần
 - [[Tập đùi trong, đùi ngoài và chuyện đùi to, đùi nhỏ]]: squat sâu đã tập đùi trong, không tan mỡ tại chỗ
+- [[Tập lưng dưới, cơ dựng sống cho lưng khỏe]]: chương trình 12 tuần từ bird dog tới gập hông có tạ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
