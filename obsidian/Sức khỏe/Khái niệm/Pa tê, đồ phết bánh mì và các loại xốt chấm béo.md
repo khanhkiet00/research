@@ -4,7 +4,7 @@ tags: [khai-niem, dinh-duong]
 
 # Pa tê, đồ phết bánh mì và các loại xốt chấm béo
 
-**Pa tê gan là món đậm: nhiều vitamin A, mỡ, muối. Một lớp mỏng 15–20 g, tuần 1–2 lần là vừa. Hằng ngày thì phết quả bơ, trứng nghiền, đậu nghiền.**
+**Pa tê gan là món đậm: nhiều vitamin A, mỡ, muối. Mỗi lần một lớp mỏng 15–20 g, khoảng mỗi tháng một lần. Hằng ngày thì phết quả bơ, trứng nghiền, đậu nghiền.**
 
 Thuộc [[Chủ đề - Ăn uống]]
 
@@ -13,7 +13,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 ## Nghiên cứu nói gì
 
-- **Vitamin A:** châu Âu đặt mức trần 3.000 microgam mỗi ngày cho người lớn. Ăn gan và món từ gan mỗi tháng một lần trở xuống thì khó vượt.
+- **Vitamin A:** châu Âu đặt mức trần 3.000 microgam mỗi ngày cho người lớn. Ăn gan và món từ gan mỗi tháng một lần trở xuống thì khó vượt. Mốc này tính cho người châu Âu, là mốc cẩn thận.
 - **Pa tê chay đóng hộp** từng làm 12 người ở miền Nam ngộ độc botulinum, 11 người phải hỗ trợ thở.
 - **Thịt nguội cắt lát ở Hà Nội:** 31% mẫu năm 2013–2015 có Listeria.
 - **Quả bơ:** một quả mỗi ngày trong khẩu phần ít béo xấu giúp LDL giảm nhiều hơn. Hiệp hội quả bơ trả tiền.

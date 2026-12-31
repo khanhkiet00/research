@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Gánh tạ trước, goblet squat và chọn kiểu squat hợp mình
-2. Chả cá, cá nướng, cá chiên giòn và cách ăn cá ngoài tiệm
-3. Tự nói với mình, lời tự nhủ khi làm việc khó
-4. Kiểu deadlift, sumo, trap bar, Romania và chọn kiểu nào
-5. Chè dưỡng nhan, tuyết yến, nhựa đào và món chè làm đẹp
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Chả cá, cá nướng, cá chiên giòn và cách ăn cá ngoài tiệm
+2. Tự nói với mình, lời tự nhủ khi làm việc khó
+3. Kiểu deadlift, sumo, trap bar, Romania và chọn kiểu nào
+4. Chè dưỡng nhan, tuyết yến, nhựa đào và món chè làm đẹp
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -751,3 +750,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Kiên nhẫn, chờ kết quả lâu và cách không nản]] (6 bài báo mới)
 - 31/12/2026: [[Pa tê, đồ phết bánh mì và các loại xốt chấm béo]] (5 bài báo mới)
 - 31/12/2026: [[Lạc quan, hy vọng và nhìn chuyện khó cho vừa phải]] (6 bài báo mới)
+- 31/12/2026: [[Gánh tạ trước, goblet squat và chọn kiểu squat hợp mình]] (3 bài báo mới)

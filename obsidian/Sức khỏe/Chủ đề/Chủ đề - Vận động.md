@@ -287,4 +287,5 @@ tags: [chu-de]
 - [[Lịch đẩy, kéo, chân 6 buổi và khi nào nên dùng]]: bốn câu hỏi trước khi chọn, sáu buổi mẫu, khi nào nên lùi lại
 - [[Tập chuyên một nhóm cơ yếu trong 6 tuần]]: có thật là yếu không, tăng hiệp từng tuần, bài mẫu
 - [[Hiệp giảm tạ (drop set), nghỉ ngắn trong hiệp và khi nào dùng]]: bốn kiểu, khi nào nên và không nên, buổi 28 phút
+- [[Gánh tạ trước, goblet squat và chọn kiểu squat hợp mình]]: kiểu nào cho ai, goblet từng bước, bảng sửa lỗi
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
