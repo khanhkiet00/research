@@ -267,6 +267,7 @@ tags: [chu-de]
 - [[Đậu hũ nhồi, chả chay, nấm kho và món chay đậm đà]]: đậu hũ nhồi, nấm kho bớt mặn, chọn chả chay
 - [[Cháo trắng, cháo đậu, cháo dinh dưỡng bán sẵn]]: tô cháo đủ bữa, mua cháo cho bé đỡ lo, nấu trữ đông
 - [[Thịt bằm, thịt viên, dồi trường và món băm nhỏ dễ ăn]]: vì sao phải chín kỹ, mua và giữ, món băm trong nhà, dồi trường
+- [[Tôm rim, thịt rim, sườn chua ngọt và món áo sốt]]: vì sao món rim mặn, ba công thức nhẹ, để dành
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
