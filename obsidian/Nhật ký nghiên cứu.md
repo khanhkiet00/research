@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Trẻ nói lắp và cách nói chuyện cùng con
 2. Trẻ chơi một mình, bạn tưởng tượng và chơi giả vờ
 3. Tập luyện trước và sau khi tiêm vắc xin
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học ép tim và dùng máy sốc tim cho người thường
+5. Trẻ đi lạc và an toàn nơi đông người
+6. Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
