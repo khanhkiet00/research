@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập với dây cáp và máy kéo cho lưng, ngực, tay
-2. Bột ngọt, hạt nêm và bột nêm nấm
-3. Tập khi ít thời gian ngủ và lịch tập cho người có con nhỏ
-4. Nằm sấp, nằm ngửa, nằm nghiêng và tư thế ngủ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bột ngọt, hạt nêm và bột nêm nấm
+2. Tập khi ít thời gian ngủ và lịch tập cho người có con nhỏ
+3. Nằm sấp, nằm ngửa, nằm nghiêng và tư thế ngủ
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -577,3 +576,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập với thanh đòn, tạ đĩa và khung tập cho người mới]] (4 bài báo mới)
 - 31/12/2026: [[Viết nhật ký, viết ra nỗi lo và ngủ ngon]] (7 bài báo mới)
 - 31/12/2026: [[Đường phèn, đường thốt nốt, mật ong và các loại đường]] (5 bài báo mới)
+- 31/12/2026: [[Tập với dây cáp và máy kéo cho lưng, ngực, tay]] (3 bài báo mới)
