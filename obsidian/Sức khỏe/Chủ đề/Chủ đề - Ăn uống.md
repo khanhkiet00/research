@@ -222,6 +222,7 @@ tags: [chu-de]
 - [[Sữa chua, kim chi, dưa muối và món lên men]]: món nào ăn bao nhiêu, làm sữa chua, muối dưa ít lo
 - [[Cơm gà, cơm niêu, cơm cháy và món cơm ngoài quán]]: so năm món, câu gọi món, cơm gà nấu nhà
 - [[Bún chả, bún đậu mắm tôm và bún thịt nướng]]: so ba món, mắm tôm, bún chả nấu nhà
+- [[Cá kho, canh chua và mâm cơm miền quê]]: mâm 3 người, kho nhạt, canh chua, thực đơn tuần
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

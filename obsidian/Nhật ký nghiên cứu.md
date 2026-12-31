@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cá kho, canh chua và mâm cơm miền quê
-2. Tập đùi và mông bằng hack squat, leg press, bước lùi trên máy
-3. Đi phượt, chạy xe đường dài và nghỉ dọc đường
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập đùi và mông bằng hack squat, leg press, bước lùi trên máy
+2. Đi phượt, chạy xe đường dài và nghỉ dọc đường
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -634,3 +633,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Bún chả, bún đậu mắm tôm và bún thịt nướng]] (3 bài báo mới)
 - 31/12/2026: [[Dang tay ngang và tập vai giữa cho tròn vai]] (2 bài báo mới)
 - 31/12/2026: [[Xem bóng đá khuya, cổ vũ và giữ sức khỏe]] (7 bài báo mới)
+- 31/12/2026: [[Cá kho, canh chua và mâm cơm miền quê]] (4 bài báo mới)
