@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tò mò, thử điều mới nhỏ mỗi tuần và đời sống đỡ nhàm
-2. Báo thức, nút ngủ thêm và cách thức dậy êm hơn
-3. Bánh đúc, bánh bèo, bánh bột lọc và món bột hấp
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Báo thức, nút ngủ thêm và cách thức dậy êm hơn
+2. Bánh đúc, bánh bèo, bánh bột lọc và món bột hấp
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -754,3 +753,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tự nói với mình, lời tự nhủ khi làm việc khó]] (8 bài báo mới)
 - 31/12/2026: [[Kiểu deadlift, sumo, trap bar, Romania và chọn kiểu nào]] (4 bài báo mới)
 - 31/12/2026: [[Chè dưỡng nhan, tuyết yến, nhựa đào và món chè làm đẹp]] (8 bài báo mới)
+- 31/12/2026: [[Tò mò, thử điều mới nhỏ mỗi tuần và đời sống đỡ nhàm]] (8 bài báo mới)
