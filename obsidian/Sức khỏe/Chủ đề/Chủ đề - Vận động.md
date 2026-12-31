@@ -289,4 +289,5 @@ tags: [chu-de]
 - [[Hiệp giảm tạ (drop set), nghỉ ngắn trong hiệp và khi nào dùng]]: bốn kiểu, khi nào nên và không nên, buổi 28 phút
 - [[Gánh tạ trước, goblet squat và chọn kiểu squat hợp mình]]: kiểu nào cho ai, goblet từng bước, bảng sửa lỗi
 - [[Kiểu deadlift, sumo, trap bar, Romania và chọn kiểu nào]]: bảng bảy kiểu, Romania từng bước, lộ trình 8 tuần
+- [[Buổi tập gym nên dài bao lâu, 30, 60 hay 90 phút]]: bao lâu cho ai, chia một buổi 50 phút, cách rút ngắn
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

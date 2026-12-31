@@ -49,6 +49,12 @@ Chưa có cách nào xóa được lơ mơ trong **15 phút đầu**, nên cứ 
 
 **Chuông:** thử nhạc có giai điệu thay cho tiếng bíp. Bằng chứng còn yếu nhưng không mất gì. Để điện thoại xa giường.
 
+**Tắt chuông nhanh:** ở 373 người dùng một ứng dụng báo thức, sáng nào tắt chuông càng lâu thì càng kém vui. Đây là mối liên quan, và hai tác giả làm cho công ty làm ra ứng dụng.
+
+**Đèn sáng dần, chuông thông minh:** một thử nghiệm thấy gần như không hơn báo thức thường. Chưa cần mua.
+
+**Ở chung phòng:** dùng đồng hồ rung đeo tay, chuông nhỏ tăng dần, chỉ hẹn một lần.
+
 ## Vì sao sáng nào cũng mệt
 
 | Dấu hiệu | Có thể là | Làm gì |
@@ -91,6 +97,7 @@ Chưa có cách nào xóa được lơ mơ trong **15 phút đầu**, nên cứ 
 - [[Snooze Alarm in the Sleep Lab (Ogawa 2022)]]
 - [[Who Snoozes (Mattingly 2022)]]
 - [[Melodic Alarms (McFarlane 2020)]]
+- [[Alarm Habits and Morning Mood (Oh 2024)]]
 - [[Alarm Sounds Review (McFarlane 2020)]]
 - [[Light, Sound and Warmth Alarm (Campanella 2024)]]
 - [[Exercise Right After Waking (Kovac 2020)]]
