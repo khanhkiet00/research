@@ -270,4 +270,5 @@ tags: [chu-de]
 - [[Đá cầu, cầu mây và ném đĩa ngoài công viên]]: so năm kiểu chơi, tâng cầu, ném đĩa, buổi 40 phút
 - [[Tập gym giờ đông người, hết máy thì đổi bài nào]]: bảng đổi bài, buổi 40 phút một góc nhỏ, giờ vắng
 - [[Đi công tác, tập trong phòng khách sạn]]: bài 15 phút không ồn, lịch ba ngày, ăn và ngủ khi đi xa
+- [[Tập theo video và ứng dụng, chọn sao cho đúng]]: bảy dấu hiệu video tốt, khi nào tắt, bốn tuần đầu
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
