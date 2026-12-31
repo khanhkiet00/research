@@ -343,4 +343,5 @@ tags: [chu-de]
 - [[Dù lượn, đu dây zipline và trò mạo hiểm khi du lịch, đi sao cho an toàn]]: chọn nơi có phép, gió mạnh thì hủy, đang đau lưng thì đừng chơi
 - [[Bắn cung, phi tiêu và bi sắt, môn nhẹ cần tập trung có lợi gì]]: vui và nhẹ, bằng chứng về tập trung còn yếu
 - [[Rung chân, nhịp chân khi ngồi, thói xấu hay có lợi]]: hơn ngồi yên một chút, đứng dậy đi vẫn tốt hơn
+- [[Đi dây thăng bằng (slackline) và lướt sóng cho người mới]]: dây thấp tập thăng bằng, lướt sóng mà đau lưng tê chân thì lên bờ ngay
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
