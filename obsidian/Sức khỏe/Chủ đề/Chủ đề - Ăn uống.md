@@ -309,6 +309,7 @@ tags: [chu-de]
 - [[Viên bổ não ginkgo và viên bổ gan cây kế sữa, có đáng uống không]]: người khỏe không cần
 - [[Viên bổ mắt lutein và ăn gì cho mắt khỏe]]: mắt khỏe thì ăn rau xanh đậm là đủ
 - [[Viên tăng đề kháng, có giúp bớt bệnh vặt không]]: ngủ, tiêm ngừa, rửa tay đáng hơn viên uống
+- [[Rượu thuốc, cao động vật và thuốc nam không rõ nguồn gốc]]: tê môi, tê lưỡi sau khi uống thì gọi 115
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Rượu thuốc, cao động vật và thuốc nam không rõ nguồn gốc
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -849,3 +848,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Viên bổ não ginkgo và viên bổ gan cây kế sữa, có đáng uống không]] (9 bài báo mới)
 - 31/12/2026: [[Viên bổ mắt lutein và ăn gì cho mắt khỏe]] (7 bài báo mới)
 - 31/12/2026: [[Viên tăng đề kháng, có giúp bớt bệnh vặt không]] (5 bài báo mới)
+- 31/12/2026: [[Rượu thuốc, cao động vật và thuốc nam không rõ nguồn gốc]] (8 bài báo mới)
