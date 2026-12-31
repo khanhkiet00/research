@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nước khoáng, soda và nước có ga không đường
-2. Ăn chay mà vẫn tăng cơ
-3. Ghi lại bữa ăn, chụp ảnh món và ứng dụng đếm calo
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ăn chay mà vẫn tăng cơ
+2. Ghi lại bữa ăn, chụp ảnh món và ứng dụng đếm calo
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -568,3 +567,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Kiểu ăn Địa Trung Hải với nguyên liệu Việt]] (6 bài báo mới)
 - 31/12/2026: [[Đồng hồ thông minh đo giấc ngủ và nhịp tim, tin tới đâu]] (8 bài báo mới)
 - 31/12/2026: [[Món Hoa, món Thái, dimsum và ăn nhà hàng châu Á]] (3 bài báo mới)
+- 31/12/2026: [[Nước khoáng, soda và nước có ga không đường]] (9 bài báo mới)
