@@ -155,4 +155,5 @@ tags: [chu-de]
 - [[Tắm khoáng nóng và tắm bùn, có đỡ đau nhức không]]: đỡ đau khớp vừa phải, ngâm 10–15 phút, coi chừng ngất và nhiễm khuẩn
 - [[Phòng muối và liệu pháp muối, có đỡ ho và dễ thở không]]: chưa đủ bằng chứng, không bỏ thuốc hen, thuốc COPD
 - [[Húng chanh, dầu tràm và mẹo dân gian trị ho, dùng sao cho an toàn]]: mật ong chắc hơn cả (trên 1 tuổi), dầu tràm không bao giờ cho uống
+- [[Học đàn, học nhạc cụ khi đã lớn, lợi gì cho não và tay]]: vui là chính, lợi cho trí nhớ còn chưa chắc, tập ngắn để khỏi đau
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

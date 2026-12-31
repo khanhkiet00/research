@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Học đàn, học nhạc cụ khi đã lớn, lợi gì cho não và tay
-2. Betaine (TMG), có giúp tập khỏe và bảo vệ gan không
-3. Cỏ mực, lược vàng và trinh nữ hoàng cung, có đáng tin không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Betaine (TMG), có giúp tập khỏe và bảo vệ gan không
+2. Cỏ mực, lược vàng và trinh nữ hoàng cung, có đáng tin không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -992,3 +991,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Ergothioneine và carnosine, viên chống oxy hóa mới, có đáng uống không]] (5 bài báo mới)
 - 01/01/2027: [[Dầu sachi, dầu lanh và dầu hạt giàu omega-3, chọn sao cho đúng]] (4 bài báo mới)
 - 01/01/2027: [[Dù lượn, đu dây zipline và trò mạo hiểm khi du lịch, đi sao cho an toàn]] (5 bài báo mới)
+- 01/01/2027: [[Học đàn, học nhạc cụ khi đã lớn, lợi gì cho não và tay]] (4 bài báo mới)
