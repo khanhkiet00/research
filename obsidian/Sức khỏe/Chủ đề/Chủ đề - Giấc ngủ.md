@@ -65,6 +65,7 @@ tags: [chu-de]
 - [[Mút tay, ngậm núm vú giả và bú bình ban đêm]]: Không để bé ngậm bình ngủ. Mút tay thì bỏ dần trước 3–4 tuổi, không la, không bôi ớt.
 - [[Trẻ học thêm nhiều, bài tập về nhà và thời gian chơi]]: Xếp giờ ngủ trước, học thêm sau. Ngủ khoảng 8 giờ đi cùng điểm cao nhất.
 - [[Trẻ sợ bóng tối, sợ ma và tập ngủ riêng]]: tập quen từng nấc bằng trò chơi, đừng dọa ma
+- [[Trẻ đau đầu, ngủ, uống nước và màn hình]]: ngủ đúng giờ, không bỏ bữa, đủ nước, bớt màn hình tối; đau làm thức giấc giữa đêm, nôn buổi sáng hay đi loạng choạng thì khám sớm.
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.
