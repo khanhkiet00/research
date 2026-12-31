@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ nói lắp và cách nói chuyện cùng con
-2. Trẻ chơi một mình, bạn tưởng tượng và chơi giả vờ
-3. Tập luyện trước và sau khi tiêm vắc xin
-4. Học ép tim và dùng máy sốc tim cho người thường
-5. Trẻ đi lạc và an toàn nơi đông người
-6. Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ chơi một mình, bạn tưởng tượng và chơi giả vờ
+2. Tập luyện trước và sau khi tiêm vắc xin
+3. Học ép tim và dùng máy sốc tim cho người thường
+4. Trẻ đi lạc và an toàn nơi đông người
+5. Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1100,3 +1099,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Chó mèo cắn, tiêm phòng dại và dạy trẻ chơi với chó]] (7 bài báo mới)
 - 01/01/2027: [[Thể dục giữa giờ và vận động trong lớp học]] (7 bài báo mới)
 - 01/01/2027: [[Thuốc nhỏ mắt, nước muối và chăm mắt hằng ngày]] (9 bài báo mới)
+- 01/01/2027: [[Trẻ nói lắp và cách nói chuyện cùng con]] (7 bài báo mới)
