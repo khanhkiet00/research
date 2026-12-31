@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập khớp cổ chân, bàn chân và bật nhẹ cho dẻo dai
-2. Nước hầm xương, nước dùng và chuyện canxi, collagen
-3. Bố trí bếp, rửa chén, lau nhà sao cho đỡ đau lưng
-4. Xách tạ đi bộ, đẩy và kéo tạ nặng
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nước hầm xương, nước dùng và chuyện canxi, collagen
+2. Bố trí bếp, rửa chén, lau nhà sao cho đỡ đau lưng
+3. Xách tạ đi bộ, đẩy và kéo tạ nặng
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -586,3 +585,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Nghe podcast, sách nói khi đi bộ và làm việc nhà]] (7 bài báo mới)
 - 31/12/2026: [[Trái cây sấy, mứt, hạt rang và khay bánh kẹo]] (8 bài báo mới)
 - 31/12/2026: [[Ngâm chân, chườm nóng, chườm lạnh trước khi ngủ và sau khi tập]] (7 bài báo mới)
+- 31/12/2026: [[Tập khớp cổ chân, bàn chân và bật nhẹ cho dẻo dai]] (5 bài báo mới)
