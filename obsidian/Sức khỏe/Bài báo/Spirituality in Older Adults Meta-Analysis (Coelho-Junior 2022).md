@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Coelho-Júnior Hélio José và cộng sự và cộng sự
+tac_gia: Coelho-Júnior Hélio José và cộng sự
 nam: 2022
 pmc: PMC9133607
 da_doc: false

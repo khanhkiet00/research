@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: VanderWeele Tyler J. và cộng sự
+tac_gia: VanderWeele Tyler J.
 nam: 2025
 pmc: PMC12133908
 da_doc: false

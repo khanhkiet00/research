@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Chen Ying và cộng sự và cộng sự
+tac_gia: Chen Ying và cộng sự
 nam: 2020
 pmc: PMC7825951
 da_doc: false

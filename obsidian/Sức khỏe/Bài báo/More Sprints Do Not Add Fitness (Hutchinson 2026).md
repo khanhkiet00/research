@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Hutchinson M. và cộng sự và cộng sự
+tac_gia: Hutchinson M. và cộng sự
 nam: 2026
 pmc: PMC13385658
 da_doc: false

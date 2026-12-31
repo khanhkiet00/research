@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Van Herreweghe Lore và cộng sự và cộng sự
+tac_gia: Van Herreweghe Lore và cộng sự
 nam: 2019
 pmc: PMC6609011
 da_doc: false

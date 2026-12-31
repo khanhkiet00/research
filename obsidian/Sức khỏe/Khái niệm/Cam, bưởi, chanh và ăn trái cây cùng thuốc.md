@@ -90,6 +90,6 @@ Nước hoặc vỏ chanh dính da gặp nắng có thể gây **đỏ rát, ph�
 - [[Lime Juice and Sun Burns (Hankinson 2014)]]
 - [[Margarita Dermatitis Review (Cohen 2026)]]
 
-Tên thuốc statin và nifedipine trong bảng, dấu hiệu đau cơ, phần sữa và cà phê với alendronate, cam thêm canxi với kháng sinh, mốc 30–60 phút đánh răng, 150 ml nước ép, vitamin C trong một trái cam và mốc cấp cứu là kiến thức chung, không lấy từ các bài trên. Mốc cách 4 giờ lấy từ một thử nghiệm bưởi chùm với fexofenadine. Bưởi ta với thuốc mỡ máu và huyết áp còn thiếu nghiên cứu, nên tôi ghi "thận trọng". **Luôn theo lời bác sĩ, dược sĩ của mình.**
+Tên thuốc statin và nifedipine, nước cam với fexofenadine trong bảng, dấu hiệu đau cơ, phần sữa và cà phê với alendronate, cam thêm canxi với kháng sinh, mốc 30–60 phút đánh răng, 150 ml nước ép, vitamin C trong một trái cam và mốc cấp cứu là kiến thức chung, không lấy từ các bài trên. Mốc cách 4 giờ lấy từ một thử nghiệm bưởi chùm với fexofenadine. Bưởi ta với thuốc mỡ máu và huyết áp còn thiếu nghiên cứu, nên tôi ghi "thận trọng". **Luôn theo lời bác sĩ, dược sĩ của mình.**
 
 ## Ghi chú của tôi

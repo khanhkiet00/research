@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Jokela Markus và cộng sự
+tac_gia: Jokela Markus
 nam: 2022
 pmc: PMC8971076
 da_doc: false

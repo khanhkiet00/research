@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Liang Weibao và cộng sự và cộng sự
+tac_gia: Liang Weibao và cộng sự
 nam: 2025
 pmc: PMC12777364
 da_doc: false

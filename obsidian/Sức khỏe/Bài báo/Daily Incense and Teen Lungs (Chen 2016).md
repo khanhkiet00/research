@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Chen Y. C. và cộng sự và cộng sự
+tac_gia: Chen Y. C. và cộng sự
 nam: 2016
 pmc: PMC5484285
 da_doc: false

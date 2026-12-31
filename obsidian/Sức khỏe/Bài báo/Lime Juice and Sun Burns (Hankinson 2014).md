@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Hankinson Andrew và cộng sự và cộng sự
+tac_gia: Hankinson Andrew và cộng sự
 nam: 2014
 pmc: PMC4185147
 da_doc: false

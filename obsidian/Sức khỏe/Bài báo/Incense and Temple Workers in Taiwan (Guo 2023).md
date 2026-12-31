@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Guo Su-Er và cộng sự và cộng sự
+tac_gia: Guo Su-Er và cộng sự
 nam: 2023
 pmc: PMC10542283
 da_doc: false

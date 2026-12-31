@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Ruggenenti Piero và cộng sự và cộng sự
+tac_gia: Ruggenenti Piero và cộng sự
 nam: 2022
 pmc: PMC8683665
 da_doc: false

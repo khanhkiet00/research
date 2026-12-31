@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Hanley Michael J. và cộng sự và cộng sự
+tac_gia: Hanley Michael J. và cộng sự
 nam: 2011
 pmc: PMC3071161
 da_doc: false

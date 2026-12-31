@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Dissayabutra Thasinas và cộng sự và cộng sự
+tac_gia: Dissayabutra Thasinas và cộng sự
 nam: 2025
 pmc: PMC12680185
 da_doc: false

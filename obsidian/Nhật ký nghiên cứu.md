@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bài tập cho người quá cân mới bắt đầu
 2. Nói chuyện, lắng nghe và giảm xung đột trong nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Xoài, dứa, mít và trái cây nhiệt đới ngọt
+4. Khí công, dưỡng sinh và bài tập nhẹ buổi sáng ở công viên
+5. Ngồi lâu trên xe khách, máy bay và cách vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 

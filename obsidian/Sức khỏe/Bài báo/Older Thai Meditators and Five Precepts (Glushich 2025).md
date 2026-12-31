@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Glushich Alla và cộng sự và cộng sự
+tac_gia: Glushich Alla và cộng sự
 nam: 2025
 pmc: PMC12683859
 da_doc: false

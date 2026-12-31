@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Ishøi Lasse và cộng sự và cộng sự
+tac_gia: Ishøi Lasse và cộng sự
 nam: 2020
 pmc: PMC7212929
 da_doc: false

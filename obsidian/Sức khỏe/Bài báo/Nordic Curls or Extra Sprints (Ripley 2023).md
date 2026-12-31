@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Ripley Nicholas J. và cộng sự và cộng sự
+tac_gia: Ripley Nicholas J. và cộng sự
 nam: 2023
 pmc: PMC9980768
 da_doc: false

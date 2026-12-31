@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Suriyawong Wachira và cộng sự và cộng sự
+tac_gia: Suriyawong Wachira và cộng sự
 nam: 2025
 pmc: PMC12686370
 da_doc: false

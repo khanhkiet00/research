@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Ripley Nicholas Joel và cộng sự và cộng sự
+tac_gia: Ripley Nicholas Joel và cộng sự
 nam: 2021
 pmc: PMC8583500
 da_doc: false

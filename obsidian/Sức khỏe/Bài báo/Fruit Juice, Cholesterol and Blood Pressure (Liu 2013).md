@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Liu Kai và cộng sự và cộng sự
+tac_gia: Liu Kai và cộng sự
 nam: 2013
 pmc: PMC3634794
 da_doc: false

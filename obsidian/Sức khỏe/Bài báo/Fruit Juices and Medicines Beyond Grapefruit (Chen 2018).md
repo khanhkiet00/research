@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Chen Meng và cộng sự và cộng sự
+tac_gia: Chen Meng và cộng sự
 nam: 2018
 pmc: PMC9326888
 da_doc: false

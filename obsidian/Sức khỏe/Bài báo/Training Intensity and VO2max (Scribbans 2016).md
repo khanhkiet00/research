@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Scribbans Trisha D. và cộng sự và cộng sự
+tac_gia: Scribbans Trisha D. và cộng sự
 nam: 2016
 pmc: PMC4836566
 da_doc: false

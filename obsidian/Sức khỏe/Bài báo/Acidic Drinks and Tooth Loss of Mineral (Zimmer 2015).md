@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Zimmer Stefan và cộng sự và cộng sự
+tac_gia: Zimmer Stefan và cộng sự
 nam: 2015
 pmc: PMC4452714
 da_doc: false

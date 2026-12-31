@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Cohen Philip R. và Ramsay Benjamin L. và cộng sự
+tac_gia: Cohen Philip R. và Ramsay Benjamin L.
 nam: 2026
 pmc: PMC13669559
 da_doc: false

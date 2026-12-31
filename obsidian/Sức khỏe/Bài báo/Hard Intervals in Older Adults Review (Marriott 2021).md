@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Marriott Catherine F. S. và cộng sự và cộng sự
+tac_gia: Marriott Catherine F. S. và cộng sự
 nam: 2021
 pmc: PMC8289951
 da_doc: false

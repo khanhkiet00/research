@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Aggarwal Shilpa và cộng sự và cộng sự
+tac_gia: Aggarwal Shilpa và cộng sự
 nam: 2023
 pmc: PMC10563335
 da_doc: false

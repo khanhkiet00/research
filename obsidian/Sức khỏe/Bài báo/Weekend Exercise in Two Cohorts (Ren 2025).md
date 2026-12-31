@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Ren và cộng sự và cộng sự
+tac_gia: Ren và cộng sự
 nam: 2025
 pmc: PMC12229127
 da_doc: false

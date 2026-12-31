@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Wongpakaran Nahathai và cộng sự và cộng sự
+tac_gia: Wongpakaran Nahathai và cộng sự
 nam: 2025
 pmc: PMC12053757
 da_doc: false

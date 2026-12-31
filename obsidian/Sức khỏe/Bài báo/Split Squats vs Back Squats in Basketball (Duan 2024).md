@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Duan và cộng sự và cộng sự
+tac_gia: Duan và cộng sự
 nam: 2024
 pmc: PMC11621075
 da_doc: false

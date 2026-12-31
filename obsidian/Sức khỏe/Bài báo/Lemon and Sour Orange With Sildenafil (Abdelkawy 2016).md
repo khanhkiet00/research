@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Abdelkawy Khaled S. và cộng sự và cộng sự
+tac_gia: Abdelkawy Khaled S. và cộng sự
 nam: 2016
 pmc: PMC5045831
 da_doc: false

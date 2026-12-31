@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Song và cộng sự và cộng sự
+tac_gia: Song và cộng sự
 nam: 2023
 pmc: PMC10667687
 da_doc: false

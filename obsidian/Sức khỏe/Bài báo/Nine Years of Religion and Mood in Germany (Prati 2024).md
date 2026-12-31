@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Prati Gabriele và cộng sự
+tac_gia: Prati Gabriele
 nam: 2024
 pmc: PMC11365415
 da_doc: false

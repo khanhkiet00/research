@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Doaei Saeid và cộng sự và cộng sự
+tac_gia: Doaei Saeid và cộng sự
 nam: 2026
 pmc: PMC13512434
 da_doc: false

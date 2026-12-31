@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Dao An T. M. và cộng sự và cộng sự
+tac_gia: Dao An T. M. và cộng sự
 nam: 2018
 pmc: PMC6286754
 da_doc: false

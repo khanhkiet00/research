@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Cheng Cecilia và cộng sự và cộng sự
+tac_gia: Cheng Cecilia và cộng sự
 nam: 2023
 pmc: PMC9894651
 da_doc: false
