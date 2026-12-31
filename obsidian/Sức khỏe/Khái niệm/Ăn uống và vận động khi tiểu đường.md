@@ -51,6 +51,8 @@ Khát nhiều, tiểu nhiều, nôn, thở nhanh: đi cấp cứu.
 - **Ăn uống và vận động khi tiểu đường** thường gặp chung với [[Ăn uống và vận động khi huyết áp cao]]
 - **Ăn uống và vận động khi tiểu đường** cần [[Kháng lực và tăng cơ]]
 
+- Trẻ em, típ 1: [[Trẻ bị tiểu đường típ 1, ăn uống và chơi thể thao]]
+
 ## Bài báo
 
 - [[Lifestyle Changes Prevent Diabetes (Uusitupa 2019)]]
