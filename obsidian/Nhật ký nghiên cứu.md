@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Máy rung, đai kích điện EMS và áo nịt bụng, có thay được tập không
-2. Xét nghiệm gen để chọn món ăn và cách tập, có đáng tiền không
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Xét nghiệm gen để chọn món ăn và cách tập, có đáng tiền không
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -824,3 +823,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ăn toàn thịt và ăn theo nhóm máu, tin tới đâu]] (5 bài báo mới)
 - 31/12/2026: [[L-theanine, glycine và viên giúp ngủ không kê đơn]] (9 bài báo mới)
 - 31/12/2026: [[Nước kiềm, nước hydro và máy lọc nước đắt tiền, có hơn nước thường không]] (7 bài báo mới)
+- 31/12/2026: [[Máy rung, đai kích điện EMS và áo nịt bụng, có thay được tập không]] (6 bài báo mới)
