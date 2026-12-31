@@ -59,4 +59,5 @@ tags: [chu-de]
 - [[Nhút nhát, ngại giao tiếp và tập tự tin]]: nhút nhát hay lo âu xã hội, thang bảy bậc, câu mẫu
 - [[Mục tiêu năm mới và cách không bỏ cuộc]]: đổi câu mục tiêu, viết trong 5 phút, lỡ thì sao
 - [[Quản lý thời gian, nghỉ giữa giờ và làm việc tập trung]]: Pomodoro có hơn không, nghỉ kiểu gì, điện thoại
+- [[Chuyển nhà, đổi việc và giữ nếp sống khi có thay đổi lớn]]: giữ ba mốc, chọn nơi ở, khi mất việc
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
