@@ -30,7 +30,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 | Dư ra một phần tư, mưa và kẹt xe | 7 | **7:18 ra khỏi cửa** |
 | Giày, chìa khóa, khóa cửa | 5 | 7:13 đứng lên |
 | Ăn sáng, vệ sinh, thay đồ | 40 | 6:33 |
-| Dậy, tỉnh hẳn | 10 | **6:20 dậy** |
+| Dậy, tỉnh hẳn | 10 | **6:23 dậy** |
 
 Đặt **hai chuông**: "10 phút nữa đi" và "ra cửa". Không đặt chuông theo giờ hẹn.
 

@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Khen người khác, nhận lời khen và lòng tự tin
 2. Bít tết, bò lúc lắc và độ chín của thịt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Lịch đẩy, kéo, chân 6 buổi và khi nào nên dùng
+4. Việc dở dang, danh sách việc cần làm và đầu óc nhẹ
+5. Bánh mì nguyên cám, bánh mì đen và sandwich tự làm
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
