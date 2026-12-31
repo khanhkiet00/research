@@ -78,4 +78,5 @@ tags: [chu-de]
 - [[Họp nhiều, tin nhắn công việc và ngắt kết nối sau giờ làm]]: nghi thức 10 phút, luật điện thoại, họp đỡ mệt
 - [[Nấu ăn, làm bánh, làm đồ thủ công để thư giãn]]: chọn theo tâm trạng, bắt đầu ít tốn tiền, giữ tay và lưng
 - [[Học kỹ năng mới, học ngoại ngữ khi đã lớn]]: học có giữ trí nhớ không, 20 phút mỗi ngày, cách khỏi bỏ cuộc
+- [[Cầm điện thoại khi vừa dậy và nếp buổi sáng yên tĩnh]]: sửa từ buổi tối, 30 phút đầu, kế hoạch 7 ngày
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
