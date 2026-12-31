@@ -84,4 +84,5 @@ tags: [chu-de]
 - [[Đi xem phim, bảo tàng, lễ hội và đời sống văn hóa]]: mỗi tháng một buổi, đi ít tiền, an toàn chỗ đông
 - [[Dã ngoại, picnic và cuối tuần ngoài trời cùng gia đình]]: chọn chuyến, giỏ đồ ăn, sáu trò chơi, an toàn
 - [[Ngày sinh nhật, họp lớp, liên hoan và giữ nếp ăn ngủ]]: trước, trong, sau tiệc, câu từ chối, họp lớp mà ngại
+- [[Đi phượt, chạy xe đường dài và nghỉ dọc đường]]: lịch một ngày, dấu hiệu phải dừng, đổ đèo, túi thuốc
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
