@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trứng vịt lộn, trứng cút và cách ăn trứng
-2. Tập bơi cho người lớn mới học
-3. Cà phê sữa đá, sữa đặc và cách uống bớt ngọt
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập bơi cho người lớn mới học
+2. Cà phê sữa đá, sữa đặc và cách uống bớt ngọt
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -532,3 +531,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ốc, lươn, ếch và món dân dã nhiều đạm]] (14 bài báo mới)
 - 31/12/2026: [[Tập mông tại nhà và hip thrust cho đúng]] (3 bài báo mới)
 - 31/12/2026: [[Tối về mệt, nếp nghỉ ngơi sau giờ làm]] (11 bài báo mới)
+- 31/12/2026: [[Trứng vịt lộn, trứng cút và cách ăn trứng]] (11 bài báo mới)
