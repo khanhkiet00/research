@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Sáng dậy mệt, khó dậy và cách tỉnh táo
 2. Kết hợp cardio và tạ trong một tuần để giảm mỡ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Ốc, lươn, ếch và món dân dã nhiều đạm
+4. Tập mông tại nhà và hip thrust cho đúng
+5. Tối về mệt, nếp nghỉ ngơi sau giờ làm
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
