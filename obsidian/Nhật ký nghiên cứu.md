@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Lần đầu làm cha mẹ, chăm con và chăm mình
-2. Lẩu, món cuốn và rau sống sao cho lành
-3. Xăm mình, xỏ khuyên và tập luyện
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Lẩu, món cuốn và rau sống sao cho lành
+2. Xăm mình, xỏ khuyên và tập luyện
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -421,3 +420,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Hiến máu, ăn uống và tập luyện quanh ngày hiến]] (11 bài báo mới)
 - 31/12/2026: [[Trà sữa, nước ngọt và cách bớt dần]] (12 bài báo mới)
 - 31/12/2026: [[Nhai kẹo cao su, nhai kỹ và sức khỏe hàm]] (12 bài báo mới)
+- 31/12/2026: [[Lần đầu làm cha mẹ, chăm con và chăm mình]] (14 bài báo mới)

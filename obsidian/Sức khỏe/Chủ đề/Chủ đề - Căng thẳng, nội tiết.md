@@ -50,4 +50,5 @@ tags: [chu-de]
 - [[Nghỉ hưu khỏe, nếp sống, bạn bè và vận động]]: chuẩn bị trước, một ngày mẫu và bẫy hay gặp
 - [[Mất người thân, đau buồn và chăm lại bản thân]]: ăn, ngủ, vận động khi có tang và khi nào cần đi khám
 - [[Vợ chồng, đời sống gia đình và sức khỏe]]: đổi thói quen cùng nhau, chia việc nhà, khi có bạo lực
+- [[Lần đầu làm cha mẹ, chăm con và chăm mình]]: khi con khóc hoài, trầm cảm sau sinh, việc của người cha
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
