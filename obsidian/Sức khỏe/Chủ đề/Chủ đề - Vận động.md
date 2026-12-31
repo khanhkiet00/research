@@ -184,4 +184,5 @@ tags: [chu-de]
 - [[Tập một chân, tập xoay người và chống xoay]]: split squat, bước lùi, Pallof press, xách tạ một bên
 - [[Tập sức bền tim phổi, VO2max và cách đo tại nhà]]: đi bộ 6 phút, chạy 12 phút, đồng hồ đúng tới đâu, bảng 12 tuần
 - [[Chạy nước rút và chạy biến tốc cho người mới]]: vài đoạn ngắn mỗi buổi là đủ, có nền chạy bộ trước, giữ cơ đùi sau khỏe
+- [[Bài tập cho người quá cân mới bắt đầu]]: đi bộ ngắn và tạ nhẹ, tăng dần trong 8 tuần, thể lực quan trọng không kém cân nặng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
