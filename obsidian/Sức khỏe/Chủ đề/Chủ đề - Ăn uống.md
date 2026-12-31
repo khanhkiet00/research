@@ -271,6 +271,7 @@ tags: [chu-de]
 - [[Ốc, sò, nghêu hấp và bữa ăn quán ốc]]: gọi món ở quán ốc, nấu cho chín, ăn bao nhiêu
 - [[Bò kho, ragu, sốt vang và món hầm mềm]]: hầm bao lâu, rượu vang còn lại bao nhiêu, bớt mỡ và mặn
 - [[Khô bò, khô gà, khô mực và đồ khô nhiều đạm]]: so đạm và muối, chọn trong 20 giây, làm khô gà bớt mặn
+- [[Ức gà nấu sao cho mềm, không ngán]]: chọn miếng, bốn bước, thời gian nấu, bảy ngày không ngán
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
