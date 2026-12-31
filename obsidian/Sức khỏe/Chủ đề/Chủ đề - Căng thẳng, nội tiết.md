@@ -136,4 +136,5 @@ tags: [chu-de]
 - [[Dạy lại người khác, chia sẻ điều mình biết và thấy mình có ích]]: học bằng cách dạy, chỉ người mới, mười việc nhỏ
 - [[Chia việc nhà cho công bằng và phần việc không ai thấy]]: ba phần của một việc, buổi chia việc 30 phút, bảng mẫu
 - [[Sống tiết kiệm điện nước, bớt rác và thấy nhẹ lòng]]: bốn tuần làm thử, việc nào đáng làm, đừng tiết kiệm kiểu nào
+- [[Khó vứt đồ, tích trữ và dọn bớt đồ trong nhà]]: bừa bình thường hay đáng lo, dọn 15 phút, giúp cha mẹ dọn nhà
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

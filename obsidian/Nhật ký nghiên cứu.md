@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Khó vứt đồ, tích trữ và dọn bớt đồ trong nhà
-2. Dầu hạt, omega-6 và tin đồn gây viêm
-3. Chuyển hóa nhanh hay chậm, cơ thể đốt calo thế nào
-4. Gân lên chậm hơn cơ, tập sao cho gân khỏe
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Dầu hạt, omega-6 và tin đồn gây viêm
+2. Chuyển hóa nhanh hay chậm, cơ thể đốt calo thế nào
+3. Gân lên chậm hơn cơ, tập sao cho gân khỏe
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -795,3 +794,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Sống tiết kiệm điện nước, bớt rác và thấy nhẹ lòng]] (5 bài báo mới)
 - 31/12/2026: [[Vì sao người lên cơ nhanh, người lên cơ chậm]] (5 bài báo mới)
 - 31/12/2026: [[Phytat, lectin, oxalat trong đậu và rau, có đáng sợ không]] (4 bài báo mới)
+- 31/12/2026: [[Khó vứt đồ, tích trữ và dọn bớt đồ trong nhà]] (5 bài báo mới)
