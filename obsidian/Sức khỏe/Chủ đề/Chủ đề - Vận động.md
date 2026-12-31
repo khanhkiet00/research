@@ -319,4 +319,5 @@ tags: [chu-de]
 - [[Vòng từ, đá phong thủy và miếng dán giảm đau, có tác dụng không]]: vòng từ không hơn vòng giả, tránh vòng "ion âm"
 - [[Xe đạp điện và đạp xe đi làm, có tính là vận động không]]: loại phải đạp thì có, loại vặn ga thì không
 - [[Tự bẻ cổ, bẻ lưng và nắn khớp, có nguy hiểm không]]: bỏ bẻ cổ mạnh, tiếng "rắc" không phải là nắn đúng khớp
+- [[Bóng tập, bosu và đệm mất thăng bằng, có đáng dùng không]]: tốt cho thăng bằng, không làm cơ to nhanh hơn
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
