@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập vai to, lưng rộng cho người vai hẹp
-2. Ngủ nướng, nằm lì trên giường và cách ra khỏi giường
-3. Sô cô la, kẹo và đồ ngọt cầm tay, ăn sao cho vừa
-4. Tập bắp tay, bắp sau trong 15 phút tại nhà
-5. Giữ nhà ít bụi, ít ẩm mốc để ngủ và thở dễ
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ngủ nướng, nằm lì trên giường và cách ra khỏi giường
+2. Sô cô la, kẹo và đồ ngọt cầm tay, ăn sao cho vừa
+3. Tập bắp tay, bắp sau trong 15 phút tại nhà
+4. Giữ nhà ít bụi, ít ẩm mốc để ngủ và thở dễ
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -541,3 +540,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Giãn cơ sau khi ngồi và sau buổi tập, bao lâu là đủ]] (6 bài báo mới)
 - 31/12/2026: [[Nghỉ lễ dài ngày mà không đảo lộn ăn ngủ]] (8 bài báo mới)
 - 31/12/2026: [[Bún bò, bún riêu, bò kho và món nước đậm đà]] (5 bài báo mới)
+- 31/12/2026: [[Tập vai to, lưng rộng cho người vai hẹp]] (5 bài báo mới)

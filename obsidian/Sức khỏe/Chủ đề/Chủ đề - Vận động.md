@@ -214,4 +214,5 @@ tags: [chu-de]
 - [[Tập mông tại nhà và hip thrust cho đúng]]: sáu bậc từ cầu mông tới đẩy hông; mỏi đùi hay mỏi lưng thì sửa sao
 - [[Tập bơi cho người lớn mới học]]: thở, nổi, lướt rồi mới bơi; 12 buổi mẫu, cách vượt nỗi sợ nước
 - [[Giãn cơ sau khi ngồi và sau buổi tập, bao lâu là đủ]]: giãn để dẻo, không phải để bớt đau cơ; liều cho người bận
+- [[Tập vai to, lưng rộng cho người vai hẹp]]: bốn bài chính, lịch 2 buổi, những chi tiết không cần cãi nhau
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
