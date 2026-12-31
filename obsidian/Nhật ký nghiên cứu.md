@@ -11,9 +11,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Sống tiết kiệm điện nước, bớt rác và thấy nhẹ lòng
-2. Tập tạ theo vòng, ít nghỉ để vừa khỏe vừa bền
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+2. Bài giữ yên như ngồi tựa tường, plank, khi nào nên dùng
+3. Ăn kiểu Địa Trung Hải bằng đồ chợ Việt
+4. Nhà cửa bừa bộn, dọn dẹp và tâm trạng
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
