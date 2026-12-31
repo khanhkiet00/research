@@ -203,4 +203,5 @@ tags: [chu-de]
 - [[Tập gym buổi sáng khi đói và ăn gì trước, sau]]: tập dưới 1 giờ lúc đói vẫn được, không giảm mỡ hơn; đủ đạm cả ngày mới quan trọng
 - [[Giảm đau lưng bằng bài tập ngắn cho người đứng nhiều]]: đừng đứng yên quá 30 phút, tập lưng bụng mông 20 phút, 3 buổi mỗi tuần
 - [[Đi bộ giờ nghỉ trưa và vận động cùng đồng nghiệp]]: 10–15 phút sau bữa trưa, rủ một người, giữ một buổi cố định
+- [[Ghép hai bài tập (superset) để rút ngắn buổi tập]]: kết quả như tập thường, buổi ngắn hơn, mệt hơn; ghép đẩy với kéo
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
