@@ -23,12 +23,25 @@ Thuộc [[Chủ đề - Vận động]]
 
 ## Nếu thấy người khác đuối nước
 
+**Vì sao đừng nhảy theo:** ở bờ biển Úc, 67 người đã chết khi cứu người khác trong 15 năm. **97% không mang vật nổi**, 73% có dòng rút, 69% là người nhà của người gặp nạn. Nghiên cứu này chỉ đếm người chết, nên không cho biết tỉ lệ cứu thành công.
+
 1. **Hô to, gọi 115.**
 2. **Đưa gậy, ném dây, can nhựa, phao.** Không nhảy xuống nếu chưa được huấn luyện. Nhiều người cứu bạn đã chết theo.
 3. Lên bờ, **không thở hoặc chỉ ngáp:** thổi ngạt 5 hơi, rồi ép tim 30 lần, thổi 2 hơi, lặp lại. Không biết thổi thì **ép tim liên tục**.
 4. **Đừng dốc ngược, vác chạy, ép bụng, hơ lửa.** Chỉ làm mất thời gian.
 5. Còn thở: đặt nằm nghiêng, giữ ấm.
 6. **Vẫn đi viện dù đã tỉnh**, nếu từng bất tỉnh, còn ho, khó thở, lơ mơ.
+
+**Thổi ngạt trước hay ép tim trước?** Hướng dẫn châu Âu khuyên thổi 5 hơi trước. Hướng dẫn Hàn Quốc 2025 cho người dân bắt đầu bằng ép tim để dễ nhớ, và ai chưa được tập thì chỉ ép tim. Điểm chung: **làm ngay**, và có thổi ngạt nếu bạn biết làm.
+
+## Đi sông, suối, biển: 6 việc trước khi xuống
+
+1. Hỏi người địa phương chỗ nào xoáy, sâu, nước lên nhanh.
+2. **Mang theo một vật nổi và dây**: phao, can nhựa rỗng đậy nắp, áo phao.
+3. Cử **một người lớn chỉ trông nước**, đổi ca mỗi 15–20 phút, không uống rượu bia.
+4. Xuống nước bằng chân trước, từ từ.
+5. Thống nhất: ai gặp nạn thì người trên bờ gọi 115 và ném vật nổi.
+6. Trời tối, nước đục chảy xiết, sau mưa lớn: **không xuống**.
 
 ## Trông trẻ
 
@@ -79,6 +92,9 @@ Thuộc [[Chủ đề - Vận động]]
 - [[Pediatric Drowning Review (Pellegrino 2023)]]
 - [[Bystander CPR in Drowning (Gu 2026)]]
 - [[Float to Live Study (Eglin 2024)]]
+- [[Rescuers Who Drowned in Australia (Lawes 2020)]]
+- [[Drowning Prevention in ASEAN (Peden 2024)]]
+- [[Korean CPR Guideline 2025 (Jang 2026)]]
 
 Cách thoát dòng rút, xử trí chuột rút, sứa đốt, chăm tai, lịch tập bơi và phần cấp cứu là kiến thức chung. Các nước hướng dẫn hơi khác nhau về việc người thường nên thổi ngạt hay ép tim trước.
 
