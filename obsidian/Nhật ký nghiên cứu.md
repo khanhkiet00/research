@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Súc miệng bằng dầu, nước muối và nước súc miệng, nên dùng loại nào
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -858,3 +857,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Chất xơ psyllium và thuốc nhuận tràng, dùng sao cho an toàn]] (5 bài báo mới)
 - 31/12/2026: [[Tỏi đen, tỏi ngâm mật ong và viên dầu tỏi, có lợi tới đâu]] (8 bài báo mới)
 - 31/12/2026: [[Xe đạp điện và đạp xe đi làm, có tính là vận động không]] (8 bài báo mới)
+- 31/12/2026: [[Súc miệng bằng dầu, nước muối và nước súc miệng, nên dùng loại nào]] (9 bài báo mới)
