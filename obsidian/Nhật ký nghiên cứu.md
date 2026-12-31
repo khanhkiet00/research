@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Phơi nấm dưới nắng để có vitamin D
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -815,3 +814,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[HMB và beta-alanine cho người tập gym, có cần không]] (6 bài báo mới)
 - 31/12/2026: [[L-carnitine và CLA, viên đốt mỡ có đốt thật không]] (6 bài báo mới)
 - 31/12/2026: [[Nhân sâm, hồng sâm và đông trùng hạ thảo, lợi tới đâu]] (7 bài báo mới)
+- 31/12/2026: [[Phơi nấm dưới nắng để có vitamin D]] (5 bài báo mới)
