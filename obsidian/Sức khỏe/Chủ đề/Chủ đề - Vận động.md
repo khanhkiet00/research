@@ -194,4 +194,5 @@ tags: [chu-de]
 - [[Đi bộ sau ăn, đi bộ buổi sáng và đi bộ cùng nhau]]: 10–15 phút sau bữa ăn, buổi nào cũng được, có bạn thì dễ giữ
 - [[Tập giữ thăng bằng và phối hợp tay chân cho trẻ mẫu giáo]]: chơi nhiều kiểu mỗi ngày, 12 trò không tốn tiền, xe thăng bằng
 - [[Đạp xe đường dài, chỉnh yên xe và đau khi đạp]]: yên đúng cao, tay lái đừng thấp, tăng quãng từ từ, đội mũ
+- [[Thói quen dùng thang máy, thang bộ và đi lại trong tòa nhà]]: bắt đầu 1–2 tầng mỗi ngày, vịn tay, đau gối thì xuống thang máy
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
