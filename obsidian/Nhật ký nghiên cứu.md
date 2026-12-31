@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hạt mít, hạt sầu riêng và các loại hạt trái cây ăn được
-2. Vỏ trái cây, vỏ rau củ, vỏ nào ăn được
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Vỏ trái cây, vỏ rau củ, vỏ nào ăn được
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -1031,3 +1030,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: bổ sung [[Tắm đêm, gội đầu và thói quen tắm rửa]], phần tóc ướt và sấy tóc (2 bài báo mới)
 - 01/01/2027: [[Măng tây, đọt bí, đọt choại và các loại rau đọt]] (10 bài báo mới)
 - 01/01/2027: [[Vừa đi vừa bấm điện thoại và làm nhiều việc cùng lúc]] (5 bài báo mới)
+- 01/01/2027: [[Hạt mít, hạt sầu riêng và các loại hạt trái cây ăn được]] (7 bài báo mới)

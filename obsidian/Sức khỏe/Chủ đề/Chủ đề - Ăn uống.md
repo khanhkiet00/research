@@ -421,6 +421,7 @@ tags: [chu-de]
 - [[Bơ thực vật, shortening và chất béo chuyển hóa]]: tránh dầu "hydro hóa một phần", ưu tiên dầu lỏng, đọc nhãn.
 - [[Sơ ri, chùm ruột, trứng cá và trái vườn nhà nhiều vitamin C]]: vài trái sơ ri là đủ vitamin C; đừng ép nước khế, khế tàu.
 - [[Măng tây, đọt bí, đọt choại và các loại rau đọt]]: rau đọt ăn như rau xanh; rau dớn, đọt choại phải luộc kỹ bỏ nước.
+- [[Hạt mít, hạt sầu riêng và các loại hạt trái cây ăn được]]: hạt mít luộc chín tính như khoai; hạt vải, nhãn, mơ, mận thì bỏ.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
