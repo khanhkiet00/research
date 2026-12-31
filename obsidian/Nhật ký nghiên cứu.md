@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Cơm cuộn, sushi, cơm nắm và món ăn kiểu Nhật, Hàn
 2. Thở bằng mũi, thở bằng miệng khi ngủ và khi tập
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Pilates cho người mới, tập trên thảm tại nhà
+4. Tương ớt, mayonnaise, xì dầu và các loại sốt
+5. Tập dưới nước, đi bộ trong hồ bơi cho người đau khớp
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 

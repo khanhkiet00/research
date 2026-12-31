@@ -15,7 +15,7 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 ## Nghiên cứu nói gì
 
 - **Nằm nghiêng** thường đi cùng ít đau, cứng buổi sáng hơn. Bằng chứng còn mỏng, chỉ 4 nghiên cứu.
-- 375 người đau lưng lâu ngày: **42% tránh nằm sấp, 35% tránh nằm ngửa**, khoảng 15% tránh nằm nghiêng. Tư thế nào cũng có người đau.
+- 375 người đau lưng lâu ngày: **42% tránh nằm sấp, 35% tránh nằm ngửa**, khoảng 13–15% tránh nằm nghiêng từng bên. Tư thế nào cũng có người đau.
 - **Vai:** nằm ngửa ít ép vùng gân vai hơn nằm nghiêng, đo ở 20 người khỏe. Chưa chứng minh nằm nghiêng làm rách gân.
 - **Nệm cứng vừa** hợp với nhiều người đau lưng hơn nệm thật cứng.
 - **Đau và mất ngủ kéo nhau.** Chữa mất ngủ giúp ngủ ngon hơn, đau thì chưa chắc giảm thêm.
@@ -84,6 +84,6 @@ Cứng lưng buổi sáng **trên 30 phút**, kéo dài hơn 3 tháng, vận đ�
 - [[Mattress Review 25 Years (Caggiari 2026)]]
 - [[Pillow Height Review (Lei 2021)]]
 
-Không tìm thấy thử nghiệm nào về kẹp gối giữa hai chân hay ôm gối khi đau vai. Bảng kê gối, cách ra khỏi giường, việc trước khi ngủ và phần ai cần khác là lời khuyên chung. Các bài mới chỉ đọc tóm tắt hoặc một đoạn.
+Vài lượt tìm trong kho mở chưa thấy thử nghiệm nào về kẹp gối giữa hai chân hay ôm gối khi đau vai. Có thể còn sót. Bảng kê gối, cách ra khỏi giường, việc trước khi ngủ và phần ai cần khác là lời khuyên chung. Các bài mới chỉ đọc tóm tắt hoặc một đoạn.
 
 ## Ghi chú của tôi
