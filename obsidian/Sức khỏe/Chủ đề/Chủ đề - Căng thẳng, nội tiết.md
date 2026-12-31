@@ -191,4 +191,5 @@ tags: [chu-de]
 - [[Đọc sách cho con nghe và chơi cùng con mỗi ngày]]: nói qua nói lại quan trọng hơn đọc hết sách
 - [[Anh chị em trong nhà, sinh thêm em và ganh tị]]: đừng so sánh, giải thích khi phải đối xử khác nhau
 - [[Trẻ hay ốm vặt khi mới đi nhà trẻ]]: ốm nhiều nhất vài tháng đầu rồi bớt, biết lúc nào cần khám
+- [[Trẻ làm việc nhà và tập tự lập]]: cho phụ việc vừa sức từ sớm, đừng làm hộ hết
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
