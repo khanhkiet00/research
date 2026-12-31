@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập xà kép (dips), chống đẩy ghế cho ngực dưới và tay sau
 2. Ngồi quán cà phê làm việc, học bài sao cho khỏe
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Cử tạ (giật, đẩy) và tập sức bật với tạ cho người mới
+4. Đi dạo phố, đi mua sắm và đi bộ trong trung tâm thương mại
+5. Cơm lam, gà nướng, thịt gác bếp và món vùng cao
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
