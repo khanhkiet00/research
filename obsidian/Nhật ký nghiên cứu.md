@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Yoga nóng (hot yoga), có hơn yoga thường không
-2. Húng chanh, dầu tràm và mẹo dân gian trị ho, dùng sao cho an toàn
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Húng chanh, dầu tràm và mẹo dân gian trị ho, dùng sao cho an toàn
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -983,3 +982,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Si-rô bắp (HFCS) và đường mía, loại nào hại hơn]] (5 bài báo mới)
 - 01/01/2027: [[Parkour và múa cột cho người mới, tập sao cho an toàn]] (7 bài báo mới)
 - 01/01/2027: [[Lycopene, có tốt cho tim và tuyến tiền liệt không]] (5 bài báo mới)
+- 01/01/2027: [[Yoga nóng (hot yoga), có hơn yoga thường không]] (5 bài báo mới)

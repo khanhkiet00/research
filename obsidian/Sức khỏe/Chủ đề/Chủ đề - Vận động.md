@@ -338,4 +338,5 @@ tags: [chu-de]
 - [[Lật lốp xe và vung chùy (macebell), có đáng tập không]]: vui nhưng không cần có, lật lốp giữ tay thẳng, đẩy bằng chân
 - [[Cưỡi ngựa và máy tập cưỡi ngựa, lợi gì và coi chừng gì]]: máy tập giúp thăng bằng chút ít, ngựa thật phải đội mũ
 - [[Parkour và múa cột cho người mới, tập sao cho an toàn]]: học tiếp đất và siết bả vai trước, tập thấp trước khi tập cao
+- [[Yoga nóng (hot yoga), có hơn yoga thường không]]: không đốt thêm calo, coi chừng sốc nhiệt và uống quá nhiều nước
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
