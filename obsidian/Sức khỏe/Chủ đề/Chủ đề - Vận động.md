@@ -306,4 +306,5 @@ tags: [chu-de]
 - [[Cảm nhận cơ khi tập và tưởng tượng động tác]]: nghĩ tới cơ hay nghĩ tới tạ, không cảm thấy cơ thì làm sao
 - [[Uống quá nhiều nước và hạ natri khi vận động]]: dấu hiệu nguy hiểm, uống bao nhiêu khi tập, ai dễ bị
 - [[Nhịp tim lúc nghỉ và biến thiên nhịp tim (HRV) nói gì]]: tự đo, đọc sự thay đổi, khi nào nên khám
+- [[Chạy bộ có làm mòn khớp gối không]]: nghiên cứu nói gì, tăng quãng đường ra sao, khi nào ngừng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
