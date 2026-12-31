@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. CoQ10 cho tim, cơ bắp và người uống statin, có đáng mua không
-2. Củ đậu, củ năng và rau củ giòn mát, bổ gì
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Củ đậu, củ năng và rau củ giòn mát, bổ gì
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -902,3 +901,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Kính râm, tia UV và giữ mắt khi ra nắng, chọn sao]] (7 bài báo mới)
 - 31/12/2026: [[Sơn gel, đèn hơ móng và móng giả, có hại không]] (8 bài báo mới)
 - 31/12/2026: [[BCAA, EAA và glutamine, uống có tăng cơ và đỡ mỏi không]] (8 bài báo mới)
+- 31/12/2026: [[CoQ10 cho tim, cơ bắp và người uống statin, có đáng mua không]] (8 bài báo mới)
