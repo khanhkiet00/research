@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập mông tại nhà và hip thrust cho đúng
 2. Tối về mệt, nếp nghỉ ngơi sau giờ làm
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Trứng vịt lộn, trứng cút và cách ăn trứng
+4. Tập bơi cho người lớn mới học
+5. Cà phê sữa đá, sữa đặc và cách uống bớt ngọt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
