@@ -378,6 +378,7 @@ tags: [chu-de]
 - [[Yohimbine và L-arginine, có đốt mỡ và tăng bơm cơ không]]: yohimbine nguy hiểm cho tim, arginine không làm khỏe hơn
 - [[Nấm men bia và beta-glucan, có đỡ ốm và hạ mỡ máu không]]: yến mạch hạ LDL, men làm cảm nhẹ hơn chút
 - [[Chitosan và viên chặn mỡ, có giảm cân không]]: giảm thêm khoảng 1 kg, không đáng mua
+- [[Xuyên tâm liên, cúc dại và quả cơm cháy, có đỡ cảm không]]: đỡ được chút triệu chứng, không ngăn chắc được cảm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
