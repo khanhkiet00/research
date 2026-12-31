@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cân nặng lên xuống mỗi ngày, cân sao cho đỡ lo
-2. Mỡ nội tạng, vòng eo và cách giảm
-3. Leucine và ngưỡng đạm mỗi bữa, có cần tính không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Chạy bộ có làm mòn khớp gối không
+2. Leucine và ngưỡng đạm mỗi bữa, có cần tính không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -806,3 +805,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Choline trong trứng, gan, đậu nành và trí não]] (5 bài báo mới)
 - 31/12/2026: [[Ăn lặp lại vài món mỗi ngày, lợi gì và thiếu gì]] (4 bài báo mới)
 - 31/12/2026: [[Cắn móng, ăn vặt vô thức và cách bỏ một thói quen]] (4 bài báo mới)
+- 31/12/2026: [[Cân nặng lên xuống mỗi ngày, cân sao cho đỡ lo]] (3 bài báo mới)
