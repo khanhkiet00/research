@@ -187,4 +187,5 @@ tags: [chu-de]
 - [[Bài tập cho người quá cân mới bắt đầu]]: đi bộ ngắn và tạ nhẹ, tăng dần trong 8 tuần, thể lực quan trọng không kém cân nặng
 - [[Khí công, dưỡng sinh và bài tập nhẹ buổi sáng ở công viên]]: tốt cho thăng bằng và giấc ngủ, thêm bài sức mạnh 2 buổi mỗi tuần
 - [[Ngồi lâu trên xe khách, máy bay và cách vận động]]: nhúc nhích chân mỗi 30 phút, một bên chân sưng đau hay khó thở thì đi cấp cứu
+- [[Bế con, cõng con và đau lưng, đau cổ tay của cha mẹ]]: giữ con sát người, nâng bằng chân, luôn thấy mặt bé khi địu, đừng kéo tay bé
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
