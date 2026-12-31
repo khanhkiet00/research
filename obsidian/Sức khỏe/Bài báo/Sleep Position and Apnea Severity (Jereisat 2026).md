@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Jereisat và cộng sự
+tac_gia: Jereisat Rahaf A. và cộng sự
 nam: 2026
 pmc: PMC13565386
 da_doc: false
