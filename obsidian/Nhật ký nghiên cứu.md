@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đi ngủ sớm hơn 30 phút, cách dời giờ ngủ từ từ
 2. Đạm trong từng bữa, chia sao cho đều
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Đậu bắp, mướp, bí đao và rau quả nhiều nước
+4. Đi bộ giờ nghỉ trưa và vận động cùng đồng nghiệp
+5. Khoai môn, củ sen, hạt sen trong bữa ăn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
