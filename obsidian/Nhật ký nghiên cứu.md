@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ biếng ăn, kén ăn và cách cho ăn không ép
-2. Tập lưng, vai và tay tại nhà không cần xà
-3. Mồ hôi trộm, nóng trong người và ngủ hay tỉnh giữa đêm
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập lưng, vai và tay tại nhà không cần xà
+2. Mồ hôi trộm, nóng trong người và ngủ hay tỉnh giữa đêm
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -490,3 +489,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập chân tại nhà không tạ và lịch 8 tuần]] (7 bài báo mới)
 - 31/12/2026: [[Tủ thuốc gia đình, hạn dùng và bỏ thuốc cũ]] (12 bài báo mới)
 - 31/12/2026: [[Ăn cơm bụi, cơm tấm và cơm phần sao cho đủ chất]] (8 bài báo mới)
+- 31/12/2026: [[Trẻ biếng ăn, kén ăn và cách cho ăn không ép]] (17 bài báo mới)

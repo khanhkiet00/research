@@ -166,6 +166,7 @@ tags: [chu-de]
 - [[Món chay ngày rằm, đồ chay giả mặn và đậu hũ]]: đậu hũ, đậu, nấm là chính, chả chay ăn thỉnh thoảng, coi chừng pate chay
 - [[Trà đá, nước mía và đồ uống vỉa hè]]: trà đá không đường là lành nhất, nhìn đá, ly và tay người bán, nước mía ly nhỏ
 - [[Ăn cơm bụi, cơm tấm và cơm phần sao cho đủ chất]]: ít cơm, thêm rau, nước mắm để riêng, đừng chan nước kho
+- [[Trẻ biếng ăn, kén ăn và cách cho ăn không ép]]: cha mẹ lo món và giờ, con quyết ăn bao nhiêu, thử lại nhiều lần, tắt màn hình
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
