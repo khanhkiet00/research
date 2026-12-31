@@ -149,4 +149,5 @@ tags: [chu-de]
 - [[Sơn gel, đèn hơ móng và móng giả, có hại không]]: đừng cạy gel, đừng để gel chạm da, đèn hơ nguy cơ thấp
 - [[Ngải cứu, ăn và chườm có trị đau nhức không]]: chườm ấm dễ chịu, cứu ngải hay gây bỏng
 - [[DHEA và viên trẻ hóa nội tiết, có tăng cơ không]]: là hormone, không thấy tăng cơ rõ, người trẻ không nên uống
+- [[SAM-e, có đỡ buồn và đau khớp không]]: tín hiệu có nhưng yếu, không uống chung thuốc chống trầm cảm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
