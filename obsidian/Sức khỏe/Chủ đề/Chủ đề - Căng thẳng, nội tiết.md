@@ -137,4 +137,5 @@ tags: [chu-de]
 - [[Chia việc nhà cho công bằng và phần việc không ai thấy]]: ba phần của một việc, buổi chia việc 30 phút, bảng mẫu
 - [[Sống tiết kiệm điện nước, bớt rác và thấy nhẹ lòng]]: bốn tuần làm thử, việc nào đáng làm, đừng tiết kiệm kiểu nào
 - [[Khó vứt đồ, tích trữ và dọn bớt đồ trong nhà]]: bừa bình thường hay đáng lo, dọn 15 phút, giúp cha mẹ dọn nhà
+- [[Cắn móng, ăn vặt vô thức và cách bỏ một thói quen]]: tập đảo thói quen từng bước, làm cho khó, thay bằng gì
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
