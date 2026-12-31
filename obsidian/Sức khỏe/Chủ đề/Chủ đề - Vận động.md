@@ -173,4 +173,5 @@ tags: [chu-de]
 - [[Tập luyện theo mục tiêu và ghi nhật ký tập]]: ghi 1 phút mỗi buổi, nhìn lại mỗi 4 tuần
 - [[Vận động trong nhà cho ngày mưa và phòng trọ nhỏ]]: bài 15 phút không ồn, cầu thang, mẹo cho chỗ chật
 - [[Hiến máu, ăn uống và tập luyện quanh ngày hiến]]: uống nước, nghỉ tập bao lâu, bù sắt
+- [[Xăm mình, xỏ khuyên và tập luyện]]: nghỉ tập bao lâu, khi nào bơi lại, chọn chỗ làm
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

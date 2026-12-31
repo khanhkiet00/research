@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Xăm mình, xỏ khuyên và tập luyện
-2. Bánh tráng, xôi và quà vặt vỉa hè
-3. Sống chung nhiều thế hệ, ông bà chăm cháu
-4. Lo lắng về bệnh và tra bệnh trên mạng
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bánh tráng, xôi và quà vặt vỉa hè
+2. Sống chung nhiều thế hệ, ông bà chăm cháu
+3. Lo lắng về bệnh và tra bệnh trên mạng
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -424,3 +423,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Nhai kẹo cao su, nhai kỹ và sức khỏe hàm]] (12 bài báo mới)
 - 31/12/2026: [[Lần đầu làm cha mẹ, chăm con và chăm mình]] (14 bài báo mới)
 - 31/12/2026: [[Lẩu, món cuốn và rau sống sao cho lành]] (13 bài báo mới)
+- 31/12/2026: [[Xăm mình, xỏ khuyên và tập luyện]] (14 bài báo mới)
