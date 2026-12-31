@@ -25,7 +25,7 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Drop set:** gộp 12 nghiên cứu, 274 người. Cơ và sức như tập thường, nhưng thấy **nặng hơn nhiều**.
 - **Rest-pause hay drop set** đều được: sau 8 tuần kết quả như nhau.
-- **Cluster:** 10 người, mỗi chân một kiểu, đùi dày lên như nhau.
+- **Cluster:** 10 người, mỗi chân một kiểu, đùi dày lên như nhau. Xem [[Hiệp cụm (cluster set), nghỉ ngắn giữa các lần nâng có lợi gì]].
 - **Mọi kiểu nâng cao gộp lại** ở người đã tập: không làm cơ to hơn. Sức có thể nhỉnh hơn một chút.
 - **Tập tới kiệt sức** cần nhiều ngày hồi hơn.
 

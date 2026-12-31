@@ -331,4 +331,5 @@ tags: [chu-de]
 - [[Tạ đeo cổ chân, cổ tay khi đi bộ và tập, lợi gì và coi chừng gì]]: để tập chậm từng động tác, không đeo khi chạy hay cả ngày
 - [[Dầu gió, cao dán và miếng dán nóng, dùng sao cho an toàn]]: dễ chịu vài giờ, không chữa gốc, cất xa trẻ em
 - [[Đo sức tối đa (1RM) và ước tính mức tạ cho an toàn]]: tính từ hiệp 3–6 lần, ai không nên đo thật
+- [[Hiệp cụm (cluster set), nghỉ ngắn giữa các lần nâng có lợi gì]]: lên cơ như tập thường, đỡ mệt, hợp bài nặng và sức bật
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
