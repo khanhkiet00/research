@@ -250,4 +250,5 @@ tags: [chu-de]
 - [[Tập đùi và mông bằng hack squat, leg press, bước lùi trên máy]]: chọn máy, từng bước, buổi mẫu, khi đau gối
 - [[Tập xoay hông, mở hông và ngồi xếp bằng cho dễ]]: tự kiểm, bài 8 phút, kê gối, lộ trình 6 tuần
 - [[Hít xà có hỗ trợ, kéo xà ngược tay cho người yếu]]: bốn cách hỗ trợ, nắm ngược tay, lịch 10 tuần
+- [[Tập xà kép (dips), chống đẩy ghế cho ngực dưới và tay sau]]: khi nào nên tập, lịch 8 tuần, vì sao cẩn thận với chống đẩy ghế
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
