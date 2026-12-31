@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Gỏi, nộm, salad và nước trộn
 2. Hồi hộp trước khi thi đấu, thuyết trình và cách bình tĩnh
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Chọn ghế, bàn đứng và đeo ba lô, túi xách sao cho đỡ đau
+4. Chả giò, nem, chả lụa và món cuốn chiên
+5. Nhịn tiểu, nhịn đi cầu và thói quen nhà vệ sinh
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
