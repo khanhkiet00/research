@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Nhút nhát, ngại giao tiếp và tập tự tin
 2. Trò chơi dân gian, kéo co và vận động cả nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Thịt heo, thịt bò, chọn phần nào và ăn bao nhiêu
+4. Mục tiêu năm mới và cách không bỏ cuộc
+5. Tập đẩy, kéo, gánh, chia buổi tập sao cho hợp
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
