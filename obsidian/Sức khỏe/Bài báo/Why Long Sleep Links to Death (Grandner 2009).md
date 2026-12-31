@@ -8,7 +8,7 @@ da_doc: false
 
 # From sleep duration to mortality: implications of meta-analysis and future directions
 
-**Phát hiện chính:** Chưa biết ngủ dài là nguyên nhân hay chỉ là dấu hiệu của bệnh khác.
+**Phát hiện chính:** Ngủ quá ngắn hoặc quá dài đều đi cùng nguy cơ tử vong. Với ngủ dài, vì sao như vậy vẫn cần nghiên cứu thêm: có thể do ngủ chập chờn, mệt mỏi, miễn dịch.
 
 **Loại bằng chứng và giới hạn:** Đọc vài đoạn. Là bài bình luận.
 
