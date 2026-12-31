@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sữa ong chúa, phấn hoa và nấm linh chi, lợi tới đâu
-2. Ghế massage, bàn treo ngược và thảm gai, có ích gì cho cơ thể
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Ghế massage, bàn treo ngược và thảm gai, có ích gì cho cơ thể
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -831,3 +830,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Băng dán cơ (kinesio tape), có đỡ đau và khỏe hơn không]] (5 bài báo mới)
 - 31/12/2026: [[NMN, resveratrol và viên chống lão hóa, có đáng tiền không]] (4 bài báo mới)
 - 31/12/2026: [[Glucosamine, chondroitin và MSM cho khớp, có đáng uống không]] (5 bài báo mới)
+- 31/12/2026: [[Sữa ong chúa, phấn hoa và nấm linh chi, lợi tới đâu]] (9 bài báo mới)
