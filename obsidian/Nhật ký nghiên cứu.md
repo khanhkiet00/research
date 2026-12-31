@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập khi ít thời gian ngủ và lịch tập cho người có con nhỏ
-2. Nằm sấp, nằm ngửa, nằm nghiêng và tư thế ngủ
-3. Treo người trên xà, giãn vai và sức nắm tay
-4. Rau mầm, rau tự trồng trong thùng xốp và ăn sao cho lành
-5. Nghe podcast, sách nói khi đi bộ và làm việc nhà
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nằm sấp, nằm ngửa, nằm nghiêng và tư thế ngủ
+2. Treo người trên xà, giãn vai và sức nắm tay
+3. Rau mầm, rau tự trồng trong thùng xốp và ăn sao cho lành
+4. Nghe podcast, sách nói khi đi bộ và làm việc nhà
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -580,3 +579,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Đường phèn, đường thốt nốt, mật ong và các loại đường]] (5 bài báo mới)
 - 31/12/2026: [[Tập với dây cáp và máy kéo cho lưng, ngực, tay]] (3 bài báo mới)
 - 31/12/2026: [[Bột ngọt, hạt nêm và bột nêm nấm]] (7 bài báo mới)
+- 31/12/2026: [[Tập khi ít thời gian ngủ và lịch tập cho người có con nhỏ]] (5 bài báo mới)

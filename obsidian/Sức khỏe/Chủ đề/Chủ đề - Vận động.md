@@ -226,4 +226,5 @@ tags: [chu-de]
 - [[Tập dưới nước, đi bộ trong hồ bơi cho người đau khớp]]: chọn mực nước, buổi 30 phút, an toàn ở hồ
 - [[Tập với thanh đòn, tạ đĩa và khung tập cho người mới]]: cài khung, đẩy ngực một mình, lịch 8 tuần
 - [[Tập với dây cáp và máy kéo cho lưng, ngực, tay]]: tám bài đáng tập, buổi thân trên 40 phút
+- [[Tập khi ít thời gian ngủ và lịch tập cho người có con nhỏ]]: đêm ngủ mấy giờ thì tập thế nào, bài 20 phút
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
