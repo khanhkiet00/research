@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tập gym buổi sáng khi đói và ăn gì trước, sau
 2. Canxi từ món Việt không cần sữa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Giảm đau lưng bằng bài tập ngắn cho người đứng nhiều
+4. Đi ngủ sớm hơn 30 phút, cách dời giờ ngủ từ từ
+5. Đạm trong từng bữa, chia sao cho đều
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
