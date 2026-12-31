@@ -341,6 +341,7 @@ tags: [chu-de]
 - [[Óc chó, hạnh nhân, hạt điều, mắc ca, ăn mỗi ngày bao nhiêu]]: một nắm nhỏ mỗi ngày, hạt đắt không hơn hẳn đậu phộng
 - [[Bàn chải điện, kem than hoạt tính và miếng trắng răng, có đáng mua không]]: kem than không cần, fluor và kẽ răng quan trọng hơn
 - [[Vừa ăn vừa xem điện thoại, có làm ăn nhiều hơn không]]: thêm một chút, rõ nhất ở bữa sau, nên múc sẵn phần ăn
+- [[BCAA, EAA và glutamine, uống có tăng cơ và đỡ mỏi không]]: ăn đủ đạm thì không cần, BCAA chỉ có thể bớt đau cơ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
