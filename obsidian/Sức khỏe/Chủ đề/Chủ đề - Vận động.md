@@ -318,4 +318,5 @@ tags: [chu-de]
 - [[Đèn đỏ và đèn hồng ngoại cho cơ và đau, có tác dụng không]]: bớt đau một ít, không cần mua
 - [[Vòng từ, đá phong thủy và miếng dán giảm đau, có tác dụng không]]: vòng từ không hơn vòng giả, tránh vòng "ion âm"
 - [[Xe đạp điện và đạp xe đi làm, có tính là vận động không]]: loại phải đạp thì có, loại vặn ga thì không
+- [[Tự bẻ cổ, bẻ lưng và nắn khớp, có nguy hiểm không]]: bỏ bẻ cổ mạnh, tiếng "rắc" không phải là nắn đúng khớp
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
