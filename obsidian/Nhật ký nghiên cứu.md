@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập với bao cát, bóng tạ (medicine ball) và ném, đập bóng
-2. Bánh trung thu, bánh kem và bánh nướng ngày lễ
-3. Ăn một mình, ăn khi buồn miệng và bữa xế chiều
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Bánh trung thu, bánh kem và bánh nướng ngày lễ
+2. Ăn một mình, ăn khi buồn miệng và bữa xế chiều
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -681,3 +680,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tập với thanh đòn một đầu (landmine) cho vai, lưng, chân]] (1 bài báo mới)
 - 31/12/2026: [[Gà hầm, vịt tiềm và món bồi bổ, tin tới đâu]] (6 bài báo mới)
 - 31/12/2026: [[Hẹn hò, quen bạn mới và giữ nếp sống khỏe]] (5 bài báo mới)
+- 31/12/2026: [[Tập với bao cát, bóng tạ (medicine ball) và ném, đập bóng]] (4 bài báo mới)
