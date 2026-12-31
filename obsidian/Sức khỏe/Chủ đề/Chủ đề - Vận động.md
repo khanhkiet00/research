@@ -353,4 +353,5 @@ tags: [chu-de]
 - [[Nghỉ hè của trẻ, giữ giờ ngủ, vận động và cân nặng]]: Hè giữ ba mốc mỗi ngày: giờ dậy, giờ ra ngoài chơi, giờ tắt màn hình.
 - [[Đi chơi xa cùng con nhỏ, ô tô và máy bay]]: ngồi ghế đúng cỡ, không để trẻ một mình trong xe
 - [[Tập xe đạp cho trẻ và đi xe đạp an toàn]]: tập thăng bằng trước, đạp sau; tập phanh trước khi ra đường
+- [[Thể dục giữa giờ và vận động trong lớp học]]: vài lần 5 phút mỗi ngày giúp trẻ bớt ngồi và chăm vào bài hơn; điểm số thì chưa rõ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
