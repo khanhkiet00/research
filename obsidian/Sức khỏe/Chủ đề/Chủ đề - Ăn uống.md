@@ -263,6 +263,7 @@ tags: [chu-de]
 - [[Chả cá, cá nướng, cá chiên giòn và cách ăn cá ngoài tiệm]]: cá chiên khác cá hấp ra sao, nướng ít cháy, chả cá tự làm
 - [[Chè dưỡng nhan, tuyết yến, nhựa đào và món chè làm đẹp]]: từng thứ thật ra là gì, nấu ít ngọt, ai không nên ăn
 - [[Bánh đúc, bánh bèo, bánh bột lọc và món bột hấp]]: so bảy món, biến thành bữa đủ chất, chọn mua
+- [[Lẩu chay, bún chay, hủ tiếu chay và nước dùng rau củ]]: nước dùng ngọt mà nhạt, thêm gì cho đủ đạm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
