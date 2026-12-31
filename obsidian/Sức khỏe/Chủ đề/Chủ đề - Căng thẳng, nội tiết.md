@@ -104,4 +104,5 @@ tags: [chu-de]
 - [[Cầu toàn, so sánh mình với người khác và tử tế với bản thân]]: tập đủ tốt, đổi câu tự mắng, bớt so sánh
 - [[Mệt đầu óc vì chọn lựa nhiều và cách làm nhẹ một ngày]]: quyết sẵn việc lặp lại, năm bước chọn, một ngày nhẹ đầu
 - [[Vừa làm vừa học buổi tối, ăn ngủ sao cho nổi]]: tính giờ trước khi đăng ký, ngày có lớp tối, học ít giờ mà vào
+- [[Đi chơi, đi ăn một mình và tận hưởng thời gian riêng]]: một mình khác cô đơn, năm bậc cho người ngại, đi xa an toàn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
