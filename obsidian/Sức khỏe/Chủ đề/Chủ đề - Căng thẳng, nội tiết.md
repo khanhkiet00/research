@@ -101,4 +101,5 @@ tags: [chu-de]
 - [[Chào hỏi, nói chuyện với người lạ và những mối quen nhẹ mỗi ngày]]: bậc thang bảy ngày, câu mở, biết khi nào dừng
 - [[Tăng ca, làm thêm hai việc và giữ sức]]: tính giờ thật, ngày tăng ca, chọn việc phụ, dấu hiệu phải giảm
 - [[Tối chủ nhật bồn chồn và vào tuần mới nhẹ nhàng]]: chốt việc chiều thứ sáu, lịch chủ nhật, sáng thứ hai dễ hơn
+- [[Cầu toàn, so sánh mình với người khác và tử tế với bản thân]]: tập đủ tốt, đổi câu tự mắng, bớt so sánh
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
