@@ -130,4 +130,5 @@ tags: [chu-de]
 - [[Sống theo kế hoạch hay ngẫu hứng, chừa khoảng trống trong ngày]]: khung cứng ruột mềm, ngày mẫu còn chỗ thở, bạn là kiểu nào
 - [[Hoài niệm, xem ảnh cũ và kể chuyện ngày xưa]]: hoài niệm ấm hay kéo xuống, buổi kể chuyện với ông bà, giữ ảnh cho gọn
 - [[Đùa vui, trêu chọc nhau và giới hạn của trò đùa]]: bốn kiểu đùa, kiểm tra nhanh trước khi đùa, khi bị trêu
+- [[Chờ tin, chờ kết quả và sống qua những ngày chưa biết]]: chuẩn bị một lần, trong những ngày chờ, lúc nhận tin
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
