@@ -358,4 +358,5 @@ tags: [chu-de]
 - [[Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng]]: khám cho đúng loại rồi tập 10–20 phút mỗi ngày; nhìn đôi, nói khó, không đứng nổi thì gọi 115.
 - [[Chọn giày cho trẻ, chân bẹt và dáng đi của bé]]: đo chân con vài tháng một lần, chừa khoảng 1 cm; chân bẹt mềm không đau thì không cần lót giày.
 - [[Trẻ đau chân ban đêm và đau tuổi lớn]]: đau hai chân về đêm, sáng hết thì thường lành; đau một chỗ, một bên hoặc khập khiễng thì khám.
+- [[Đi bộ trên phố, sang đường và an toàn cho người đi bộ]]: cất điện thoại trước khi sang đường, đi đều không chạy không lùi; dạy con bằng cách tập thật bên đường.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
