@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. L-carnitine và CLA, viên đốt mỡ có đốt thật không
-2. Nhân sâm, hồng sâm và đông trùng hạ thảo, lợi tới đâu
-3. Phơi nấm dưới nắng để có vitamin D
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Nhân sâm, hồng sâm và đông trùng hạ thảo, lợi tới đâu
+2. Phơi nấm dưới nắng để có vitamin D
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -815,3 +814,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Ashwagandha (sâm Ấn Độ) cho ngủ, căng thẳng và tập tạ]] (5 bài báo mới)
 - 31/12/2026: [[Tảo xoắn spirulina, có đáng tiền không]] (7 bài báo mới)
 - 31/12/2026: [[HMB và beta-alanine cho người tập gym, có cần không]] (6 bài báo mới)
+- 31/12/2026: [[L-carnitine và CLA, viên đốt mỡ có đốt thật không]] (6 bài báo mới)
