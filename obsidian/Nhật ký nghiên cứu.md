@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Vừa ăn vừa xem điện thoại, có làm ăn nhiều hơn không
-2. Kính râm, tia UV và giữ mắt khi ra nắng, chọn sao
-3. Sơn gel, đèn hơ móng và móng giả, có hại không
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Kính râm, tia UV và giữ mắt khi ra nắng, chọn sao
+2. Sơn gel, đèn hơ móng và móng giả, có hại không
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -899,3 +898,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Thuốc lá điện tử, thuốc lá nung nóng và shisha, có đỡ hại không]] (8 bài báo mới)
 - 31/12/2026: [[Nhuộm tóc, uốn duỗi tóc và hóa chất ở tiệm tóc, an toàn tới đâu]] (9 bài báo mới)
 - 31/12/2026: [[Lăn khử mùi, nước hoa và đồ thơm, có hại không]] (8 bài báo mới)
+- 31/12/2026: [[Vừa ăn vừa xem điện thoại, có làm ăn nhiều hơn không]] (5 bài báo mới)
