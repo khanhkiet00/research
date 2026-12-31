@@ -291,6 +291,7 @@ tags: [chu-de]
 - [[Crom và berberine cho đường huyết, giảm cân, có đáng uống không]]: hạ đường tới đâu, giảm cân bao nhiêu, tương tác thuốc
 - [[Bột rau xanh và nước ép xanh có thay được rau không]]: so với đĩa rau thật, oxalat và thận, uống sao cho lành
 - [[Ăn toàn thịt và ăn theo nhóm máu, tin tới đâu]]: nhóm máu không liên quan, LDL cao, vì sao thấy khỏe lúc đầu
+- [[Nước kiềm, nước hydro và máy lọc nước đắt tiền, có hơn nước thường không]]: nước kiềm, hydro, RO, nước giếng, thay lõi
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
