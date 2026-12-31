@@ -260,4 +260,5 @@ tags: [chu-de]
 - [[Tập với áo tạ, ba lô tạ và tăng tải khi tập tay không]]: khi nào thêm nặng, áo hay ba lô, lịch 8 tuần, ai nên tránh
 - [[Burpee, leo núi tại chỗ và bài tập toàn thân không dụng cụ]]: sáu bậc burpee, ba buổi mẫu, bản không nhảy cho phòng trọ
 - [[Tập calisthenics, xà và các kỹ năng giữ người]]: mức nền, bậc thang L-sit, muscle-up, front lever, giữ gân khớp
+- [[Đi chơi xuân, đi bộ hội chợ hoa và giữ sức đầu năm]]: mang gì, đi bao lâu, tránh phồng chân, đám đông, giữ sức
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

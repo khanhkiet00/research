@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đi chơi xuân, đi bộ hội chợ hoa và giữ sức đầu năm
-2. Tập với vòng treo (rings) và parallettes tại nhà
-3. Thịt luộc, gà luộc, cuốn bánh tráng và món luộc
-4. Chăm sóc bàn tay, da tay khô và chai tay khi tập, làm việc nhà
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-6. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Tập với vòng treo (rings) và parallettes tại nhà
+2. Thịt luộc, gà luộc, cuốn bánh tráng và món luộc
+3. Chăm sóc bàn tay, da tay khô và chai tay khi tập, làm việc nhà
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -673,3 +672,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Đọc tin tức, tin xấu và giữ đầu óc nhẹ nhàng]] (5 bài báo mới)
 - 31/12/2026: [[Tập calisthenics, xà và các kỹ năng giữ người]] (7 bài báo mới)
 - 31/12/2026: [[Thịt kho trứng, dưa giá và món kho để nhiều ngày]] (4 bài báo mới)
+- 31/12/2026: [[Đi chơi xuân, đi bộ hội chợ hoa và giữ sức đầu năm]] (4 bài báo mới)
