@@ -16,7 +16,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Ngủ:** 5 thử nghiệm, 400 người, đỡ **một chút**. Rõ hơn ở người mất ngủ thật.
 - **Căng thẳng:** 60 người uống liều thấp, tự thấy bớt căng chút ít. Lo âu, mệt mỏi không khác giả dược. Hãng trả tiền cho nghiên cứu.
-- **Tập tạ:** gộp 20 thử nghiệm, sức cơ tăng mức vừa ở người đang tập. **Không giảm mỡ, không đổi cân nặng.** Độ chắc chắn thấp.
+- **Tập tạ:** gộp 20 thử nghiệm, sức cơ tăng mức vừa ở người đang tập. **Không giảm mỡ, không đổi cân nặng.** Độ chắc chắn từ trung bình tới rất thấp.
 - **Testosterone** tăng nhẹ trên xét nghiệm. Tăng chừng đó **chưa chứng minh được là làm cơ to hơn**.
 - **Gan:** 5 người vàng da sau **2–12 tuần** uống. Hồi phục sau 1–5 tháng.
 

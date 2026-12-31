@@ -17,7 +17,7 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Người 18–45 tuổi tập tạ:** không thêm cơ, không thêm sức, không giảm mỡ.
 - **Người lớn tuổi có tập:** điểm vận động tốt hơn, tay nắm nhỉnh hơn chút. Khối cơ không khác. Nửa số thử nghiệm chất lượng kém.
-- **Gộp mọi tuổi:** có lợi nhỏ, chủ yếu kéo từ người lớn tuổi hoặc yếu.
+- **Gộp 11 bài tổng hợp, 23–79 tuổi:** có lợi nhưng nhỏ cho cơ và sức. Kết quả này trái với bài chỉ xét người trẻ.
 
 **Beta-alanine** giúp cơ chứa nhiều carnosine, đỡ "rát" khi gắng sức.
 
