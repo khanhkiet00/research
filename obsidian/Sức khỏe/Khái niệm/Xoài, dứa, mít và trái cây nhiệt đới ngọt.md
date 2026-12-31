@@ -30,7 +30,7 @@ Chỉ số đường huyết (GI) thay đổi theo giống và độ chín. Bả
 | Trái cây | GI đo được |
 |---|---|
 | Ổi | 19 |
-| Đu đủ | 35–45 |
+| Đu đủ | 19–45 |
 | Xoài chín | 46 |
 | Dứa | 19–56 |
 | Mít chín | 41–65 |
