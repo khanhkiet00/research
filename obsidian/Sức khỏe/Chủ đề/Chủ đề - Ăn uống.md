@@ -411,6 +411,7 @@ tags: [chu-de]
 - [[Hương thảo, cỏ xạ hương và lá oregano, thơm và có lợi gì]]: gia vị giúp bớt muối, siro có cỏ xạ hương giúp mau bớt ho
 - [[Tầm bóp và trà hoa vàng, có như lời đồn không]]: ăn uống như rau trái và trà thường, chưa chữa được bệnh
 - [[Rau sam, rau dại và rau rừng, hái và ăn sao cho lành]]: bổ như rau xanh, nguy hiểm nhất là hái nhầm lá ngón, củ ráy, nấm
+- [[Dế, nhộng tằm và côn trùng ăn được, bổ và an toàn tới đâu]]: nhiều đạm, dị ứng tôm thì tránh, không ăn ve sầu mọc nấm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

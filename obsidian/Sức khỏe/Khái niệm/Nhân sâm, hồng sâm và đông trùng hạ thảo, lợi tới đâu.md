@@ -57,6 +57,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 **Muốn hết mệt, xem trước:** ngủ đủ chưa, ăn đủ chưa, có thiếu máu, bệnh tuyến giáp hay trầm cảm không.
 
+**Ve sầu mọc nấm không phải đông trùng hạ thảo.** 39 người ở Thái Lan ăn vào thì ba phần tư có triệu chứng thần kinh như run giật, lơ mơ ([[Fungus-Infected Cicada Poisoning (Trakulsrichai 2023)]]). Xem [[Dế, nhộng tằm và côn trùng ăn được, bổ và an toàn tới đâu]].
+
 ## Quan hệ
 
 - [[Sâm Ngọc Linh và sâm bố chính, có đáng tiền không]]
