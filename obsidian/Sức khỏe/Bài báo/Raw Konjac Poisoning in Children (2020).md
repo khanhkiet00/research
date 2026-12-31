@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Đăng trên Cureus (chưa ghi được tên tác giả)
+tac_gia: Pillay Roshni và cộng sự
 nam: 2020
 pmc: PMC7790319
 da_doc: false

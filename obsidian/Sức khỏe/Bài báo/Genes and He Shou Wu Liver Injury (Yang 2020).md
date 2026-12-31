@@ -8,7 +8,7 @@ da_doc: false
 
 # Single-nucleotide polymorphisms of HLA and Polygonum multiflorum-induced liver injury in the Han Chinese population
 
-**Phát hiện chính:** 73 người tổn thương gan vì hà thủ ô: một biến thể gen gặp ở 42,5% so với 8,6% người khỏe.
+**Phát hiện chính:** 73 người tổn thương gan vì hà thủ ô: một biến thể gen có tần số alen 42,5%, so với 8,6% ở người khỏe.
 
 **Loại bằng chứng và giới hạn:** Đọc tóm tắt và một đoạn kết quả. Người Hán, chưa rõ với người Việt.
 

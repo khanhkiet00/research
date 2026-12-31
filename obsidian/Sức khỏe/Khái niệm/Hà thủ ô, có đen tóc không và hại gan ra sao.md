@@ -23,8 +23,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 ## Hại gan: chuyện có thật
 
 - Một nghiên cứu ở bốn bệnh viện Trung Quốc gom được **73 người** bị tổn thương gan vì hà thủ ô ([[Genes and He Shou Wu Liver Injury (Yang 2020)]]).
-- Một biến thể gen gặp ở **42,5%** người bị, so với 8,6% người khỏe. Nghĩa là **cùng uống một thang, người này không sao, người kia hỏng gan**.
-- Hơn nửa số người bị **không** có biến thể đó, nên không có gen này cũng chưa chắc an toàn.
+- Một biến thể gen gặp nhiều hơn hẳn ở nhóm hỏng gan: tần số alen **42,5%** so với 8,6% ở người khỏe (mỗi người có hai bản gen, nên đây không phải tỉ lệ người). Nghĩa là **cùng uống một thang, người này không sao, người kia hỏng gan**.
+- Gen này chỉ là yếu tố làm dễ bị hơn. Không mang gen cũng **chưa chắc an toàn**, và ở nơi khám thường ít khi xét nghiệm gen này.
 - **"Cửu chưng cửu sái" không bảo đảm.** Chưa có chuẩn chung để biết củ đã chế đủ chưa ([[Why He Shou Wu Hurts the Liver (Wang Yupeng 2026)]]).
 
 ## Vì sao tóc bạc sớm
