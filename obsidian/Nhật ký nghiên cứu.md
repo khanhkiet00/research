@@ -12,8 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Báo thức, nút ngủ thêm và cách thức dậy êm hơn
 2. Bánh đúc, bánh bèo, bánh bột lọc và món bột hấp
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+3. Bay ngực (fly), kéo tạ qua đầu (pullover) và bài cô lập ngực, lưng
+4. Lẩu chay, bún chay, hủ tiếu chay và nước dùng rau củ
+5. Buổi tập gym nên dài bao lâu, 30, 60 hay 90 phút
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+7. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
