@@ -17,6 +17,7 @@ Thuộc [[Chủ đề - Vận động]]
 - **Lên cơ:** nhịn ăn gián đoạn kèm tập tạ cho kết quả gần như ăn bình thường.
 - **Giảm mỡ:** tập lúc đói **đốt mỡ nhiều hơn trong ngày đó**, nhưng sau một tháng, người tập lúc đói và lúc no có tỉ lệ mỡ như nhau. Cả ngày ăn bao nhiêu mới quan trọng.
 - **Chạy, đạp xe trên 60 phút:** ăn trước thì tốt hơn.
+- **Đường huyết:** 34 người trẻ dư cân tập **trước hay sau bữa ăn** suốt 10 tuần, kết quả **như nhau**. Riêng trong buổi đó, đi bộ sau ăn làm đường huyết sau bữa thấp hơn ngồi yên. Xem [[Đi bộ sau ăn, đi bộ buổi sáng và đi bộ cùng nhau]].
 
 ## Nên chọn kiểu nào
 
@@ -87,6 +88,8 @@ Hai tuần tập lúc đói, hai tuần ăn nhẹ trước. Ghi mức tạ, số
 - [[Exercise and Daily Fat Burning (Melanson 2009)]]
 - [[Fat Use in Fasted Lifting (Frawley 2018)]]
 - [[Fasted Running and Daily Intake (Bachman 2016)]]
+- [[Ten Weeks of Exercise Before or After Meals (Zhang Xiaoyuan 2026)]]
+- [[Exercise After Meals With Excess Weight or Diabetes (Kang 2023)]]
 
 Chưa tìm được thử nghiệm dài so thẳng tập tạ buổi sáng lúc đói với lúc no ở người bình thường. Nghiên cứu một tháng ở trên chỉ có 16 người, trong tháng Ramadan. Lịch mẫu và số gram đạm là lời khuyên chung, ước tính. Các bài chỉ đọc tóm tắt.
 

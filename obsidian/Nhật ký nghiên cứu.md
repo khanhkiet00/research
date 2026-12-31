@@ -10,9 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tập lúc đói hay sau khi ăn, cái nào tốt hơn
-2. Tự bẻ cổ, bẻ lưng và nắn khớp, có nguy hiểm không
-3. Dây thìa canh, giảo cổ lam và lá thuốc hạ đường huyết, có nên uống không
+1. Tự bẻ cổ, bẻ lưng và nắn khớp, có nguy hiểm không
+2. Dây thìa canh, giảo cổ lam và lá thuốc hạ đường huyết, có nên uống không
+3. Nhụy hoa nghệ tây (saffron), có giúp ngủ ngon và bớt buồn không
 4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 5. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
@@ -861,3 +861,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 31/12/2026: [[Tỏi đen, tỏi ngâm mật ong và viên dầu tỏi, có lợi tới đâu]] (8 bài báo mới)
 - 31/12/2026: [[Xe đạp điện và đạp xe đi làm, có tính là vận động không]] (8 bài báo mới)
 - 31/12/2026: [[Súc miệng bằng dầu, nước muối và nước súc miệng, nên dùng loại nào]] (9 bài báo mới)
+- 31/12/2026: bổ sung vào [[Tập gym buổi sáng khi đói và ăn gì trước, sau]] (1 bài báo mới)
