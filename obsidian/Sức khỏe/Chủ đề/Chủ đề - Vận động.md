@@ -233,4 +233,5 @@ tags: [chu-de]
 - [[Xách tạ đi bộ, đẩy và kéo tạ nặng]]: các kiểu xách, bắt đầu bao nhiêu kg, làm ở nhà
 - [[Tập với dây treo (TRX) tại nhà và ngoài công viên]]: treo ở đâu cho chắc, sáu bài, lịch 6 tuần
 - [[Bước lên bục, leo cầu thang tại chỗ và step]]: bục cao bao nhiêu, ba buổi mẫu, lịch 6 tuần
+- [[Nằm đẩy ngực (bench press) cho đúng và không đau vai]]: bảy bước, chọn kiểu, lịch 8 tuần
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
