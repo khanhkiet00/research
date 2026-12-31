@@ -363,6 +363,7 @@ tags: [chu-de]
 - [[Chè dây và bồ công anh, có chữa đau dạ dày không]]: chưa có thử nghiệm ở người đủ tốt, đau lâu thì xét nghiệm HP
 - [[Taurine, có giúp tập khỏe và sống lâu không]]: hạ huyết áp chừng 4 mmHg, chuyện sống lâu mới ở chuột
 - [[Bột konjac và glucomannan, có no lâu và giảm cân không]]: bún nưa bớt calo, viên xơ hầu như không giảm cân, coi chừng nghẹn
+- [[Cam thảo, trà và kẹo, vì sao làm tăng huyết áp]]: uống hằng ngày có thể tăng huyết áp và tụt kali
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

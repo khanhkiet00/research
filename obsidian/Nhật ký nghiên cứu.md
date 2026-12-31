@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cam thảo, trà và kẹo, vì sao làm tăng huyết áp
-2. Hà thủ ô, có đen tóc không và hại gan ra sao
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
-4. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
+1. Hà thủ ô, có đen tóc không và hại gan ra sao
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Học hiệu quả: ôn ngắt quãng và tự kiểm tra
 
 ## Đã xong
 
@@ -929,3 +928,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Chè dây và bồ công anh, có chữa đau dạ dày không]] (6 bài báo mới)
 - 01/01/2027: [[Taurine, có giúp tập khỏe và sống lâu không]] (8 bài báo mới)
 - 01/01/2027: [[Bột konjac và glucomannan, có no lâu và giảm cân không]] (5 bài báo mới)
+- 01/01/2027: [[Cam thảo, trà và kẹo, vì sao làm tăng huyết áp]] (6 bài báo mới)
