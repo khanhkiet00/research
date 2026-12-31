@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ đau chân ban đêm và đau tuổi lớn
-2. Đi bộ trên phố, sang đường và an toàn cho người đi bộ
-3. Trẻ sốt, sốt co giật và cách hạ sốt tại nhà
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Đi bộ trên phố, sang đường và an toàn cho người đi bộ
+2. Trẻ sốt, sốt co giật và cách hạ sốt tại nhà
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1105,3 +1104,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng]] (9 bài báo mới)
 - 01/01/2027: [[Chọn giày cho trẻ, chân bẹt và dáng đi của bé]] (8 bài báo mới)
 - 01/01/2027: [[Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày]] (9 bài báo mới)
+- 01/01/2027: [[Trẻ đau chân ban đêm và đau tuổi lớn]] (10 bài báo mới)

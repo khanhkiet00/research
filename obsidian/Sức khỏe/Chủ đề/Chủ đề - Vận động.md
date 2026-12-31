@@ -357,4 +357,5 @@ tags: [chu-de]
 - [[Tập luyện trước và sau khi tiêm vắc xin]]: khỏe thì tập nhẹ được ngay trong ngày; sốt, mệt thì nghỉ 1–3 ngày; đau ngực thì đi cấp cứu.
 - [[Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng]]: khám cho đúng loại rồi tập 10–20 phút mỗi ngày; nhìn đôi, nói khó, không đứng nổi thì gọi 115.
 - [[Chọn giày cho trẻ, chân bẹt và dáng đi của bé]]: đo chân con vài tháng một lần, chừa khoảng 1 cm; chân bẹt mềm không đau thì không cần lót giày.
+- [[Trẻ đau chân ban đêm và đau tuổi lớn]]: đau hai chân về đêm, sáng hết thì thường lành; đau một chỗ, một bên hoặc khập khiễng thì khám.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
