@@ -51,6 +51,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 [[Răng miệng và ăn uống]] · [[Khô mắt và khô miệng]] · [[Trào ngược dạ dày]] · [[Khó tiêu và đau dạ dày cơ năng]] · [[Viêm họng, amidan và ăn uống]] · [[Viêm xoang và nghẹt mũi kéo dài]] · [[Loét dạ dày, vi khuẩn HP và ăn uống]] · [[Táo bón, đầy hơi và đường ruột]] · [[Ăn chậm và ăn theo cảm xúc]] · [[Thư giãn và tập thở]] · [[Bỏ thuốc lá]]
 
+- **Ợ cả thức ăn lên miệng:** xem [[Hội chứng nhai lại, ợ thức ăn lên miệng, thở bụng và ăn uống]]
+
 ## Bài báo
 
 - [[Halitosis Causes and Care (Khounganian 2023)]]

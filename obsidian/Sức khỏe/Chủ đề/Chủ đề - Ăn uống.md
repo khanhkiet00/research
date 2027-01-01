@@ -549,6 +549,7 @@ tags: [chu-de]
 - [[Vi khuẩn phát triển quá mức ở ruột non, ăn uống và sinh hoạt]]: đầy hơi chưa chắc là SIBO; ăn kiêng ngắn rồi ăn lại, tìm nguyên nhân nền.
 - [[Nóng rát miệng lưỡi kéo dài, ăn uống và sinh hoạt]]: rát lưỡi mà miệng bình thường thì kiểm sắt, B12, đường huyết, nấm miệng.
 - [[Nứt khóe miệng và lưỡi bản đồ, thiếu chất, ăn uống và chăm miệng]]: nứt khóe thì giữ khô, ngừng liếm môi; lưỡi bản đồ lành, chỉ kiêng món làm mình rát.
+- [[Hội chứng nhai lại, ợ thức ăn lên miệng, thở bụng và ăn uống]]: ăn xong thức ăn tự trào lên mà không buồn nôn thì học thở bụng.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
