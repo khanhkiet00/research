@@ -85,6 +85,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Bơi, tắm biển và an toàn dưới nước** cần biết [[Sơ cứu tại nhà]]
 - **Bơi, tắm biển và an toàn dưới nước** liên quan [[Vận động cho trẻ em và thiếu niên]] và [[Đi du lịch khỏe]]
 
+- Dạy con bơi: [[Trẻ học bơi và tập bơi theo đội]]
+
 ## Bài báo
 
 - [[Drowning a Leading Killer (Meddings 2021)]]

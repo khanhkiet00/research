@@ -381,4 +381,5 @@ tags: [chu-de]
 - [[Trẻ học múa, ballet và nhảy hiện đại]]: lợi ích ngang giờ thể dục, không ăn kiêng để múa
 - [[Trẻ đá bóng, đá cầu và phòng chấn thương]]: khởi động đúng bài có thể giảm gần một nửa chấn thương
 - [[Trẻ chơi bóng rổ, cầu lông và các môn dùng vợt]]: khởi động 8 phút, giữ cổ chân và mắt
+- [[Trẻ học bơi và tập bơi theo đội]]: nổi ngửa trước, bơi sau; biết bơi vẫn phải có người trông
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

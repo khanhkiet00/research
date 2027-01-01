@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ học bơi và tập bơi theo đội
-2. Thả diều, chơi ngoài đồng và vận động cùng con theo mùa
-3. Trẻ ăn mặn, nước chấm và cách nêm cho con
-4. Chất béo cho trẻ, dầu ăn, bơ và mỡ
-5. Trẻ được nhận nuôi, ăn ngủ và gắn bó với gia đình mới
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thả diều, chơi ngoài đồng và vận động cùng con theo mùa
+2. Trẻ ăn mặn, nước chấm và cách nêm cho con
+3. Chất béo cho trẻ, dầu ăn, bơ và mỡ
+4. Trẻ được nhận nuôi, ăn ngủ và gắn bó với gia đình mới
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1189,3 +1188,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ chơi bóng rổ, cầu lông và các môn dùng vợt]] (12 bài báo mới)
 - 01/01/2027: [[Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ ăn cơm, bún, khoai và tinh bột, bao nhiêu là vừa]] (12 bài báo mới)
+- 01/01/2027: [[Trẻ học bơi và tập bơi theo đội]] (10 bài báo mới)
