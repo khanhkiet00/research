@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Tránh thai, cân nặng và tập luyện, chọn cách hợp với mình
 2. Rối loạn cương, tim mạch, vận động và ăn uống
 3. Làm IVF, ăn uống, vận động và những ngày chờ kết quả
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Triệt sản nam và nữ, hồi phục và tập lại
+5. Sốt tuyến bạch cầu, nghỉ ngơi và ngày chơi thể thao lại
+6. Mê sảng sau mổ ở người lớn tuổi, người nhà giúp gì
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
