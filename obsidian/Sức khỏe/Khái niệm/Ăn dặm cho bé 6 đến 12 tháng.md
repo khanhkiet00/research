@@ -86,6 +86,8 @@ Cả hai đều được, trộn cũng được. Tự bốc không thấy hóc n
 
 - Tập tự xúc và dùng đũa: [[Trẻ tập tự xúc, dùng đũa và nhai kỹ]]
 
+- Đậu phộng: [[Trẻ ăn đậu phộng và các loại hạt, khi nào và cách nào]]
+
 ## Bài báo
 
 - [[Infant Feeding Guideline to Prevent Allergy (Vale 2026)]]

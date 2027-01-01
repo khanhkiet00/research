@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ ăn đậu phộng và các loại hạt, khi nào và cách nào
-2. Trẻ uống nước lọc, uống bao nhiêu và tập thói quen
-3. Trẻ ăn cay, ớt và gia vị mạnh, từ mấy tuổi
-4. Trẻ tập chạy, chơi rượt đuổi và chạy bộ cùng cha mẹ
-5. Trẻ đeo kính, chịu đeo và chơi thể thao khi đeo kính
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ uống nước lọc, uống bao nhiêu và tập thói quen
+2. Trẻ ăn cay, ớt và gia vị mạnh, từ mấy tuổi
+3. Trẻ tập chạy, chơi rượt đuổi và chạy bộ cùng cha mẹ
+4. Trẻ đeo kính, chịu đeo và chơi thể thao khi đeo kính
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1199,3 +1198,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ uống sữa, ăn sữa chua và phô mai mỗi ngày]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ học thể dục dụng cụ và nhào lộn]] (11 bài báo mới)
 - 01/01/2027: [[Trẻ nói hai thứ tiếng và học ngoại ngữ sớm]] (15 bài báo mới)
+- 01/01/2027: [[Trẻ ăn đậu phộng và các loại hạt, khi nào và cách nào]] (13 bài báo mới)
