@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đi tàu, ra đảo và say sóng
 2. Trẻ sợ cắt tóc, gội đầu và cắt móng tay
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Cua đồng, rạm và canh cua, ăn sao cho lành
+4. Dép lê, dép xỏ ngón và mang dép trong nhà
+5. Trẻ say mê một thứ, khủng long, tàu xe và hỏi mãi một chuyện
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
