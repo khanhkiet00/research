@@ -482,4 +482,5 @@ tags: [chu-de]
 - [[Bệnh moyamoya, sinh hoạt, uống nước và vận động]]: uống đều, tập không thở dốc; yếu tay thoáng qua cũng gọi 115.
 - [[Giảm tiểu cầu miễn dịch, vận động an toàn và ăn uống]]: vẫn vận động nhưng tránh va đầu; không tự uống aspirin, ibuprofen.
 - [[Đa hồng cầu, uống nước, vận động và ngừa cục máu đông]]: uống đủ, bỏ thuốc lá, mỗi giờ đứng dậy; không tự uống viên sắt.
+- [[Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động]]: tập theo sức từng ngày; vàng mắt, tiểu sậm thì thử máu trong ngày.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

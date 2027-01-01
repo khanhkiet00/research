@@ -61,6 +61,8 @@ Người bị thalassemia có thể thừa sắt, nên không tự uống sắt.
 
 - **Ferritin cao, thừa sắt:** xem [[Thừa sắt di truyền, ăn uống và sinh hoạt]]
 
+- **Thiếu máu kèm vàng mắt, tiểu sậm:** xem [[Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Iron Deficiency Expert Recommendations (Benson 2025)]]
