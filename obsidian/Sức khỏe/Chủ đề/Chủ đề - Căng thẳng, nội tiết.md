@@ -369,4 +369,5 @@ tags: [chu-de]
 - [[Sẹo lồi và sẹo phì đại sau mổ, sau bỏng, chăm sao cho phẳng]]: dán băng giảm căng khoảng 12 tuần, khám sớm khi sẹo cứng và ngứa, không chỉ cắt bỏ sẹo lồi
 - [[Đau bàng quang kéo dài (viêm bàng quang kẽ), ăn uống và sinh hoạt]]: cấy nước tiểu âm tính mà đau hoài thì khám chuyên khoa, thử từng món, thả lỏng sàn chậu
 - [[Giác mạc hình chóp, dụi mắt và đeo kính]]: đổi kính hoài vẫn mờ thì chụp bản đồ giác mạc, và ngưng dụi mắt
+- [[Sau sảy thai, nghỉ ngơi, ăn uống và vận động lại]]: không phải lỗi của mẹ, ba tháng đầu cần người bên cạnh, cả người chồng
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

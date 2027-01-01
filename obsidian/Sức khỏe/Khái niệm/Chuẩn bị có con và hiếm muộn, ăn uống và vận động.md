@@ -77,6 +77,8 @@ Chuyện này dễ gây căng thẳng cho cả hai. **Không phải lỗi của 
 - **Tuyến giáp** xem [[Tuyến giáp, i-ốt và ăn uống]]
 - **Thuốc lá** xem [[Bỏ thuốc lá]]
 
+- **Vừa mất một thai kỳ** xem [[Sau sảy thai, nghỉ ngơi, ăn uống và vận động lại]]
+
 ## Bài báo
 
 - [[Weight Loss Before Conception (Caldwell 2024)]]
