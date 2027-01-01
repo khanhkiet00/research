@@ -60,6 +60,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]].
 - Tập thể thao: [[Trẻ em tập tạ và chơi thể thao năng khiếu]]
 - Tự bảo vệ: [[Dạy trẻ về cơ thể, vùng riêng tư và cách tự bảo vệ]]
 
+- **Đau tinh hoàn đột ngột** xem [[Đau tinh hoàn, khi nào cấp cứu, đồ lót và vận động]]
+
 ## Bài báo
 
 - [[Timing of Puberty in Danish Children (Brix 2018)]]
