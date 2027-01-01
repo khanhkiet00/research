@@ -54,6 +54,8 @@ Thuộc [[Chủ đề - Ăn uống]] · [[Chủ đề - Vận động]]
 
 - **Tăng sản thượng thận bẩm sinh ở trẻ:** xem [[Tăng sản thượng thận bẩm sinh, uống thuốc, ăn mặn và vận động]]
 
+- **Thiếu cortisol do tuyến yên:** xem [[Suy tuyến yên, sinh hoạt, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Adrenal Crisis Prevention (Dineen 2019)]]
