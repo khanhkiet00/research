@@ -72,6 +72,8 @@ Sốt, nước tiểu đục hôi, da rách hoặc đen, chân sưng, co cứng 
 
 - **Cụt chân, tập với chân giả** xem [[Cụt chân và chân giả, tập luyện và chăm mỏm cụt]]
 
+- **Da, tiêu tiểu và cấp cứu khi chấn thương tủy sống** xem [[Chấn thương tủy sống, tập tay, da và sinh hoạt trên xe lăn]]
+
 ## Bài báo
 
 - [[Exercise After Spinal Cord Injury (Hodgkiss 2023)]]

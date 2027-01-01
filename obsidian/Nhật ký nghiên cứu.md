@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chấn thương tủy sống, tập tay, da và sinh hoạt trên xe lăn
-2. Thuốc giả và thực phẩm chức năng giả, cách nhận ra và mua an toàn
-3. Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà
-4. Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới
-5. Ghép giác mạc, chăm mắt và sinh hoạt sau mổ
-6. Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thuốc giả và thực phẩm chức năng giả, cách nhận ra và mua an toàn
+2. Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà
+3. Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới
+4. Ghép giác mạc, chăm mắt và sinh hoạt sau mổ
+5. Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1449,3 +1448,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Ung thư buồng trứng và nội mạc tử cung, hồi phục và vận động]] (19 bài báo mới)
 - 01/01/2027: [[U não, đi lại, trí nhớ và sinh hoạt tại nhà]] (22 bài báo mới)
 - 01/01/2027: [[Ghép tủy xương, về nhà ăn uống, phòng bệnh và tập lại]] (18 bài báo mới)
+- 01/01/2027: [[Chấn thương tủy sống, tập tay, da và sinh hoạt trên xe lăn]] (18 bài báo mới)
