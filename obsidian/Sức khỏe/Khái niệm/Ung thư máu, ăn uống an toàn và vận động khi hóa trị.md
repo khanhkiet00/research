@@ -71,6 +71,8 @@ Danh sách món ăn, cách chăm miệng, mức tập và mốc sốt là lời 
 - Tập khi chữa ung thư: [[Vận động khi trị ung thư và sau mổ]]
 - Thiếu máu: [[Thiếu máu và thiếu sắt]]
 
+- **Sau ghép tủy, về nhà** xem [[Ghép tủy xương, về nhà ăn uống, phòng bệnh và tập lại]]
+
 ## Bài báo
 
 - [[Supervised Exercise During Leukemia Chemo (Alibhai 2012)]]
