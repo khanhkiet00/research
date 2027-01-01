@@ -71,6 +71,8 @@ Hơi chóng mặt lúc tập là bình thường, nên dịu lại trong khoản
 
 - **Lãng tai, máy trợ thính** xem [[Máy trợ thính và lãng tai ở người lớn tuổi]]
 
+- **Điếc đột ngột** xem [[Điếc đột ngột, chữa sớm và giữ tai còn lại]]
+
 ## Bài báo
 
 - [[Chronic Tinnitus Guideline (Mazurek 2022)]]

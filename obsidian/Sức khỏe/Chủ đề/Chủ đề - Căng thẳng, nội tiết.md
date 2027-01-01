@@ -360,4 +360,5 @@ tags: [chu-de]
 - [[Bình xịt hen và COPD, xịt đúng cách và sống khỏe]]: thở ra hết, hít chậm, nín 10 giây, súc miệng, mang bình đi khám để được xem lại.
 - [[Ống thông tiểu tại nhà, giữ sạch và sinh hoạt]]: rửa tay, túi thấp hơn bàng quang, ống không gập, không chảy mà đau thì đi viện ngay.
 - [[Bong võng mạc, ruồi bay trước mắt và sinh hoạt sau mổ]]: ruồi bay mới nhiều lên, chớp sáng, màn đen che thì khám mắt trong ngày.
+- [[Điếc đột ngột, chữa sớm và giữ tai còn lại]]: một tai nghe kém trong 3 ngày thì đo thính lực ngay, chữa trong 2 tuần đầu.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
