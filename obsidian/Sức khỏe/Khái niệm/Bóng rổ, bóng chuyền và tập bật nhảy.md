@@ -64,6 +64,8 @@ Chườm lạnh, buộc vào ngón bên cạnh, đừng kéo mạnh. **Đầu ng
 
 - Cho trẻ em: [[Trẻ chơi bóng rổ, cầu lông và các môn dùng vợt]]
 
+- **Đau ngay dưới xương bánh chè khi nhảy:** xem [[Viêm gân bánh chè, đau dưới gối khi nhảy, squat chậm và giảm tải]]
+
 ## Bài báo
 
 - [[Street Basketball for Health (Randers 2018)]]

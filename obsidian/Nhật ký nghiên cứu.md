@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Viêm gân bánh chè, đau dưới gối khi nhảy, squat chậm và giảm tải
-2. Tổn thương sụn tam giác cổ tay, đau cổ tay phía ngón út, nẹp và tập xoay tay
-3. Viêm bao hoạt dịch khuỷu và gối, tì đè, chườm, băng ép và khi nào chọc hút
-4. Vôi hóa gân vai, cơn đau dữ ban đêm, tập vai và khi nào can thiệp
-5. Mòn men răng do đồ chua, nước ngọt, giờ chải răng và cách ăn
-6. Đau khớp cùng đòn ở người tập tạ, đổi bài đẩy ngực và ngủ nghiêng
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Tổn thương sụn tam giác cổ tay, đau cổ tay phía ngón út, nẹp và tập xoay tay
+2. Viêm bao hoạt dịch khuỷu và gối, tì đè, chườm, băng ép và khi nào chọc hút
+3. Vôi hóa gân vai, cơn đau dữ ban đêm, tập vai và khi nào can thiệp
+4. Mòn men răng do đồ chua, nước ngọt, giờ chải răng và cách ăn
+5. Đau khớp cùng đòn ở người tập tạ, đổi bài đẩy ngực và ngủ nghiêng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1623,3 +1622,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Viêm gân cơ nhị đầu ở vai, đau trước vai, cách kéo tạ và tập lại]] (10 bài báo mới)
 - 02/01/2027: [[Sỏi và viêm tuyến nước bọt, uống nước, món chua và xoa má]] (23 bài báo mới)
 - 02/01/2027: [[Đau xương vừng dưới ngón chân cái, chạy nhảy, đệm lót và nghỉ tập]] (10 bài báo mới)
+- 02/01/2027: [[Viêm gân bánh chè, đau dưới gối khi nhảy, squat chậm và giảm tải]] (13 bài báo mới)

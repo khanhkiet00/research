@@ -509,4 +509,5 @@ tags: [chu-de]
 - [[Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại]]: tay tự siết khi cầm bút thì đừng gồng luyện thêm; cầm lỏng, nghỉ tay, khám thần kinh
 - [[Viêm gân cơ nhị đầu ở vai, đau trước vai, cách kéo tạ và tập lại]]: giảm tải và biên độ gây đau, hạ chậm, tập cả vai
 - [[Đau xương vừng dưới ngón chân cái, chạy nhảy, đệm lót và nghỉ tập]]: đau một điểm dưới gốc ngón cái; giày đế cứng cong, miếng lót khoét lỗ, ngưng nhảy
+- [[Viêm gân bánh chè, đau dưới gối khi nhảy, squat chậm và giảm tải]]: bớt nhảy chứ không nghỉ hẳn, tập chân nặng vừa và chậm ít nhất ba tháng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
