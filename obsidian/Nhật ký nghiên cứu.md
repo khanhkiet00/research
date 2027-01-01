@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Giãn tĩnh mạch tinh, tập tạ và chuyện có con
 2. Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Hẹp bao quy đầu, cắt bao quy đầu và chăm sóc ở nhà
+4. Sốt mò khi đi rừng, làm vườn, nhận ra và phòng
+5. Thương hàn, ăn uống an toàn và hồi phục
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
