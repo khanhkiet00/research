@@ -56,6 +56,16 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 3. Mỗi ngày **2 giờ ngoài trời** cho trẻ, chia nhỏ.
 4. Điện thoại để phòng khác khi học.
 
+## Khi con học qua màn hình
+
+- Mỏi mắt rất hay gặp: 42% trẻ học trực tuyến ở Thái Lan, khoảng một nửa ở Ấn Độ. Đây là khảo sát phụ huynh.
+- **Đo mắt trước, mua đèn sau.** Trẻ có tật khúc xạ chưa đeo kính là nhóm mỏi mắt nhiều nhất.
+- Dùng máy tính hay máy tính bảng kê cao thay cho điện thoại.
+- **Quy tắc 20-20-20** (mỗi 20 phút, nhìn xa 6 m trong 20 giây): dễ làm, không hại, nhưng **chưa được chứng minh** là ngừa mỏi mắt hay cận thị. Cứ làm, và vẫn cần ra ngoài trời.
+- Con nhức đầu, chữ nhòe hoặc thành đôi khi đọc gần dù kính đúng độ: xin khám khả năng hai mắt phối hợp.
+
+**Góc học gọn trong 10 phút:** bàn cạnh cửa sổ, hai nguồn sáng, kê chân, đồng hồ hẹn 30 phút, hộp để điện thoại ở phòng khác.
+
 ## Quan hệ
 
 - [[Cận thị, thời gian ngoài trời và màn hình]]
@@ -80,6 +90,11 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - [[School Furniture Mismatch and Back Pain (Assiri 2019)]]
 - [[Adjustable Desks for Schoolchildren (Contardo Ayala 2016)]]
 - [[Active Classroom Desks Review (Guirado 2021)]]
+- [[Light Therapy for Myopia Review (Chang 2024)]]
+- [[The 20-20-20 Rule in Practice (Datta 2023)]]
+- [[Eye Strain in Thai Online Learners (Chattinnakorn 2023)]]
+- [[Eye Strain in Indian Online Learners (Mohan 2021)]]
+- [[Digital Devices and Eyes in Nepal (Pahari 2026)]]
 
 Mức 500 lux, cách đặt đèn, bảng bàn ghế, lịch đo mắt và nhịp học là hướng dẫn chung. Phần lớn chỉ đọc tóm tắt.
 
