@@ -67,6 +67,8 @@ Lời khuyên về món ăn, tờ thông tin trong cặp, chỗ ngồi ở trư�
 - Dùng xe lăn → [[Vận động và ăn uống khi ngồi xe lăn]]
 - Nuôi qua ống → [[Nuôi ăn qua ống tại nhà, chuẩn bị món và ngừa sặc]]
 
+- **Yếu cơ do thiếu men (Pompe):** xem [[Bệnh Gaucher và Pompe, ăn uống và vận động khi thiếu men]]
+
 ## Bài báo
 
 - [[Exercise Training in Duchenne Review (Hammer 2021)]]
