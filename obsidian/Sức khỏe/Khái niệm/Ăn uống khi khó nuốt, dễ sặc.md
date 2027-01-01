@@ -85,6 +85,8 @@ Sa sút trí tuệ giai đoạn cuối: **đút tay từ từ, ăn vì thích** 
 
 - **Múa giật, hay nhét đầy miệng khi ăn** xem [[Bệnh Huntington, ăn uống, thăng bằng và người chăm]]
 
+- **Dây thanh yếu hoặc liệt:** xem [[Liệt dây thanh, nuốt an toàn và tập giọng]]
+
 ## Bài báo
 
 - [[Thickened Drinks and Hydration (Vinas 2022)]]

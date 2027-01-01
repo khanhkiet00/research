@@ -76,6 +76,8 @@ Phần thực đơn theo ngày, số lần tập cổ, khoảng cách 4 giờ, l
 - **Quên thuốc** xem [[Uống thuốc đúng giờ, quên liều và cách nhớ]]
 - **Che nắng cho sẹo** xem [[Kem chống nắng]]
 
+- **Dây thanh yếu hoặc liệt:** xem [[Liệt dây thanh, nuốt an toàn và tập giọng]]
+
 ## Bài báo
 
 - [[Neck Stretching After Thyroid Surgery Pooled (Li 2025)]]

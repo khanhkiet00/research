@@ -68,6 +68,8 @@ Ho nhẹ, không sốt: đi bộ, tập nhẹ được. **Sốt, tức ngực, k
 
 - Trẻ hay hét, hay khàn: [[Trẻ nói quá to, la hét và tập nói vừa đủ nghe]]
 
+- **Dây thanh yếu hoặc liệt:** xem [[Liệt dây thanh, nuốt an toàn và tập giọng]]
+
 ## Bài báo
 
 - [[Cough Guideline for Adults (Kardos 2025)]]
