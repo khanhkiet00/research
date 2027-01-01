@@ -65,6 +65,8 @@ Nếu dùng: **đứng 15–30 phút rồi ngồi**, đổi qua lại. Đừng �
 - **Bớt ngồi** nối tiếp [[Đi bộ và ngồi ít lại]] và [[Vận động ngắn trong ngày]]
 - **Làm văn phòng** hay kèm [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]] và [[Mỏi mắt khi dùng máy tính]]
 
+- **Máy in và phòng làm việc bí gió** xem [[Máy in, mực in và không khí trong phòng làm việc]]
+
 ## Bài báo
 
 - [[Sit Less at Work Trial (Edwardson 2022)]]

@@ -58,6 +58,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Để xe trong nhà, hầm xe** xem [[Hầm để xe, khói xe và nổ máy trong nhà kín]]
 
+- **Máy in, mực in** xem [[Máy in, mực in và không khí trong phòng làm việc]]
+
 ## Bài báo
 
 - [[Exercise and Air Pollution (Ku 2025)]]
