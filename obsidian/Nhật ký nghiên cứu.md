@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Porphyria, ăn uống, nắng và sinh hoạt
 2. Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động
 3. U tủy thượng thận, ăn uống, vận động và cơn tăng huyết áp
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Viêm gan tự miễn và xơ gan mật nguyên phát, ăn uống và vận động
+5. Suy tủy xương, ăn uống an toàn và vận động nhẹ
+6. Homocystin niệu và cystinosis, ăn uống và sinh hoạt
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
