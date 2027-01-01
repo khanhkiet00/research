@@ -56,6 +56,8 @@ Không có tư thế nào hoàn hảo. **Đổi tư thế thường xuyên** qua
 - **Đau cổ vai gáy và đau lưng khi ngồi nhiều** đỡ nhờ [[Đi bộ và ngồi ít lại]]
 - **Đau cổ vai gáy và đau lưng khi ngồi nhiều** đỡ nhờ [[Kháng lực và tăng cơ]]
 
+- **Đầu tự xoay hoặc nghiêng nhiều tuần** xem [[Loạn trương lực cơ cổ (vẹo cổ), tập và sinh hoạt]]
+
 ## Bài báo
 
 - [[Exercise for Office Neck Pain (Louw 2017)]]
