@@ -79,6 +79,8 @@ Hẹn **một buổi mỗi hai tuần**, xoay vòng người chọn. Cất đi�
 - [[Bơi, tắm biển và an toàn dưới nước]]
 - [[Nấu ăn và bảo quản thức ăn an toàn]]
 
+- **Bị ong đốt:** xem [[Ong đốt, sơ cứu và khi nào là cấp cứu]]
+
 ## Bài báo
 
 - [[Park Within Ten Minutes and Family Mental Health (Hazlehurst 2022)]]

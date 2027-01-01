@@ -63,6 +63,8 @@ Rắn cạp nia cắn có thể **không đau, không sưng**, nhưng sau đó s
 
 - **Vệt rát đỏ sau khi ngủ dậy, chạm sâu róm:** xem [[Kiến ba khoang, sâu róm và phỏng rát da do côn trùng]]
 
+- **Bị ong đốt:** xem [[Ong đốt, sơ cứu và khi nào là cấp cứu]]
+
 ## Bài báo
 
 - [[Snakebite First Aid Review (Avau 2016)]]

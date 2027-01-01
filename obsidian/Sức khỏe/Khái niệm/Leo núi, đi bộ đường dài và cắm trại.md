@@ -85,6 +85,8 @@ Bệnh tim, từng nhồi máu, khó thở khi gắng sức, huyết áp chưa �
 
 - **Sốt sau khi ở bụi cỏ:** xem [[Sốt mò khi đi rừng, làm vườn, nhận ra và phòng]]
 
+- **Bị ong đốt:** xem [[Ong đốt, sơ cứu và khi nào là cấp cứu]]
+
 ## Bài báo
 
 - [[Hiking Falls in the Alps (Faulhaber 2017)]]

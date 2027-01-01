@@ -69,6 +69,8 @@ Vòng kiểm tra, cách chia người trông và trò chơi là lời khuyên ch
 - [[Trẻ ngủ lại nhà bạn, nhà ông bà và chuẩn bị cho con]]
 - [[Học ép tim và dùng máy sốc tim cho người thường]]
 
+- **Bị ong đốt:** xem [[Ong đốt, sơ cứu và khi nào là cấp cứu]]
+
 ## Bài báo
 - [[Village Creches Cut Drowning (Alonge 2020)]]
 - [[Country Children Who Swim Take More Risks (Shen 2016)]]
