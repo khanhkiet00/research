@@ -38,6 +38,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Bữa sáng, ăn khuya và nhịn ăn gián đoạn** liên quan [[Lịch sinh hoạt một ngày]]
 - **Bữa sáng, ăn khuya và nhịn ăn gián đoạn** cần cẩn thận với [[Ăn uống và vận động khi tiểu đường]]
 
+- Trẻ em và tuổi teen: [[Trẻ và tuổi teen bỏ bữa sáng]]
+
 ## Bài báo
 
 - [[Breakfast and Weight Trials (Sievert 2019)]]

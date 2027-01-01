@@ -74,6 +74,8 @@ Uống nước, ăn sau 1–2 giờ, bắt đầu bằng sữa chua hoặc một
 - [[Ăn uống khi tập gym]]
 - [[Tủ lạnh, thức ăn thừa và hâm nóng lại]]
 
+- Con hay bỏ bữa sáng: [[Trẻ và tuổi teen bỏ bữa sáng]]
+
 ## Bài báo
 
 - [[Egg Breakfast Versus Cereal (Keogh 2020)]]
