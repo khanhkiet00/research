@@ -80,6 +80,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Giữ xương** xem [[Canxi, vitamin D và xương]]
 - **Tê tay** xem [[Tê tay và hội chứng ống cổ tay]]
 
+- Riêng cho trẻ em: [[Viêm khớp thiếu niên, tập luyện và ăn uống]]
+
 ## Bài báo
 
 - [[Exercise and Weight in Joint Diseases (Gwinnutt 2022)]]

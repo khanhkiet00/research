@@ -68,6 +68,8 @@ Thuộc [[Chủ đề - Vận động]].
 - Vận động: [[Vận động cho trẻ em và thiếu niên]], [[Trẻ em tập tạ và chơi thể thao năng khiếu]]
 - Ngủ: [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]
 
+- Khi khớp sưng, cứng buổi sáng: [[Viêm khớp thiếu niên, tập luyện và ăn uống]]
+
 ## Bài báo
 
 - [[Growing Pains and When to Worry (Lehman 2017)]]

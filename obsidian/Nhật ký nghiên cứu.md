@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Viêm khớp thiếu niên, tập luyện và ăn uống
-2. Tuổi teen, ngoại hình và so sánh cơ thể trên mạng
-3. Sữa học đường và bữa phụ ở trường
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Tuổi teen, ngoại hình và so sánh cơ thể trên mạng
+2. Sữa học đường và bữa phụ ở trường
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1138,3 +1137,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Máu khó đông ở trẻ, chơi thể thao và sinh hoạt an toàn]] (11 bài báo mới)
 - 01/01/2027: [[Trẻ đang chữa ung thư, ăn uống và vận động nhẹ]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động]] (8 bài báo mới)
+- 01/01/2027: [[Viêm khớp thiếu niên, tập luyện và ăn uống]] (9 bài báo mới)
