@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Giò thủ, thịt đông và món nấu từ da, gân, sụn
 2. Trẻ sáng tạo, vẽ bậy, tự bịa truyện và làm đồ từ đồ bỏ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Nước vo gạo, nước cơm và lời đồn cho bé uống thay sữa
+4. Bồ hòn, bồ kết và nước rửa chén tự làm
+5. Trẻ đi sở thú, bảo tàng và buổi cuối tuần đi chơi có học
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
