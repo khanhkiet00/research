@@ -60,6 +60,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - Tim bẩm sinh hay gặp ở: [[Trẻ có hội chứng Down, ăn uống và vận động]]
 
+- Trẻ em: [[Trẻ tim bẩm sinh, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Valve Disease in Athletes (Petek 2021)]]
