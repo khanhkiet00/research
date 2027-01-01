@@ -60,6 +60,8 @@ Sau khi hít khói chảo cháy mà **khó thở, ho nhiều, sốt, rét run** 
 - **Hộp nhựa, đồ nóng và chảo chống dính** bổ sung [[Nấu ăn và bảo quản thức ăn an toàn]]
 - **Khói bếp** liên quan [[Bụi mịn và không khí trong nhà]]
 
+- Gói bằng lá, hộp xốp, hộp bã mía: [[Lá chuối, lá dong gói thức ăn so với hộp xốp và túi nilon]]
+
 ## Bài báo
 
 - [[Microplastics in Home Kitchens (Snekkevik 2024)]]
