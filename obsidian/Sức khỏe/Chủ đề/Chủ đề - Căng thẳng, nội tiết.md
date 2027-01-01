@@ -226,4 +226,5 @@ tags: [chu-de]
 - [[Trẻ mất người thân và cách cha mẹ nói về cái chết]]: nói thật, nói ngắn, giữ giờ ăn giờ ngủ
 - [[Chuyển trường, chuyển nhà và giữ nếp ăn ngủ cho trẻ]]: dọn giường con trước, giữ giờ ăn ngủ, tìm một người bạn
 - [[Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ]]: chia ca đêm, mỗi bé một chỗ ngủ, nhận giúp đỡ
+- [[Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con]]: nói thật, chơi khám gấu, ở sát bên con
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

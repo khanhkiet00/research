@@ -73,6 +73,8 @@ Cả hai đều chữa được với chuyên viên tâm lý.
 - [[Ngại đi khám, sợ bác sĩ, sợ kim tiêm và cách bớt sợ]] liên quan [[Động kinh và hay ngất, ăn uống và vận động]]
 - [[Ngại đi khám, sợ bác sĩ, sợ kim tiêm và cách bớt sợ]] liên quan [[Trầm cảm, lo âu và vận động]]
 
+- Cho trẻ em: [[Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con]]
+
 ## Bài báo
 
 - [[Needle Fear Survey in Adults (Alsbrooks 2022)]]

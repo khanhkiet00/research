@@ -73,6 +73,8 @@ Chơi bình thường ngày hôm đó nếu con muốn. Cử động nhẹ tay c
 - [[Ho gà, bạch hầu, viêm phổi và tiêm ngừa cho gia đình]], [[Thủy đậu, sởi, tay chân miệng và chăm trẻ ốm]], [[Trẻ sốt, sốt co giật và cách hạ sốt tại nhà]]
 - [[Ngại đi khám, sợ bác sĩ, sợ kim tiêm và cách bớt sợ]], [[Tập luyện trước và sau khi tiêm vắc xin]]
 
+- Khi con phải nằm viện: [[Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con]]
+
 ## Bài báo
 
 - [[Breastfeeding and Sweet Drops During Shots (Shah 2026)]]
