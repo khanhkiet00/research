@@ -526,4 +526,5 @@ tags: [chu-de]
 - [[Viêm gân gấp và gân duỗi cổ tay, gõ phím, tập tạ và nẹp]]: giữ cổ tay thẳng, nghỉ và nẹp 2–3 tuần rồi tập gân mạnh lại; chỉ đổi bàn ghế thì không đủ.
 - [[Đau mặt trong gối, viêm gân chân ngỗng, leo cầu thang và cách tập]]: đau mặt trong, thấp hơn khe gối, nhói khi lên cầu thang thì giảm tải và tập đùi, hông trước khi nghĩ tới tiêm.
 - [[Phồng rộp, tím móng chân khi chạy và đi bộ đường dài, chọn vớ và giày]]: giữ chân khô, giày chừa mũi; phồng không đau thì để yên, phải xả thì giữ lớp da trên.
+- [[Buồn nôn, đau bụng, đi ngoài khi chạy dài và cách tập ruột quen ăn uống]]: ăn sớm hơn, bớt mỡ và xơ bữa cuối, tập ăn trong buổi dài; đi ngoài ra máu thì dừng và đi khám.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

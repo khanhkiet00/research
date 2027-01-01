@@ -86,6 +86,8 @@ Chạy trước 6 giờ hoặc sau tối. Hai tuần đầu trời nóng thì ch
 - **Giày** xem [[Chọn giày và chăm sóc bàn chân]]
 - **Đau gót** xem [[Đau gót chân, gân gót và cổ chân]]
 
+- **Buồn nôn, đau bụng, mót đi ngoài khi chạy** xem [[Buồn nôn, đau bụng, đi ngoài khi chạy dài và cách tập ruột quen ăn uống]]
+
 ## Bài báo
 
 - [[Training for a Half Marathon (Fokkema 2020)]]
