@@ -480,4 +480,5 @@ tags: [chu-de]
 - [[Hồng cầu hình liềm, uống nước, vận động và ngừa cơn đau]]: tập mức vừa có nghỉ, uống đều, giữ ấm; sốt hoặc đau ngực là đi viện.
 - [[Bệnh Fabry và mucopolysaccharidosis, sinh hoạt và vận động]]: Fabry tránh nóng, MPS giữ cổ an toàn và báo bệnh trước khi gây mê.
 - [[Bệnh moyamoya, sinh hoạt, uống nước và vận động]]: uống đều, tập không thở dốc; yếu tay thoáng qua cũng gọi 115.
+- [[Giảm tiểu cầu miễn dịch, vận động an toàn và ăn uống]]: vẫn vận động nhưng tránh va đầu; không tự uống aspirin, ibuprofen.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

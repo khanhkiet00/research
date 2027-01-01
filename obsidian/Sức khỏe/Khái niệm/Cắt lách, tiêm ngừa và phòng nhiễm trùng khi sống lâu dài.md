@@ -83,6 +83,8 @@ Phần đời sống và vận động là lời khuyên chung. Các bài báo c
 - **Cắt lách** cần lưu ý [[Sốt rét, ngủ mùng, đi rừng và hồi phục]]
 - **Cắt lách** cần để ý [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi]]
 
+- **Tiểu cầu thấp do miễn dịch:** xem [[Giảm tiểu cầu miễn dịch, vận động an toàn và ăn uống]]
+
 ## Bài báo
 
 - [[Guide for Adults Without a Spleen (Woolley 2026)]]
