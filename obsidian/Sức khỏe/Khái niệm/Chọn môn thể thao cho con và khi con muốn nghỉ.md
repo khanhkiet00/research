@@ -73,6 +73,8 @@ Ngoài sân, để huấn luyện viên chỉ dẫn. Cha mẹ chỉ cần cổ v
 
 - Con thích chạy bộ: [[Tuổi teen tập chạy bộ, sức bền và phòng chấn thương]]
 
+- Học võ: [[Trẻ học võ, tự vệ và rèn tính kiên trì]]
+
 ## Bài báo
 
 - [[Who Stays in Youth Sport (Zhang Meng 2022)]]

@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ học võ, tự vệ và rèn tính kiên trì
-2. Trẻ học múa, ballet và nhảy hiện đại
-3. Trẻ tập yoga, hít thở và giãn cơ cho bớt căng thẳng
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ học múa, ballet và nhảy hiện đại
+2. Trẻ tập yoga, hít thở và giãn cơ cho bớt căng thẳng
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1177,3 +1176,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ vừa ăn vừa xem tivi, điện thoại]] (9 bài báo mới)
 - 01/01/2027: [[Trẻ đi bộ, đạp xe tới trường mỗi ngày]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ ăn cá, trứng và hải sản, bao nhiêu là vừa]] (9 bài báo mới)
+- 01/01/2027: [[Trẻ học võ, tự vệ và rèn tính kiên trì]] (11 bài báo mới)

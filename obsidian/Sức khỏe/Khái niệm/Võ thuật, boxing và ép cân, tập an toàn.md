@@ -71,6 +71,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Ép cân** gây [[Mất nước và bù nước|mất nước]] và có thể dẫn tới [[Say nắng, kiệt sức vì nóng và làm việc trời nóng|say nóng]]
 - **Giảm cân đúng cách** xem [[Xả cơ, siết cơ và ngày ăn thả]]
 
+- Cho trẻ em: [[Trẻ học võ, tự vệ và rèn tính kiên trì]]
+
 ## Bài báo
 
 - [[Non-Contact Boxing and Mental Health (Bozdarov 2022)]]
