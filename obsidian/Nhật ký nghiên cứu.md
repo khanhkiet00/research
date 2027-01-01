@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Lùn do loạn sản sụn, vận động, cân nặng và sinh hoạt
 3. Phình đại tràng bẩm sinh, ăn uống và đi vệ sinh sau mổ
 4. Tinh hoàn ẩn và lỗ tiểu lệch, chăm trước và sau mổ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Hội chứng Prader-Willi, ăn uống, vận động và giữ cân
+6. Hội chứng Klinefelter, vận động, giữ xương và học tập
+7. Liệt đám rối cánh tay ở bé sơ sinh, tập tay và chơi
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
