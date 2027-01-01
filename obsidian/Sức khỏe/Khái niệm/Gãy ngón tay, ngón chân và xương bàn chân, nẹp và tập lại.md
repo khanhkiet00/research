@@ -68,6 +68,8 @@ Phần cách dán từng bước, lịch tập, giày, xe máy và ăn uống l�
 - **Trẻ gãy xương** xem [[Trẻ gãy xương, bó bột, ăn uống và vận động khi lành]]
 - **Chọn giày** xem [[Chọn giày và chăm sóc bàn chân]]
 
+- **Đầu ngón tay cụp hoặc không gập được sau khi chơi bóng** xem [[Ngón tay búa, đứt gân gấp ngón khi chơi bóng, nẹp đúng và tập lại]]
+
 ## Bài báo
 
 - [[Buddy Taping After Finger Fracture Reduction in Children (Weber 2024)]]
