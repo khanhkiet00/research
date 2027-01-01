@@ -431,4 +431,5 @@ tags: [chu-de]
 - [[Ung thư đại trực tràng, đường ruột sau mổ và vận động]]: vận động đều sau điều trị; đi cầu gấp sau mổ thì chỉnh món và tập sàn chậu
 - [[Ung thư buồng trứng và nội mạc tử cung, hồi phục và vận động]]: ra máu sau mãn kinh phải khám; tập chân tăng dần ngừa sưng chân sau nạo hạch
 - [[Chấn thương tủy sống, tập tay, da và sinh hoạt trên xe lăn]]: xem da mỗi ngày, lịch tiêu tiểu cố định, tập tay giữ vai; nhức đầu dữ dội là cấp cứu
+- [[Rối loạn cương, tim mạch, vận động và ăn uống]]: có thể là tín hiệu sớm của bệnh tim; đi bộ nhanh 150 phút mỗi tuần giúp được
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

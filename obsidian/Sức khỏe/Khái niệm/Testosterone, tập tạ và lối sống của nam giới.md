@@ -52,6 +52,8 @@ Giảm ham muốn, mất cương buổi sáng, mệt kéo dài, mất cơ, loãn
 - **Steroid tăng cơ** là một [[Hiểu lầm hay gặp về tập gym|hiểu lầm nguy hiểm trong gym]]
 - **Steroid tăng cơ** ảnh hưởng [[Chuẩn bị có con và hiếm muộn, ăn uống và vận động|khả năng có con]]
 
+- **Khó cương** kéo dài: xem [[Rối loạn cương, tim mạch, vận động và ăn uống]]
+
 ## Bài báo
 
 - [[Testosterone Levels and Muscle Growth (House 2026)]]
