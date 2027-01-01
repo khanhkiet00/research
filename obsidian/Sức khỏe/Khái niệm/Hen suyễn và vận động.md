@@ -52,6 +52,8 @@ Dùng từ **3 lọ thuốc cắt cơn trong một năm** là dấu hiệu nguy 
 
 - Riêng cho trẻ em: [[Trẻ hen, khò khè và chơi thể thao]]
 
+- **Cách dùng bình xịt** xem [[Bình xịt hen và COPD, xịt đúng cách và sống khỏe]]
+
 ## Bài báo
 
 - [[Exercise Improves Asthma Control Trial (Jaakkola 2019)]]
