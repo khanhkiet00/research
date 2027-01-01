@@ -66,6 +66,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Cân nặng** xem [[Trẻ thừa cân, béo phì, ăn uống và vận động]]
 - **Học hè** xem [[Trẻ học thêm nhiều, bài tập về nhà và thời gian chơi]]
 
+- Trại hè, xa nhà: [[Trại hè, con xa nhà lần đầu và nhớ nhà]]
+
 ## Bài báo
 
 - [[Summer Versus School Days (Watson 2023)]]

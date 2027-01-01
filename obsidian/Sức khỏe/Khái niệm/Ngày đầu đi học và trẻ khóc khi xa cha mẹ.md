@@ -58,6 +58,8 @@ Có thể cho trẻ mang một món quen, như khăn nhỏ, nếu trường cho 
 
 - Con sắp vào lớp 1: [[Chuẩn bị cho con vào lớp 1, ăn ngủ và vận động]]
 
+- Lớn hơn, đi trại xa nhà: [[Trại hè, con xa nhà lần đầu và nhớ nhà]]
+
 ## Bài báo
 
 - [[Toddlers Settling Into Day Care (Datler 2012)]]
