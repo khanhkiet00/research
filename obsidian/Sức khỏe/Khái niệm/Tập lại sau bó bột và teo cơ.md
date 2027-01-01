@@ -69,6 +69,8 @@ Sau 2 tuần tháo bột mà khớp không nhúc nhích thêm, đau tăng, sưng
 - **Nằm viện** xem [[Ăn uống và vận động khi nằm viện hoặc sau mổ]]
 - **Tăng cơ** xem [[Kháng lực và tăng cơ]]
 
+- Với trẻ em: [[Trẻ gãy xương, bó bột, ăn uống và vận động khi lành]]
+
 ## Bài báo
 
 - [[Protein While a Limb Is Immobilized (Hughes 2024)]]

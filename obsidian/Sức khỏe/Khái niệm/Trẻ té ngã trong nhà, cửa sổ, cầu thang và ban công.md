@@ -73,6 +73,8 @@ Trẻ tập đi **té là bình thường**. Mục tiêu là chặn cú rơi n�
 
 - Góc bếp và đồ nóng: [[Phòng bỏng cho trẻ và an toàn trong bếp]]
 
+- Lỡ gãy xương: [[Trẻ gãy xương, bó bột, ăn uống và vận động khi lành]]
+
 ## Bài báo
 
 - [[Toddler Falls and Head Injury in the US (Haarbauer-Krupa 2019)]]
