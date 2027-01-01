@@ -84,6 +84,8 @@ Làm đủ mọi hiệp thì thêm **2,5 kg**. Nghỉ **2–3 phút**. Mỗi hi�
 - [[Tiêu cơ vân, thoát vị và chấn thương nặng khi tập]]
 - [[Tăng tạ thế nào cho đúng và khi bị chững]]
 
+- **Đau trên đỉnh vai khi đẩy ngực:** xem [[Đau khớp cùng đòn ở người tập tạ, đổi bài đẩy ngực và ngủ nghiêng]]
+
 ## Bài báo
 
 - [[Bench Press Grip Width (Saeterbakken 2021)]]
