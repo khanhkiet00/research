@@ -11,7 +11,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Trẻ uống sữa, ăn sữa chua và phô mai mỗi ngày
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Trẻ học thể dục dụng cụ và nhào lộn
+3. Trẻ nói hai thứ tiếng và học ngoại ngữ sớm
+4. Trẻ ăn đậu phộng và các loại hạt, khi nào và cách nào
+5. Trẻ uống nước lọc, uống bao nhiêu và tập thói quen
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
