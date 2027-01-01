@@ -384,4 +384,5 @@ tags: [chu-de]
 - [[Trẻ học bơi và tập bơi theo đội]]: nổi ngửa trước, bơi sau; biết bơi vẫn phải có người trông
 - [[Thả diều, chơi ngoài đồng và vận động cùng con theo mùa]]: ra ngoài cùng con, xa dây điện, không dùng dây kẽm hay dây tẩm thủy tinh
 - [[Trẻ trượt patin, xe scooter và ván trượt]]: mũ trước, bánh xe sau; chưa cho chạy scooter điện
+- [[Trẻ học thể dục dụng cụ và nhào lộn]]: 1 đến 2 buổi mỗi tuần, canh cổ tay và số giờ tập
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

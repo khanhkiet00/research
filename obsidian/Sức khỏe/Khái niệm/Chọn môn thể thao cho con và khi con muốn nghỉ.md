@@ -75,6 +75,8 @@ Ngoài sân, để huấn luyện viên chỉ dẫn. Cha mẹ chỉ cần cổ v
 
 - Học võ: [[Trẻ học võ, tự vệ và rèn tính kiên trì]]
 
+- Thể dục dụng cụ: [[Trẻ học thể dục dụng cụ và nhào lộn]]
+
 ## Bài báo
 
 - [[Who Stays in Youth Sport (Zhang Meng 2022)]]
