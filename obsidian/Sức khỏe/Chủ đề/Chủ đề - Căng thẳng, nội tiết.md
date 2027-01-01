@@ -291,4 +291,5 @@ tags: [chu-de]
 - [[Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi]]: ngồi xuống trước rồi xoay chân vào; xe dừng hẳn mới đứng dậy; ngồi sau vẫn cài quai mũ
 - [[Sơn nhà, mùi sơn và dọn vào nhà mới]]: gió lùa là cách chắc nhất; chờ vài tuần mới ngủ; sơn cũ thì làm ướt rồi mới cạo
 - [[Khăn tắm, khăn mặt và dùng chung khăn]]: mỗi người một khăn, treo khô, giặt đều
+- [[Bồn cầu, nắp bồn cầu và phòng vệ sinh sạch]]: đậy nắp rồi xả, rửa tay, giữ sàn khô, không trộn nước tẩy
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

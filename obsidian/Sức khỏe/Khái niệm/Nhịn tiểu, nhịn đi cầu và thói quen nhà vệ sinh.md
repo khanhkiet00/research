@@ -59,6 +59,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Chất xơ** xem [[Chất xơ]]
 - **Ngồi xổm** xem [[Ngồi xổm, ngồi bệt và độ linh hoạt của khớp]]
 
+- **Giữ phòng vệ sinh sạch** xem [[Bồn cầu, nắp bồn cầu và phòng vệ sinh sạch]]
+
 ## Bài báo
 
 - [[Holding Urine and Bladder Infection (Jagtap 2022)]]
