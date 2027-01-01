@@ -70,6 +70,8 @@ Gạc, băng cuộn, băng cá nhân, nước muối sinh lý, kéo, găng tay, 
 - **Sơ cứu tại nhà** liên quan [[Bong gân và căng cơ]] và [[Tập khi trời nóng|say nắng]]
 - **Sơ cứu tại nhà** cần nhất khi có [[Thăng bằng và ngừa té ngã|người lớn tuổi]] và trẻ nhỏ
 
+- **Tai nạn máy khoan, máy cắt, đứt ngón tay** xem [[Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn]]
+
 ## Bài báo
 
 - [[Bystander CPR and Survival (Chen Xi 2025)]]

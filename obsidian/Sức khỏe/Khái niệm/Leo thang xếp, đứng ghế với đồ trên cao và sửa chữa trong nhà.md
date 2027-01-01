@@ -74,6 +74,8 @@ Danh sách cách leo và cách dùng dụng cụ là lời khuyên an toàn chun
 - Làm nghề trên cao: [[Sức khỏe cho thợ xây và người làm việc trên cao]]
 - Khiêng đồ: [[Bê đồ nặng và đau lưng cấp]]
 
+- **Máy khoan, máy cắt** xem [[Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn]]
+
 ## Bài báo
 
 - [[How Older People Use Ladders (Hicks 2021)]]
