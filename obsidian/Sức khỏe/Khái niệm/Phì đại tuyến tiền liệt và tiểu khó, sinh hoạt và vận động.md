@@ -65,6 +65,8 @@ Bác sĩ có thuốc giúp dễ tiểu. Vài loại làm tụt huyết áp khi �
 - **Thuốc trị phì đại** có thể gây [[Chóng mặt và tụt huyết áp khi đứng dậy]]
 - **Tiểu khó** nặng hơn khi [[Táo bón, đầy hơi và đường ruột|táo bón]]
 
+- **Mang ống tiểu ở nhà** xem [[Ống thông tiểu tại nhà, giữ sạch và sinh hoạt]]
+
 ## Bài báo
 
 - [[Prostate Guide for Family Doctors (Vasanwala 2017)]]

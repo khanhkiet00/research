@@ -358,4 +358,5 @@ tags: [chu-de]
 - [[Mổ cận bằng laser, có nên làm và chăm mắt sau mổ]]: khám lọc kỹ trước mổ, sau mổ không dụi mắt, vẫn phải soi đáy mắt.
 - [[Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn]]: trở mình đều, kê hở gót chân, ngồi cao khi ăn, chải răng mỗi ngày.
 - [[Bình xịt hen và COPD, xịt đúng cách và sống khỏe]]: thở ra hết, hít chậm, nín 10 giây, súc miệng, mang bình đi khám để được xem lại.
+- [[Ống thông tiểu tại nhà, giữ sạch và sinh hoạt]]: rửa tay, túi thấp hơn bàng quang, ống không gập, không chảy mà đau thì đi viện ngay.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
