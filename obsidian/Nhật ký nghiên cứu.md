@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Nứt khóe miệng và lưỡi bản đồ, thiếu chất, ăn uống và chăm miệng
 2. Liệt thần kinh quay, rũ cổ tay, tư thế ngủ và tập tay lại
 3. Hội chứng nhai lại, ợ thức ăn lên miệng, thở bụng và ăn uống
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Rũ bàn chân do liệt thần kinh mác, ngồi vắt chân, nẹp và tập đi
+5. U thần kinh Morton, đau mũi bàn chân, chọn giày và đi lại
+6. Bàn chân vòm cao, chọn giày, lót giày và tập cổ chân
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
