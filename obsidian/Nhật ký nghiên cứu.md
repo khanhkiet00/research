@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Viêm gan tự miễn và xơ gan mật nguyên phát, ăn uống và vận động
 2. Suy tủy xương, ăn uống an toàn và vận động nhẹ
 3. Homocystin niệu và cystinosis, ăn uống và sinh hoạt
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Cường aldosterone, ăn nhạt, kali và vận động
+5. Phù mạch di truyền, sinh hoạt, ăn uống và vận động
+6. Liệt chu kỳ do kali, ăn tinh bột, muối và vận động
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
