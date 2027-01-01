@@ -72,6 +72,8 @@ Có một dấu hiệu thì giảm nửa lịch trong 1–2 tuần, còn đau th
 
 - Khi trẻ bị máu khó đông: [[Máu khó đông ở trẻ, chơi thể thao và sinh hoạt an toàn]]
 
+- Chọn môn, khi con muốn nghỉ: [[Chọn môn thể thao cho con và khi con muốn nghỉ]]
+
 ## Bài báo
 
 - [[Youth Strength Training Safety (Faigenbaum 2009)]]

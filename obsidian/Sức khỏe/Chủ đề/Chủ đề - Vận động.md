@@ -367,4 +367,5 @@ tags: [chu-de]
 - [[Máu khó đông ở trẻ, chơi thể thao và sinh hoạt an toàn]]: vẫn vận động mỗi ngày, chọn môn ít va chạm; nghi chảy máu thì tiêm yếu tố đông máu trước.
 - [[Viêm khớp thiếu niên, tập luyện và ăn uống]]: khớp sưng, cứng buổi sáng trên 6 tuần thì khám; bệnh ổn thì tập, kể cả nhảy dây.
 - [[Trẻ gãy xương, bó bột, ăn uống và vận động khi lành]]: giữ bột khô, để ý đầu ngón, vẫn tập phần không đau
+- [[Chọn môn thể thao cho con và khi con muốn nghỉ]]: chọn môn con thấy vui, cho thử vài môn, nghỉ một môn không phải là nghỉ vận động
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

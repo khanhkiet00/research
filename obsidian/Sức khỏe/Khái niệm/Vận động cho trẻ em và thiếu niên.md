@@ -60,6 +60,8 @@ Nên thử nhiều môn thay vì tập một môn quanh năm quá sớm. Mỗi t
 - **Vận động cho trẻ em và thiếu niên** giúp [[Mỏi mắt khi dùng máy tính|đôi mắt]]
 - **Vận động cho trẻ em và thiếu niên** có thể chọn [[Đạp xe, bơi lội và nhảy dây]]
 
+- Chọn môn cho con: [[Chọn môn thể thao cho con và khi con muốn nghỉ]]
+
 ## Bài báo
 
 - [[WHO Activity Guideline for Children (Chaput 2020)]]
