@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ ăn thịt, đậu hũ và chất đạm, bao nhiêu là đủ
 2. Trẻ ăn trái cây, nước ép và sinh tố mỗi ngày
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Ăn uống cho trẻ chơi thể thao, trước và sau buổi tập
+4. Trẻ chơi bóng rổ, cầu lông và các môn dùng vợt
+5. Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
