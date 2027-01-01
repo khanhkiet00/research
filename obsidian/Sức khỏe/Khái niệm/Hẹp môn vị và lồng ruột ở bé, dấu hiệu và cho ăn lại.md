@@ -63,6 +63,8 @@ Mẹo cho bú và canh ở nhà là lời khuyên chung. Phần lớn bài chỉ
 - [[Trẻ đau bụng hay tái lại, ăn uống và khi nào cần lo]]
 - [[Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm]]
 
+- **Nôn màu xanh lá:** xem [[Ruột xoay bất thường và xoắn ruột ở trẻ, dấu hiệu và ăn lại]]
+
 ## Bài báo
 
 - [[Recovery After Pyloric Stenosis Surgery in Taiwan (Chuang 2022)]]

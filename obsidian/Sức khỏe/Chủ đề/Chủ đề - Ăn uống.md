@@ -534,6 +534,7 @@ tags: [chu-de]
 - [[Hội chứng 22q11 và galactosemia, ăn uống và lớn lên]]: 22q11 canh canxi; galactosemia bỏ mọi loại sữa động vật, kể cả loại không lactose, và bù canxi.
 - [[Kali máu cao hoặc thấp, ăn uống và vận động]]: xem thuốc và thận trước, tránh muối có kali khi bệnh thận, không tự uống viên kali.
 - [[Cường cận giáp và canxi máu cao, uống nước, ăn uống và vận động]]: uống đủ nước, không tự cắt canxi trong món ăn, soát viên bổ và thuốc ợ nóng.
+- [[Ruột xoay bất thường và xoắn ruột ở trẻ, dấu hiệu và ăn lại]]: bé nôn xanh lá là cấp cứu; sau mổ ăn lại từng ít một.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
