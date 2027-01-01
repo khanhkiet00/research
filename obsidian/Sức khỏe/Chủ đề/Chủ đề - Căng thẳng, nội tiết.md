@@ -359,4 +359,5 @@ tags: [chu-de]
 - [[Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn]]: trở mình đều, kê hở gót chân, ngồi cao khi ăn, chải răng mỗi ngày.
 - [[Bình xịt hen và COPD, xịt đúng cách và sống khỏe]]: thở ra hết, hít chậm, nín 10 giây, súc miệng, mang bình đi khám để được xem lại.
 - [[Ống thông tiểu tại nhà, giữ sạch và sinh hoạt]]: rửa tay, túi thấp hơn bàng quang, ống không gập, không chảy mà đau thì đi viện ngay.
+- [[Bong võng mạc, ruồi bay trước mắt và sinh hoạt sau mổ]]: ruồi bay mới nhiều lên, chớp sáng, màn đen che thì khám mắt trong ngày.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

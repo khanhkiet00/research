@@ -72,6 +72,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Thoái hóa điểm vàng** xem [[Thoái hóa điểm vàng, ăn uống và sống khi mắt mờ giữa]]
 
+- **Ruồi bay và bong võng mạc** xem [[Bong võng mạc, ruồi bay trước mắt và sinh hoạt sau mổ]]
+
 ## Bài báo
 
 - [[Diet and Cataracts (Falkowska 2023)]]
