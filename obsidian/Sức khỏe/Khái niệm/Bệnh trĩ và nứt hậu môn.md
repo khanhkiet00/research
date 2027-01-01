@@ -69,6 +69,8 @@ Rất hay gặp và thường đỡ sau sinh. Chất xơ, nước, ngâm ấm, n
 - **Thở khi nâng** xem [[Thở khi nâng tạ, đai lưng và phụ kiện gym]]
 - **Điện thoại** xem [[Dùng điện thoại và mạng xã hội]]
 
+- Giấy, khăn ướt và ngứa: [[Khăn ướt, khăn giấy, giấy vệ sinh và da nhạy cảm]]
+
 ## Bài báo
 
 - [[Phone on the Toilet and Hemorrhoids (Karpuzcu 2026)]]

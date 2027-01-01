@@ -275,4 +275,5 @@ tags: [chu-de]
 - [[Trẻ sáng tạo, vẽ bậy, tự bịa truyện và làm đồ từ đồ bỏ]]: tranh trên tường, truyện con bịa, hộp đồ bỏ và cách hỏi thay cho khen
 - [[Bồ hòn, bồ kết và nước rửa chén tự làm]]: rửa được nhưng chỉ ở mức vừa; hại tay nhất là ngâm nước lâu
 - [[Trẻ đi sở thú, bảo tàng và buổi cuối tuần đi chơi có học]]: hỏi câu mở, để con tự làm, chạm thú xong rửa tay
+- [[Khăn ướt, khăn giấy, giấy vệ sinh và da nhạy cảm]]: nước rồi thấm khô là đủ; ngứa dai thì bỏ khăn ướt trước
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
