@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ rửa tay, tự tắm và tập nếp vệ sinh
 2. Bữa phụ và món ăn vặt ở nhà cho trẻ, chọn gì
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Khen con, phần thưởng và bảng dán sao
+4. Ghẻ, chốc lở và da ngứa ở trẻ, chăm tại nhà
+5. Trẻ ăn đất, ăn giấy và món không phải thức ăn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
