@@ -56,6 +56,8 @@ Thấy mệt thì **lặp lại tuần đó**. Nhiều người bỏ giữa ch�
 
 - **Đau mặt ngoài gối sau vài cây số:** xem [[Hội chứng dải chậu chày, đau ngoài gối khi chạy và tập hông]]
 
+- **Chọn giày, giày carbon và khi nào thay** xem [[Giày chạy đế dày, đế carbon, khi nào nên thay và có đáng tiền không]]
+
 ## Bài báo
 
 - [[Running and Longevity (Lee 2014)]]
