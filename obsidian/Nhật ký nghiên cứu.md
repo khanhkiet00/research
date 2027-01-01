@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Viêm não Nhật Bản, tiêm ngừa và phục hồi sau bệnh
 2. Kiến ba khoang, sâu róm và phỏng rát da do côn trùng
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Bệnh phong, nhận ra sớm, chăm tay chân và sống bình thường
+4. Ong đốt, sơ cứu và khi nào là cấp cứu
+5. Nhiễm độc chì trong nhà, nguồn chì và ăn uống
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
