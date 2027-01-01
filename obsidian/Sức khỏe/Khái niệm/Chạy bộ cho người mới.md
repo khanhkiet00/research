@@ -52,6 +52,8 @@ Thấy mệt thì **lặp lại tuần đó**. Nhiều người bỏ giữa ch�
 - **Chạy bộ cho người mới** đi lên từ [[Đi bộ và ngồi ít lại]]
 - **Chạy bộ cho người mới** tốt cho [[Ăn uống và vận động khi huyết áp cao]]
 
+- Cho tuổi teen: [[Tuổi teen tập chạy bộ, sức bền và phòng chấn thương]]
+
 ## Bài báo
 
 - [[Running and Longevity (Lee 2014)]]

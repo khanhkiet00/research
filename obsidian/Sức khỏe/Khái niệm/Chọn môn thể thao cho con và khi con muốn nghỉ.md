@@ -71,6 +71,8 @@ Ngoài sân, để huấn luyện viên chỉ dẫn. Cha mẹ chỉ cần cổ v
 - Bị bắt nạt: [[Bắt nạt ở trường và sức khỏe của trẻ]]
 - Va đầu: [[Chấn động não khi chơi thể thao và quay lại tập]]
 
+- Con thích chạy bộ: [[Tuổi teen tập chạy bộ, sức bền và phòng chấn thương]]
+
 ## Bài báo
 
 - [[Who Stays in Youth Sport (Zhang Meng 2022)]]
