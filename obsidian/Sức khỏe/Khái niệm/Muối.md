@@ -12,6 +12,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - [[Đồ siêu chế biến]] thường nhiều **Muối**
 
+- Khi trẻ bị thận hư: [[Trẻ bị hội chứng thận hư, ăn nhạt và vận động]]
+
 ## Bài báo
 
 - [[Salt Consumption in Vietnam 2015-2021 (Vu Thi Hoang Lan 2025)]]: Người Việt giảm từ 9,42 xuống 8,07 g muối mỗi ngày, vẫn vượt xa mức dưới 5 g của WHO.

@@ -74,6 +74,8 @@ Khế và nước ép khế có thể gây **ngộ độc thần kinh và suy th
 - **Thuốc** xem [[Uống thuốc an toàn]]
 - **Trước khi tập** xem [[Kiểm tra trước khi tập khi có bệnh nền]]
 
+- Riêng cho trẻ thận hư: [[Trẻ bị hội chứng thận hư, ăn nhạt và vận động]]
+
 ## Bài báo
 
 - [[Plant-Based Diets and Kidneys (Kim 2024)]]
