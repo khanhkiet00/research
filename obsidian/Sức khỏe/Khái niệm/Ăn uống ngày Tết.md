@@ -78,6 +78,8 @@ Phòng gym đóng cửa thì tập ở nhà **2 buổi, mỗi buổi 15–20 ph�
 
 - Cho trẻ em: [[Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết]]
 
+- Giò thủ, thịt đông: [[Giò thủ, thịt đông và món nấu từ da, gân, sụn]]
+
 ## Bài báo
 
 - [[Preventing Holiday Weight Gain (Guerrero-Magaña 2024)]]

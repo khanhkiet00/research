@@ -473,6 +473,7 @@ tags: [chu-de]
 - [[Trẻ đòi mua đồ ở siêu thị và cách nói không]]: hẹn trước ở nhà, nói không ngắn và rõ; im lặng thường thành mua.
 - [[Trẻ giấu đồ ăn, ăn lén và nhà có nhiều bánh kẹo]]: vì sao con giấu, nói sao để con không xấu hổ, sắp lại bếp
 - [[Lá chuối, lá dong gói thức ăn so với hộp xốp và túi nilon]]: món nào gói gì, rửa và trụng lá, hộp bã mía có sạch hẳn không
+- [[Giò thủ, thịt đông và món nấu từ da, gân, sụn]]: mỡ và đạm trong giò, collagen có lên cơ không, hớt mỡ và cất lạnh
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
