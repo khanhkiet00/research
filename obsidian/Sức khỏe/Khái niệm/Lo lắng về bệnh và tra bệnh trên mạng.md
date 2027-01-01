@@ -64,6 +64,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Quảng cáo sai** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 - **Thuốc** xem [[Uống thuốc an toàn]]
 
+- **Tin đồn sức khỏe người nhà gửi** xem [[Tin đồn sức khỏe trong nhóm chat gia đình và cách kiểm lại]]
+
 ## Bài báo
 
 - [[Searching Symptoms and Health Anxiety (Schenkel 2021)]]
