@@ -63,6 +63,8 @@ Nghiên cứu nói về bưởi chùm (grapefruit). Bưởi Việt Nam ít dữ 
 - **Sau ghép tạng** cần kỹ hơn về [[Nấu ăn và bảo quản thức ăn an toàn]]
 - **Sau ghép tạng** dễ bị [[Ung thư da]]
 
+- **Gan ứ đồng (bệnh Wilson):** xem [[Bệnh Wilson, ăn uống ít đồng và sống khỏe]]
+
 ## Bài báo
 
 - [[Diets After Kidney Transplant (Cyrino 2021)]]

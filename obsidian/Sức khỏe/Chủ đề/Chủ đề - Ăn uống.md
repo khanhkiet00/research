@@ -511,6 +511,7 @@ tags: [chu-de]
 - [[Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi]]: bỏ tiết canh, sốt kèm ù tai sau ăn heo sống thì đi cấp cứu
 - [[Thủy ngân trong nhà, nhiệt kế vỡ, kem trộn và cá]]: nhiệt kế vỡ đừng hút bụi, bỏ kem trắng da lạ, cá nhỏ vẫn nên ăn
 - [[Cá nóc, cóc và hải sản có độc, nhận ra và cấp cứu]]: nấu kỹ không hết độc, tê môi sau bữa hải sản thì gọi 115
+- [[Bệnh Wilson, ăn uống ít đồng và sống khỏe]]: uống thuốc đều hơn là kiêng gắt, bỏ gan và hải sản có vỏ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

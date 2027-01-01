@@ -81,6 +81,8 @@ Tập nặng có thể làm **men gan tăng tạm** vì cơ. Nghỉ tập nặng
 
 - **Ung thư gan** xem [[Ung thư gan, ăn uống, vận động và phòng ngừa]]
 
+- **Gan ứ đồng (bệnh Wilson):** xem [[Bệnh Wilson, ăn uống ít đồng và sống khỏe]]
+
 ## Bài báo
 
 - [[Hepatitis B, Alcohol and Liver Cancer (Pathania 2026)]]
