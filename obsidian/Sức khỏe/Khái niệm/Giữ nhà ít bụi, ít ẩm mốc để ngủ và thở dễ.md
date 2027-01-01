@@ -81,6 +81,8 @@ Bớt thảm, thú bông, đồ chất dưới gầm giường. Thú bông giặ
 
 - **Chọn máy hút, cách lau từng phòng** xem [[Máy hút bụi, lau nhà và bụi trong phòng]]
 
+- **Chọn và rửa máy tạo ẩm, máy hút ẩm** xem [[Máy tạo ẩm, máy hút ẩm và độ ẩm trong nhà]]
+
 ## Bài báo
 
 - [[Damp Homes and New Asthma (Quansah 2012)]]

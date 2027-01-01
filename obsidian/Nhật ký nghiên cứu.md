@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Máy tạo ẩm, máy hút ẩm và độ ẩm trong nhà
-2. Túi chườm nóng, chăn điện và miếng dán giữ nhiệt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Túi chườm nóng, chăn điện và miếng dán giữ nhiệt
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1315,3 +1314,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Nuôi cá cảnh, hồ cá trong nhà và thư giãn]] (11 bài báo mới)
 - 01/01/2027: [[Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình]] (11 bài báo mới)
 - 01/01/2027: [[Bật lửa, diêm, đèn cầy và trẻ nghịch lửa]] (10 bài báo mới)
+- 01/01/2027: [[Máy tạo ẩm, máy hút ẩm và độ ẩm trong nhà]] (10 bài báo mới)
