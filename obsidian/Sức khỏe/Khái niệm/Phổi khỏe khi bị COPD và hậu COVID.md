@@ -83,6 +83,8 @@ Hỏi bác sĩ trước buổi đầu. Có thuốc xịt cắt cơn thì mang th
 - **Hậu COVID** xem [[Mệt mỏi kéo dài]]
 - **Tiêm ngừa** xem [[Khám sức khỏe và tiêm ngừa cho người lớn]]
 
+- **Giãn phế quản, thở oxy ở nhà** xem [[Oxy tại nhà và giãn phế quản, tập thở, vận động và ăn uống]]
+
 ## Bài báo
 
 - [[Pulmonary Rehab for COPD Overview (Arnold 2020)]]
