@@ -74,6 +74,8 @@ Nghĩ về chuyện hơn thua mỗi ngày, mất ngủ, bỏ gặp bạn, mua s�
 - [[Biết nói không, đặt giới hạn và giữ thời gian cho mình]]
 - [[Họp mặt gia đình cuối năm, dọn nhà đón Tết không kiệt sức]]
 
+- Khi con ghen với bạn: [[Trẻ ghen tị khi bạn có đồ mới và dạy con biết đủ]]
+
 ## Bài báo
 
 - [[Comparing Wealth With Friends (Wu 2025)]]

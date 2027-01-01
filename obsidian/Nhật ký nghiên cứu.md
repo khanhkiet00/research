@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ ghen tị khi bạn có đồ mới và dạy con biết đủ
-2. Trẻ đi bộ đường dài, leo núi và cắm trại cùng cha mẹ
-3. Trẻ nhạy cảm với tiếng ồn, nhãn áo và món ăn lạ miệng
-4. Trẻ hay mách và tập tự giải quyết chuyện nhỏ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ đi bộ đường dài, leo núi và cắm trại cùng cha mẹ
+2. Trẻ nhạy cảm với tiếng ồn, nhãn áo và món ăn lạ miệng
+3. Trẻ hay mách và tập tự giải quyết chuyện nhỏ
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1232,3 +1231,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ hay dỗi, nôn nóng và tập chờ đợi]] (9 bài báo mới)
 - 01/01/2027: [[Trẻ ngủ lại nhà bạn, nhà ông bà và chuẩn bị cho con]] (9 bài báo mới)
 - 01/01/2027: [[Trẻ về quê, chơi ở vườn ao và an toàn cho con]] (7 bài báo mới)
+- 01/01/2027: [[Trẻ ghen tị khi bạn có đồ mới và dạy con biết đủ]] (11 bài báo mới)

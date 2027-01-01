@@ -254,4 +254,5 @@ tags: [chu-de]
 - [[Trẻ hát, múa và chơi nhạc cùng cha mẹ ở nhà]]: hát dở vẫn được; bé vui hơn, trẻ hợp tác hơn chút, không làm con thông minh.
 - [[Trẻ nuôi thú cưng và tập chăm con vật]]: nuôi vì thương, người lớn chăm chính; nhà có bé dưới 5 tuổi tránh rùa, bò sát, gà vịt con.
 - [[Trẻ hay dỗi, nôn nóng và tập chờ đợi]]: giữ lời và cho con việc khác để làm; thử thách viên kẹo không đoán được tương lai.
+- [[Trẻ ghen tị khi bạn có đồ mới và dạy con biết đủ]]: gọi tên cơn ghen, danh sách ước, cha mẹ bớt so sánh trước mặt con.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
