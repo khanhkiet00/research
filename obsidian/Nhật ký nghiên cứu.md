@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đưa con đi nha sĩ lần đầu và trẻ sợ khám răng
 2. Trẻ hay hỏi vì sao, tò mò và cách trả lời con
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ học chào hỏi, cảm ơn và xin lỗi
+4. Trẻ tập trung khi học và chơi, bao lâu là vừa
+5. Trẻ đòi mua đồ ở siêu thị và cách nói không
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
