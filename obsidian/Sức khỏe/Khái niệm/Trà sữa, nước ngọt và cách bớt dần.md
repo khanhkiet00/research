@@ -71,6 +71,8 @@ Mức nên giữ: đường thêm vào **dưới 25 g mỗi ngày là tốt nh�
 - **Đổi thói quen** xem [[Xây thói quen tốt]]
 - **Răng** xem [[Răng miệng và ăn uống]]
 
+- Cho trẻ em: [[Trẻ uống nước ngọt, trà sữa và nước tăng lực]]
+
 ## Bài báo
 
 - [[Sugar and Calories in Boba Milk Tea (Min 2016)]]

@@ -446,6 +446,7 @@ tags: [chu-de]
 - [[Đồ ăn nhanh và quán ăn sau giờ học của tuổi teen]]: ăn nhẹ trước khi ra quán, đổi ly nước, thống nhất số lần thay vì cấm
 - [[Trẻ đói bụng trước giờ ngủ và ăn khuya]]: đói thật thì món nhỏ, lành, rồi đánh răng
 - [[Trẻ dị ứng thức ăn, ăn ở trường và đi chơi an toàn]]: chẩn đoán rõ, giấy kế hoạch cho trường, con biết từ chối
+- [[Trẻ uống nước ngọt, trà sữa và nước tăng lực]]: nước lọc mỗi ngày, trà sữa một lần mỗi tuần, không nước tăng lực
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

@@ -50,6 +50,8 @@ Một lon tăng lực 250–500 ml thường có 80–160 mg caffeine, có loạ
 - **Nước tăng lực và nước thể thao** nên thay bằng [[Uống gì mỗi ngày|nước lọc]]
 - **Nước tăng lực và nước thể thao** nguy hiểm khi pha [[Rượu bia]]
 
+- Trẻ em và tuổi teen: [[Trẻ uống nước ngọt, trà sữa và nước tăng lực]]
+
 ## Bài báo
 
 - [[Energy Drinks and the Heart (Mandato 2025)]]
