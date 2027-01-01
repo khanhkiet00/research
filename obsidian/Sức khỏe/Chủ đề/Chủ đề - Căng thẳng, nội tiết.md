@@ -337,4 +337,5 @@ tags: [chu-de]
 - [[Đau sau mổ, chăm vết mổ và những ngày đầu về nhà]]: đau phải giảm dần; tắm vòi sen sớm không thấy tăng nhiễm trùng với vết sạch; đỏ lan, mủ, sốt thì đi khám ngay.
 - [[Hiến tạng, hiến mô và nói trước với gia đình]]: hiến hay không là lựa chọn riêng; nói ý mình với ít nhất hai người nhà từ lúc còn khỏe.
 - [[Nội soi dạ dày, đại tràng, chuẩn bị ruột và sau khi soi]]: hôm trước ăn ít bã là được, chia thuốc xổ hai lần, có an thần thì 24 giờ không lái xe.
+- [[Siêu âm, khi nào cần và đọc kết quả sao cho khỏi hoảng]]: nang, nhân và polyp nhỏ rất hay gặp; hỏi bác sĩ "lành, theo dõi hay làm thêm" trước khi lo.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

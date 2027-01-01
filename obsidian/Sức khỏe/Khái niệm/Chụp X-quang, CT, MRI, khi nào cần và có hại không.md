@@ -85,6 +85,8 @@ Câu hỏi cho bác sĩ, bảng chuẩn bị và cách bớt sợ là lời khuy
 - Sợ chỗ kín → [[Sợ độ cao, sợ chỗ kín và cách tập quen dần]]
 - Sóng điện thoại khác tia X → [[Sóng điện thoại, wifi và sức khỏe, có đáng lo không]]
 
+- **Siêu âm và cách đọc kết quả** xem [[Siêu âm, khi nào cần và đọc kết quả sao cho khỏi hoảng]]
+
 ## Bài báo
 
 - [[Patients on X-ray and CT Risk, UK (Sweetman 2019)]]

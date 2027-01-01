@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Siêu âm, khi nào cần và đọc kết quả sao cho khỏi hoảng
-2. Tàu lượn, công viên nước và trò chơi cảm giác mạnh
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Tàu lượn, công viên nước và trò chơi cảm giác mạnh
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1339,3 +1338,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Kính thực tế ảo, tập luyện, giảm đau và chóng mặt]] (18 bài báo mới)
 - 01/01/2027: [[Hiến tạng, hiến mô và nói trước với gia đình]] (17 bài báo mới)
 - 01/01/2027: [[Nội soi dạ dày, đại tràng, chuẩn bị ruột và sau khi soi]] (14 bài báo mới)
+- 01/01/2027: [[Siêu âm, khi nào cần và đọc kết quả sao cho khỏi hoảng]] (14 bài báo mới)
