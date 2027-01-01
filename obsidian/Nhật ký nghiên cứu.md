@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Sụp mí mắt ở trẻ và người lớn, khi nào cần khám
 2. Gãy xương đùi, tập đi lại và ăn uống cho mau liền
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Đứt gân gót, mang giày nẹp, tập lại và trở lại thể thao
+4. Gãy xương cẳng chân, chống nạng, ngừa cứng gối và tập lại
+5. Sẹo lồi và sẹo phì đại sau mổ, sau bỏng, chăm sao cho phẳng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
