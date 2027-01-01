@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bếp gas, bếp từ và khói bếp
-2. Máy hút bụi, lau nhà và bụi trong phòng
-3. Bàn ủi, máy sấy tóc và đồ làm nóng trong nhà
-4. Xe đẩy, kệ tủ cao và đồ đạc dễ đổ khi nhà có trẻ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Máy hút bụi, lau nhà và bụi trong phòng
+2. Bàn ủi, máy sấy tóc và đồ làm nóng trong nhà
+3. Xe đẩy, kệ tủ cao và đồ đạc dễ đổ khi nhà có trẻ
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1295,3 +1294,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Máy giặt, máy sấy và an toàn khi giặt đồ]] (15 bài báo mới)
 - 01/01/2027: [[Gián, chuột, kiến trong nhà và cách trị an toàn]] (23 bài báo mới)
 - 01/01/2027: [[Nước giếng, nước mưa, bể chứa và dùng nước cho an toàn]] (14 bài báo mới)
+- 01/01/2027: [[Bếp gas hay bếp từ, chọn và dùng cho an toàn]] (15 bài báo mới)

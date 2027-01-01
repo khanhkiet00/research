@@ -82,6 +82,8 @@ Ho trên 3 tuần, ho ra máu, khó thở khi làm việc nhẹ, khò khè mỗi
 - [[Nồi chiên không dầu, lò vi sóng và cách nấu giữ chất]]
 - [[Sức khỏe cho người làm bếp, bán hàng và phục vụ]]
 
+- **Chọn bếp gas hay bếp từ** xem [[Bếp gas hay bếp từ, chọn và dùng cho an toàn]]
+
 ## Bài báo
 
 - [[Incense and Heart Deaths in Singapore (Pan 2014)]]
