@@ -280,4 +280,5 @@ tags: [chu-de]
 - [[Viên ngậm, kẹo the và xịt họng khi rát cổ]]: đỡ rát một lúc, không khỏi nhanh hơn; không cho trẻ dưới 6 tuổi
 - [[Đi tàu, ra đảo và say sóng]]: ngồi giữa hoặc phía sau, uống thuốc trước, mặc áo phao từ lúc rời bến
 - [[Trẻ sợ cắt tóc, sợ tông đơ và cắt móng tay]]: ngồi lòng, tập trước một ngày, con giơ tay là dừng
+- [[Dép lê, dép xỏ ngón và mang dép trong nhà]]: nhà có người lớn tuổi thì dép có quai sau, đế không trơn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

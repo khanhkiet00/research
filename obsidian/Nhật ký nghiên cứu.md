@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dép lê, dép xỏ ngón và mang dép trong nhà
-2. Trẻ say mê một thứ, khủng long, tàu xe và hỏi mãi một chuyện
-3. Mắc khén, hạt dổi và gia vị vùng cao
-4. Áo mưa, chạy xe máy trời mưa và đồ ướt
-5. Ngủ trên xe giường nằm, tàu đêm và chuyến đi xa
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ say mê một thứ, khủng long, tàu xe và hỏi mãi một chuyện
+2. Mắc khén, hạt dổi và gia vị vùng cao
+3. Áo mưa, chạy xe máy trời mưa và đồ ướt
+4. Ngủ trên xe giường nằm, tàu đêm và chuyến đi xa
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1268,3 +1267,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Đi tàu, ra đảo và say sóng]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ sợ cắt tóc, sợ tông đơ và cắt móng tay]] (11 bài báo mới)
 - 01/01/2027: [[Cua đồng, rạm và canh cua, ăn sao cho lành]] (11 bài báo mới)
+- 01/01/2027: [[Dép lê, dép xỏ ngón và mang dép trong nhà]] (13 bài báo mới)

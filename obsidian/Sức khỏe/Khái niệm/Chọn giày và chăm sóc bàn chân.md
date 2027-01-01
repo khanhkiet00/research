@@ -70,6 +70,8 @@ Thường đỡ dần trong vài tháng. Chưa đỡ sau 6–8 tuần thì đi k
 - **Chọn giày và chăm sóc bàn chân** giúp [[Thăng bằng và ngừa té ngã|ngừa té]]
 - **Chọn giày và chăm sóc bàn chân** liên quan [[Gút và acid uric]]
 
+- Dép đi trong nhà: [[Dép lê, dép xỏ ngón và mang dép trong nhà]]
+
 ## Bài báo
 
 - [[Running Shoes and Injury Update (Neubauer 2026)]]
