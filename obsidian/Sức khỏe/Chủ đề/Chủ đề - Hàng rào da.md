@@ -8,5 +8,6 @@ tags: [chu-de]
 - [[Rửa mặt]]: Xà phòng bánh truyền thống có tính kiềm nên lệch xa pH của da. Sữa rửa dạng syndet chỉnh được pH gần với da hơn. Vi khuẩn C. acnes vốn sống trên da khỏe, nên mục tiêu là rửa sạch nhẹ nhàng, không phải diệt khuẩn.
 - [[Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt]]: Bệnh do gen, không lây. Tắm ngâm mềm, lau vảy nhẹ, bôi kem ngay, tránh nóng và nhờ bác sĩ kiểm tra vitamin D.
 - [[Ly thượng bì bọng nước, chăm da, ăn uống và vận động]]: nhấc chứ không kéo, ăn nhiều đạm hơn, vẫn vận động.
+- [[U máu và bớt mạch máu ở bé, theo dõi và sinh hoạt]]: chụp ảnh mỗi tuần, khám trong tháng đầu nếu ở mặt hay vùng tã.
 - [[Dưỡng ẩm]]: Kem dưỡng bổ sung nước và chất béo cho lớp sừng. Chỉ một quy trình nền đơn giản cũng đã giúp da khá hơn trong nhiều thử nghiệm.
 - [[Loại da]]: “Da dầu”, “da khô”, “da nhạy cảm” phần lớn là tự cảm nhận, và chỉ khớp yếu tới vừa với số đo bằng máy. Nên dựa vào phản ứng thật của da hơn là nhãn.

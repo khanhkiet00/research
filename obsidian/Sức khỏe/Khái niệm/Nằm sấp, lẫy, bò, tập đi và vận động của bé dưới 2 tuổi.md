@@ -90,6 +90,8 @@ Chặn cầu thang, bịt ổ điện, cất **pin cúc áo, thuốc, hóa chấ
 
 - **Háng dang không đều, đi khập khiễng, cách địu và quấn** xem [[Loạn sản khớp háng ở bé, đai nẹp, địu và quấn khăn]]
 
+- **Vết đỏ lớn nhanh sau sinh** xem [[U máu và bớt mạch máu ở bé, theo dõi và sinh hoạt]]
+
 ## Bài báo
 
 - [[Tummy Time and Milestones (Carson 2022)]]
