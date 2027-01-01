@@ -63,6 +63,8 @@ Hỏi "em cần gì" thay vì "lại tới tháng à". Làm bớt việc nhà. N
 - **Mãn kinh** xem [[Ăn uống và vận động khi mãn kinh]]
 - **Thư giãn** xem [[Thư giãn và tập thở]]
 
+- **Căng đau vú trước kỳ** xem [[Đau vú và cục ở vú, khi nào khám và vận động]]
+
 ## Bài báo
 
 - [[Exercise for PMS (Pearce 2020)]]

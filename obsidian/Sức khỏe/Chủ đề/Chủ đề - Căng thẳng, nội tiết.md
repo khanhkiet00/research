@@ -377,4 +377,5 @@ tags: [chu-de]
 - [[Áp xe và rò hậu môn, vệ sinh, ăn uống và ngồi]]: sưng nóng đau cạnh hậu môn là ổ mủ, phải rạch, đừng tự uống kháng sinh chờ
 - [[Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt]]: chườm mát thay cho dụi, không tự mua thuốc nhỏ có corticoid
 - [[Viêm âm đạo, viêm vùng chậu, vệ sinh và sinh hoạt]]: chỉ rửa bên ngoài, không thụt rửa, đau bụng dưới kèm sốt thì khám ngay
+- [[Đau vú và cục ở vú, khi nào khám và vận động]]: chỉ đau thì hiếm khi là ung thư, có cục mới thì đi khám dù còn trẻ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
