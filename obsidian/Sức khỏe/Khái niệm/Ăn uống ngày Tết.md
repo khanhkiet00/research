@@ -76,6 +76,8 @@ Phòng gym đóng cửa thì tập ở nhà **2 buổi, mỗi buổi 15–20 ph�
 - **Giữ đồ ăn** xem [[Nấu ăn và bảo quản thức ăn an toàn]]
 - **Có bệnh** xem [[Ăn uống và vận động khi tiểu đường]], [[Ăn uống và vận động khi huyết áp cao]], [[Gút và acid uric]]
 
+- Cho trẻ em: [[Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết]]
+
 ## Bài báo
 
 - [[Preventing Holiday Weight Gain (Guerrero-Magaña 2024)]]

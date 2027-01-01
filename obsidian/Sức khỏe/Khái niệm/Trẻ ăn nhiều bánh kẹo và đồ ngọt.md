@@ -80,6 +80,8 @@ Chọn một kiểu, cả nhà cùng theo:
 - Mua quà vặt: [[Dạy con về tiền tiêu vặt và mua quà ăn]]
 - Hóc: [[Hóc dị vật, hóc xương và ăn cho khỏi nghẹn]]
 
+- Tiệc và ngày Tết: [[Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết]]
+
 ## Bài báo
 
 - [[Sugar and Early Tooth Decay (Echeverria 2025)]]
