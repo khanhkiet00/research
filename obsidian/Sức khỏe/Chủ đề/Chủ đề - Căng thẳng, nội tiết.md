@@ -320,4 +320,5 @@ tags: [chu-de]
 - [[Túi chườm nóng, chăn điện và miếng dán giữ nhiệt]]: ấm vừa, lót vải, 15–20 phút, không ngủ cùng; bỏng nhiệt độ thấp thường sâu.
 - [[Máy lọc không khí, có đáng mua và dùng sao cho đúng]]: HEPA giảm bụi rõ, lợi ích sức khỏe nhỏ; tránh máy ion, ozone.
 - [[Pin sạc dự phòng, pin cũ và sạc điện thoại ban đêm]]: sạc trên mặt cứng, xa gối mền; pin phồng thì bỏ ngay.
+- [[Kẹt tay vào cửa, cửa kính và góc nhọn trong nhà]]: che khe bản lề, chặn cửa, nhìn tay trước khi đóng; tụ máu dưới móng thì đi khám.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

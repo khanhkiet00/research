@@ -69,6 +69,8 @@ Các bước dọn và bảng phòng ngừa là lời khuyên chung. Mới đọ
 - **Kính vỡ, cửa kính và mảnh thủy tinh trong nhà** liên quan [[Trẻ té ngã trong nhà, cửa sổ, cầu thang và ban công]]
 - **Kính vỡ, cửa kính và mảnh thủy tinh trong nhà** liên quan [[Đi chân trần và giày đế mỏng]]
 
+- **Kẹt tay vào cửa, va góc bàn** xem [[Kẹt tay vào cửa, cửa kính và góc nhọn trong nhà]]
+
 ## Bài báo
 
 - [[Glass Doors, a Preventable Injury (Bhattacharya 2024)]]
