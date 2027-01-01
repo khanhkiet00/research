@@ -12,7 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Gãy xương cẳng chân, chống nạng, ngừa cứng gối và tập lại
 2. Sẹo lồi và sẹo phì đại sau mổ, sau bỏng, chăm sao cho phẳng
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Sau sinh mổ, đi lại, ăn uống và tập lại
+4. Vỡ xương bánh chè, nẹp gối và tập gập duỗi
+5. Hoại tử chỏm xương đùi, đi lại, rượu và tập luyện
+6. Đau bàng quang kéo dài (viêm bàng quang kẽ), ăn uống và sinh hoạt
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
