@@ -64,6 +64,8 @@ Buồn, mất ngủ, chán ăn hoặc không muốn làm gì **quá 2 tuần**. 
 - **Cãi nhau vì tiền** xem [[Tức giận, trì hoãn và cách quản lý cảm xúc]]
 - **Tiền mua viên uống** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Vé số, cá độ, cờ bạc** xem [[Vé số, cá cược và lúc nào là quá đà]]
+
 ## Bài báo
 
 - [[Financial Stress and Depression (Guan 2022)]]
