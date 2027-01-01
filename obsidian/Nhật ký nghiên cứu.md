@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Ốm nghén, ăn uống và nghỉ ngơi trong ba tháng đầu
 2. Đau tinh hoàn, khi nào cấp cứu, đồ lót và vận động
 3. Co thắt tâm vị, nuốt nghẹn, ăn uống và tư thế ngủ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Thai ngoài tử cung, hồi phục sau điều trị và vận động lại
+5. Gãy xương thuyền ở cổ tay, bó bột và tập tay lại
+6. U nang buồng trứng, khi nào cấp cứu và tập luyện
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
