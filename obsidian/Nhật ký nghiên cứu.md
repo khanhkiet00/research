@@ -14,7 +14,9 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Thoát vị hoành bẩm sinh, nuôi ăn, hô hấp và vận động
 3. Hội chứng ruột ngắn, ăn uống và sinh hoạt
 4. Bé méo đầu, dính khớp sọ, nằm sấp chơi và tư thế ngủ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Chỉ có một quả thận, uống nước, ăn uống và vận động
+6. Không có hậu môn bẩm sinh, đi cầu và lớn lên sau mổ
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
