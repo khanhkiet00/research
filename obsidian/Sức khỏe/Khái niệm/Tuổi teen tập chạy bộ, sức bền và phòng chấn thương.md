@@ -79,6 +79,8 @@ Chưa cần ở tuổi này. Con rất muốn thì bắt đầu từ 3–5 km, c
 - Chọn môn: [[Chọn môn thể thao cho con và khi con muốn nghỉ]]
 - Trời nóng: [[Trẻ chơi ngoài trời khi nắng nóng và uống nước]]
 
+- Trẻ nhỏ hơn: [[Trẻ tập chạy, chơi rượt đuổi và chạy bộ cùng cha mẹ]]
+
 ## Bài báo
 
 - [[Injuries in Teen Distance Runners (Mann 2021)]]
