@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ cắn móng tay, giật tóc và những tật nhỏ
 2. Đăng hình con lên mạng và giữ riêng tư cho con
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Cho trẻ uống thuốc đúng liều và khi con không chịu uống
+4. Trẻ ở nhà một mình lần đầu và chuẩn bị cho con
+5. Trẻ sợ cắt tóc, sợ khám răng và cách chuẩn bị
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
