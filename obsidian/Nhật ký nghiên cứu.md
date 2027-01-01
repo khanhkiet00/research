@@ -12,7 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Uống viên sắt sao cho đỡ khó chịu bụng
 2. Khuyết tật vận động, tập luyện và sinh hoạt hằng ngày
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Máy trợ thính và lãng tai ở người lớn tuổi
+4. Sinh thiết, vì sao làm và chuẩn bị ra sao
+5. Hồ sơ sức khỏe gia đình, ghi gì và cất ở đâu
+6. Bạt nhún, tập vui và tránh chấn thương
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
