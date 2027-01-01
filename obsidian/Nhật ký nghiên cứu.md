@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Con một, chơi với bạn và nếp sống trong nhà
 2. Trẻ khiếm thị hoặc khiếm thính, vận động và ăn uống
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ dị ứng thức ăn, ăn ở trường và đi chơi an toàn
+4. Trẻ uống nước ngọt, trà sữa và nước tăng lực
+5. Trẻ chơi ngoài trời khi nắng nóng và uống nước
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
