@@ -89,6 +89,8 @@ Sa sút trí tuệ giai đoạn cuối: **đút tay từ từ, ăn vì thích** 
 
 - **Trẻ teo thực quản bẩm sinh đã mổ:** xem [[Teo thực quản bẩm sinh, tập ăn và lớn lên]]
 
+- **Hay mắc nghẹn thịt, bánh mì dù còn trẻ:** xem [[Viêm thực quản tăng bạch cầu ái toan, ăn uống và nuốt dễ hơn]]
+
 ## Bài báo
 
 - [[Thickened Drinks and Hydration (Vinas 2022)]]

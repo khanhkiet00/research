@@ -535,6 +535,7 @@ tags: [chu-de]
 - [[Kali máu cao hoặc thấp, ăn uống và vận động]]: xem thuốc và thận trước, tránh muối có kali khi bệnh thận, không tự uống viên kali.
 - [[Cường cận giáp và canxi máu cao, uống nước, ăn uống và vận động]]: uống đủ nước, không tự cắt canxi trong món ăn, soát viên bổ và thuốc ợ nóng.
 - [[Ruột xoay bất thường và xoắn ruột ở trẻ, dấu hiệu và ăn lại]]: bé nôn xanh lá là cấp cứu; sau mổ ăn lại từng ít một.
+- [[Viêm thực quản tăng bạch cầu ái toan, ăn uống và nuốt dễ hơn]]: phải chan nước mới nuốt được thì đi khám, đừng tự bỏ món.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
