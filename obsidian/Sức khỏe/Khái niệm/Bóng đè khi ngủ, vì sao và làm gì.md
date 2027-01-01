@@ -57,6 +57,8 @@ Người ngủ cạnh: gọi tên và chạm nhẹ vai.
 - [[Bóng đè khi ngủ, vì sao và làm gì]] kèm buồn ngủ ban ngày xem [[Buồn ngủ ban ngày, ngủ gật và cách tỉnh táo lại]]
 - [[Bóng đè khi ngủ, vì sao và làm gì]] khi hoảng xem [[Cơn hoảng loạn, xử trí lúc lên cơn và cách bớt tái lại]]
 
+- Giật mình, hụt chân lúc thiu thiu: [[Giật mình khi sắp ngủ và cảm giác hụt chân]]
+
 ## Bài báo
 
 - [[Sleep Paralysis Worldwide (Hefnawy 2024)]]

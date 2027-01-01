@@ -65,6 +65,8 @@ Thiếu sắt: thịt đỏ, gan (không khi mang thai), huyết, đậu, rau xa
 - **Trước khi ngủ** xem [[Thói quen buổi tối trước khi ngủ]]
 - **Cục máu đông** xem [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi]]
 
+- Giật mình đầu giấc, tiếng nổ trong đầu: [[Giật mình khi sắp ngủ và cảm giác hụt chân]]
+
 ## Bài báo
 
 - [[Restless Legs Treatment Changes (Mogavero 2026)]]
