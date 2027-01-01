@@ -11,7 +11,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Hiến tạng, hiến mô và nói trước với gia đình
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Nội soi dạ dày, đại tràng, chuẩn bị ruột và sau khi soi
+3. Siêu âm, khi nào cần và đọc kết quả sao cho khỏi hoảng
+4. Tàu lượn, công viên nước và trò chơi cảm giác mạnh
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
