@@ -84,6 +84,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Đĩa lót chậu cây và bình hoa:** xem [[Chậu cây, đất trồng và làm vườn ban công]]
 
+- **Đi rừng, sốt rét** xem [[Sốt rét, ngủ mùng, đi rừng và hồi phục]]
+
 ## Bài báo
 
 - [[Picaridin and DEET in Cambodia (Van Roey 2014)]]

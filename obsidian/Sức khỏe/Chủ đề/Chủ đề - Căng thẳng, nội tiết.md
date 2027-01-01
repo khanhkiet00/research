@@ -378,4 +378,5 @@ tags: [chu-de]
 - [[Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt]]: chườm mát thay cho dụi, không tự mua thuốc nhỏ có corticoid
 - [[Viêm âm đạo, viêm vùng chậu, vệ sinh và sinh hoạt]]: chỉ rửa bên ngoài, không thụt rửa, đau bụng dưới kèm sốt thì khám ngay
 - [[Đau vú và cục ở vú, khi nào khám và vận động]]: chỉ đau thì hiếm khi là ung thư, có cục mới thì đi khám dù còn trẻ
+- [[Sốt rét, ngủ mùng, đi rừng và hồi phục]]: sốt sau khi đi rừng thì thử máu ngay, ngủ mùng lành và về chỗ ngủ trước khi trời tối
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
