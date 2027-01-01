@@ -468,4 +468,5 @@ tags: [chu-de]
 - [[Lùn do loạn sản sụn, vận động, cân nặng và sinh hoạt]]: Bơi, đạp xe, đi bộ chia đoạn. Tránh đánh đầu, nhào lộn, bạt nhún, va chạm. Không chống bé ngồi trước khi bé tự ngồi được.
 - [[Hội chứng Klinefelter, vận động, giữ xương và học tập]]: Nam có thêm một nhiễm sắc thể X. Sức bền hay kém nên tập từ ít, thêm tập cơ 2 tới 3 buổi, đo xương và vitamin D.
 - [[Liệt đám rối cánh tay ở bé sơ sinh, tập tay và chơi]]: tập nhẹ mỗi lần thay tã, khám chuyên khoa nếu 1 tháng tay còn yếu.
+- [[Dính ngón, thừa ngón và khuyết chi, tập tay và tự lập]]: tách ngón dính thường lúc 12–18 tháng, sớm hơn nếu hai ngón dài khác nhau; tay giả là lựa chọn theo việc, không bắt buộc.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

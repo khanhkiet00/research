@@ -85,6 +85,8 @@ Chăm da, bảng bài tập và phần ở nhà là lời khuyên chung, **chư�
 - Giữ chân còn lại khi tiểu đường → [[Ăn uống và vận động khi tiểu đường]]
 - Tập bài được giao → [[Vật lý trị liệu và tập đúng bài được giao ở nhà]]
 
+- **Dính ngón, thừa ngón, khuyết chi bẩm sinh:** xem [[Dính ngón, thừa ngón và khuyết chi, tập tay và tự lập]]
+
 ## Bài báo
 
 - [[Strength Training After Leg Amputation (Rosario 2023)]]

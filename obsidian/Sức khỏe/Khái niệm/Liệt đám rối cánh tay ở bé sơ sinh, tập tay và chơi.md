@@ -59,6 +59,8 @@ Cho bé thử nhiều môn rồi tự tìm cách làm. Người lớn từng b�
 - Chơi và vận động theo tuổi: [[Nằm sấp, lẫy, bò, tập đi và vận động của bé dưới 2 tuổi]]
 - Tập hai tay, giữ tay lành cũng dùng ở: [[Trẻ bại não, tập vận động và ăn uống]]
 
+- **Dính ngón, thừa ngón, khuyết chi bẩm sinh:** xem [[Dính ngón, thừa ngón và khuyết chi, tập tay và tự lập]]
+
 ## Bài báo
 
 - [[Child Brachial Plexus Palsy Rehab Case (Frade 2022)]]
