@@ -55,6 +55,8 @@ Nhà chỉ có một phòng thì một góc hay một tấm nệm riêng cũng l
 
 - Món ôm quen: [[Thú nhồi bông, chăn quen và giấc ngủ của bé]]
 
+- Khi con lo nhiều chuyện khác nữa: [[Trẻ hay lo, hay sợ và cách cha mẹ đỡ con]]
+
 ## Bài báo
 
 - [[Book and Games for Fear of the Dark (Orgilés 2026)]]
