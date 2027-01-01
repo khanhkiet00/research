@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Ly thượng bì bọng nước, chăm da, ăn uống và vận động
 3. U máu và bớt mạch máu ở bé, theo dõi và sinh hoạt
 4. Liệt dây thanh, nuốt an toàn và tập giọng
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Xơ cứng củ, sinh hoạt, da và học tập
+6. Hở thành bụng bẩm sinh, nuôi ăn và lớn lên
+7. Dính ngón, thừa ngón và khuyết chi, tập tay và tự lập
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
