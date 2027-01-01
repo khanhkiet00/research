@@ -303,4 +303,5 @@ tags: [chu-de]
 - [[Nhà mái tôn, nhà nóng và cách làm mát ít tốn điện]]: che nắng bên ngoài và sơn mái sáng màu trước, mở cửa hai phía ban đêm, rồi mới tới máy lạnh
 - [[Bình nóng lạnh, máy nước nóng và tắm an toàn]]: máy gas không đặt trong phòng tắm, bình điện phải có nối đất, thử nước bằng khuỷu tay
 - [[Nước xả vải, xà phòng giặt và da nhạy cảm]]: da hay ngứa thì bỏ hương thơm, bớt bột giặt, xả kỹ trong 2 tuần rồi xét lại
+- [[Khăn quàng, váy dài, dây áo và vật dễ cuốn vào xe máy]]: khăn, vạt váy, quai túi và chân con đều phải gọn trước khi xe lăn bánh
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -64,6 +64,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - Trời mưa: [[Áo mưa, chạy xe máy trời mưa và đồ ướt]]
 
+- Khăn, váy dài, dây áo: [[Khăn quàng, váy dài, dây áo và vật dễ cuốn vào xe máy]]
+
 ## Bài báo
 
 - [[Child Helmet Campaign in Vietnam (Nhan 2017)]]

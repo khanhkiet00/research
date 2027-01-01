@@ -71,6 +71,8 @@ Cách chọn áo, mẹo chạy xe và danh sách trước khi đi là lời khuy
 - Lạnh: [[Tập khi trời lạnh và hạ thân nhiệt]]
 - Cảm: [[Phòng cảm lạnh và viêm họng khi đổi mùa]]
 
+- **Khăn, váy chống nắng, dây áo** xem [[Khăn quàng, váy dài, dây áo và vật dễ cuốn vào xe máy]]
+
 ## Bài báo
 
 - [[Scarf Injuries in Northern India (Singh 2017)]]

@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Khăn quàng, váy dài, dây áo và vật dễ cuốn vào xe máy
-2. Rửa xe, vá xe và dừng xe bên đường cho an toàn
-3. Máy rửa chén, có đáng mua và dùng sao cho sạch
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Rửa xe, vá xe và dừng xe bên đường cho an toàn
+2. Máy rửa chén, có đáng mua và dùng sao cho sạch
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1301,3 +1300,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Nhà mái tôn, nhà nóng và cách làm mát ít tốn điện]] (14 bài báo mới)
 - 01/01/2027: [[Bình nóng lạnh, máy nước nóng và tắm an toàn]] (13 bài báo mới)
 - 01/01/2027: [[Nước xả vải, xà phòng giặt và da nhạy cảm]] (14 bài báo mới)
+- 01/01/2027: [[Khăn quàng, váy dài, dây áo và vật dễ cuốn vào xe máy]] (11 bài báo mới)
