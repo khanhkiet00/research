@@ -87,6 +87,8 @@ Báo cô giáo: cho con **ra lớp sớm vài phút**, có bạn xách cặp, mi
 
 [[Tập lại sau bó bột và teo cơ]] · [[Trẻ té ngã trong nhà, cửa sổ, cầu thang và ban công]] · [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]] · [[Sơ cứu tại nhà]] · [[Vận động cho trẻ em và thiếu niên]] · [[Canxi từ món Việt không cần sữa]] · [[Táo bón ở trẻ nhỏ, ăn uống và thói quen đi vệ sinh]] · [[Trẻ em tập tạ và chơi thể thao năng khiếu]] · [[Tập xe đạp cho trẻ và đi xe đạp an toàn]] · [[Nhún trên bạt lò xo và tập đi kiểu thú (animal flow)]]
 
+- **Gãy xương đòn** xem [[Gãy xương đòn, đeo đai và tập lại vai]]
+
 ## Bài báo
 
 - [[Skin Problems Under Casts in Children (Callahan 2026)]]
