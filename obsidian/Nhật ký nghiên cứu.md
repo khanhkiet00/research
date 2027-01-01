@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ sợ sai, sợ điểm kém và cầu toàn
 2. Trẻ chơi cát, tắm biển và ngày đi biển cùng con
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ kết bạn, giữ bạn và khi con không có bạn chơi
+4. Trẻ hay quên đồ và tập nhớ việc của mình
+5. Trẻ đi xe buýt, xe đưa đón tới trường an toàn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
