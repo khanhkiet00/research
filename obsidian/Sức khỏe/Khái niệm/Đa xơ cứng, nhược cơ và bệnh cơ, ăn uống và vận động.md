@@ -83,6 +83,8 @@ Hỏi bác sĩ về vắc xin cúm và phế cầu, và loại vắc xin sống 
 
 - **Yếu hai chân tăng nhanh trong vài ngày:** xem [[Hội chứng Guillain-Barré, tập lại sau liệt]]
 
+- **Xơ cứng teo cơ (ALS)** xem [[Xơ cứng teo cơ (ALS), ăn uống, thở và tập nhẹ]]
+
 ## Bài báo
 
 - [[Exercise Safety in Multiple Sclerosis (Learmonth 2023)]]

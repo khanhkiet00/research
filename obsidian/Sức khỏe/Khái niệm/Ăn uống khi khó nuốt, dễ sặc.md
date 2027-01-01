@@ -81,6 +81,8 @@ Sa sút trí tuệ giai đoạn cuối: **đút tay từ từ, ăn vì thích** 
 
 - **Ung thư thực quản** xem [[Ung thư thực quản, ăn nuốt và hồi phục]]
 
+- **Xơ cứng teo cơ** xem [[Xơ cứng teo cơ (ALS), ăn uống, thở và tập nhẹ]]
+
 ## Bài báo
 
 - [[Thickened Drinks and Hydration (Vinas 2022)]]
