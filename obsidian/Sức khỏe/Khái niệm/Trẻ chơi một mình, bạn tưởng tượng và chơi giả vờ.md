@@ -73,6 +73,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]].
 - Sợ hãi: [[Trẻ sợ bóng tối, sợ ma và tập ngủ riêng]]
 - Người lớn: [[Đi chơi, đi ăn một mình và tận hưởng thời gian riêng]]
 
+- Khi con kêu chán: [[Trẻ buồn chán, chơi tự do và để con tự nghĩ trò]]
+
 ## Bài báo
 
 - [[Imaginary Friends and Real Friends (Davis 2014)]]
