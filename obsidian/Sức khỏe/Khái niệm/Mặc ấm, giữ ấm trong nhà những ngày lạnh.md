@@ -71,6 +71,8 @@ Người già sống một mình là người dễ gặp nguy nhất. Rét đậ
 
 - **Ngón tay trắng bệch khi lạnh:** xem [[Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động]]
 
+- **Dấu hiệu và cách xử trí khi nghi ngộ độc khí than:** xem [[Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà]]
+
 ## Bài báo
 
 - [[Cold Homes in England (Shiue 2016)]]

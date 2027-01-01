@@ -414,4 +414,5 @@ tags: [chu-de]
 - [[Không có hậu môn bẩm sinh, đi cầu và lớn lên sau mổ]]: són vì táo bón và són vì cơ yếu cần cách ăn ngược nhau; đi cầu theo giờ, không tự mua thuốc làm mềm phân.
 - [[Hội chứng X dễ gãy, học tập, sinh hoạt và vận động]]: lịch bằng hình, lời ngắn, xem sách tranh mỗi tối; cả nhà nên được tư vấn di truyền.
 - [[Hội chứng Rett và Angelman, ăn uống, ngủ và vận động]]: ăn an toàn, giờ ngủ đều, vận động từng lúc ngắn và chờ con trả lời bằng mắt.
+- [[Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà]]: không đốt than trong phòng; cả nhà cùng đau đầu thì ra ngoài ngay và đi viện.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
