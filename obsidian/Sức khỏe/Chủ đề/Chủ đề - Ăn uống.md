@@ -516,6 +516,7 @@ tags: [chu-de]
 - [[Thận đa nang di truyền, uống nước, ăn uống và vận động]]: ăn nhạt, giữ huyết áp và vòng eo, uống đủ nước chứ không cần thật nhiều
 - [[Hội chứng Sjögren, khô mắt khô miệng, ăn uống và mệt mỏi]]: giữ răng và độ ẩm quan trọng hơn viên bổ, gom đồ ngọt vào bữa chính.
 - [[Xơ nang, ăn đủ năng lượng, tập thở và vận động]]: ăn đủ kèm men tụy, thêm muối khi nóng theo lời dặn, thông đờm mỗi ngày.
+- [[Bệnh Behçet, loét miệng, ăn uống và mệt mỏi]]: chưa món nào được chứng minh gây loét; giữ miệng sạch, bỏ thuốc lá, mắt đỏ đau thì khám ngay.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

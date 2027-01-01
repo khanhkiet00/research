@@ -56,6 +56,8 @@ Tập bình thường được. Khi đau không ăn đủ thì giảm nhẹ bu�
 
 [[Vitamin tổng hợp và vitamin B12]] · [[Thiếu máu và thiếu sắt]] · [[Kẽm, omega-3, probiotic]] · [[Răng miệng và ăn uống]] · [[Căng thẳng]] · [[Ăn cay, đồ nướng và thịt chế biến]] · [[Khô mắt và khô miệng]] · [[Ăn uống khi trị ung thư]] · [[Ăn uống và vận động khi viêm loét đại tràng, Crohn]] · [[Bỏ thuốc lá]]
 
+- **Loét miệng tái lại kèm loét vùng kín hoặc mắt đỏ đau** xem [[Bệnh Behçet, loét miệng, ăn uống và mệt mỏi]]
+
 ## Bài báo
 
 - [[Mouth Ulcers and Systemic Disease (Elias 2022)]]
