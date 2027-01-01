@@ -407,4 +407,5 @@ tags: [chu-de]
 - [[Oxy tại nhà và giãn phế quản, tập thở, vận động và ăn uống]]: tống đàm mỗi ngày, đi bộ, giữ cân, không có lửa gần oxy.
 - [[Gãy xương hông ở người lớn tuổi, tập đi lại và ăn để hồi phục]]: dậy trong 1–2 ngày, ăn đủ đạm, tập đều nhiều tháng, chữa loãng xương.
 - [[Rách gân chóp xoay vai, tập hồi phục và sinh hoạt]]: rách một phần thì tập 12 tuần trước, té mà không giơ tay được thì khám trong vài ngày.
+- [[Bàn chân tiểu đường, chăm vết loét và đi lại an toàn]]: xem chân mỗi tối, không đi chân đất, có vết hở thì khám trong 24 giờ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

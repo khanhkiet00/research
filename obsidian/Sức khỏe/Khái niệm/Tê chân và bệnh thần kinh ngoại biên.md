@@ -64,6 +64,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 [[Ăn uống và vận động khi tiểu đường]] · [[Vitamin tổng hợp và vitamin B12]] · [[Rượu bia]] · [[Chọn giày và chăm sóc bàn chân]] · [[Thăng bằng và ngừa té ngã]] · [[Chân không yên và giật chân khi ngủ]] · [[Lạnh tay chân và tuần hoàn kém]] · [[Ăn chay đủ chất]]
 
+- **Chăm chân và vết loét** xem [[Bàn chân tiểu đường, chăm vết loét và đi lại an toàn]]
+
 ## Bài báo
 
 - [[Diagnosis of Peripheral Neuropathy (Lehmann 2020)]]
