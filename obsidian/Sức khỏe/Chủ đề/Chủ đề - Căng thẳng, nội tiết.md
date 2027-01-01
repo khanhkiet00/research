@@ -233,4 +233,5 @@ tags: [chu-de]
 - [[Trẻ được nhận nuôi, ăn ngủ và gắn bó với gia đình mới]]: ăn đúng giờ, ngủ giống nhau, có người đáp lại; nói thật với con từ sớm
 - [[Trẻ nói hai thứ tiếng và học ngoại ngữ sớm]]: không gây chậm nói, cần người đáp lại chứ không chỉ video
 - [[Trẻ đeo kính, chịu đeo và chơi thể thao khi đeo kính]]: kính cấn, tuột thì sửa gọng trước khi nhắc con
+- [[Chấy rận, tóc và chăm da đầu cho trẻ]]: chải tóc ướt, bôi thuốc hai lần, con vẫn đi học
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

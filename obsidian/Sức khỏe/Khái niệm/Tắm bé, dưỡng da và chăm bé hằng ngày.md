@@ -67,6 +67,8 @@ Quy tắc: **thấy mặt, hôn được trán, cằm không gập vào ngực, 
 - **Chăm bé** đi cùng [[Bé khóc dạ đề, mọc răng và hăm tã]] và [[Ngủ khi có con nhỏ và ngủ chung giường]]
 - **Chăm bé** nằm trong [[Lần đầu làm cha mẹ, chăm con và chăm mình]]
 
+- Chấy, tóc, da đầu: [[Chấy rận, tóc và chăm da đầu cho trẻ]]
+
 ## Bài báo
 
 - [[Bathtub Drownings in Texas (Johnson 2025)]]
