@@ -65,6 +65,8 @@ Hát karaoke gia đình, sáo trúc, đàn cũ, thư viện, nhà văn hóa phư
 
 - Học múa, nhảy: [[Trẻ học múa, ballet và nhảy hiện đại]]
 
+- Hát múa thoải mái ở nhà: [[Trẻ hát, múa và chơi nhạc cùng cha mẹ ở nhà]]
+
 ## Bài báo
 
 - [[Does Chess Make You Smarter (Sala 2017)]]
