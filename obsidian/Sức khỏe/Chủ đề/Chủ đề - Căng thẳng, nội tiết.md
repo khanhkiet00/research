@@ -268,4 +268,5 @@ tags: [chu-de]
 - [[Trẻ nói quá to, la hét và tập nói vừa đủ nghe]]: xem tai trước, bớt ồn trong nhà, chơi trò to nhỏ.
 - [[Trẻ thích sưu tầm, chơi thẻ bài và đồ chơi hộp mù]]: sưu tầm lành khác mua may rủi chỗ nào, luật tiền cho con
 - [[Trẻ sợ gội đầu, sợ nước và giờ tắm vui]]: tìm đúng chỗ con sợ, thang quen nước bảy nấc, an toàn khi tắm
+- [[Trẻ lấy đồ của người khác và dạy con trả lại]]: sáu bước khi vừa phát hiện, tìm lý do, khi nào đáng lo
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

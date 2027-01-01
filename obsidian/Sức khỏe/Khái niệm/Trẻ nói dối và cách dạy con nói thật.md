@@ -57,6 +57,8 @@ Nói dối gần như mỗi ngày, kèm lấy đồ, đánh bạn, trốn học,
 - Đọc truyện: [[Đọc sách cho con nghe và chơi cùng con mỗi ngày]]
 - Bí mật và tự bảo vệ: [[Dạy trẻ về cơ thể, vùng riêng tư và cách tự bảo vệ]]
 
+- Con lấy đồ rồi chối: [[Trẻ lấy đồ của người khác và dạy con trả lại]]
+
 ## Bài báo
 
 - [[First Lies at Age Two and Three (Evans 2013)]]
