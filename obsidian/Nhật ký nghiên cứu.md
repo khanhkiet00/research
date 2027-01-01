@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Khăn ướt, khăn giấy, giấy vệ sinh và da nhạy cảm
 2. Tăm xỉa răng, chỉ nha khoa và kẽ răng hay giắt đồ ăn
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Viên ngậm, kẹo the và xịt họng khi rát cổ
+4. Đi tàu, ra đảo và say sóng
+5. Trẻ sợ cắt tóc, gội đầu và cắt móng tay
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
