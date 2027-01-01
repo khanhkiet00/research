@@ -68,6 +68,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Mổ đục thủy tinh thể** xem [[Đục thủy tinh thể, khi nào mổ và chăm mắt sau mổ]]
 
+- **Đã bị tăng nhãn áp** xem [[Tăng nhãn áp (cườm nước), nhỏ thuốc đều và tập luyện sao cho an toàn]]
+
 ## Bài báo
 
 - [[Diet and Cataracts (Falkowska 2023)]]
