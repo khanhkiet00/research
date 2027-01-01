@@ -64,6 +64,8 @@ Trẻ bỏ ăn, bỏ ngủ, bỏ học hay bỏ bạn vì máy, nổi giận d�
 
 - Con hay so dáng với người trên mạng: [[Tuổi teen, ngoại hình và so sánh cơ thể trên mạng]]
 
+- Cha mẹ đăng hình con: [[Đăng hình con lên mạng và giữ riêng tư cho con]]
+
 ## Bài báo
 
 - [[Smartphone Ownership at Age 12 (Barzilay 2026)]]
