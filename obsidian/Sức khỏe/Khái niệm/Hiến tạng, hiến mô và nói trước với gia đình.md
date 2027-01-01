@@ -66,6 +66,8 @@ Phần hiểu nhầm, cách nói chuyện và chăm sóc người hiến là ki�
 - Người nhận ghép sống ra sao → [[Ăn uống và vận động sau ghép thận, ghép gan]]
 - Tránh bị dụ tiền → [[Lừa đảo qua điện thoại, giữ tiền và giữ bình tĩnh]]
 
+- **Sống với một quả thận:** xem [[Chỉ có một quả thận, uống nước, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[What Raises Organ Donation, US Review (Chowdhury 2026)]]

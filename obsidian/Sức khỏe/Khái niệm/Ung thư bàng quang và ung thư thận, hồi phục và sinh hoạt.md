@@ -73,6 +73,8 @@ Cách chăm túi, mốc thời gian, lời dặn về thuốc và mức tập l�
 - Trước mổ: [[Chuẩn bị cơ thể trước khi mổ, tập thở, đi bộ và ăn đủ đạm]]
 - Khi chữa ung thư: [[Vận động khi trị ung thư và sau mổ]]
 
+- **Sống với một quả thận:** xem [[Chỉ có một quả thận, uống nước, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Two Weeks of Prep Before Bladder Removal (Jensen 2019)]]

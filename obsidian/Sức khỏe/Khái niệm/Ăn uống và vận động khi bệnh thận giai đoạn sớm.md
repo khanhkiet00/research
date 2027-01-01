@@ -78,6 +78,8 @@ Khế và nước ép khế có thể gây **ngộ độc thần kinh và suy th
 
 - **Thận nhiều nang, có người nhà bị:** xem [[Thận đa nang di truyền, uống nước, ăn uống và vận động]]
 
+- **Sống với một quả thận:** xem [[Chỉ có một quả thận, uống nước, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Plant-Based Diets and Kidneys (Kim 2024)]]
