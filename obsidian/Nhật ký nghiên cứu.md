@@ -11,7 +11,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Tin đồn sức khỏe trong nhóm chat gia đình và cách kiểm lại
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Đau sau mổ, chăm vết mổ và những ngày đầu về nhà
+3. Kính thực tế ảo, tập luyện, giảm đau và chóng mặt
+4. Hiến tạng, hiến mô và nói trước với gia đình
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
