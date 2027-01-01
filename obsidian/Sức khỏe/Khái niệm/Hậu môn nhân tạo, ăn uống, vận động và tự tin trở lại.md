@@ -102,6 +102,8 @@ Bảng ăn, số kg, mốc tập và cách chăm túi là lời khuyên chung th
 - Ung thư đại tràng → [[Polyp và phòng ung thư đại tràng]] và [[Vận động khi trị ung thư và sau mổ]]
 - Thoát vị → [[Thoát vị bẹn, thoát vị rốn, tập luyện và sinh hoạt]]
 
+- **Ruột non bị cắt ngắn:** xem [[Hội chứng ruột ngắn, ăn uống và sinh hoạt]]
+
 ## Bài báo
 
 - [[Eating With a High-Output Ileostomy (Wang 2025)]]

@@ -78,6 +78,8 @@ Tập giúp khỏe, bớt mệt và **không làm bệnh nặng hơn** trong cá
 - **Thiếu sắt** xem [[Thiếu máu và thiếu sắt]]
 - **Bệnh tự miễn** xem [[Vảy nến, bệnh tự miễn, ăn uống và vận động]]
 
+- **Ruột non bị cắt ngắn:** xem [[Hội chứng ruột ngắn, ăn uống và sinh hoạt]]
+
 ## Bài báo
 
 - [[Diet Guideline for Bowel Inflammation (Lomer 2022)]]

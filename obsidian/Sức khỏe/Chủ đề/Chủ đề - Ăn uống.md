@@ -525,6 +525,7 @@ tags: [chu-de]
 - [[Hội chứng Prader-Willi, ăn uống, vận động và giữ cân]]: Cơn đói do não, không phải hư. Giờ ăn cố định, chia phần trước, cất kín đồ ăn. Nôn hoặc bỏ ăn là đi cấp cứu.
 - [[Hở thành bụng bẩm sinh, nuôi ăn và lớn lên]]: sữa mẹ trước, tăng từng chút; đã mổ mà nôn dịch xanh thì đi cấp cứu ngay.
 - [[Teo thực quản bẩm sinh, tập ăn và lớn lên]]: miếng nhỏ, mềm, có nước; tự nhiên kẹt nhiều hơn thì đi kiểm tra chỗ nối có hẹp không.
+- [[Hội chứng ruột ngắn, ăn uống và sinh hoạt]]: bữa nhỏ, nhai kỹ, uống cách bữa; không còn đại tràng thì dung dịch bù nước hơn nước lọc; có ống truyền mà sốt 38 độ là cấp cứu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

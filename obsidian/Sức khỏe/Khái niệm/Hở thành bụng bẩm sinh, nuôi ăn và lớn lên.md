@@ -58,6 +58,8 @@ Bảng nuôi ăn, phần băng, vận động và sơ cứu có nhiều chỗ l�
 - [[Pha sữa công thức, trữ sữa mẹ và vệ sinh bình]]
 - [[Ăn uống và vận động khi cho con bú]]
 
+- **Ruột non bị cắt ngắn:** xem [[Hội chứng ruột ngắn, ăn uống và sinh hoạt]]
+
 ## Bài báo
 
 - [[Gastroschisis Newborn Care Review (Bhat 2020)]]
