@@ -93,6 +93,8 @@ Con hay ngã, chậm đi, sợ cầu thang: xin **khám thăng bằng**, không 
 - Bơi: [[Bơi, tắm biển và an toàn dưới nước]]
 - Nếp ngủ: [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]
 
+- **Trẻ bạch tạng, chói mắt và nhìn kém** xem [[Bạch tạng, che nắng, mắt và sinh hoạt]]
+
 ## Bài báo
 
 - [[Testing Motor Skills in Children With Low Vision (Bakke 2019)]]
