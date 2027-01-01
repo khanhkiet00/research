@@ -374,4 +374,5 @@ tags: [chu-de]
 - [[Thai ngoài tử cung, hồi phục sau điều trị và vận động lại]]: trễ kinh mà đau bụng, đau đầu vai hay choáng thì gọi 115
 - [[U nang buồng trứng, khi nào cấp cứu và tập luyện]]: nang nhỏ thường tự hết; đau một bên đột ngột kèm nôn thì đi cấp cứu
 - [[Quai bị, ăn uống, nghỉ ngơi và khi nào đi viện]]: nghỉ ít nhất 5 ngày từ lúc sưng, để ý đau đầu cổ cứng, tinh hoàn và tai
+- [[Áp xe và rò hậu môn, vệ sinh, ăn uống và ngồi]]: sưng nóng đau cạnh hậu môn là ổ mủ, phải rạch, đừng tự uống kháng sinh chờ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

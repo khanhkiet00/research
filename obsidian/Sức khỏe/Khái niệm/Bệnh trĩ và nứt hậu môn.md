@@ -71,6 +71,8 @@ Rất hay gặp và thường đỡ sau sinh. Chất xơ, nước, ngâm ấm, n
 
 - Giấy, khăn ướt và ngứa: [[Khăn ướt, khăn giấy, giấy vệ sinh và da nhạy cảm]]
 
+- **Cục sưng nóng đau, chảy mủ** xem [[Áp xe và rò hậu môn, vệ sinh, ăn uống và ngồi]]
+
 ## Bài báo
 
 - [[Phone on the Toilet and Hemorrhoids (Karpuzcu 2026)]]
