@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hội chứng 22q11 và galactosemia, ăn uống và lớn lên
-2. Sống với trái tim một thất sau mổ Fontan, tập và ăn uống
-3. Bệnh ty thể, ăn uống, nghỉ ngơi và tập vừa sức
-4. Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Sống với trái tim một thất sau mổ Fontan, tập và ăn uống
+2. Bệnh ty thể, ăn uống, nghỉ ngơi và tập vừa sức
+3. Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1553,3 +1552,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Hẹp môn vị và lồng ruột ở bé, dấu hiệu và cho ăn lại]] (19 bài báo mới)
 - 02/01/2027: [[Trượt chỏm xương đùi ở tuổi dậy thì, cân nặng và vận động lại]] (20 bài báo mới)
 - 02/01/2027: [[Cứng đa khớp bẩm sinh, tập khớp, đi lại và tự chăm sóc]] (15 bài báo mới)
+- 02/01/2027: [[Hội chứng 22q11 và galactosemia, ăn uống và lớn lên]] (23 bài báo mới)

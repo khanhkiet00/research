@@ -61,6 +61,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 [[Hội chứng ruột kích thích]] · [[Đường và sữa]] · [[Trứng, sữa và thịt đỏ]] · [[Sữa chua và đồ lên men]] · [[Táo bón, đầy hơi và đường ruột]] · [[Thiếu máu và thiếu sắt]] · [[Cơm, bún, phở và khoai]] · [[Ăn uống khi tập gym]]
 
+- **Galactosemia là bệnh khác, sữa không lactose cũng không dùng được:** xem [[Hội chứng 22q11 và galactosemia, ăn uống và lớn lên]]
+
 ## Bài báo
 
 - [[Lactose Malabsorption Update (Misselwitz 2019)]]

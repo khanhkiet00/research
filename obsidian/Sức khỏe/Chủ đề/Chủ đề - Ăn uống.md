@@ -531,6 +531,7 @@ tags: [chu-de]
 - [[Hội chứng Williams, ăn uống, học tập và vận động]]: đo canxi máu rồi mới kiêng hay bổ sung; báo bệnh trước mọi lần gây mê.
 - [[Viêm ruột hoại tử ở bé sinh non, sữa mẹ và ăn uống sau này]]: sữa người bảo vệ ruột bé non, và những lần khám cần nhớ sau khi về nhà.
 - [[Hẹp môn vị và lồng ruột ở bé, dấu hiệu và cho ăn lại]]: nôn vọt vẫn đói, khóc thét từng cơn là phải đi viện; cách cho bú lại sau đó.
+- [[Hội chứng 22q11 và galactosemia, ăn uống và lớn lên]]: 22q11 canh canxi; galactosemia bỏ mọi loại sữa động vật, kể cả loại không lactose, và bù canxi.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
