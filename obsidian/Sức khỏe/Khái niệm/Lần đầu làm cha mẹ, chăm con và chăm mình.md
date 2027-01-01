@@ -70,6 +70,8 @@ Bé khóc nhiều nhất khoảng **tuần thứ 5–6**, rồi giảm dần t�
 - **Tiêm ngừa** xem [[Ho gà, bạch hầu, viêm phổi và tiêm ngừa cho gia đình]]
 - **Tiền** xem [[Tiền bạc, lo tài chính và sức khỏe]]
 
+- Sinh đôi: [[Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ]]
+
 ## Bài báo
 
 - [[Becoming a Parent, Weight and Activity (Corder 2020)]]

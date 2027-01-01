@@ -77,6 +77,8 @@ Không cho bú được hoặc phải dùng sữa công thức **không có ngh�
 - **I-ốt** xem [[Tuyến giáp, i-ốt và ăn uống]]
 - **Thư giãn** xem [[Thư giãn và tập thở]]
 
+- Cho hai bé bú: [[Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ]]
+
 ## Bài báo
 
 - [[Food Restrictions While Breastfeeding (Jeong 2017)]]
