@@ -74,6 +74,8 @@ Dùng **biểu đồ tăng trưởng riêng** cho trẻ có hội chứng Down. 
 - [[Nằm sấp, lẫy, bò, tập đi và vận động của bé dưới 2 tuổi]], [[Tập giữ thăng bằng và phối hợp tay chân cho trẻ mẫu giáo]], [[Trẻ thừa cân, béo phì, ăn uống và vận động]]
 - [[Trẻ biếng ăn, kén ăn và cách cho ăn không ép]], [[Ăn uống và vận động cho trẻ tự kỷ và ADHD]]
 
+- **Hội chứng Williams:** xem [[Hội chứng Williams, ăn uống, học tập và vận động]]
+
 ## Bài báo
 
 - [[Exercise and Balance in Down Syndrome (Lei 2025)]]

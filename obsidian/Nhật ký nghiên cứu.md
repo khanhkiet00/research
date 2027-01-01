@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hội chứng Williams, ăn uống, học tập và vận động
-2. Hội chứng X dễ gãy, học tập, sinh hoạt và vận động
-3. Viêm ruột hoại tử ở bé sinh non, sữa mẹ và ăn uống sau này
-4. Bệnh Gaucher và Pompe, ăn uống và vận động khi thiếu men
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Hội chứng X dễ gãy, học tập, sinh hoạt và vận động
+2. Viêm ruột hoại tử ở bé sinh non, sữa mẹ và ăn uống sau này
+3. Bệnh Gaucher và Pompe, ăn uống và vận động khi thiếu men
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1544,3 +1543,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Chỉ có một quả thận, uống nước, ăn uống và vận động]] (16 bài báo mới)
 - 02/01/2027: [[Không có hậu môn bẩm sinh, đi cầu và lớn lên sau mổ]] (22 bài báo mới)
 - 02/01/2027: [[Hội chứng Noonan, ăn uống, lớn lên và vận động]] (21 bài báo mới)
+- 02/01/2027: [[Hội chứng Williams, ăn uống, học tập và vận động]] (21 bài báo mới)

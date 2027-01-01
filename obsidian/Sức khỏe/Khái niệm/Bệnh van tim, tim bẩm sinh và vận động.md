@@ -64,6 +64,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Thấp tim sau viêm họng:** xem [[Thấp tim sau viêm họng, phòng và vận động]]
 
+- **Hội chứng Williams:** xem [[Hội chứng Williams, ăn uống, học tập và vận động]]
+
 ## Bài báo
 
 - [[Valve Disease in Athletes (Petek 2021)]]
