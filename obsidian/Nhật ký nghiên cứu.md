@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Xơ cứng bì, giữ ấm, ăn uống và tập tay
 2. Khớp lỏng lẻo toàn thân (Ehlers-Danlos), tập và sinh hoạt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Hội chứng Cushing, cân nặng, cơ xương và tập lại
+4. Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt
+5. Bệnh sarcoid, mệt mỏi, ăn uống và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
