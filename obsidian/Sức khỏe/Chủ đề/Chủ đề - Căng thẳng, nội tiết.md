@@ -425,4 +425,5 @@ tags: [chu-de]
 - [[Giật mí mắt và co thắt nửa mặt, ngủ, cà phê và căng thẳng]]: giật một mí thường tự hết; lan xuống má hoặc nhắm tịt mắt thì đi khám.
 - [[Sốt Địa Trung Hải gia đình, ăn uống, căng thẳng và vận động]]: sốt kèm đau bụng 1–3 ngày lặp lại; uống thuốc đều, giảm căng thẳng, tránh bưởi chùm.
 - [[Cảm giác vướng họng kéo dài, ăn uống, căng thẳng và trào ngược]]: ăn uống vẫn trôi thì thường lành; nhấp nước thay vì hắng giọng, nuốt nghẹn thì đi khám.
+- [[Hội chứng nôn chu kỳ, giấc ngủ, căng thẳng và ăn uống]]: nôn từng cơn, giữa cơn khỏe hẳn; ngủ đều, không bỏ bữa, ghi sổ cơn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -59,6 +59,8 @@ Vitamin B2, magie, coenzyme Q10 có thể giảm cơn chút ít, bằng chứng 
 
 - **Đau quanh một mắt, chảy nước mắt, đứng ngồi không yên:** xem [[Đau đầu cụm, rượu, giấc ngủ và vận động]]
 
+- **Nôn từng cơn, họ hàng với đau nửa đầu:** xem [[Hội chứng nôn chu kỳ, giấc ngủ, căng thẳng và ăn uống]]
+
 ## Bài báo
 
 - [[Lifestyle and Migraine Attacks (Quartetti 2025)]]
