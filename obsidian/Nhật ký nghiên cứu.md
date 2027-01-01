@@ -11,7 +11,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Chỗ đông người, chen lấn và giữ an toàn
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Lừa đảo qua điện thoại, giữ tiền và giữ bình tĩnh
+3. Chụp X-quang, CT, MRI, khi nào cần và có hại không
+4. Pháo hoa, tiếng nổ lớn và an toàn dịp lễ
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
