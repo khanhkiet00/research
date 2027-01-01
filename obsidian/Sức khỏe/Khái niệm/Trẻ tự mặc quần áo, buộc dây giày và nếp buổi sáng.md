@@ -77,6 +77,8 @@ Ngày nào cũng khóc, đau bụng lúc đi học: coi [[Ngày đầu đi học
 - [[Trẻ và tuổi teen bỏ bữa sáng]], [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]
 - [[Chọn giày cho trẻ, chân bẹt và dáng đi của bé]]
 
+- Khi con hay quên đồ: [[Trẻ hay quên đồ và tập nhớ việc của mình]]
+
 ## Bài báo
 
 [[Daily Living Skills in Korean Children (Yoon 2024)]], [[When Should Children Dress Themselves (Singh 2024)]], [[Offering Choice and Thinking Skills (Castelo 2022)]], [[Letting Toddlers Try, Mothers and Fathers (Hughes 2018)]], [[Learning How Things Fit Together (Kaplan 2022)]], [[Short Occupational Therapy for Preschoolers (Soref 2023)]], [[Good Early Experiences and Starting School (So 2023)]], [[Steady Sleep Before School Starts (Turnbull 2022)]], [[Family Routines and Behavior (Hatherly 2023)]], [[Picture Schedules at Home (Rutherford 2023)]], [[Ready for School in Cameroon (Ngyah-Etchutambe 2025)]]

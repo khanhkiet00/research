@@ -249,4 +249,5 @@ tags: [chu-de]
 - [[Trẻ hay lo, hay sợ và cách cha mẹ đỡ con]]: tin con sợ thật, tin con làm được, thử từng bước nhỏ.
 - [[Trẻ sợ sai, sợ điểm kém và cầu toàn]]: sai là chỗ để nhìn lại; bớt hỏi điểm, bớt chê, giữ ấm áp.
 - [[Trẻ kết bạn, giữ bạn và khi con không có bạn chơi]]: mời một bạn, chơi ngắn, cha mẹ lùi lại và không chê con trước bạn.
+- [[Trẻ hay quên đồ và tập nhớ việc của mình]]: nhắc bằng hình nhìn thấy, trạm ở cửa, soạn từ tối.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
