@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cảm giác vướng họng kéo dài, ăn uống, căng thẳng và trào ngược
-2. Tê rát mặt ngoài đùi, quần chật, cân nặng và vận động
-3. Chèn ép thần kinh trụ ở khuỷu, tê ngón út, tư thế ngủ và tập tay
-4. Nứt khóe miệng và lưỡi bản đồ, thiếu chất, ăn uống và chăm miệng
-5. Liệt thần kinh quay, rũ cổ tay, tư thế ngủ và tập tay lại
-6. Hội chứng nhai lại, ợ thức ăn lên miệng, thở bụng và ăn uống
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Tê rát mặt ngoài đùi, quần chật, cân nặng và vận động
+2. Chèn ép thần kinh trụ ở khuỷu, tê ngón út, tư thế ngủ và tập tay
+3. Nứt khóe miệng và lưỡi bản đồ, thiếu chất, ăn uống và chăm miệng
+4. Liệt thần kinh quay, rũ cổ tay, tư thế ngủ và tập tay lại
+5. Hội chứng nhai lại, ợ thức ăn lên miệng, thở bụng và ăn uống
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1599,3 +1598,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Hội chứng đau vùng phức hợp sau chấn thương, tập lại và sinh hoạt]] (16 bài báo mới)
 - 02/01/2027: [[Tăng tiểu cầu nguyên phát, ăn uống, vận động và phòng cục máu đông]] (15 bài báo mới)
 - 02/01/2027: [[Sốt Địa Trung Hải gia đình, ăn uống, căng thẳng và vận động]] (20 bài báo mới)
+- 02/01/2027: [[Cảm giác vướng họng kéo dài, ăn uống, căng thẳng và trào ngược]] (16 bài báo mới)

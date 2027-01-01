@@ -48,6 +48,8 @@ Ngồi thẳng, hít vào cho bụng phồng 4 giây, thở ra 6 giây. 10–15 
 
 - **Đau sau xương ức bắt đầu sau một viên thuốc:** xem [[Viêm thực quản do thuốc, uống thuốc đúng tư thế và ăn uống]]
 
+- **Vướng họng kéo dài:** xem [[Cảm giác vướng họng kéo dài, ăn uống, căng thẳng và trào ngược]]
+
 ## Bài báo
 
 - [[ACG Guideline for Reflux (Katz 2022)]]
