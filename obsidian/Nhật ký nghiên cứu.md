@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Thấp tim sau viêm họng, phòng và vận động
 2. Bệnh Wilson, ăn uống ít đồng và sống khỏe
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Bệnh Kawasaki ở trẻ, tim mạch và vận động về sau
+4. Hội chứng Guillain-Barré, tập lại sau liệt
+5. Thừa sắt di truyền, ăn uống và sinh hoạt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
