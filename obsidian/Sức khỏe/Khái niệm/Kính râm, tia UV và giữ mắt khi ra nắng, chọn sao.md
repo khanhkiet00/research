@@ -57,6 +57,8 @@ Nhỏ và không khó chịu thì theo dõi, che nắng, nhỏ nước mắt nh�
 - **Cận thị** xem [[Cận thị, thời gian ngoài trời và màn hình]]
 - **Ăn cho mắt** xem [[Viên bổ mắt lutein và ăn gì cho mắt khỏe]]
 
+- **Mộng thịt** xem [[Mộng thịt ở mắt, nắng, gió bụi và sau khi mổ]]
+
 ## Bài báo
 
 - [[Pterygium Around the World (Shan 2026)]]

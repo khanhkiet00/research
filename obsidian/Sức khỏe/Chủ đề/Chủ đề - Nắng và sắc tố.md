@@ -8,6 +8,7 @@ tags: [chu-de]
 - [[Tia nắng]]: UVB gây cháy nắng. UVA xuyên sâu hơn, qua được mây và kính, góp phần gây lão hóa. Ánh sáng nhìn thấy cũng làm da sẫm màu bị thâm thêm.
 - [[Kính râm, tia UV và giữ mắt khi ra nắng, chọn sao]]: nhìn nhãn UV400, không nhìn độ tối hay giá
 - [[Bạch biến, che nắng, ăn uống và tự tin]]: không lây, chữa sớm dễ lên màu lại, vết trắng cháy nắng rất nhanh.
+- [[Mộng thịt ở mắt, nắng, gió bụi và sau khi mổ]]: nắng là nguy cơ chính, nón rộng vành và kính chống UV, mổ nên ghép kết mạc
 - [[Kem chống nắng]]: Biện pháp chống lão hóa da có thử nghiệm ngẫu nhiên dài hạn ủng hộ. Điểm yếu lớn nhất là người dùng bôi quá ít và bỏ sót chỗ.
 - [[Thâm và nám]]: Thâm sau viêm là vết sẫm còn lại sau mụn hay kích ứng, có thể kéo dài nhiều tháng tới nhiều năm. Nám là bệnh mạn tính hay tái phát. Cả hai nặng lên khi gặp nắng.
 - [[Ung thư da]]: Ở người da sẫm màu và người Đông Á, u hắc tố hay nằm ở lòng bàn tay, lòng bàn chân và dưới móng, những chỗ ít người để ý.

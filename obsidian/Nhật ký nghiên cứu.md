@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Mộng thịt ở mắt, nắng, gió bụi và sau khi mổ
-2. Sốt rét, ngủ mùng, đi rừng và hồi phục
-3. Viêm gan C, ăn uống, rượu bia và vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Sốt rét, ngủ mùng, đi rừng và hồi phục
+2. Viêm gan C, ăn uống, rượu bia và vận động
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1424,3 +1423,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt]] (17 bài báo mới)
 - 01/01/2027: [[Viêm âm đạo, viêm vùng chậu, vệ sinh và sinh hoạt]] (21 bài báo mới)
 - 01/01/2027: [[Đau vú và cục ở vú, khi nào khám và vận động]] (19 bài báo mới)
+- 01/01/2027: [[Mộng thịt ở mắt, nắng, gió bụi và sau khi mổ]] (16 bài báo mới)
