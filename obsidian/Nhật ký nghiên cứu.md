@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Chấn thương tủy sống, tập tay, da và sinh hoạt trên xe lăn
 2. Thuốc giả và thực phẩm chức năng giả, cách nhận ra và mua an toàn
 3. Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới
+5. Ghép giác mạc, chăm mắt và sinh hoạt sau mổ
+6. Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
