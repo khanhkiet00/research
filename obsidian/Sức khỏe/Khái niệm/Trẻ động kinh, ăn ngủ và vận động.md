@@ -87,6 +87,8 @@ Nhờ cô nói với lớp một câu: "Bạn không lây cho ai, và các con c
 
 - **Xơ cứng củ:** xem [[Xơ cứng củ, sinh hoạt, da và học tập]]
 
+- **Co giật kèm mất kỹ năng hoặc chậm nói nhiều:** xem [[Hội chứng Rett và Angelman, ăn uống, ngủ và vận động]]
+
 ## Bài báo
 
 - [[Sleep Trouble in Children With Seizures (Mazi 2026)]]
