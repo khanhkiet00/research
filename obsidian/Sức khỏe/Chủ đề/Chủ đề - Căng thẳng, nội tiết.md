@@ -395,4 +395,5 @@ tags: [chu-de]
 - [[Làm IVF, ăn uống, vận động và những ngày chờ kết quả]]: chuyển phôi xong không cần nằm bất động, đi lại nhẹ vẫn được
 - [[Triệt sản nam và nữ, hồi phục và tập lại]]: thắt ống dẫn tinh không đổi hormone nam, nhưng phải thử tinh dịch sạch mới bỏ bao
 - [[Mê sảng sau mổ ở người lớn tuổi, người nhà giúp gì]]: lú lẫn đột ngột sau mổ là phải báo ngay; kính, máy nghe, nước, ngủ đêm và người quen giúp phòng
+- [[Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm]]: đau là dừng; gel phù hợp, tập thả lỏng sàn chậu và đi khám đều giúp được
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

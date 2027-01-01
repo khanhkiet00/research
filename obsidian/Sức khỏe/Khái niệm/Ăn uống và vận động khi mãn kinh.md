@@ -58,6 +58,8 @@ Từ tuổi này nên đo huyết áp, mỡ máu, đường huyết đều, và 
 - **Ăn uống và vận động khi mãn kinh** liên quan [[Chữa mất ngủ]]
 - **Ăn uống và vận động khi mãn kinh** cần theo dõi [[Mỡ máu cao]]
 
+- **Khô hạn, đau khi quan hệ**: xem [[Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm]]
+
 ## Bài báo
 
 - [[Exercise and Bone After Menopause (Mohebbi 2023)]]
