@@ -53,6 +53,8 @@ Khát nhiều, tiểu nhiều, nôn, thở nhanh: đi cấp cứu.
 
 - Trẻ em, típ 1: [[Trẻ bị tiểu đường típ 1, ăn uống và chơi thể thao]]
 
+- **Đang tiêm insulin** xem [[Tiêm insulin tại nhà, ngừa hạ đường huyết khi ăn và khi tập]]
+
 ## Bài báo
 
 - [[Lifestyle Changes Prevent Diabetes (Uusitupa 2019)]]
