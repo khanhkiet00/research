@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Xơ nang, ăn đủ năng lượng, tập thở và vận động
 2. Xương thủy tinh, vận động an toàn và giữ xương
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Hội chứng Marfan, vận động an toàn và sinh hoạt
+4. Bệnh Behçet, loét miệng, ăn uống và mệt mỏi
+5. Phenylketon niệu, ăn ít phenylalanin và sinh hoạt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
