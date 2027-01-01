@@ -383,4 +383,5 @@ tags: [chu-de]
 - [[Viêm màng bồ đào, giữ thị lực và sinh hoạt]]: đỏ mắt kèm đau, chói, mờ thì khám trong ngày; bỏ thuốc lá, ngủ đủ
 - [[Viêm màng não, dấu hiệu sớm, tiêm ngừa và hồi phục]]: sốt kèm nhức đầu dữ dội, lơ mơ thì đi cấp cứu, đừng chờ nổi ban
 - [[Bệnh lây qua đường tình dục, xét nghiệm và phòng ngừa]]: thường không có dấu hiệu, xét nghiệm mới biết; dùng bao đúng cách
+- [[Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc]]: hóa chất vào mắt thì rửa nước ngay 15 đến 30 phút; vật đâm thì không rút
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

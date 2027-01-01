@@ -57,6 +57,8 @@ Các bước gỡ keo và phòng ngừa là lời khuyên chung, ghép từ vài
 - **Keo siêu dính, keo dán và dính keo vào da, mắt** liên quan [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]]
 - **Keo siêu dính, keo dán và dính keo vào da, mắt** liên quan [[Nấu ăn, làm bánh, làm đồ thủ công để thư giãn]]
 
+- **Hóa chất, mạt sắt, bụi vào mắt** xem [[Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc]]
+
 ## Bài báo
 
 - [[Superglue in the Eye, 58 Patients (Malepati 2024)]]
