@@ -53,6 +53,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Tuyến giáp, i-ốt và ăn uống** cần tách giờ với [[Thiếu máu và thiếu sắt|viên sắt]] và [[Canxi, vitamin D và xương|canxi]]
 - **Tuyến giáp, i-ốt và ăn uống** cần tách giờ với [[Caffeine|cà phê]]
 
+- **Bạch biến hay đi kèm bệnh tuyến giáp** xem [[Bạch biến, che nắng, ăn uống và tự tin]]
+
 ## Bài báo
 
 - [[Nutrition and Thyroid Myths and Facts (Ruggeri 2026)]]
