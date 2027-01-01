@@ -11,7 +11,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Tàu lượn, công viên nước và trò chơi cảm giác mạnh
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Vật lý trị liệu và tập đúng bài được giao ở nhà
+3. Thuốc kháng sinh, khi nào cần và uống sao cho đúng
+4. Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
