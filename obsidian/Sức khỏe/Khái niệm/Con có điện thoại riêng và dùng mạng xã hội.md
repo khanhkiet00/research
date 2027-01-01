@@ -62,6 +62,8 @@ Trẻ bỏ ăn, bỏ ngủ, bỏ học hay bỏ bạn vì máy, nổi giận d�
 
 - Điện thoại ban đêm: [[Tuổi teen thiếu ngủ, giờ vào học và điện thoại ban đêm]]
 
+- Con hay so dáng với người trên mạng: [[Tuổi teen, ngoại hình và so sánh cơ thể trên mạng]]
+
 ## Bài báo
 
 - [[Smartphone Ownership at Age 12 (Barzilay 2026)]]

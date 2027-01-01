@@ -63,6 +63,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Tâm trạng** xem [[Trầm cảm, lo âu và vận động]]
 - **Tuổi dậy thì** xem [[Ăn uống và vận động tuổi dậy thì]]
 
+- Cho cha mẹ có con tuổi teen: [[Tuổi teen, ngoại hình và so sánh cơ thể trên mạng]]
+
 ## Bài báo
 
 - [[CBT for Eating Disorders (Bruns 2025)]]
