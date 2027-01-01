@@ -82,6 +82,8 @@ Mang dép chống trượt, dọn dây truyền dịch, bật đèn khi đi vệ
 
 - **Người nuôi bệnh giữ sức** xem [[Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình]]
 
+- **Gây mê, gây tê, nhịn ăn và chuẩn bị trước mổ** xem [[Gây mê, gây tê và chuẩn bị trước ngày mổ]]
+
 ## Bài báo
 
 - [[Nutrition Support for Hospital Patients (Gomes 2019)]]

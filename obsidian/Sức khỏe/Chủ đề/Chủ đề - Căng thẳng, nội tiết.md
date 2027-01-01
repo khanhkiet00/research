@@ -332,4 +332,5 @@ tags: [chu-de]
 - [[Chụp X-quang, CT, MRI, khi nào cần và có hại không]]: MRI và siêu âm không có tia xạ, CT nhiều tia hơn X-quang rất nhiều; hỏi kết quả có làm đổi cách chữa không.
 - [[Pháo hoa, tiếng nổ lớn và an toàn dịp lễ]]: xem từ xa, không tự chế, không nhặt pháo xịt; gần một nửa người bị thương chỉ đứng xem.
 - [[Giẫm đinh, dằm đâm và vết thương sâu, khi nào cần tiêm uốn ván]]: rửa vòi nước 5–10 phút, không rút vật cắm sâu, vết bẩn mà mũi uốn ván đã quá 5 năm thì đi nhắc.
+- [[Gây mê, gây tê và chuẩn bị trước ngày mổ]]: nhịn ăn 6 giờ, nước trong tới 2 giờ nếu bệnh viện cho phép; nói thật về thuốc, rượu, thuốc lá.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
