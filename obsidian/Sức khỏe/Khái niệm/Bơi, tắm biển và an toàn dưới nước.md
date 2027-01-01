@@ -91,6 +91,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Đò, ghe, áo phao, xe rơi xuống nước** xem [[Đi sông nước, áo phao và phòng đuối nước]]
 
+- **Bị sứa đốt:** xem [[Sứa đốt khi tắm biển, sơ cứu và phòng]]
+
 ## Bài báo
 
 - [[Drowning a Leading Killer (Meddings 2021)]]

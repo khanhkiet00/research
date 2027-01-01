@@ -63,6 +63,8 @@ Trên 45 tuổi ít vận động, huyết áp cao, bệnh tim, hen, động kin
 - **Khám trước khi tập** xem [[Kiểm tra trước khi tập khi có bệnh nền]]
 - **Chèo trong nhà** xem [[Chèo thuyền, máy chèo và đạp xe tại chỗ]]
 
+- **Bị sứa đốt:** xem [[Sứa đốt khi tắm biển, sơ cứu và phòng]]
+
 ## Bài báo
 
 - [[Snorkelling Deaths in Australia (Lippmann 2025)]]

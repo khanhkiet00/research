@@ -67,6 +67,8 @@ Các phần "trước khi ra biển", "khi con xuống nước", "chơi cát" v�
 - [[Đi chơi xa cùng con nhỏ, ô tô và máy bay]]
 - [[Kem chống nắng]]
 
+- **Bị sứa đốt:** xem [[Sứa đốt khi tắm biển, sơ cứu và phòng]]
+
 ## Bài báo
 - [[Parents’ Presence and Teen Risk at the Beach (Dehez 2026)]]
 - [[Rip Current Awareness in South China (Zhu 2023)]]
