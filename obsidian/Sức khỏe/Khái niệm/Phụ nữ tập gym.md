@@ -39,6 +39,8 @@ Theo [[Tập gym cho người mới]], 2–3 buổi mỗi tuần. Muốn ưu ti�
 - **Phụ nữ tập gym** theo cùng nền [[Kháng lực và tăng cơ]]
 - **Phụ nữ tập gym** cần ăn đủ, xem [[Ăn uống khi tập gym]]
 
+- **Tập nhiều, mất kinh, mệt kéo dài** xem [[Tập nhiều mà ăn thiếu (RED-S), mất kinh, mệt mỏi, gãy mệt và cách ăn đủ]]
+
 ## Bài báo
 
 - [[Sex Differences in Muscle Growth (Refalo 2025)]]
