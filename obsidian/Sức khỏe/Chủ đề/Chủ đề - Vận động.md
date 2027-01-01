@@ -464,4 +464,5 @@ tags: [chu-de]
 - [[Loạn sản khớp háng ở bé, đai nẹp, địu và quấn khăn]]: đừng quấn bé duỗi thẳng chân; sinh ngôi mông thì hỏi siêu âm khớp háng.
 - [[Hội chứng Turner, ăn uống, giữ xương và vận động]]: nên vận động đều, nhưng siêu âm tim trước khi tập nặng; giữ xương bằng hormone đúng lịch.
 - [[Não úng thủy, ống dẫn lưu, học tập và vận động]]: Trẻ có ống dẫn lưu phần lớn vẫn học thể dục được. Đau đầu kèm nôn hoặc buồn ngủ lạ là đi cấp cứu vì có thể ống tắc.
+- [[U xơ thần kinh, vận động, da và học tập]]: Bệnh do gen, không lây. Vẫn nên vận động, trẻ vụng thì chia nhỏ động tác. U lớn nhanh, cứng hoặc đau mới là phải đi khám.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

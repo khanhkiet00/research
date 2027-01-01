@@ -77,6 +77,8 @@ Tập buổi sáng 20–30 phút, đặt chuông nhắc ăn, chuẩn bị đồ 
 - **Thói quen** xem [[Xây thói quen tốt]]
 - **Quảng cáo sai** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Khó tập trung kèm nhiều đốm màu cà phê sữa trên da:** xem [[U xơ thần kinh, vận động, da và học tập]]
+
 ## Bài báo
 
 - [[Exercise and Self-Control in ADHD (Liu 2025)]]
