@@ -74,6 +74,8 @@ Mẹo dán miếng che, thời gian làm quen kính và cách sinh hoạt là l�
 - Cận → [[Cận thị, thời gian ngoài trời và màn hình]]
 - Mổ cận, loạn → [[Mổ cận bằng laser, có nên làm và chăm mắt sau mổ]]
 
+- **Mắt lác kèm theo** xem [[Mắt lác ở trẻ và người lớn, đeo kính, tập mắt hay mổ]]
+
 ## Bài báo
 
 - [[Lazy Eye Treatments Compared (Martinez-Perez 2026)]]

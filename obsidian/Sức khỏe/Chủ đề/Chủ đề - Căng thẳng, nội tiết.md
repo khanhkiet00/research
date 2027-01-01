@@ -363,4 +363,5 @@ tags: [chu-de]
 - [[Điếc đột ngột, chữa sớm và giữ tai còn lại]]: một tai nghe kém trong 3 ngày thì đo thính lực ngay, chữa trong 2 tuần đầu.
 - [[Loạn thị và nhược thị, đeo kính và tập mắt đúng cách]]: kính đúng độ trước, che mắt tốt sớm và đều, đừng dụi mắt.
 - [[Mổ tuyến giáp và bướu cổ, ăn uống, giọng nói và sinh hoạt]]: canh cổ sưng và tê quanh miệng, uống hormone đúng cách, tập cổ và giữ giọng
+- [[Mắt lác ở trẻ và người lớn, đeo kính, tập mắt hay mổ]]: đột ngột nhìn đôi thì khám ngay, có loại chỉ cần kính, người lớn vẫn mổ được
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
