@@ -61,6 +61,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Gãy xương sườn** xem [[Gãy xương sườn, thở sâu, ngủ và vận động cho đỡ đau]]
 
+- **Đau tăng khi hít sâu, nằm ngửa và đỡ khi chồm ra trước:** vẫn phải đi khám ngay, xem [[Viêm màng ngoài tim, nghỉ tập và tập lại]]
+
 ## Bài báo
 
 - [[Where It Hurts Does Not Tell (Bosner 2013)]]
