@@ -75,6 +75,8 @@ Sau 2 tuần tháo bột mà khớp không nhúc nhích thêm, đau tăng, sưng
 
 - **Giữ nếp tập bài được giao** xem [[Vật lý trị liệu và tập đúng bài được giao ở nhà]]
 
+- **Gãy cổ tay** xem [[Gãy xương cổ tay, tập lại bàn tay và ngừa cứng khớp]]
+
 ## Bài báo
 
 - [[Protein While a Limb Is Immobilized (Hughes 2024)]]
