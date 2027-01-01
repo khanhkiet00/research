@@ -45,6 +45,21 @@ Có người bị cả hai. Chuột rút ban đêm, đau sau tập lạ là chuy
 - **Không mang vớ ép** khi chưa đo ABI.
 - Ăn: rau, cá, đậu, dầu thực vật. Bớt mỡ, thịt chế biến, đồ ngọt, mặn.
 
+### Nghiên cứu mới (bổ sung 01/2027)
+
+| Câu hỏi | Kết quả | Mức tin |
+|---|---|---|
+| **Đi tới lúc đau hay đi cho dễ chịu?** | Đi tới mức đau: thêm **45 mét** trong 6 phút. Đi chậm không đau: **gần như không thêm** | Vừa đến cao |
+| **Bao lâu mới thấy?** | 6 tuần thêm 13 mét, **12 tuần thêm 32 mét**. Đừng bỏ sớm | Vừa đến cao |
+| **Tập mà không thấy khá?** | Đo ra vẫn khá hơn. **Người không tập thì kém dần** | Vừa |
+| **Tự tập ở nhà?** | Được, tốt hơn khi có nhóm hoặc người gọi hỏi thăm | Vừa |
+| **Ở Việt Nam?** | Một nhóm bệnh viện: 94% vào viện khi chân **đã loét hoặc hoại tử** | Thấp đến vừa |
+| **Bị tiểu đường, ABI bình thường?** | **Chưa yên tâm được**, ABI bỏ sót khoảng 2 phần 3. Hỏi siêu âm mạch | Vừa |
+
+**Tự đo mỗi 4 tuần:** đi 6 phút trên đoạn đường phẳng, ghi số mét và lúc bắt đầu đau. Cảm giác không đáng tin bằng con số.
+
+**Ai nên hỏi đo mạch chân:** tiểu đường, hút thuốc, từng đột quỵ hoặc bệnh tim, trên 65 tuổi, chân có vết loét lâu lành.
+
 ## Hẹp ống sống
 
 - Lịch tập đầy đủ ở [[Hẹp ống sống thắt lưng, đi bộ và tập luyện]].
@@ -71,6 +86,15 @@ Có người bị cả hai. Chuột rút ban đêm, đau sau tập lạ là chuy
 - [[Diet and Leg Artery Disease (Cecchini 2022)]]
 - [[Walking Programs for Leg Artery Disease (McDermott 2017)]]
 - [[Treatments for Leg Artery Pain Compared (Thanigaimani 2021)]]
+- [[Home Walking for Leg Artery Pain Review (Xu Zheng 2025)]]
+- [[Walk Advice or a Real Program (Sandberg 2023)]]
+- [[Group Support for Home Walking (McDermott 2013)]]
+- [[Walk Into the Pain or Stay Comfortable (Whipple 2025)]]
+- [[How Many Weeks Before Walking Improves (McDermott 2025)]]
+- [[Better Walking That People Do Not Notice (McDermott 2021)]]
+- [[Late Leg Artery Disease in Vietnam (Tan 2025)]]
+- [[Leg Artery Disease in High Risk Asians (Venketasubramanian 2024)]]
+- [[Ankle Pressure Test in Diabetes (Cerqueira 2024)]]
 - [[Exercise Types for Spinal Stenosis (Comer 2023)]]
 - [[Exercise vs Surgery for Spinal Stenosis (Mo 2018)]]
 - [[Manual Therapy and Exercise for Spinal Stenosis (Schneider 2019)]]
