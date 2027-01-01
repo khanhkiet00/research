@@ -355,4 +355,5 @@ tags: [chu-de]
 - [[Xin ý kiến bác sĩ thứ hai, khi nào nên và hỏi ra sao]]: việc lớn mà không gấp thì hỏi thêm một nơi, mang đủ hồ sơ.
 - [[Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ]]: dấu hiệu nặng đi ngay, khó chịu nhẹ thì ghi lại và gọi hỏi, đừng lặng lẽ bỏ.
 - [[Tăng nhãn áp (cườm nước), nhỏ thuốc đều và tập luyện sao cho an toàn]]: nhỏ đúng một giọt rồi ấn góc mắt, đi bộ tốt, tránh lộn ngược và nín thở.
+- [[Mổ cận bằng laser, có nên làm và chăm mắt sau mổ]]: khám lọc kỹ trước mổ, sau mổ không dụi mắt, vẫn phải soi đáy mắt.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

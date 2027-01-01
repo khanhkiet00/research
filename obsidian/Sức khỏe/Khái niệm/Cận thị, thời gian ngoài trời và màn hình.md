@@ -48,6 +48,8 @@ Không món nào chữa cận. Ăn đủ rau xanh, cá, trứng tốt cho mắt 
 
 [[Mỏi mắt khi dùng máy tính]] · [[Giữ mắt khỏe khi lớn tuổi]] · [[Vận động cho trẻ em và thiếu niên]] · [[Dùng điện thoại và mạng xã hội]] · [[Ánh sáng ban ngày và thiên nhiên]] · [[Cầu lông, bóng đá, pickleball]] · [[Thở khi nâng tạ, đai lưng và phụ kiện gym]] · [[Kem chống nắng]] · [[Khô mắt và khô miệng]]
 
+- **Nghĩ tới mổ cận** xem [[Mổ cận bằng laser, có nên làm và chăm mắt sau mổ]]
+
 ## Bài báo
 
 - [[Outdoor Time and Myopia in Chinese Children (Dai 2026)]]
