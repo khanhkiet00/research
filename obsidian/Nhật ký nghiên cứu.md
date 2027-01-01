@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Giãn tĩnh mạch tinh, tập tạ và chuyện có con
-2. Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý
-3. Hẹp bao quy đầu, cắt bao quy đầu và chăm sóc ở nhà
-4. Sốt mò khi đi rừng, làm vườn, nhận ra và phòng
-5. Thương hàn, ăn uống an toàn và hồi phục
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý
+2. Hẹp bao quy đầu, cắt bao quy đầu và chăm sóc ở nhà
+3. Sốt mò khi đi rừng, làm vườn, nhận ra và phòng
+4. Thương hàn, ăn uống an toàn và hồi phục
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1463,3 +1462,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm]] (23 bài báo mới)
 - 01/01/2027: [[Say độ cao khi leo núi, lịch lên dốc, ăn và uống]] (15 bài báo mới)
 - 01/01/2027: [[Mất mùi, mất vị, tập ngửi lại và ăn cho ngon]] (21 bài báo mới)
+- 01/01/2027: [[Giãn tĩnh mạch tinh, tập tạ và chuyện có con]] (17 bài báo mới)

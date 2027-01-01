@@ -68,6 +68,8 @@ Cách sống chung với đau âm ỉ, chọn đồ lót, mốc 1 giờ sau va �
 - Ngại nói chuyện này: [[Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe]]
 - Đau bẹn khi tập: [[Đau hông, đau háng và đau mông]]
 
+- **Giãn tĩnh mạch tinh, tập tạ**: xem [[Giãn tĩnh mạch tinh, tập tạ và chuyện có con]]
+
 ## Bài báo
 
 - [[Delays in Testicular Torsion (George 2025)]]

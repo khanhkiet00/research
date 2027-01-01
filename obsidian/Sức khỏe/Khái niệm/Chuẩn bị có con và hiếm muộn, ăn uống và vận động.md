@@ -81,6 +81,8 @@ Chuyện này dễ gây căng thẳng cho cả hai. **Không phải lỗi của 
 
 - **Khi vào chu kỳ IVF**: xem [[Làm IVF, ăn uống, vận động và những ngày chờ kết quả]]
 
+- **Giãn tĩnh mạch tinh**: xem [[Giãn tĩnh mạch tinh, tập tạ và chuyện có con]]
+
 ## Bài báo
 
 - [[Weight Loss Before Conception (Caldwell 2024)]]
