@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Đệm mỡ gót mỏng, đau giữa gót khi đi sàn cứng, chọn dép và miếng lót
 2. Giày chạy đế dày, đế carbon, khi nào nên thay và có đáng tiền không
 3. Nếp màng trong gối (plica), gối lục cục, nhói khi ngồi lâu và cách tập
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Chạy sớm, chạy tối ngoài phố, đèn, áo phản quang và chạy an toàn một mình
+5. Đau gân khoeo, đau sau ngoài gối khi chạy xuống dốc và cách tập
+6. Ngón tay búa, đứt gân gấp ngón khi chơi bóng, nẹp đúng và tập lại
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
