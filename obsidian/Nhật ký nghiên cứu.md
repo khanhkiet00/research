@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Hội chứng Noonan, ăn uống, lớn lên và vận động
 2. Hội chứng Williams, ăn uống, học tập và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Hội chứng X dễ gãy, học tập, sinh hoạt và vận động
+4. Viêm ruột hoại tử ở bé sinh non, sữa mẹ và ăn uống sau này
+5. Bệnh Gaucher và Pompe, ăn uống và vận động khi thiếu men
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
