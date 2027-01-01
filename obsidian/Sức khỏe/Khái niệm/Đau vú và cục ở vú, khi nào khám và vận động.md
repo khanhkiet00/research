@@ -76,6 +76,8 @@ Cách chọn áo, chườm, lịch tập, thời hạn khám và các câu nói 
 - Đau vùng ngực nói chung: [[Đau ngực, đau thành ngực hay đau tim]]
 - Đang cho con bú: [[Ăn uống và vận động khi cho con bú]]
 
+- **Sau điều trị ung thư vú** xem [[Ung thư vú, vận động và ăn uống sau điều trị]]
+
 ## Bài báo
 
 - [[Breast Pain in 840 Patients (Dogan 2025)]]
