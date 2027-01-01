@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ăn uống cho trẻ chơi thể thao, trước và sau buổi tập
-2. Trẻ chơi bóng rổ, cầu lông và các môn dùng vợt
-3. Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ chơi bóng rổ, cầu lông và các môn dùng vợt
+2. Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1183,3 +1182,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ đá bóng, đá cầu và phòng chấn thương]] (11 bài báo mới)
 - 01/01/2027: [[Trẻ ăn thịt, đậu hũ và chất đạm, bao nhiêu là đủ]] (9 bài báo mới)
 - 01/01/2027: [[Trẻ ăn trái cây, nước ép và sinh tố mỗi ngày]] (9 bài báo mới)
+- 01/01/2027: [[Ăn uống cho trẻ chơi thể thao, trước và sau buổi tập]] (12 bài báo mới)

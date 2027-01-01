@@ -76,6 +76,8 @@ Có một dấu hiệu thì giảm nửa lịch trong 1–2 tuần, còn đau th
 
 - Tuổi teen muốn có cơ: [[Tuổi teen muốn có cơ, tập gym, whey và creatine]]
 
+- Ăn uống: [[Ăn uống cho trẻ chơi thể thao, trước và sau buổi tập]]
+
 ## Bài báo
 
 - [[Youth Strength Training Safety (Faigenbaum 2009)]]

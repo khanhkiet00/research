@@ -82,6 +82,8 @@ Vẫn tập được nếu đau nhẹ, hết ngay sau buổi. Đau tới hôm sa
 - Trời nóng: [[Trẻ chơi ngoài trời khi nắng nóng và uống nước]]
 - Muốn nghỉ: [[Chọn môn thể thao cho con và khi con muốn nghỉ]]
 
+- Ăn trước và sau khi đá: [[Ăn uống cho trẻ chơi thể thao, trước và sau buổi tập]]
+
 ## Bài báo
 
 - [[Warm-Up 11+ Kids Trial (Rossler 2017)]]
