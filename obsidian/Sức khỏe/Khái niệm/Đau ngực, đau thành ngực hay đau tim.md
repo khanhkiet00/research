@@ -59,6 +59,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Tập ngực** xem [[Tập lưng và ngực]]
 - **Cục máu đông** xem [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi]]
 
+- **Gãy xương sườn** xem [[Gãy xương sườn, thở sâu, ngủ và vận động cho đỡ đau]]
+
 ## Bài báo
 
 - [[Where It Hurts Does Not Tell (Bosner 2013)]]
