@@ -55,6 +55,8 @@ Bảng bậc tập và mẹo ăn uống, thuốc là lời khuyên chung, không
 - [[Bệnh cơ tim phì đại, viêm cơ tim và tập luyện]]
 - [[Đau ngực, đau thành ngực hay đau tim]]
 
+- **Viêm tái phát kèm sốt từng đợt:** xem [[Sốt Địa Trung Hải gia đình, ăn uống, căng thẳng và vận động]]
+
 ## Bài báo
 
 - [[Exercise After Pericarditis and Myocarditis (Ikram 2026)]]

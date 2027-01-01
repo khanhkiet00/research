@@ -423,4 +423,5 @@ tags: [chu-de]
 - [[Viêm thực quản do thuốc, uống thuốc đúng tư thế và ăn uống]]: ngồi thẳng, một ly nước đầy, đừng nằm trong 30 phút sau khi uống thuốc.
 - [[Đau đầu cụm, rượu, giấc ngủ và vận động]]: đau dữ quanh một mắt theo giờ, không rượu bia trong đợt, hỏi về thở oxy.
 - [[Giật mí mắt và co thắt nửa mặt, ngủ, cà phê và căng thẳng]]: giật một mí thường tự hết; lan xuống má hoặc nhắm tịt mắt thì đi khám.
+- [[Sốt Địa Trung Hải gia đình, ăn uống, căng thẳng và vận động]]: sốt kèm đau bụng 1–3 ngày lặp lại; uống thuốc đều, giảm căng thẳng, tránh bưởi chùm.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
