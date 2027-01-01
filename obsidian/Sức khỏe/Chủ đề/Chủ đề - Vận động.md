@@ -426,4 +426,5 @@ tags: [chu-de]
 - [[Gãy xương gót sau té cao, tập đứng và đi lại]]: té cao chạm gót thì kiểm tra luôn cột sống, rồi kiên nhẫn chờ ngày đặt lực
 - [[Gãy xương thuyền ở cổ tay, bó bột và tập tay lại]]: té chống tay, ấn hõm gốc ngón cái đau thì khám lại sau 2 tuần dù phim bình thường
 - [[Ung thư vú, vận động và ăn uống sau điều trị]]: đi bộ nhanh kèm tập cơ, tạ tăng từ từ không làm phù tay nặng thêm
+- [[Ung thư phổi, tập thở, vận động và ăn uống]]: tập thở và đi bộ ít nhất 2 tuần trước mổ; bỏ thuốc lúc nào cũng còn kịp
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

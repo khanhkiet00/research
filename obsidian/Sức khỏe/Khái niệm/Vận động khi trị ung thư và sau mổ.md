@@ -76,6 +76,8 @@ Nhắm dần tới 90–150 phút mỗi tuần. Chưa tới được cũng khôn
 
 - Riêng cho trẻ em: [[Trẻ đang chữa ung thư, ăn uống và vận động nhẹ]]
 
+- **Ung thư phổi** xem [[Ung thư phổi, tập thở, vận động và ăn uống]]
+
 ## Bài báo
 
 - [[Exercise and Colon Cancer Survival (Shida 2026)]]

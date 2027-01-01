@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ung thư phổi, tập thở, vận động và ăn uống
-2. Ung thư gan, ăn uống, vận động và phòng ngừa
-3. Ung thư tuyến tiền liệt, vận động khi trị nội tiết
-4. Ung thư đại trực tràng, đường ruột sau mổ và vận động
-5. Ung thư máu, ăn uống an toàn và vận động khi hóa trị
-6. Ung thư bàng quang và ung thư thận, hồi phục và sinh hoạt
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Ung thư gan, ăn uống, vận động và phòng ngừa
+2. Ung thư tuyến tiền liệt, vận động khi trị nội tiết
+3. Ung thư đại trực tràng, đường ruột sau mổ và vận động
+4. Ung thư máu, ăn uống an toàn và vận động khi hóa trị
+5. Ung thư bàng quang và ung thư thận, hồi phục và sinh hoạt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1437,3 +1436,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Bệnh lây qua đường tình dục, xét nghiệm và phòng ngừa]] (17 bài báo mới)
 - 01/01/2027: [[Ung thư thực quản, ăn nuốt và hồi phục]] (16 bài báo mới)
 - 01/01/2027: [[Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc]] (19 bài báo mới)
+- 01/01/2027: [[Ung thư phổi, tập thở, vận động và ăn uống]] (18 bài báo mới)
