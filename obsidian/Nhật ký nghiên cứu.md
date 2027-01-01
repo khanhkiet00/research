@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ học lập trình, robot và trò lắp ráp
 2. Động đất, sóng thần và dạy con biết cách núp
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Lá chuối, lá dong gói thức ăn so với hộp xốp và túi nilon
+4. Giò thủ, thịt đông và món nấu từ da, gân, sụn
+5. Trẻ sáng tạo, vẽ bậy, tự bịa truyện và làm đồ từ đồ bỏ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
