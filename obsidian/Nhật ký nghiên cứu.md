@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đau căng tức cẳng chân khi chạy, hội chứng khoang mạn và cách đổi kiểu chạy
 2. Viêm gân gấp và gân duỗi cổ tay, gõ phím, tập tạ và nẹp
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Đau mặt trong gối, viêm gân chân ngỗng, leo cầu thang và cách tập
+4. Phồng rộp, tím móng chân khi chạy và đi bộ đường dài, chọn vớ và giày
+5. Buồn nôn, đau bụng, đi ngoài khi chạy dài và cách tập ruột quen ăn uống
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
