@@ -69,6 +69,8 @@ Với người đã vẹo ngón cái, giày rộng thôi chưa chắc đủ. Da 
 - **Khớp gối** xem [[Đau khớp gối và thoái hóa khớp]]
 - **Đế mỏng** xem [[Đi chân trần và giày đế mỏng]]
 
+- **Rát buốt giữa các ngón chân:** xem [[U thần kinh Morton, đau mũi bàn chân, chọn giày và đi lại]]
+
 ## Bài báo
 
 - [[High Heels and Injuries Review (Barnish 2016)]]
