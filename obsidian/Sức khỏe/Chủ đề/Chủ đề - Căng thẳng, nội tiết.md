@@ -306,4 +306,5 @@ tags: [chu-de]
 - [[Khăn quàng, váy dài, dây áo và vật dễ cuốn vào xe máy]]: khăn, vạt váy, quai túi và chân con đều phải gọn trước khi xe lăn bánh
 - [[Rửa xe, vá xe và dừng xe bên đường cho an toàn]]: đứng xa lốp đang bơm, không để tia nước áp lực cao chạm da, xe hư thì đứng ngoài làn xe
 - [[Hầm để xe, khói xe và nổ máy trong nhà kín]]: đi qua hầm vài phút không đáng lo, còn nổ máy trong nhà thì nguy hiểm, mở cửa cũng chưa chắc đủ
+- [[Tiền mặt, chìa khóa, điện thoại và đồ cầm tay có bẩn không]]: có vi khuẩn nhưng chưa ai chứng minh làm người khỏe bệnh; rửa tay trước khi ăn là đủ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -68,6 +68,8 @@ Nước sạch và nhà vệ sinh tốt cũng quan trọng không kém ([[Clean 
 
 - Dạy trẻ rửa tay, tự tắm: [[Trẻ rửa tay, tự tắm và tập nếp vệ sinh]]
 
+- **Điện thoại, tiền, chìa khóa có bẩn không** xem [[Tiền mặt, chìa khóa, điện thoại và đồ cầm tay có bẩn không]]
+
 ## Bài báo
 
 - [[Handwashing and Diarrhoea, Cochrane (Ejemot-Nwadiaro 2015)]]

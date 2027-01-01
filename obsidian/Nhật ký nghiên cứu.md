@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tiền mặt, chìa khóa, điện thoại và đồ cầm tay có bẩn không
-2. Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn
-3. Keo siêu dính, keo dán và dính keo vào da, mắt
-4. May vá, đan móc và ngồi máy may lâu
-5. Kính vỡ, cửa kính và mảnh thủy tinh trong nhà
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn
+2. Keo siêu dính, keo dán và dính keo vào da, mắt
+3. May vá, đan móc và ngồi máy may lâu
+4. Kính vỡ, cửa kính và mảnh thủy tinh trong nhà
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1307,3 +1306,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Rửa xe, vá xe và dừng xe bên đường cho an toàn]] (13 bài báo mới)
 - 01/01/2027: [[Máy rửa chén, có đáng mua và dùng sao cho sạch]] (12 bài báo mới)
 - 01/01/2027: [[Hầm để xe, khói xe và nổ máy trong nhà kín]] (13 bài báo mới)
+- 01/01/2027: [[Tiền mặt, chìa khóa, điện thoại và đồ cầm tay có bẩn không]] (15 bài báo mới)
