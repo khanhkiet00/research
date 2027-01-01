@@ -68,6 +68,8 @@ Hai câu trả lời xấu thì thử nghỉ một tháng rồi xem lại. Nhóm
 - **Mùa thi** xem [[Ăn uống khi stress, mùa thi và làm việc trí óc]] và [[Mắt kính, đèn học và chỗ ngồi học ở nhà]]
 - **Bữa tối muộn** liên quan [[Ăn uống và vận động tuổi dậy thì]]
 
+- Khi con sợ điểm kém: [[Trẻ sợ sai, sợ điểm kém và cầu toàn]]
+
 ## Bài báo
 
 - [[Study Stress Over Three Years in Hue (Tran Thao Vi 2024)]]

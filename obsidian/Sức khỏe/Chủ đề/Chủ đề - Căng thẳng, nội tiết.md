@@ -247,4 +247,5 @@ tags: [chu-de]
 - [[Trẻ học chào hỏi, cảm ơn và xin lỗi]]: làm mẫu, cho con chọn cách chào, sửa lỗi quan trọng hơn nói xin lỗi
 - [[Trẻ tập trung khi học và chơi, bao lâu là vừa]]: không có số phút chuẩn; dọn bớt xao lãng, chia khúc ngắn, để con chơi trọn.
 - [[Trẻ hay lo, hay sợ và cách cha mẹ đỡ con]]: tin con sợ thật, tin con làm được, thử từng bước nhỏ.
+- [[Trẻ sợ sai, sợ điểm kém và cầu toàn]]: sai là chỗ để nhìn lại; bớt hỏi điểm, bớt chê, giữ ấm áp.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
