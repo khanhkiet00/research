@@ -70,6 +70,8 @@ Phần chơi, bế, bú ở trên là lời khuyên chung dựa theo hướng d�
 - Bé sinh non: [[Bé sinh non, bú, tăng cân và vận động]]
 - Tuần đầu của bé: [[Vàng da sơ sinh và những tuần đầu của bé]]
 
+- **Một tay buông thõng sau sinh** xem [[Liệt đám rối cánh tay ở bé sơ sinh, tập tay và chơi]]
+
 ## Bài báo
 
 - [[Infant Torticollis Therapy Guideline (Kaplan 2018)]]
