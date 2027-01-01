@@ -455,6 +455,7 @@ tags: [chu-de]
 - [[Vitamin, siro ăn ngon và men tiêu hóa cho trẻ, có cần không]]: trẻ lớn đều thường không cần, siro ăn ngon có thể là thuốc
 - [[Trẻ ăn nhiều bánh kẹo và đồ ngọt]]: đừng cấm hẳn, mua ít và có lịch
 - [[Trẻ vừa ăn vừa xem tivi, điện thoại]]: tắt dần trong hai tuần, người lớn cũng cất máy
+- [[Trẻ ăn cá, trứng và hải sản, bao nhiêu là vừa]]: cá 2–3 bữa mỗi tuần, trứng mỗi ngày một quả cũng được
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

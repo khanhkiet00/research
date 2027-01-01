@@ -82,6 +82,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - [[Ăn uống và vận động khi tiểu đường]]
 - [[Nấu ăn và bảo quản thức ăn an toàn]]
 
+- Cho trẻ em: [[Trẻ ăn cá, trứng và hải sản, bao nhiêu là vừa]]
+
 ## Bài báo
 
 - [[The Golden Egg (Rehault-Godbert 2019)]]

@@ -39,6 +39,8 @@ Vẫn nên ăn cá 2–3 bữa mỗi tuần, chọn cá nhỏ ít thủy ngân, 
 - **Cá và omega-3** là nguồn đạm tốt trong [[Thực đơn một tuần kiểu Việt]]
 - **Cá và omega-3** là một phần của [[Kiểu ăn]] lành mạnh
 
+- Cho trẻ em: [[Trẻ ăn cá, trứng và hải sản, bao nhiêu là vừa]]
+
 ## Bài báo
 
 - [[Fish Intake and Heart Deaths (Jiang 2021)]]
