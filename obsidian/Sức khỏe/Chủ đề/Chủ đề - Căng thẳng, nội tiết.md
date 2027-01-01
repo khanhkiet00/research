@@ -419,4 +419,5 @@ tags: [chu-de]
 - [[U tủy thượng thận, ăn uống, vận động và cơn tăng huyết áp]]: đau đầu, tim nhanh, vã mồ hôi cùng lúc thì đo huyết áp và đi khám.
 - [[Phù mạch di truyền, sinh hoạt, ăn uống và vận động]]: sưng cổ họng hay đổi giọng thì gọi 115 ngay; thuốc dị ứng không có tác dụng.
 - [[Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động]]: ghi sổ tìm tác nhân riêng, tránh gộp nóng, rượu và gắng sức cùng lúc.
+- [[Đau dây thần kinh số V, nhai, đánh răng và sinh hoạt]]: đau như điện giật một bên mặt, ăn mềm, đừng bỏ đánh răng, đừng vội nhổ răng.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

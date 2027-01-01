@@ -82,6 +82,8 @@ Mài răng, nhổ răng, niềng răng, tiêm botox hoặc mổ khớp hàm **ch
 
 - **Hàm đau sau khi té, va đập** xem [[Gãy mũi và gãy xương hàm, ăn mềm và giữ răng miệng]]
 
+- **Đau như điện giật từng cơn khi chạm nhẹ:** xem [[Đau dây thần kinh số V, nhai, đánh răng và sinh hoạt]]
+
 ## Bài báo
 
 - [[Self-Care for Jaw Pain, Review of Reviews (Bijelic 2025)]]
