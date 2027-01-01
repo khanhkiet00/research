@@ -79,6 +79,8 @@ Lần đầu khoảng 1 tuổi, rồi mỗi 6 tháng. Hỏi về **vecni fluor**
 
 - Bánh kẹo: [[Trẻ ăn nhiều bánh kẹo và đồ ngọt]]
 
+- Con sợ nha sĩ: [[Đưa con đi nha sĩ lần đầu và trẻ sợ khám răng]]
+
 ## Bài báo
 
 - [[Tooth Decay in Sa Pa Schoolchildren (Le 2025)]]

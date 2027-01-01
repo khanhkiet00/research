@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đưa con đi nha sĩ lần đầu và trẻ sợ khám răng
-2. Trẻ hay hỏi vì sao, tò mò và cách trả lời con
-3. Trẻ học chào hỏi, cảm ơn và xin lỗi
-4. Trẻ tập trung khi học và chơi, bao lâu là vừa
-5. Trẻ đòi mua đồ ở siêu thị và cách nói không
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ hay hỏi vì sao, tò mò và cách trả lời con
+2. Trẻ học chào hỏi, cảm ơn và xin lỗi
+3. Trẻ tập trung khi học và chơi, bao lâu là vừa
+4. Trẻ đòi mua đồ ở siêu thị và cách nói không
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1217,3 +1216,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ thua cuộc hay khóc và tập chơi công bằng]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ dọn đồ chơi, góc chơi gọn và bớt đồ chơi]] (11 bài báo mới)
 - 01/01/2027: [[Trẻ đánh bạn, cắn bạn và tập chia sẻ đồ chơi]] (12 bài báo mới)
+- 01/01/2027: [[Đưa con đi nha sĩ lần đầu và trẻ sợ khám răng]] (11 bài báo mới)
