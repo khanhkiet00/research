@@ -61,6 +61,31 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 **Sợ đầy hơi?** Trong ba thử nghiệm ăn nửa chén đậu mỗi ngày, tuần đầu có từ 19% đến 50% người thấy nhiều hơi hơn, tùy loại đậu. Sang tuần hai thì giảm nhiều. Bắt đầu 2–3 muỗng canh mỗi ngày rồi tăng dần.
 
+## Ngâm qua đêm có đáng công không
+
+**Đáng, nhưng vì nấu nhanh, chứ không phải vì "giải độc".** Sau khi ngâm vẫn phải nấu chín.
+
+| Câu hỏi | Kết quả | Mức tin |
+|---|---|---|
+| **Ngâm 12 giờ bớt bao nhiêu phytat?** | Tùy loại: đậu tây 12–16% ở một nghiên cứu, đậu gà 27%, đậu nành 39% ở nghiên cứu khác | Vừa, đo trên hạt |
+| **Ngâm có mất chất không?** | Có chút ít. Mất thêm kẽm và chất chống oxy hóa, sắt không khác | Vừa |
+| **Ngâm càng lâu càng tốt?** | Không. Lâu hơn, nước ấm hơn thì mất nhiều hơn | Vừa |
+| **Nồi áp suất?** | Phần sắt có thể hấp thu tăng từ 2,2% lên 7,8% | Thấp, trong ống nghiệm |
+| **Ngâm hạnh nhân, óc chó để hấp thu tốt hơn?** | **Chưa tìm thấy** thử nghiệm trên người | Chưa rõ |
+
+| Loại | Ngâm | Ghi chú |
+|---|---|---|
+| **Đậu xanh cà, đậu lăng** | 0–2 giờ | Không ngâm cũng mềm |
+| **Đậu xanh nguyên vỏ, đậu đỏ nhỏ** | 4–6 giờ | |
+| **Đậu đen, đậu nành, đậu tây, đậu gà** | 8–12 giờ | Trời nóng thì **để ngăn mát** |
+| **Hạt điều, hạnh nhân, óc chó** | Không cần | Muốn ngâm thì để ngăn mát, qua đêm là đủ, rồi dùng ngay trong ngày |
+
+- **Quên ngâm:** đun sôi 2 phút, tắt bếp, đậy nắp 1 giờ, đổ nước, nấu tiếp. Hoặc dùng nồi áp suất.
+- Nước ngâm **có mùi chua, nổi bọt nhiều, nhớt:** bỏ cả mẻ.
+- Hạt đã ngâm mà chưa dùng: sấy khô hẳn hoặc bỏ. **Đừng phơi nửa khô nửa ướt** vì dễ mốc.
+
+Giờ ngâm và cách ngâm nhanh là kinh nghiệm bếp chung, chưa thấy nghiên cứu so từng loại.
+
 ## Ghép bữa cho dễ hấp thu
 
 - **Đậu, gạo lứt + vitamin C:** cà chua, ớt chuông, cam, ổi, dưa chua ít mặn.
@@ -96,6 +121,14 @@ Thuộc [[Chủ đề - Ăn uống]]
 - [[Soaking Beans and Cooking Time (Munthali 2022)]]
 - [[Soak, Sprout, Dehull Beans (Nakitto 2015)]]
 - [[Do Beans Really Cause Gas (Winham 2011)]]
+- [[Pressure Cooking Beans and Iron (Bajo 2026)]]
+- [[Plain Water or Baking Soda Soak (Mazi 2025)]]
+- [[Longer Soak, Fewer Polyphenols (Mba 2019)]]
+- [[What Is Left After Boiling Beans (Hummel 2020)]]
+- [[Faba Beans Soaked With Good Bacteria (Fernandez Castaneda 2026)]]
+- [[Pulses, Gas and Lectin Worries (Thompson 2019)]]
+- [[Home Nut Soakers Survey (Swinehart 2023)]]
+- [[Minerals We Can Get From Nuts (Moskwa 2023)]]
 
 Cách nấu đậu, cách ghép bữa, phần ai cần để ý và tin đồn là lời khuyên chung. Các bài chủ yếu đọc tóm tắt và vài đoạn cần thiết.
 

@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ngâm đậu, ngâm hạt qua đêm và chuyện kháng dinh dưỡng
-2. Gọi điện, gọi video cho người thân ở xa
-3. Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà
-4. Kéo vali, xách hành lý nặng khi đi xa
-5. Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Gọi điện, gọi video cho người thân ở xa
+2. Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà
+3. Kéo vali, xách hành lý nặng khi đi xa
+4. Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1277,3 +1276,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Thang cuốn, thang máy và cửa tự động, đi sao cho an toàn]] (11 bài báo mới)
 - 01/01/2027: [[Gối ôm, kê gối và nằm nghiêng khi ngủ]] (8 bài báo mới)
 - 01/01/2027: [[Mất điện, máy phát điện và đêm nóng không quạt]] (17 bài báo mới)
+- 01/01/2027: bổ sung phần ngâm qua đêm vào [[Phytat, lectin, oxalat trong đậu và rau, có đáng sợ không]] (8 bài báo mới)

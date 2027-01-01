@@ -81,6 +81,8 @@ Trong ba thử nghiệm, **chưa tới một nửa** người ăn đậu thấy 
 - [[Ăn uống khi thiếu men G6PD hoặc thalassemia]]
 - [[Ngộ độc thực phẩm và ăn uống khi hồi phục]]
 
+- Ngâm qua đêm có đáng công không: [[Phytat, lectin, oxalat trong đậu và rau, có đáng sợ không]]
+
 ## Bài báo
 
 - [[Mung Bean Review (Hou 2019)]]
