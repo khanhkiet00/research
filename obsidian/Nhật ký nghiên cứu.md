@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà
-2. Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới
-3. Ghép giác mạc, chăm mắt và sinh hoạt sau mổ
-4. Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới
+2. Ghép giác mạc, chăm mắt và sinh hoạt sau mổ
+3. Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1449,3 +1448,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Ghép tủy xương, về nhà ăn uống, phòng bệnh và tập lại]] (18 bài báo mới)
 - 01/01/2027: [[Chấn thương tủy sống, tập tay, da và sinh hoạt trên xe lăn]] (18 bài báo mới)
 - 01/01/2027: [[Thuốc giả và thực phẩm chức năng giả, cách nhận ra và mua an toàn]] (19 bài báo mới)
+- 01/01/2027: [[Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà]] (18 bài báo mới)

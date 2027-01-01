@@ -387,4 +387,5 @@ tags: [chu-de]
 - [[Ung thư bàng quang và ung thư thận, hồi phục và sinh hoạt]]: tiểu ra máu một lần cũng đi khám; bỏ thuốc lá; một quả thận vẫn tập được
 - [[Sợ ung thư tái phát, tái khám và sống sau điều trị]]: hơn một nửa người bệnh có; ghi sẵn dấu hiệu cần khám, hẹn giờ lo; nặng thì có cách chữa
 - [[U não, đi lại, trí nhớ và sinh hoạt tại nhà]]: nhức đầu đơn thuần hiếm khi là u não; co giật, yếu liệt thì gọi 115; người chăm cần nghỉ
+- [[Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà]]: băng vết trầy, mang ủng, rửa ngay; sốt sau khi lội bùn phải nói với bác sĩ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

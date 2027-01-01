@@ -73,6 +73,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 - **Rửa rau** xem [[Rửa rau, thuốc trừ sâu và đồ hữu cơ]]
 - **Tiểu đường** xem [[Ăn uống và vận động khi tiểu đường]]
 
+- **Xoắn khuẩn vàng da và Whitmore** xem [[Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]

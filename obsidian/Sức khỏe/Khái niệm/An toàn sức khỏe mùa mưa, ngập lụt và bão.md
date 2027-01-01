@@ -71,6 +71,8 @@ Tập trong nhà với dây, trọng lượng cơ thể, leo cầu thang. Đư�
 
 - Mất điện và máy phát: [[Mất điện, máy phát điện và đêm nóng không quạt]]
 
+- **Bệnh từ bùn đất, dọn nhà sau lụt** xem [[Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà]]
+
 ## Bài báo
 
 - [[Health After the Hanoi Flood (Bich 2011)]]
