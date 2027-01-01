@@ -281,4 +281,5 @@ tags: [chu-de]
 - [[Đi tàu, ra đảo và say sóng]]: ngồi giữa hoặc phía sau, uống thuốc trước, mặc áo phao từ lúc rời bến
 - [[Trẻ sợ cắt tóc, sợ tông đơ và cắt móng tay]]: ngồi lòng, tập trước một ngày, con giơ tay là dừng
 - [[Dép lê, dép xỏ ngón và mang dép trong nhà]]: nhà có người lớn tuổi thì dép có quai sau, đế không trơn
+- [[Trẻ mê khủng long, tàu xe và nói mãi một chuyện]]: mê một thứ là thường; để ý con có còn ăn, ngủ, chơi với người khác
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

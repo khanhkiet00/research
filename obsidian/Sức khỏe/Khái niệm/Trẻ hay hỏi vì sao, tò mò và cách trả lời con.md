@@ -72,6 +72,8 @@ Tra trên mạng hay hỏi máy: người lớn ngồi cùng, coi thêm một ng
 
 - Đi bảo tàng, sở thú: [[Trẻ đi sở thú, bảo tàng và buổi cuối tuần đi chơi có học]]
 
+- Mê một thứ, nói mãi một chuyện: [[Trẻ mê khủng long, tàu xe và nói mãi một chuyện]]
+
 ## Bài báo
 
 [[Children Want Real Explanations (Frazier 2009)]], [[Practising Asking Questions (Park 2025)]], [[Parents Explain Why Dogs Pant (Mills 2021)]], [[Who Preschoolers Ask (Wong 2024)]], [[Warm Parents, Curious Children (Iwasaki 2023)]], [[Circular Answers Do Not Satisfy (Ma 2024)]], [[Curiosity and First School Scores (Shah 2018)]], [[Talking During Television (Shah 2021)]], [[Building Curiosity in Young Children (Jirout 2020)]], [[Families at Museum Gears (Callanan 2020)]]
