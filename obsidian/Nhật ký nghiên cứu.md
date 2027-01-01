@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau xương vừng dưới ngón chân cái, chạy nhảy, đệm lót và nghỉ tập
-2. Viêm gân bánh chè, đau dưới gối khi nhảy, squat chậm và giảm tải
-3. Tổn thương sụn tam giác cổ tay, đau cổ tay phía ngón út, nẹp và tập xoay tay
-4. Viêm bao hoạt dịch khuỷu và gối, tì đè, chườm, băng ép và khi nào chọc hút
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viêm gân bánh chè, đau dưới gối khi nhảy, squat chậm và giảm tải
+2. Tổn thương sụn tam giác cổ tay, đau cổ tay phía ngón út, nẹp và tập xoay tay
+3. Viêm bao hoạt dịch khuỷu và gối, tì đè, chườm, băng ép và khi nào chọc hút
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1620,3 +1619,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại]] (16 bài báo mới)
 - 02/01/2027: [[Viêm gân cơ nhị đầu ở vai, đau trước vai, cách kéo tạ và tập lại]] (10 bài báo mới)
 - 02/01/2027: [[Sỏi và viêm tuyến nước bọt, uống nước, món chua và xoa má]] (23 bài báo mới)
+- 02/01/2027: [[Đau xương vừng dưới ngón chân cái, chạy nhảy, đệm lót và nghỉ tập]] (10 bài báo mới)

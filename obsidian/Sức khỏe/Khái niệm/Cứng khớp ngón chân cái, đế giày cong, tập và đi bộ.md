@@ -54,6 +54,8 @@ Cách thử bẻ giày, các động tác thay thế và số lần tập là l�
 - Giày: [[Chọn giày và chăm sóc bàn chân]], [[Giày cao gót, giày mũi nhọn và đau bàn chân, đau gối]]
 - Đi bộ: [[Đi bộ và ngồi ít lại]]
 
+- **Đau dưới gốc ngón cái khi nhón:** xem [[Đau xương vừng dưới ngón chân cái, chạy nhảy, đệm lót và nghỉ tập]]
+
 ## Bài báo
 
 - [[Flexible Carbon Insoles for a Stiff Big Toe (Bhimani 2022)]]
