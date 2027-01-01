@@ -55,6 +55,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Nấm** hợp với [[Ăn chay đủ chất]]
 - **Nấm hoang** gây [[Ngộ độc thực phẩm và ăn uống khi hồi phục|ngộ độc]]
 
+- **Nấm hái trong rừng:** xem [[Ngộ độc nấm rừng, nhận ra và hồi phục]]
+
 ## Bài báo
 
 - [[Honey and Metabolic Health (Ahmed 2023)]]

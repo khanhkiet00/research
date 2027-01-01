@@ -82,6 +82,8 @@ Nói khéo: "Bụng em yếu, cho em ăn món chín." Chủ nhà hiểu.
 
 - Mắc khén, hạt dổi: [[Mắc khén, hạt dổi và gia vị vùng cao]]
 
+- **Nấm hái trong rừng:** xem [[Ngộ độc nấm rừng, nhận ra và hồi phục]]
+
 ## Bài báo
 
 - [[Trichinella After a Tet Feast (Vu Thi Nga 2013)]]

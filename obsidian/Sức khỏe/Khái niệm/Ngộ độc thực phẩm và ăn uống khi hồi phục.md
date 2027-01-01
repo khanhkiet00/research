@@ -68,6 +68,8 @@ Khoảng **1 trên 10 người** bị ruột kích thích trong năm sau. Thư�
 
 - **Sốt dài ngày kèm đau bụng:** xem [[Thương hàn, ăn uống an toàn và hồi phục]]
 
+- **Nấm hái trong rừng:** xem [[Ngộ độc nấm rừng, nhận ra và hồi phục]]
+
 ## Bài báo
 
 - [[Acute Gastroenteritis in Adults (Tay 2025)]]

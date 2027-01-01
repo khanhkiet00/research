@@ -77,6 +77,8 @@ Về nhà: rửa từng lá dưới vòi nước chảy, đừng vò nát. Xem [
 - [[Tủ lạnh, thức ăn thừa và hâm nóng lại]]
 - [[Làm vườn và việc nhà có tính là vận động]]
 
+- **Nấm hái trong rừng:** xem [[Ngộ độc nấm rừng, nhận ra và hồi phục]]
+
 ## Bài báo
 
 - [[Hanoi Women, Markets and Supermarkets (Wertheim-Heck 2019)]]

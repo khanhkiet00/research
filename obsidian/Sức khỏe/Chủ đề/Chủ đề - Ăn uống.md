@@ -506,6 +506,7 @@ tags: [chu-de]
 - [[Mất mùi, mất vị, tập ngửi lại và ăn cho ngon]]: tập ngửi 4 mùi ngày 2 lần, ăn nhờ giòn, chua, cay; lắp máy báo khói và gas
 - [[Thương hàn, ăn uống an toàn và hồi phục]]: nước không an toàn đi kèm tỉ số chênh mắc bệnh 2,44; rửa tay, uống nước đã xử lý và cẩn thận đồ sống bán dạo là ba việc chính.
 - [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]: tìm và bỏ nguồn chì trước, ăn đủ sắt và canxi chỉ là phụ trợ
+- [[Ngộ độc nấm rừng, nhận ra và hồi phục]]: không tự hái nấm rừng, lỡ ăn mà nôn thì cấp cứu ngay, thấy đỡ vẫn phải đi
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
