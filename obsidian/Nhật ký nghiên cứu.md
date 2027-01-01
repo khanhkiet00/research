@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ vụng về, hay té và tập khéo tay chân
 2. Trẻ lấy đồ của người khác và dạy con trả lại
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ xem phim sợ, cảnh đánh nhau và tin xấu
+4. Trẻ học lập trình, robot và trò lắp ráp
+5. Động đất, sóng thần và dạy con biết cách núp
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
