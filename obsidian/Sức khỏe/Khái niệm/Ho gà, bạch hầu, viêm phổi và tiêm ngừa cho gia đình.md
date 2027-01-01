@@ -55,6 +55,8 @@ Người lớn bị ho gà thường chỉ ho dai vài tuần, nên dễ lây ch
 
 - Đưa con đi tiêm, bớt đau: [[Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm]]
 
+- **Viêm màng não** xem [[Viêm màng não, dấu hiệu sớm, tiêm ngừa và hồi phục]]
+
 ## Bài báo
 
 - [[Whooping Cough Vaccine in Pregnancy (Skoff 2017)]]

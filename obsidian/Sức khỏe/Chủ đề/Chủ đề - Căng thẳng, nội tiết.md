@@ -381,4 +381,5 @@ tags: [chu-de]
 - [[Sốt rét, ngủ mùng, đi rừng và hồi phục]]: sốt sau khi đi rừng thì thử máu ngay, ngủ mùng lành và về chỗ ngủ trước khi trời tối
 - [[HPV, phòng ung thư cổ tử cung, tiêm ngừa và sinh hoạt]]: tiêm sớm, tầm soát đều, dương tính không phải là ung thư
 - [[Viêm màng bồ đào, giữ thị lực và sinh hoạt]]: đỏ mắt kèm đau, chói, mờ thì khám trong ngày; bỏ thuốc lá, ngủ đủ
+- [[Viêm màng não, dấu hiệu sớm, tiêm ngừa và hồi phục]]: sốt kèm nhức đầu dữ dội, lơ mơ thì đi cấp cứu, đừng chờ nổi ban
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

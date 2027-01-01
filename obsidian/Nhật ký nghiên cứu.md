@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Viêm màng não, dấu hiệu sớm, tiêm ngừa và hồi phục
-2. Bệnh lây qua đường tình dục, xét nghiệm và phòng ngừa
-3. Ung thư thực quản, ăn nuốt và hồi phục
-4. Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Bệnh lây qua đường tình dục, xét nghiệm và phòng ngừa
+2. Ung thư thực quản, ăn nuốt và hồi phục
+3. Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1431,3 +1430,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[HPV, phòng ung thư cổ tử cung, tiêm ngừa và sinh hoạt]] (23 bài báo mới)
 - 01/01/2027: [[Ung thư vú, vận động và ăn uống sau điều trị]] (20 bài báo mới)
 - 01/01/2027: [[Viêm màng bồ đào, giữ thị lực và sinh hoạt]] (15 bài báo mới)
+- 01/01/2027: [[Viêm màng não, dấu hiệu sớm, tiêm ngừa và hồi phục]] (16 bài báo mới)
