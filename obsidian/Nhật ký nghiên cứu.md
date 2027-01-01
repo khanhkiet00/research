@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dị ứng thuốc, nhận biết và ghi lại cho đúng
-2. Truyền máu, khi nào cần và chuẩn bị ra sao
-3. Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Truyền máu, khi nào cần và chuẩn bị ra sao
+2. Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1345,3 +1344,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Vật lý trị liệu và tập đúng bài được giao ở nhà]] (13 bài báo mới)
 - 01/01/2027: [[Thuốc kháng sinh, khi nào cần và uống sao cho đúng]] (16 bài báo mới)
 - 01/01/2027: [[Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà]] (12 bài báo mới)
+- 01/01/2027: [[Dị ứng thuốc, nhận biết và ghi lại cho đúng]] (14 bài báo mới)

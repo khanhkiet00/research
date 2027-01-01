@@ -61,6 +61,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Kháng sinh: khi nào cần, uống mấy ngày** xem [[Thuốc kháng sinh, khi nào cần và uống sao cho đúng]]
 
+- **Nghi dị ứng thuốc, ghi lại thế nào** xem [[Dị ứng thuốc, nhận biết và ghi lại cho đúng]]
+
 ## Bài báo
 
 - [[Antibiotic Self-medication in Vietnam (Doan 2025)]]

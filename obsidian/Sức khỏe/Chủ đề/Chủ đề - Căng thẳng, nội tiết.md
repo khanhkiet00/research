@@ -341,4 +341,5 @@ tags: [chu-de]
 - [[Tàu lượn, công viên nước và trò chơi cảm giác mạnh]]: tựa sát đầu vào ghế, trượt máng nước từng người một, nhà hơi ít trẻ cùng cỡ tuổi.
 - [[Thuốc kháng sinh, khi nào cần và uống sao cho đúng]]: cảm và hầu hết viêm họng không cần; khi cần thì uống đúng số ngày bác sĩ định, không để dành.
 - [[Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà]]: không ép ăn, chăm miệng kỹ, hỏi trước số gọi ngoài giờ, chia ca cho người chăm.
+- [[Dị ứng thuốc, nhận biết và ghi lại cho đúng]]: chụp vỏ thuốc và chỗ nổi ban, ghi tên hoạt chất, không tự uống thử lại.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
