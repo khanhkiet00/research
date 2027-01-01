@@ -12,7 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ung thư vú, vận động và ăn uống sau điều trị
 2. Viêm màng bồ đào, giữ thị lực và sinh hoạt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Viêm màng não, dấu hiệu sớm, tiêm ngừa và hồi phục
+4. Bệnh lây qua đường tình dục, xét nghiệm và phòng ngừa
+5. Ung thư thực quản, ăn nuốt và hồi phục
+6. Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
