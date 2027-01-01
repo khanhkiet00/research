@@ -491,6 +491,7 @@ tags: [chu-de]
 - [[Xạ trị, chăm da, ăn uống và giữ sức]]: rửa da nhẹ, giữ cân bằng bữa nhỏ nhiều đạm, đi bộ bớt mệt.
 - [[Thoái hóa điểm vàng, ăn uống và sống khi mắt mờ giữa]]: rau xanh, cá, bỏ thuốc lá, che từng mắt kiểm tra mỗi tuần.
 - [[Nuôi ăn qua ống tại nhà, chuẩn bị món và ngừa sặc]]: xem vạch ống, đầu cao 30–45 độ, tráng nước, ngồi thêm 30–60 phút.
+- [[Biến chứng mắt do tiểu đường, giữ đường huyết và khám mắt]]: soi đáy mắt mỗi năm dù nhìn rõ, giữ đường huyết, ăn cá và rau.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

@@ -55,6 +55,8 @@ Khát nhiều, tiểu nhiều, nôn, thở nhanh: đi cấp cứu.
 
 - **Đang tiêm insulin** xem [[Tiêm insulin tại nhà, ngừa hạ đường huyết khi ăn và khi tập]]
 
+- **Mắt và tiểu đường** xem [[Biến chứng mắt do tiểu đường, giữ đường huyết và khám mắt]]
+
 ## Bài báo
 
 - [[Lifestyle Changes Prevent Diabetes (Uusitupa 2019)]]
