@@ -79,6 +79,8 @@ Rung chân nhẹ cũng có ích hơn ngồi yên hẳn.
 - [[Đi bộ và ngồi ít lại]]
 - [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]]
 
+- Ngủ trên xe đêm: [[Ngủ trên xe giường nằm, tàu đêm và chuyến đi xa]]
+
 ## Bài báo
 
 - [[Travel and Blood Clots Review (Johnson 2022)]]
