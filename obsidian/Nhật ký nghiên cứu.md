@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ tim bẩm sinh, ăn uống và vận động
 2. Tuổi teen muốn có cơ, tập gym, whey và creatine
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Cho con vào bếp nấu ăn cùng cha mẹ
+4. Trẻ và tuổi teen bỏ bữa sáng
+5. Tuổi teen ăn kiêng giảm cân và bỏ bữa
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
