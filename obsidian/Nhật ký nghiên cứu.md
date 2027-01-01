@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Hội chứng Guillain-Barré, tập lại sau liệt
 2. Thừa sắt di truyền, ăn uống và sinh hoạt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Thận đa nang di truyền, uống nước, ăn uống và vận động
+4. Xơ cứng teo cơ (ALS), ăn uống, thở và tập nhẹ
+5. Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
