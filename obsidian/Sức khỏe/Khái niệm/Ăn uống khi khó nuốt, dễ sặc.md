@@ -87,6 +87,8 @@ Sa sút trí tuệ giai đoạn cuối: **đút tay từ từ, ăn vì thích** 
 
 - **Dây thanh yếu hoặc liệt:** xem [[Liệt dây thanh, nuốt an toàn và tập giọng]]
 
+- **Trẻ teo thực quản bẩm sinh đã mổ:** xem [[Teo thực quản bẩm sinh, tập ăn và lớn lên]]
+
 ## Bài báo
 
 - [[Thickened Drinks and Hydration (Vinas 2022)]]

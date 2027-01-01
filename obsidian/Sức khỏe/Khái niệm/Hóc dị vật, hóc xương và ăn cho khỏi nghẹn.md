@@ -67,6 +67,8 @@ Cảm giác vướng không có nghĩa là còn xương. Ở một loạt 24 ng�
 - **Hóc dị vật** liên quan [[Ăn uống khi khó nuốt, dễ sặc]] và [[Cá nước ngọt, cá hộp và cách kho, chiên, hấp]]
 - **Hóc dị vật** cần nhớ khi ăn [[Hạt dưa, hạt hướng dương, hạt bí và thói quen cắn hạt]] và [[Tàu hũ, sương sáo, rau câu và món thạch]]
 
+- **Trẻ teo thực quản bẩm sinh đã mổ:** xem [[Teo thực quản bẩm sinh, tập ăn và lớn lên]]
+
 ## Bài báo
 
 - [[Choking First Aid in Japan (Igarashi 2025)]]
