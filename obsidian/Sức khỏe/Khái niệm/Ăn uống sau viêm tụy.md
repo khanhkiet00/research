@@ -63,6 +63,8 @@ Thể nhẹ nằm viện thường được **ăn mềm sớm** khi hết nôn v
 - **Nằm viện** xem [[Ăn uống và vận động khi nằm viện hoặc sau mổ]]
 - **Lấy lại cân** xem [[Người gầy muốn tăng cân khỏe mạnh]]
 
+- **Ung thư tụy, men tụy** xem [[Ung thư tụy, ăn uống, men tụy và giữ cơ]]
+
 ## Bài báo
 
 - [[Eating Early After Mild Pancreatitis (Zhang 2019)]]
