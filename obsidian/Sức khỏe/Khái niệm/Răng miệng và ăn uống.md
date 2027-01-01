@@ -48,6 +48,8 @@ Cạo vôi 6–12 tháng một lần. Đi sớm khi: đau răng, buốt kéo dà
 
 - Tăm, chỉ và kẽ răng giắt đồ ăn: [[Tăm xỉa răng, chỉ nha khoa và kẽ răng hay giắt đồ ăn]]
 
+- **Răng giả** xem [[Răng giả, giữ sạch và ăn uống]]
+
 ## Bài báo
 
 - [[Sugary Foods and Tooth Decay in Children (Large 2024)]]
