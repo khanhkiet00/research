@@ -390,4 +390,5 @@ tags: [chu-de]
 - [[Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà]]: băng vết trầy, mang ủng, rửa ngay; sốt sau khi lội bùn phải nói với bác sĩ
 - [[Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới]]: uống nhiều mỗi ngày thì đừng tự ngưng đột ngột, co giật và mê sảng hay tới trong 3 ngày đầu
 - [[Ghép giác mạc, chăm mắt và sinh hoạt sau mổ]]: không tự ngưng thuốc nhỏ, đeo kính bảo vệ lâu dài, mắt đỏ hoặc mờ thì khám ngay trong ngày
+- [[Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài]]: sốt là cấp cứu suốt đời, tiêm ngừa đủ và mang thẻ "đã cắt lách"
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
