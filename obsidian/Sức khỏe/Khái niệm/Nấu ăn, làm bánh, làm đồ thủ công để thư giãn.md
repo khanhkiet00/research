@@ -90,6 +90,8 @@ Thấy phải làm cho kịp đơn, phải đẹp để đăng, hay mua đồ qu
 - [[Ngón tay cò súng và viêm gân gốc ngón cái]]
 - [[Khói nhang, khói bếp và thông gió trong nhà]]
 
+- **May vá, đan móc sao cho khỏi đau cổ** xem [[May vá, đan móc và ngồi máy may lâu]]
+
 ## Bài báo
 
 - [[Cooking Programs and Mood Review (Farmer 2017)]]
