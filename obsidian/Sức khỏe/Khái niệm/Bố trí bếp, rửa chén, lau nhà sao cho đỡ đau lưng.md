@@ -83,6 +83,8 @@ Hai buổi mỗi tuần, 3 hiệp 8–12 cái: **ngồi xuống đứng lên gh�
 - [[Nghe podcast, sách nói khi đi bộ và làm việc nhà]]
 - [[Nói chuyện, lắng nghe và giảm xung đột trong nhà]]
 
+- **Có nên mua máy rửa chén** xem [[Máy rửa chén, có đáng mua và dùng sao cho sạch]]
+
 ## Bài báo
 
 - [[Housewives With Long Back Pain in India (Kale 2026)]]

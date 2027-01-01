@@ -61,6 +61,8 @@ Phần lớn ngày thường thì **không**. Nước rửa chén, nước nóng
 - **Thức ăn thừa** xem [[Tủ lạnh, thức ăn thừa và hâm nóng lại]]
 - **Khi bị ngộ độc** xem [[Ngộ độc thực phẩm và ăn uống khi hồi phục]]
 
+- **Máy rửa chén** xem [[Máy rửa chén, có đáng mua và dùng sao cho sạch]]
+
 ## Bài báo
 
 - [[Microplastics From Plastic Cutting Boards (Habib 2022)]]
