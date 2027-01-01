@@ -66,6 +66,8 @@ Khoảng **1 trên 10 người** bị ruột kích thích trong năm sau. Thư�
 
 [[Nấu ăn và bảo quản thức ăn an toàn]] · [[Ăn uống khi bị cảm, sốt, tiêu chảy]] · [[Nội tạng, hải sản và đồ sống]] · [[Hội chứng ruột kích thích]] · [[Mất nước và bù nước]] · [[Tập hay nghỉ khi ốm, mất ngủ, say rượu]] · [[Hộp cơm và nấu sẵn cho cả tuần]] · [[Rượu bia]] · [[Đi du lịch khỏe]]
 
+- **Sốt dài ngày kèm đau bụng:** xem [[Thương hàn, ăn uống an toàn và hồi phục]]
+
 ## Bài báo
 
 - [[Acute Gastroenteritis in Adults (Tay 2025)]]

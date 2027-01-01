@@ -62,6 +62,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Đau bụng sau ăn** xem [[Ngộ độc thực phẩm và ăn uống khi hồi phục]]
 - **Ăn tiệc** xem [[Đám cưới, đám giỗ và ăn tiệc sao cho nhẹ bụng]]
 
+- **Sốt dài ngày kèm đau bụng:** xem [[Thương hàn, ăn uống an toàn và hồi phục]]
+
 ## Bài báo
 
 - [[Vinegar Wash for Salad Vegetables (Alreshoodi 2024)]]

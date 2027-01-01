@@ -68,6 +68,8 @@ Cơ thể tự chỉnh khoảng **1 giờ mỗi ngày khi bay về đông**, 2 g
 
 - Vali, hành lý nặng: [[Kéo vali, xách hành lý nặng khi đi xa]]
 
+- **Sốt dài ngày kèm đau bụng:** xem [[Thương hàn, ăn uống an toàn và hồi phục]]
+
 ## Bài báo
 
 - [[Motion Sickness Overview (Leung 2019)]]
