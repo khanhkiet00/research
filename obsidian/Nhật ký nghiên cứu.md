@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ nuôi thú cưng và tập chăm con vật
 2. Trẻ hay dỗi, nôn nóng và tập chờ đợi
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ ngủ lại nhà bạn, nhà ông bà và chuẩn bị cho con
+4. Trẻ về quê, chơi ở vườn ao và an toàn cho con
+5. Trẻ ghen tị khi bạn có đồ mới và dạy con biết đủ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
