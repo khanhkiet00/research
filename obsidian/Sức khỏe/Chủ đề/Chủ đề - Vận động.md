@@ -395,4 +395,5 @@ tags: [chu-de]
 - [[Ngồi sofa mềm, nằm dài xem điện thoại]]: ngả có tựa, máy ngang mắt, đứng dậy mỗi 20 đến 30 phút
 - [[Mở nắp hũ, vặn chai và bàn tay yếu]]: tăng độ bám, ấn rồi xoay; bỗng mở không nổi thì nên kiểm tra sức cơ
 - [[Ở chung cư tầng cao, thang máy và chuyện vận động]]: thang bộ vài tầng, xuống sân mỗi ngày, biết lối thoát hiểm
+- [[Nạng, gậy, xe lăn và đi lại khi bị thương ở chân]]: chống bằng bàn tay, không tì nách; chỉnh đúng chiều cao và tập trước khi về
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

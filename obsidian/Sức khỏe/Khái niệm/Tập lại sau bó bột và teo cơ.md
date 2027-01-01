@@ -71,6 +71,8 @@ Sau 2 tuần tháo bột mà khớp không nhúc nhích thêm, đau tăng, sưng
 
 - Với trẻ em: [[Trẻ gãy xương, bó bột, ăn uống và vận động khi lành]]
 
+- **Chống nạng, gậy sao cho đúng** xem [[Nạng, gậy, xe lăn và đi lại khi bị thương ở chân]]
+
 ## Bài báo
 
 - [[Protein While a Limb Is Immobilized (Hughes 2024)]]

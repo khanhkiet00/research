@@ -54,6 +54,8 @@ Lật cổ chân nhẹ thường 1–3 tuần. Nặng hoặc căng cơ đùi có
 - **Bong gân và căng cơ** hồi phục nhờ [[Thăng bằng và ngừa té ngã|tập thăng bằng]]
 - **Bong gân và căng cơ** hay gặp khi [[Chạy bộ cho người mới]]
 
+- **Chống nạng, gậy sao cho đúng** xem [[Nạng, gậy, xe lăn và đi lại khi bị thương ở chân]]
+
 ## Bài báo
 
 - [[Ankle Sprain Guidelines (Ruiz-Sánchez 2022)]]
