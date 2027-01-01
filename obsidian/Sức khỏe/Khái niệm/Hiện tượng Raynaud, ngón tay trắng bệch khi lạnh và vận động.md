@@ -74,6 +74,8 @@ Cách xử lý lúc có cơn, mẹo trong nhà, lịch tập và phần ăn uố
 - [[Bỏ thuốc lá]]
 - [[Xông hơi và tắm nước lạnh]]
 
+- **Xơ cứng bì** xem [[Xơ cứng bì, giữ ấm, ăn uống và tập tay]]
+
 ## Bài báo
 - [[How Common Is Raynaud (Garner 2015)]]
 - [[Non-drug Care for Raynaud in Scleroderma (Kumar 2026)]]

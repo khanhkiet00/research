@@ -77,6 +77,8 @@ Tập có thể **giúp bớt mệt một chút**, chưa thấy làm bệnh nặ
 
 - **Ngón tay trắng bệch khi lạnh:** xem [[Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động]]
 
+- **Xơ cứng bì** xem [[Xơ cứng bì, giữ ấm, ăn uống và tập tay]]
+
 ## Bài báo
 
 - [[British Lupus Guideline (Md Yusof 2026)]]
