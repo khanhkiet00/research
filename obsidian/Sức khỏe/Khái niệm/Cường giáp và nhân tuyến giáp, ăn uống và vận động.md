@@ -58,6 +58,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]] · [[Chủ đề - Ăn u�
 - **Cường giáp** dễ nhầm với [[Trầm cảm, lo âu và vận động|lo âu]]
 - **Nhân giáp** và i-ốt xem [[Tuyến giáp, i-ốt và ăn uống]]
 
+- **Nếu phải mổ** xem [[Mổ tuyến giáp và bướu cổ, ăn uống, giọng nói và sinh hoạt]]
+
 ## Bài báo
 
 - [[Hyperthyroidism Review (Lee 2023)]]
