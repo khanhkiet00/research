@@ -499,4 +499,5 @@ tags: [chu-de]
 - [[U thần kinh Morton, đau mũi bàn chân, chọn giày và đi lại]]: rát giữa ngón 3 và 4, cởi giày là đỡ thì đổi giày mũi rộng trước.
 - [[Bàn chân vòm cao, chọn giày, lót giày và tập cổ chân]]: không đau thì khỏi chữa; mới cao lên hoặc một bên thì khám thần kinh.
 - [[Hội chứng lối thoát ngực, tê tay khi giơ cao, tư thế và tập vai]]: tê tay khi giơ cao; bớt việc trên đầu, tập bả vai; tay sưng tím thì cấp cứu
+- [[Cứng khớp ngón chân cái, đế giày cong, tập và đi bộ]]: giày mũi rộng, đế không bẻ gập; vẫn đi bộ đường phẳng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

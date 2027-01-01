@@ -53,6 +53,8 @@ Khớp ngón cái **sưng đỏ đột ngột ban đêm** thì nghĩ tới gút.
 
 - **Ngón chân đau sau cú vấp, kẹt** xem [[Gãy ngón tay, ngón chân và xương bàn chân, nẹp và tập lại]]
 
+- **Ngón cái thẳng nhưng cứng và đau:** xem [[Cứng khớp ngón chân cái, đế giày cong, tập và đi bộ]]
+
 ## Bài báo
 
 - [[Bunion Care Without Surgery Compared (Ying 2021)]]
