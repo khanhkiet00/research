@@ -74,6 +74,8 @@ X-quang lúc đầu **có thể bình thường**. Vẫn nghi thì cần MRI.
 - **Ăn thiếu** xem [[Rối loạn ăn uống và ám ảnh cân nặng, cơ bắp]]
 - **Gót chân** xem [[Đau gót chân, gân gót và cổ chân]]
 
+- **Căng cứng, tê khi chạy, nghỉ thì hết** xem [[Đau căng tức cẳng chân khi chạy, hội chứng khoang mạn và cách đổi kiểu chạy]]
+
 ## Bài báo
 
 - [[Shin Splints Risk Factors (Newman 2013)]]

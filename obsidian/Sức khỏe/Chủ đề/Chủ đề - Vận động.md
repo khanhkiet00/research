@@ -522,4 +522,5 @@ tags: [chu-de]
 - [[Đau gân cơ gập hông, hông kêu lục cục khi đá chân, leo dốc và tập bụng]]: hông kêu mà không đau thường không cần chữa; kêu kèm đau thì bớt nâng chân, đá cao vài tuần rồi tập lại từng bậc.
 - [[Bật ngửa ngón chân cái (turf toe), đá bóng, đế giày và tập lại]]: ngón cái bị bẻ ngửa rồi sưng đau thì dừng trận, mang giày đế cứng; không đè được ngón xuống sàn thì đi khám.
 - [[Căng cơ, đau gân cơ tứ đầu khi sút bóng, squat và cách tập lại]]: đau nhói đùi trước khi sút thì dừng, cú sút mạnh để cuối cùng; không duỗi nổi gối thì khám ngay.
+- [[Đau căng tức cẳng chân khi chạy, hội chứng khoang mạn và cách đổi kiểu chạy]]: chạy một lúc thì cẳng chân căng cứng, tê, nghỉ thì hết; thử bước ngắn và nhanh hơn ít nhất 6 tuần.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
