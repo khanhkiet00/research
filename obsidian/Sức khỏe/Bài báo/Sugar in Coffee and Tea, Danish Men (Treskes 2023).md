@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** 2.923 đàn ông Đan Mạch lớn tuổi, theo dõi 32 năm. Người thêm đường có tỉ số nguy cơ tử vong 1,06 (0,98–1,16), chưa rõ khác biệt.
 
-**Loại bằng chứng và giới hạn:** Không hỏi thêm bao nhiêu đường. Chỉ nam giới da trắng, hỏi một lần. Không áp thẳng được cho ly cà phê sữa đặc. Đọc tóm tắt.
+**Loại bằng chứng và giới hạn:** Không hỏi thêm bao nhiêu đường. Chỉ nam giới, hỏi một lần. Không áp thẳng được cho ly cà phê sữa đặc. Đọc tóm tắt.
 
 Khái niệm: [[Cà phê muối, bạc xỉu và cà phê nhiều sữa]]
 

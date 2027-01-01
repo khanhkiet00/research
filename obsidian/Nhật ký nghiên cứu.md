@@ -12,7 +12,9 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đeo nhẫn, vòng, bông tai khi làm việc và tập luyện
 2. Vé số, cá cược và lúc nào là quá đà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Đi sông nước, áo phao và phòng đuối nước
+4. Chỗ đông người, chen lấn và giữ an toàn
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
