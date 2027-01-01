@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thông cống, nước thông bồn rửa và mùi hôi ống nước
-2. Máy in, mực in và không khí trong phòng làm việc
-3. Nuôi cá cảnh, hồ cá trong nhà và thư giãn
-4. Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình
-5. Bật lửa, diêm, đèn cầy và trẻ nghịch lửa
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Máy in, mực in và không khí trong phòng làm việc
+2. Nuôi cá cảnh, hồ cá trong nhà và thư giãn
+3. Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình
+4. Bật lửa, diêm, đèn cầy và trẻ nghịch lửa
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1313,3 +1312,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[May vá, đan móc và ngồi máy may lâu]] (11 bài báo mới)
 - 01/01/2027: [[Kính vỡ, cửa kính và mảnh thủy tinh trong nhà]] (9 bài báo mới)
 - 01/01/2027: [[Nạng, gậy, xe lăn và đi lại khi bị thương ở chân]] (15 bài báo mới)
+- 01/01/2027: [[Thông cống, nước thông bồn rửa và mùi hôi ống nước]] (12 bài báo mới)

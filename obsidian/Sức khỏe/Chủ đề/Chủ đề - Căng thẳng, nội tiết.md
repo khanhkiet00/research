@@ -311,4 +311,5 @@ tags: [chu-de]
 - [[Keo siêu dính, keo dán và dính keo vào da, mắt]]: dính da thì ngâm nước ấm, dính mắt thì rửa nước rồi đi khám, đổ lên đồ cotton có thể bỏng
 - [[May vá, đan móc và ngồi máy may lâu]]: giúp thư giãn, nhưng ngồi cúi liền trên 2 giờ thì dễ đau cổ; đếm kim trước và sau khi may
 - [[Kính vỡ, cửa kính và mảnh thủy tinh trong nhà]]: vết cắt do kính hay sâu hơn vẻ ngoài, còn đau hay tê thì đi khám; cửa kính nên dán nhãn
+- [[Thông cống, nước thông bồn rửa và mùi hôi ống nước]]: thử cây thụt trước; hóa chất thông cống không trộn, không rót sang chai nước
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

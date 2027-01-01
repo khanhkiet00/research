@@ -67,6 +67,8 @@ Dùng **một loại mỗi lần**, xả nước sạch rồi mới dùng loại
 
 - Sơn nhà, dọn nhà mới: [[Sơn nhà, mùi sơn và dọn vào nhà mới]]
 
+- **Thông cống, mùi hôi ống nước** xem [[Thông cống, nước thông bồn rửa và mùi hôi ống nước]]
+
 ## Bài báo
 
 - [[Heavy Cleaning Product Use and Lungs (Dai 2026)]]
