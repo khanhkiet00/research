@@ -77,6 +77,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Sau cắt dạ dày** xem [[Cắt dạ dày, ăn lại từng bước và ngừa sụt cân]]
 
+- **Ung thư máu, bạch cầu thấp** xem [[Ung thư máu, ăn uống an toàn và vận động khi hóa trị]]
+
 ## Bài báo
 
 - [[Nutrition Support in Cancer (Caccialanza 2022)]]
