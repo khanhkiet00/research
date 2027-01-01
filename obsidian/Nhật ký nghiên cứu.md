@@ -11,7 +11,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Bảo hiểm y tế, chi phí khám và cách đỡ tốn
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Khám từ xa, khi nào đủ và khi nào phải gặp bác sĩ
+3. Răng giả, giữ sạch và ăn uống
+4. Uống viên sắt sao cho đỡ khó chịu bụng
+5. Khuyết tật vận động, tập luyện và sinh hoạt hằng ngày
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 

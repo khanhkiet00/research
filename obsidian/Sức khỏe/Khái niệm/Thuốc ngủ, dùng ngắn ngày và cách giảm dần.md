@@ -19,7 +19,7 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 |---|---|---|
 | **Có giúp ngủ không?** | Có, trong ngắn hạn | Vừa |
 | **Dùng lâu thì sao?** | Té ngã, gãy xương nhiều hơn, rõ ở người lớn tuổi | Vừa |
-| **Lúc nào dễ té nhất?** | **Hai tuần đầu** mới dùng, nguy cơ gãy hông khoảng 2,4 lần | Vừa |
+| **Lúc nào dễ té nhất?** | **Lúc mới bắt đầu dùng**, nguy cơ gãy hông khoảng 2,4 lần | Vừa |
 | **Thuốc đời mới an toàn hơn?** | Chưa chắc, hai nghiên cứu Nhật cho kết quả ngược nhau | Thấp |
 | **Sáng hôm sau lái xe?** | Zopiclon: tay lái như người đã uống rượu bia | Vừa đến cao |
 | **Bỏ được không?** | Nhiều người bỏ được, mất ngủ không nặng hơn | Thấp đến vừa |
