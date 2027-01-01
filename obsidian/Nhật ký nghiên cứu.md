@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Khăn tắm, khăn mặt và dùng chung khăn
 2. Ở chung cư tầng cao, thang máy và chuyện vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Bồn cầu, nắp bồn cầu và phòng vệ sinh sạch
+4. Nồi áp suất, nồi cơm điện và nấu an toàn
+5. Ống hút, ly mang đi và đồ uống ngoài đường
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
