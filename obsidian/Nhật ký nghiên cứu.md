@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi
 2. Thủy ngân trong nhà, nhiệt kế vỡ, kem trộn và cá
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Cá nóc, cóc và hải sản có độc, nhận ra và cấp cứu
+4. Thấp tim sau viêm họng, phòng và vận động
+5. Bệnh Wilson, ăn uống ít đồng và sống khỏe
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
