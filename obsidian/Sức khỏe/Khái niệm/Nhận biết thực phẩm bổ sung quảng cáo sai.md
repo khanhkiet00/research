@@ -76,6 +76,8 @@ Ngưng uống, **giữ lại hộp và hóa đơn**, chụp ảnh quảng cáo. 
 - **Giảm cân** xem [[Giảm cân bền và giữ cân]]
 - **Dùng thuốc** xem [[Uống thuốc an toàn]]
 
+- **Thuốc giả, cách tra và mua an toàn** xem [[Thuốc giả và thực phẩm chức năng giả, cách nhận ra và mua an toàn]]
+
 ## Bài báo
 
 - [[Hidden Drugs in Supplements, FDA Warnings (Tucker 2018)]]
