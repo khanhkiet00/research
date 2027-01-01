@@ -65,6 +65,8 @@ Chưa đỡ sau khoảng 3 tháng tập đều thì hỏi bác sĩ về sóng xu
 
 - **Đau gót ngay sau khi té** xem [[Gãy xương gót sau té cao, tập đứng và đi lại]]
 
+- **Tê rát lòng bàn chân chứ không chỉ đau gót:** xem [[Hội chứng ống cổ chân, tê lòng bàn chân và vận động]]
+
 ## Bài báo
 
 - [[Heel Pain Best Practice (Morrissey 2021)]]

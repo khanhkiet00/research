@@ -70,6 +70,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Yếu hai chân tăng nhanh trong vài ngày:** xem [[Hội chứng Guillain-Barré, tập lại sau liệt]]
 
+- **Tê một bên lòng bàn chân:** xem [[Hội chứng ống cổ chân, tê lòng bàn chân và vận động]]
+
 ## Bài báo
 
 - [[Diagnosis of Peripheral Neuropathy (Lehmann 2020)]]
