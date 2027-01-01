@@ -73,6 +73,8 @@ Cách dùng thuốc, chăm vết và đi lại là lời khuyên chung. **Lời 
 - Thuốc đau và dạ dày → [[Dạ dày và thuốc giảm đau]]
 - Tập lại sau mổ → [[Vận động khi trị ung thư và sau mổ]]
 
+- **Sẹo dày, cứng, ngứa về sau** xem [[Sẹo lồi và sẹo phì đại sau mổ, sau bỏng, chăm sao cho phẳng]]
+
 ## Bài báo
 
 - [[Early Bathing After Surgery, 11 Trials (Ren 2024)]]
