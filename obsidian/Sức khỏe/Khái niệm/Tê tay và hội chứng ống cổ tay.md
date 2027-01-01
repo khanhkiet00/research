@@ -67,6 +67,8 @@ Giữ cổ tay thẳng khi đẩy tạ, thanh tạ nằm ở gốc bàn tay. Hí
 - **Tê tay và hội chứng ống cổ tay** hay gặp hơn khi [[Ăn uống và vận động khi tiểu đường|tiểu đường]] hoặc [[Tuyến giáp, i-ốt và ăn uống|suy giáp]]
 - **Tê tay** có thể do thiếu [[Vitamin tổng hợp và vitamin B12|B12]]
 
+- **Tê ngón út và nửa ngón áp út:** xem [[Chèn ép thần kinh trụ ở khuỷu, tê ngón út, tư thế ngủ và tập tay]]
+
 ## Bài báo
 
 - [[Work Factors and Carpal Tunnel (Kozak 2015)]]

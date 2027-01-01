@@ -493,4 +493,5 @@ tags: [chu-de]
 - [[Hội chứng đau vùng phức hợp sau chấn thương, tập lại và sinh hoạt]]: đau rát, sưng, đổi màu sau chấn thương thì khám sớm và tập nhẹ đều.
 - [[Tăng tiểu cầu nguyên phát, ăn uống, vận động và phòng cục máu đông]]: không món nào hạ tiểu cầu; giữ huyết áp, bỏ thuốc lá, đi lại đều.
 - [[Tê rát mặt ngoài đùi, quần chật, cân nặng và vận động]]: tê ngoài đùi mà chân không yếu thì nới dây lưng, quần cạp trước.
+- [[Chèn ép thần kinh trụ ở khuỷu, tê ngón út, tư thế ngủ và tập tay]]: tê ngón út thì bớt gập khuỷu lúc ngủ và cầm điện thoại, đừng tì khuỷu.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
