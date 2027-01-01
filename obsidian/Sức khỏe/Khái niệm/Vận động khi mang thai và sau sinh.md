@@ -57,6 +57,8 @@ Buồn dai dẳng quá 2 tuần, không muốn chăm con, nghĩ tới tự hại
 - **Vận động khi mang thai và sau sinh** hợp với [[Yoga, giãn cơ và độ dẻo]]
 - **Vận động khi mang thai và sau sinh** cần đủ [[Thiếu máu và thiếu sắt|sắt]]
 
+- **Sinh mổ** xem [[Sau sinh mổ, đi lại, ăn uống và tập lại]]
+
 ## Bài báo
 
 - [[Exercise in Pregnancy (Paulsen 2023)]]

@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sau sinh mổ, đi lại, ăn uống và tập lại
-2. Vỡ xương bánh chè, nẹp gối và tập gập duỗi
-3. Hoại tử chỏm xương đùi, đi lại, rượu và tập luyện
-4. Đau bàng quang kéo dài (viêm bàng quang kẽ), ăn uống và sinh hoạt
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Vỡ xương bánh chè, nẹp gối và tập gập duỗi
+2. Hoại tử chỏm xương đùi, đi lại, rượu và tập luyện
+3. Đau bàng quang kéo dài (viêm bàng quang kẽ), ăn uống và sinh hoạt
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1407,3 +1406,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Đứt gân gót, mang giày nẹp, tập lại và trở lại thể thao]] (21 bài báo mới)
 - 01/01/2027: [[Gãy xương cẳng chân, chống nạng, ngừa cứng gối và tập lại]] (17 bài báo mới)
 - 01/01/2027: [[Sẹo lồi và sẹo phì đại sau mổ, sau bỏng, chăm sao cho phẳng]] (19 bài báo mới)
+- 01/01/2027: [[Sau sinh mổ, đi lại, ăn uống và tập lại]] (29 bài báo mới)

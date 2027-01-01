@@ -420,4 +420,5 @@ tags: [chu-de]
 - [[Gãy xương đùi, tập đi lại và ăn uống cho mau liền]]: chịu lực theo mức bác sĩ cho, tập cơ hông kỹ, ăn đủ đạm và không hút thuốc
 - [[Đứt gân gót, mang giày nẹp, tập lại và trở lại thể thao]]: mổ hay không đều cần nẹp đúng và tập lâu, chơi lại thể thao mất gần một năm
 - [[Gãy xương cẳng chân, chống nạng, ngừa cứng gối và tập lại]]: đau tăng dữ dội là cấp cứu, tập gối sớm, đặt lực đúng mức được phép
+- [[Sau sinh mổ, đi lại, ăn uống và tập lại]]: đi sớm từng quãng ngắn, ăn đủ rau và đạm, tăng dần ít nhất 6 tuần
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
