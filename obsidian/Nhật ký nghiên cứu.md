@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Gãy xương hông ở người lớn tuổi, tập đi lại và ăn để hồi phục
 2. Hẹp động mạch chân, đi bộ bị đau bắp chân và cách tập
 3. Bình xịt hen và COPD, xịt đúng cách và sống khỏe
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Ống thông tiểu tại nhà, giữ sạch và sinh hoạt
+5. Nuôi ăn qua ống tại nhà, chuẩn bị món và ngừa sặc
+6. Rách gân chóp xoay vai, tập hồi phục và sinh hoạt
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
