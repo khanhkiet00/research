@@ -62,6 +62,8 @@ Chườm lạnh, buộc vào ngón bên cạnh, đừng kéo mạnh. **Đầu ng
 - **Chơi vợt, đá bóng** xem [[Cầu lông, bóng đá, pickleball]]
 - **Chân khỏe để nhảy** xem [[Tập mông, đùi và bắp chân]]
 
+- Cho trẻ em: [[Trẻ chơi bóng rổ, cầu lông và các môn dùng vợt]]
+
 ## Bài báo
 
 - [[Street Basketball for Health (Randers 2018)]]

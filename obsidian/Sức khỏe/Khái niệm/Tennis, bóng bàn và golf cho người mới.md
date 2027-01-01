@@ -58,6 +58,8 @@ Giữa hai buổi tennis nghỉ **ít nhất một ngày**. **Đấu đôi** nh�
 - **Phản xạ, trí nhớ** xem [[Giữ trí nhớ khi lớn tuổi]]
 - **Chọn giày** xem [[Chọn giày và chăm sóc bàn chân]]
 
+- Cho trẻ em: [[Trẻ chơi bóng rổ, cầu lông và các môn dùng vợt]]
+
 ## Bài báo
 
 - [[Tennis Across the Lifespan (Dualde-Beltrán 2026)]]
