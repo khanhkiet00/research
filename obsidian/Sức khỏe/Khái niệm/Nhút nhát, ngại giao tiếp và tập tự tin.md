@@ -64,6 +64,8 @@ Né tránh nhiều tháng, tim đập, run, đỏ mặt mỗi lần gặp ngư�
 - **Thói quen nhỏ** xem [[Xây thói quen tốt]]
 - **Rượu bia** xem [[Rượu bia]]
 
+- Trẻ tập chào hỏi: [[Trẻ học chào hỏi, cảm ơn và xin lỗi]]
+
 ## Bài báo
 
 - [[Social Anxiety in Seven Countries (Jefferies 2020)]]
