@@ -274,4 +274,5 @@ tags: [chu-de]
 - [[Động đất, sóng thần và dạy con biết cách núp]]: cúi, núp, giữ; dấu hiệu sóng thần; tập cùng con mà không dọa
 - [[Trẻ sáng tạo, vẽ bậy, tự bịa truyện và làm đồ từ đồ bỏ]]: tranh trên tường, truyện con bịa, hộp đồ bỏ và cách hỏi thay cho khen
 - [[Bồ hòn, bồ kết và nước rửa chén tự làm]]: rửa được nhưng chỉ ở mức vừa; hại tay nhất là ngâm nước lâu
+- [[Trẻ đi sở thú, bảo tàng và buổi cuối tuần đi chơi có học]]: hỏi câu mở, để con tự làm, chạm thú xong rửa tay
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

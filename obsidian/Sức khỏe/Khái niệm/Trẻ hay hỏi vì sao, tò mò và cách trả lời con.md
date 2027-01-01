@@ -70,6 +70,8 @@ Tra trên mạng hay hỏi máy: người lớn ngồi cùng, coi thêm một ng
 - [[Trẻ mất người thân và cách cha mẹ nói về cái chết]], [[Dạy trẻ về cơ thể, vùng riêng tư và cách tự bảo vệ]]
 - [[Chuẩn bị cho con vào lớp 1, ăn ngủ và vận động]], [[Khen con, phần thưởng và bảng dán sao]]
 
+- Đi bảo tàng, sở thú: [[Trẻ đi sở thú, bảo tàng và buổi cuối tuần đi chơi có học]]
+
 ## Bài báo
 
 [[Children Want Real Explanations (Frazier 2009)]], [[Practising Asking Questions (Park 2025)]], [[Parents Explain Why Dogs Pant (Mills 2021)]], [[Who Preschoolers Ask (Wong 2024)]], [[Warm Parents, Curious Children (Iwasaki 2023)]], [[Circular Answers Do Not Satisfy (Ma 2024)]], [[Curiosity and First School Scores (Shah 2018)]], [[Talking During Television (Shah 2021)]], [[Building Curiosity in Young Children (Jirout 2020)]], [[Families at Museum Gears (Callanan 2020)]]
