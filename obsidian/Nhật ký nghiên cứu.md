@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Xạ trị, chăm da, ăn uống và giữ sức
-2. Máy thở CPAP khi ngủ, tập quen và giữ sạch
-3. Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn
-4. Thoái hóa điểm vàng, ăn uống và sống khi mắt mờ giữa
-5. Oxy tại nhà và giãn phế quản, tập thở, vận động và ăn uống
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Máy thở CPAP khi ngủ, tập quen và giữ sạch
+2. Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn
+3. Thoái hóa điểm vàng, ăn uống và sống khi mắt mờ giữa
+4. Oxy tại nhà và giãn phế quản, tập thở, vận động và ăn uống
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1374,3 +1373,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Mổ cận bằng laser, có nên làm và chăm mắt sau mổ]] (13 bài báo mới)
 - 01/01/2027: [[Bạch biến, che nắng, ăn uống và tự tin]] (17 bài báo mới)
 - 01/01/2027: [[Tiêm insulin tại nhà, ngừa hạ đường huyết khi ăn và khi tập]] (13 bài báo mới)
+- 01/01/2027: [[Xạ trị, chăm da, ăn uống và giữ sức]] (14 bài báo mới)

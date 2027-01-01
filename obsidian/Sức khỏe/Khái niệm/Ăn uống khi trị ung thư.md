@@ -73,6 +73,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - Riêng cho trẻ em: [[Trẻ đang chữa ung thư, ăn uống và vận động nhẹ]]
 
+- **Đang xạ trị** xem [[Xạ trị, chăm da, ăn uống và giữ sức]]
+
 ## Bài báo
 
 - [[Nutrition Support in Cancer (Caccialanza 2022)]]
