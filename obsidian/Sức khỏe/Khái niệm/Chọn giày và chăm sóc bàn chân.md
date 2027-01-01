@@ -72,6 +72,8 @@ Thường đỡ dần trong vài tháng. Chưa đỡ sau 6–8 tuần thì đi k
 
 - Dép đi trong nhà: [[Dép lê, dép xỏ ngón và mang dép trong nhà]]
 
+- **Phồng rộp, tím móng khi chạy, đi dài** xem [[Phồng rộp, tím móng chân khi chạy và đi bộ đường dài, chọn vớ và giày]]
+
 ## Bài báo
 
 - [[Running Shoes and Injury Update (Neubauer 2026)]]

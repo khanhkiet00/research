@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Phồng rộp, tím móng chân khi chạy và đi bộ đường dài, chọn vớ và giày
-2. Buồn nôn, đau bụng, đi ngoài khi chạy dài và cách tập ruột quen ăn uống
-3. Tập nhiều mà ăn thiếu (RED-S), mất kinh, mệt mỏi, gãy mệt và cách ăn đủ
-4. Đệm mỡ gót mỏng, đau giữa gót khi đi sàn cứng, chọn dép và miếng lót
-5. Giày chạy đế dày, đế carbon, khi nào nên thay và có đáng tiền không
-6. Nếp màng trong gối (plica), gối lục cục, nhói khi ngồi lâu và cách tập
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Buồn nôn, đau bụng, đi ngoài khi chạy dài và cách tập ruột quen ăn uống
+2. Tập nhiều mà ăn thiếu (RED-S), mất kinh, mệt mỏi, gãy mệt và cách ăn đủ
+3. Đệm mỡ gót mỏng, đau giữa gót khi đi sàn cứng, chọn dép và miếng lót
+4. Giày chạy đế dày, đế carbon, khi nào nên thay và có đáng tiền không
+5. Nếp màng trong gối (plica), gối lục cục, nhói khi ngồi lâu và cách tập
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1641,3 +1640,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Đau căng tức cẳng chân khi chạy, hội chứng khoang mạn và cách đổi kiểu chạy]] (12 bài báo mới)
 - 02/01/2027: [[Viêm gân gấp và gân duỗi cổ tay, gõ phím, tập tạ và nẹp]] (15 bài báo mới)
 - 02/01/2027: [[Đau mặt trong gối, viêm gân chân ngỗng, leo cầu thang và cách tập]] (13 bài báo mới)
+- 02/01/2027: [[Phồng rộp, tím móng chân khi chạy và đi bộ đường dài, chọn vớ và giày]] (11 bài báo mới)
