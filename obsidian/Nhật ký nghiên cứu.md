@@ -13,7 +13,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Chân khoèo bẩm sinh, mang nẹp và vận động
 2. Bạch tạng, che nắng, mắt và sinh hoạt
 3. Nứt đốt sống bẩm sinh, vận động, tiểu tiện và ăn uống
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Loạn sản khớp háng ở bé, đai nẹp, địu và quấn khăn
+5. Hội chứng Turner, ăn uống, giữ xương và vận động
+6. Trẻ thiếu hormone tăng trưởng, ăn ngủ và vận động
+7. Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
