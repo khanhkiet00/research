@@ -365,4 +365,5 @@ tags: [chu-de]
 - [[Mổ tuyến giáp và bướu cổ, ăn uống, giọng nói và sinh hoạt]]: canh cổ sưng và tê quanh miệng, uống hormone đúng cách, tập cổ và giữ giọng
 - [[Mắt lác ở trẻ và người lớn, đeo kính, tập mắt hay mổ]]: đột ngột nhìn đôi thì khám ngay, có loại chỉ cần kính, người lớn vẫn mổ được
 - [[Gãy mũi và gãy xương hàm, ăn mềm và giữ răng miệng]]: nắn mũi trong 1 đến 2 tuần, ăn lỏng đủ năng lượng, sạch miệng và không hút thuốc
+- [[Sụp mí mắt ở trẻ và người lớn, khi nào cần khám]]: đột ngột kèm đau đầu hay nhìn đôi là cấp cứu, trẻ cần đo thị lực sớm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

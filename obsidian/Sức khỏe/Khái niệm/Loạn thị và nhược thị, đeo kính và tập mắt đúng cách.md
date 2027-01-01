@@ -76,6 +76,8 @@ Mẹo dán miếng che, thời gian làm quen kính và cách sinh hoạt là l�
 
 - **Mắt lác kèm theo** xem [[Mắt lác ở trẻ và người lớn, đeo kính, tập mắt hay mổ]]
 
+- **Mí che mắt ở trẻ** xem [[Sụp mí mắt ở trẻ và người lớn, khi nào cần khám]]
+
 ## Bài báo
 
 - [[Lazy Eye Treatments Compared (Martinez-Perez 2026)]]
