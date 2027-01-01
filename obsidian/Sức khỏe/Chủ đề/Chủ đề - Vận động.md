@@ -399,4 +399,5 @@ tags: [chu-de]
 - [[Kính thực tế ảo, tập luyện, giảm đau và chóng mặt]]: trò đấm, chém nhịp nhanh mệt như tập thật nhưng không bắt buộc phải có; bắt đầu 10 phút, dọn trống phòng.
 - [[Vật lý trị liệu và tập đúng bài được giao ở nhà]]: xin tối đa ba bài, gắn vào việc có sẵn trong ngày; máy chỉ dịu đau tạm.
 - [[Cụt chân và chân giả, tập luyện và chăm mỏm cụt]]: soi da mỗi tối, tập hông và bụng, ổ chân cấn thì đi chỉnh.
+- [[Bạt nhún, tập vui và tránh chấn thương]]: mỗi lượt một người, không lộn nhào, người lớn chọn bạt mini có tay vịn.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

@@ -57,6 +57,8 @@ Mỗi tuần ít nhất 1 đến 2 ngày nghỉ hẳn. Vẫn chơi thêm môn kh
 - [[Tuổi teen ăn kiêng giảm cân và bỏ bữa]]
 - [[Dạy trẻ về cơ thể, vùng riêng tư và cách tự bảo vệ]]
 
+- **Bạt nhún** xem [[Bạt nhún, tập vui và tránh chấn thương]]
+
 ## Bài báo
 
 [[Gymnastics for Preschoolers Trial (Radanovic 2025)]], [[Wrist Pain in Young Gymnasts Review (DiLeo 2026)]], [[Gymnastics Injuries in US Children (Tisano 2022)]], [[Injuries in Gymnasts Aged 6 to 17 (Williams 2023)]], [[One Season of Team Gymnastics (Anker-Petersen 2025)]], [[Wrist Scans of Teen Gymnasts (van der Post 2026)]], [[Gymnastics Training and Health Review (Zaharie 2026)]], [[Weight Pressure on Greek Gymnasts (Kontele 2022)]], [[Body Image in Recreational Gymnastics (Nunez 2024)]], [[Eating of Czech Rhythmic Gymnasts (Jilkova 2026)]], [[Harm From Abusive Gymnastics Coaching (Barker-Ruchti 2025)]]
