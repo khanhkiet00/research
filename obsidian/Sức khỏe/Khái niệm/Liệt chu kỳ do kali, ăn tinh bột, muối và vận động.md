@@ -65,6 +65,8 @@ Lịch ăn, cách tập và mẹo hằng ngày phần lớn là lời khuyên ch
 - [[Cường giáp và nhân tuyến giáp, ăn uống và vận động]]
 - [[Cường aldosterone, ăn nhạt, kali và vận động]]
 
+- **Kali thấp kèm sỏi thận hoặc khô miệng:** xem [[Toan hóa ống thận, ăn uống, xương và vận động]]
+
 ## Bài báo
 
 - [[Lifestyle and Diet in Periodic Paralysis (Politano 2026)]]

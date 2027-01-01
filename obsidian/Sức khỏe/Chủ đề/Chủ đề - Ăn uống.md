@@ -543,6 +543,7 @@ tags: [chu-de]
 - [[Viêm đường mật xơ cứng, ăn uống, mệt và vận động]]: chưa có món nào chữa được; ăn đủ chất, giữ lịch soi ruột, sốt kèm vàng da thì đi cấp cứu.
 - [[Bệnh thận IgA, ăn nhạt, đạm và vận động]]: dưới 5 g muối mỗi ngày, đạm vừa đủ, tiểu đỏ sau viêm họng thì đi thử nước tiểu.
 - [[Liệt dạ dày, bữa nhỏ, món mềm và vận động nhẹ]]: 4–6 bữa nhỏ, món mềm ít béo, không nằm ngay sau ăn.
+- [[Toan hóa ống thận, ăn uống, xương và vận động]]: uống thuốc kiềm đều, nhiều rau, ăn nhạt; không thay thuốc bằng baking soda hay nước kiềm.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

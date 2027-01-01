@@ -43,6 +43,8 @@ Viên sỏi rơi ra được thì giữ lại để xét nghiệm. Mỗi loại 
 
 - **Thận nhiều nang, có người nhà bị:** xem [[Thận đa nang di truyền, uống nước, ăn uống và vận động]]
 
+- **Sỏi tái đi tái lại kèm yếu cơ từng đợt:** xem [[Toan hóa ống thận, ăn uống, xương và vận động]]
+
 ## Bài báo
 
 - [[High Fluid Intake and Kidney Stones (Cheungpasitporn 2016)]]
