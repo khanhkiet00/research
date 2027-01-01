@@ -69,6 +69,8 @@ Bài tập cho vai, 3 buổi mỗi tuần, 2–3 hiệp 10–15 lần:
 
 - **Rách gân chóp xoay** xem [[Rách gân chóp xoay vai, tập hồi phục và sinh hoạt]]
 
+- **Đau ngay trước vai khi cuốn, kéo tạ** xem [[Viêm gân cơ nhị đầu ở vai, đau trước vai, cách kéo tạ và tập lại]]
+
 ## Bài báo
 
 - [[Specific Exercises for Shoulder Pain (Wu D 2025)]]

@@ -507,4 +507,5 @@ tags: [chu-de]
 - [[Hội chứng dải chậu chày, đau ngoài gối khi chạy và tập hông]]: dừng trước quãng đau, tập cơ hông, tăng lại từ từ
 - [[Thoái hóa khớp gốc ngón tay cái, nẹp, mở nắp hũ và tập tay]]: xoay nắp bằng cả lòng bàn tay, tập chữ O tròn, nẹp khi cần
 - [[Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại]]: tay tự siết khi cầm bút thì đừng gồng luyện thêm; cầm lỏng, nghỉ tay, khám thần kinh
+- [[Viêm gân cơ nhị đầu ở vai, đau trước vai, cách kéo tạ và tập lại]]: giảm tải và biên độ gây đau, hạ chậm, tập cả vai
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
