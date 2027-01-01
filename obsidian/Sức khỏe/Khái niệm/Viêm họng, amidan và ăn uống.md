@@ -73,6 +73,8 @@ Nghĩ tới **trào ngược, chảy mũi sau, không khí khô, khói thuốc, 
 
 - Viên ngậm và xịt họng: [[Viên ngậm, kẹo the và xịt họng khi rát cổ]]
 
+- **Đau họng, sốt, mệt** quá một tuần: xem [[Sốt tuyến bạch cầu, nghỉ ngơi và ngày chơi thể thao lại]]
+
 ## Bài báo
 
 - [[Sore Throat Consensus in Malaysia (Abdullah 2024)]]
