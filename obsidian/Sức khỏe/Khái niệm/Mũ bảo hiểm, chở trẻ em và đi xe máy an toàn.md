@@ -62,6 +62,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Mũ bảo hiểm** liên quan [[Đi phượt, chạy xe đường dài và nghỉ dọc đường]] và [[Chấn động não khi chơi thể thao và quay lại tập]]
 - **Mũ bảo hiểm** cần biết [[Sơ cứu tại nhà]]
 
+- Trời mưa: [[Áo mưa, chạy xe máy trời mưa và đồ ướt]]
+
 ## Bài báo
 
 - [[Child Helmet Campaign in Vietnam (Nhan 2017)]]

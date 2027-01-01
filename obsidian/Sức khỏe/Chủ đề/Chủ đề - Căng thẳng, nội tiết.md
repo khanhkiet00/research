@@ -282,4 +282,5 @@ tags: [chu-de]
 - [[Trẻ sợ cắt tóc, sợ tông đơ và cắt móng tay]]: ngồi lòng, tập trước một ngày, con giơ tay là dừng
 - [[Dép lê, dép xỏ ngón và mang dép trong nhà]]: nhà có người lớn tuổi thì dép có quai sau, đế không trơn
 - [[Trẻ mê khủng long, tàu xe và nói mãi một chuyện]]: mê một thứ là thường; để ý con có còn ăn, ngủ, chơi với người khác
+- [[Áo mưa, chạy xe máy trời mưa và đồ ướt]]: áo bộ, sáng màu, không để vạt bay vào bánh xe; ướt thì thay đồ khô sớm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
