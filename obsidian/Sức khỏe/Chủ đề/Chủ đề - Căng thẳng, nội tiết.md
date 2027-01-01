@@ -297,4 +297,5 @@ tags: [chu-de]
 - [[Máy giặt, máy sấy và an toàn khi giặt đồ]]: lồng chưa dừng hẳn thì tay chưa vào; đừng tắt khóa nắp, dọn xơ vải sau mỗi mẻ sấy
 - [[Gián, chuột, kiến trong nhà và cách trị an toàn]]: cắt đồ ăn, bịt lỗ rồi mới đặt bả hoặc bẫy; trẻ nuốt thuốc chuột thì đi viện ngay dù còn khỏe
 - [[Bếp gas hay bếp từ, chọn và dùng cho an toàn]]: bếp từ bớt khí NO2 nhưng khói dầu vẫn còn; bếp nào cũng cần mở cửa và bật hút mùi
+- [[Máy hút bụi, lau nhà và bụi trong phòng]]: nhà gạch chỉ cần khăn ẩm và cây lau vắt kỹ; máy hút đáng mua khi có thảm, nệm vải, thú nuôi, dị ứng
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

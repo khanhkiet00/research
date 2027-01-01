@@ -79,6 +79,8 @@ Bớt thảm, thú bông, đồ chất dưới gầm giường. Thú bông giặ
 - [[An toàn sức khỏe mùa mưa, ngập lụt và bão]]
 - [[Khói nhang, khói bếp và thông gió trong nhà]]
 
+- **Chọn máy hút, cách lau từng phòng** xem [[Máy hút bụi, lau nhà và bụi trong phòng]]
+
 ## Bài báo
 
 - [[Damp Homes and New Asthma (Quansah 2012)]]
