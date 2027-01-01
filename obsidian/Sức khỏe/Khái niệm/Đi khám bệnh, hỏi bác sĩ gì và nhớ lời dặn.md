@@ -68,6 +68,8 @@ Có thứ lúc có lúc không, như phát ban, chỗ sưng, dáng đi: **chụp
 - **Đi khám bệnh** cần khi [[Đọc kết quả xét nghiệm máu]]
 - **Đi khám bệnh** liên quan [[Uống thuốc an toàn]] và [[Chuẩn bị trước xét nghiệm máu và tiêm ngừa]]
 
+- **Giấy tờ mang theo, hồ sơ cả nhà** xem [[Hồ sơ sức khỏe gia đình, ghi gì và cất ở đâu]]
+
 ## Bài báo
 
 - [[Question Lists in Cancer Care Pooled (Han 2025)]]
