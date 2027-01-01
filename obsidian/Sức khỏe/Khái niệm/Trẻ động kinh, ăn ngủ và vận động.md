@@ -85,6 +85,8 @@ Nhờ cô nói với lớp một câu: "Bạn không lây cho ai, và các con c
 - Giờ ngủ: [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]
 - Bị trêu: [[Bắt nạt ở trường và sức khỏe của trẻ]]
 
+- **Xơ cứng củ:** xem [[Xơ cứng củ, sinh hoạt, da và học tập]]
+
 ## Bài báo
 
 - [[Sleep Trouble in Children With Seizures (Mazi 2026)]]

@@ -66,6 +66,8 @@ Cách tập, chăm da, học và ngủ ở trên phần lớn là lời khuyên 
 - Da khô và ngứa: [[Dưỡng ẩm]]
 - Một cách giảm căng thẳng khi đau kéo dài: [[Chánh niệm]]
 
+- **Xơ cứng củ:** xem [[Xơ cứng củ, sinh hoạt, da và học tập]]
+
 ## Bài báo
 
 - [[Muscle and Motor Deficits in NF1 Review (Summers 2015)]]
