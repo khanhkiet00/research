@@ -84,6 +84,8 @@ Mang dép chống trượt, dọn dây truyền dịch, bật đèn khi đi vệ
 
 - **Gây mê, gây tê, nhịn ăn và chuẩn bị trước mổ** xem [[Gây mê, gây tê và chuẩn bị trước ngày mổ]]
 
+- **Người lớn tuổi lú lẫn sau mổ**: xem [[Mê sảng sau mổ ở người lớn tuổi, người nhà giúp gì]]
+
 ## Bài báo
 
 - [[Nutrition Support for Hospital Patients (Gomes 2019)]]
