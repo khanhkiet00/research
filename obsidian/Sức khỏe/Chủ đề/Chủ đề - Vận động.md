@@ -419,4 +419,5 @@ tags: [chu-de]
 - [[Gãy xương chậu, ngồi, đi lại và tập an toàn]]: đỡ đau để ngồi dậy sớm, chân chịu lực bao nhiêu do bác sĩ ghi rõ, chữa loãng xương
 - [[Gãy xương đùi, tập đi lại và ăn uống cho mau liền]]: chịu lực theo mức bác sĩ cho, tập cơ hông kỹ, ăn đủ đạm và không hút thuốc
 - [[Đứt gân gót, mang giày nẹp, tập lại và trở lại thể thao]]: mổ hay không đều cần nẹp đúng và tập lâu, chơi lại thể thao mất gần một năm
+- [[Gãy xương cẳng chân, chống nạng, ngừa cứng gối và tập lại]]: đau tăng dữ dội là cấp cứu, tập gối sớm, đặt lực đúng mức được phép
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

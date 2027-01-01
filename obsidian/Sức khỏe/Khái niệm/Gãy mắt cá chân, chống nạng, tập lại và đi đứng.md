@@ -74,6 +74,8 @@ Các chặng tập, cách dùng nạng và mẹo trong nhà là hướng dẫn c
 - Cục máu đông → [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi]]
 - Sau bó bột → [[Tập lại sau bó bột và teo cơ]]
 
+- **Gãy cao hơn, ở cẳng chân** xem [[Gãy xương cẳng chân, chống nạng, ngừa cứng gối và tập lại]]
+
 ## Bài báo
 
 - [[Cast or Brace for Ankle Fractures (Kearney 2021)]]
