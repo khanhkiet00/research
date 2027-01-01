@@ -243,4 +243,5 @@ tags: [chu-de]
 - [[Trẻ dọn đồ chơi, góc chơi gọn và bớt đồ chơi]]: bày ít món, nói một việc rõ, cùng dọn 5 phút
 - [[Trẻ đánh bạn, cắn bạn và tập chia sẻ đồ chơi]]: rất thường ở 1, 2 tuổi; chặn tay, lo bạn đau trước, dạy câu để xin
 - [[Đưa con đi nha sĩ lần đầu và trẻ sợ khám răng]]: đi lúc răng chưa đau, đọc truyện nha sĩ trước
+- [[Trẻ hay hỏi vì sao, tò mò và cách trả lời con]]: trả lời thật, ngắn, rồi hỏi lại con; không biết thì cùng tìm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

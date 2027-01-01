@@ -50,6 +50,8 @@ Cho trẻ vừa đi vừa nghe, đọc hai trang rồi thôi, hoặc đổi sang
 - Nếp trước giờ ngủ: [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]
 - Cha mẹ mệt: [[Lần đầu làm cha mẹ, chăm con và chăm mình]]
 
+- Con hay hỏi vì sao: [[Trẻ hay hỏi vì sao, tò mò và cách trả lời con]]
+
 ## Bài báo
 
 - [[Interactive Reading and Storytelling (Xing 2025)]]
