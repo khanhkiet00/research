@@ -79,6 +79,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - Con không chịu đeo, chơi thể thao: [[Trẻ đeo kính, chịu đeo và chơi thể thao khi đeo kính]]
 
+- Con đau lưng, đau cổ: [[Trẻ đau lưng, đau cổ và dạy con ngồi học]]
+
 ## Bài báo
 
 - [[Free Glasses and School Scores (Ma 2014)]]

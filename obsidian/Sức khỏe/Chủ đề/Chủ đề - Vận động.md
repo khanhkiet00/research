@@ -390,4 +390,5 @@ tags: [chu-de]
 - [[Trẻ chơi cát, tắm biển và ngày đi biển cùng con]]: một người lớn chỉ trông nước, hố cát nông, che nắng nhiều cách.
 - [[Trẻ về quê, chơi ở vườn ao và an toàn cho con]]: vòng 15 phút xem ao, lu, chó; luôn một người được gọi tên trông con.
 - [[Trẻ đi bộ đường dài, leo núi và cắm trại cùng cha mẹ]]: đi theo chân con, ba lô dưới 10% cân nặng, than lửa trại hôm sau vẫn nóng.
+- [[Trẻ đau lưng, đau cổ và dạy con ngồi học]]: đổi dáng và chạy nhảy hơn là ngồi thẳng đơ, biết dấu hiệu cần khám.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
