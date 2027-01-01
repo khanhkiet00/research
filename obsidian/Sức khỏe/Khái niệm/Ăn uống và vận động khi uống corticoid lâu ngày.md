@@ -71,6 +71,8 @@ Cân và huyết áp mỗi tuần. Đường huyết, kali, mỡ máu, mắt và
 
 - **Đau háng khi đang hoặc từng dùng corticoid** xem [[Hoại tử chỏm xương đùi, đi lại, rượu và tập luyện]]
 
+- **Hội chứng Cushing** xem [[Hội chứng Cushing, cân nặng, cơ xương và tập lại]]
+
 ## Bài báo
 
 - [[Stopping Long-Term Steroids Guideline (Beuschlein 2024)]]

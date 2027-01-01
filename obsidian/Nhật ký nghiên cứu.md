@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hội chứng Cushing, cân nặng, cơ xương và tập lại
-2. Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt
-3. Bệnh sarcoid, mệt mỏi, ăn uống và vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt
+2. Bệnh sarcoid, mệt mỏi, ăn uống và vận động
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1490,3 +1489,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Sau nằm hồi sức (ICU), yếu cơ, ăn uống và tập lại]] (19 bài báo mới)
 - 01/01/2027: [[Xơ cứng bì, giữ ấm, ăn uống và tập tay]] (20 bài báo mới)
 - 01/01/2027: [[Khớp lỏng lẻo toàn thân (Ehlers-Danlos), tập và sinh hoạt]] (22 bài báo mới)
+- 01/01/2027: [[Hội chứng Cushing, cân nặng, cơ xương và tập lại]] (21 bài báo mới)

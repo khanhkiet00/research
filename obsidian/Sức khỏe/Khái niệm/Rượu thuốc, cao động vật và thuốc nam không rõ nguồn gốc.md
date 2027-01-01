@@ -65,6 +65,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Nghi nhiễm chì, tìm nguồn trong nhà:** xem [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]
 
+- **Corticoid giấu kín và hội chứng Cushing** xem [[Hội chứng Cushing, cân nặng, cơ xương và tập lại]]
+
 ## Bài báo
 
 - [[Acute Liver Failure at Bach Mai Hospital (Nguyen Long Cong 2026)]]
