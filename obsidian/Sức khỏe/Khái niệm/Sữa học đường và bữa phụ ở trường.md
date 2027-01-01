@@ -70,6 +70,8 @@ Súc miệng hoặc uống vài ngụm nước lọc. Sữa có đường ngậm
 
 [[Bữa ăn bán trú, căng tin và hộp cơm cho học sinh]] · [[Sữa chua uống, sữa trái cây và đồ uống cho trẻ em]] · [[Ăn uống cho học sinh tiểu học và hộp cơm mang đi học]] · [[Sữa tăng chiều cao và cách cao thêm, điều gì có thật]] · [[Sữa bò, sữa đậu nành và sữa hạt, chọn loại nào]] · [[Canxi từ món Việt không cần sữa]] · [[Bé nôn trớ, trào ngược và dị ứng đạm sữa bò]] · [[Ăn vặt lành mạnh]] · [[Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp]]
 
+- Ở nhà: [[Trẻ uống sữa, ăn sữa chua và phô mai mỗi ngày]]
+
 ## Bài báo
 
 - [[Daily School Milk in Tehran (Rahmani 2011)]]
