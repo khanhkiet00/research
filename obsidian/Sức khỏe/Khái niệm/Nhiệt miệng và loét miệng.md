@@ -60,6 +60,8 @@ Tập bình thường được. Khi đau không ăn đủ thì giảm nhẹ bu�
 
 - **Rát mà không thấy vết loét:** xem [[Nóng rát miệng lưỡi kéo dài, ăn uống và sinh hoạt]]
 
+- **Nứt ở khóe miệng hoặc lưỡi loang lổ:** xem [[Nứt khóe miệng và lưỡi bản đồ, thiếu chất, ăn uống và chăm miệng]]
+
 ## Bài báo
 
 - [[Mouth Ulcers and Systemic Disease (Elias 2022)]]
