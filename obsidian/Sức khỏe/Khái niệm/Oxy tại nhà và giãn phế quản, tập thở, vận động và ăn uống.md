@@ -91,6 +91,8 @@ Các bước tống đàm, lịch tập, khoảng cách an toàn và cách giữ
 - COPD → [[Phổi khỏe khi bị COPD và hậu COVID]]
 - Khó nuốt, sặc → [[Ăn uống khi khó nuốt, dễ sặc]]
 
+- **Xơ phổi** xem [[Xơ phổi, tập thở, vận động và ăn uống]]
+
 ## Bài báo
 
 - [[Breathing Muscle Training in Bronchiectasis (Martin-Valero 2020)]]

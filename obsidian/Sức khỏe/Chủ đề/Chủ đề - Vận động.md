@@ -408,4 +408,5 @@ tags: [chu-de]
 - [[Gãy xương hông ở người lớn tuổi, tập đi lại và ăn để hồi phục]]: dậy trong 1–2 ngày, ăn đủ đạm, tập đều nhiều tháng, chữa loãng xương.
 - [[Rách gân chóp xoay vai, tập hồi phục và sinh hoạt]]: rách một phần thì tập 12 tuần trước, té mà không giơ tay được thì khám trong vài ngày.
 - [[Bàn chân tiểu đường, chăm vết loét và đi lại an toàn]]: xem chân mỗi tối, không đi chân đất, có vết hở thì khám trong 24 giờ.
+- [[Xơ phổi, tập thở, vận động và ăn uống]]: đi bộ ngắt quãng, tập chân, thở mím môi, và đừng để sụt cân.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
