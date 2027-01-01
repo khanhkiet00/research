@@ -473,4 +473,5 @@ tags: [chu-de]
 - [[Bé méo đầu, dính khớp sọ, nằm sấp chơi và tư thế ngủ]]: ngủ vẫn nằm ngửa, lúc thức cho nằm sấp chơi; đầu méo từ lúc sinh hoặc có gờ cứng thì khám sớm.
 - [[Bệnh Gaucher và Pompe, ăn uống và vận động khi thiếu men]]: tập vừa sức có theo dõi, giữ xương, giữ cân và nhận ra sớm.
 - [[Bệnh Perthes và đau gối tuổi lớn, tập và chơi thể thao]]: khập khiễng phải khám háng; đau dưới gối thì bớt nhảy và tăng lại từng bước.
+- [[Trượt chỏm xương đùi ở tuổi dậy thì, cân nặng và vận động lại]]: tuổi dậy thì đau gối kèm khập khiễng thì chụp háng; tập lại từng bước sau mổ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

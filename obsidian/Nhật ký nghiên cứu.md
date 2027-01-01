@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trượt chỏm xương đùi ở tuổi dậy thì, cân nặng và vận động lại
-2. Cứng đa khớp bẩm sinh, tập khớp, đi lại và tự chăm sóc
-3. Hội chứng 22q11 và galactosemia, ăn uống và lớn lên
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Cứng đa khớp bẩm sinh, tập khớp, đi lại và tự chăm sóc
+2. Hội chứng 22q11 và galactosemia, ăn uống và lớn lên
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1550,3 +1549,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Bệnh Perthes và đau gối tuổi lớn, tập và chơi thể thao]] (26 bài báo mới)
 - 02/01/2027: [[Hội chứng Rett và Angelman, ăn uống, ngủ và vận động]] (23 bài báo mới)
 - 02/01/2027: [[Hẹp môn vị và lồng ruột ở bé, dấu hiệu và cho ăn lại]] (19 bài báo mới)
+- 02/01/2027: [[Trượt chỏm xương đùi ở tuổi dậy thì, cân nặng và vận động lại]] (20 bài báo mới)

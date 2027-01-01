@@ -62,6 +62,8 @@ Bảng các bước có phần là lời khuyên chung, rút từ chương trìn
 - [[Trẻ học bơi và tập bơi theo đội]]
 - [[Tập xe đạp cho trẻ và đi xe đạp an toàn]]
 
+- **Trẻ 10–16 tuổi đau háng hoặc gối kèm khập khiễng:** xem [[Trượt chỏm xương đùi ở tuổi dậy thì, cân nặng và vận động lại]]
+
 ## Bài báo
 
 - [[Activity Advice for Perthes in Sweden (Melin 2023)]]
