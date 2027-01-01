@@ -45,6 +45,8 @@ Không hoàn toàn. Yoga giúp thăng bằng và khỏe chân so với không t�
 
 - Cho trẻ em: [[Trẻ tập yoga, hít thở và giãn cơ cho bớt căng thẳng]]
 
+- **Khớp lỏng toàn thân** xem [[Khớp lỏng lẻo toàn thân (Ehlers-Danlos), tập và sinh hoạt]]
+
 ## Bài báo
 
 - [[Strength Training vs Stretching (Afonso 2021)]]

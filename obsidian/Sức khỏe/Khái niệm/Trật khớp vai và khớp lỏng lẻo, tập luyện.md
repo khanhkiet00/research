@@ -65,6 +65,8 @@ Thời gian tùy từng người, theo bác sĩ hoặc chuyên viên vật lý t
 
 [[Đau vai và đau khuỷu tay khi tập]] · [[Tập tay, vai và cầm nắm]] · [[Đông cứng khớp vai]] · [[Yoga, giãn cơ và độ dẻo]] · [[Khớp kêu và cứng khớp buổi sáng]] · [[Bong gân và căng cơ]] · [[Cầu lông, bóng đá, pickleball]] · [[Tập bằng dây kháng lực và trọng lượng cơ thể]] · [[Tập lại khi đang đau hoặc nghỉ lâu]]
 
+- **Khớp lỏng toàn thân** xem [[Khớp lỏng lẻo toàn thân (Ehlers-Danlos), tập và sinh hoạt]]
+
 ## Bài báo
 
 - [[Risk Factors for Shoulder Redislocation (Olds 2015)]]

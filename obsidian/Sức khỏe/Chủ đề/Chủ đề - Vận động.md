@@ -447,4 +447,5 @@ tags: [chu-de]
 - [[Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống]]: đạp xe nhẹ và tập thở hợp hơn nhảy, đề phòng tăng cân rồi sụt cân.
 - [[Sau nằm hồi sức (ICU), yếu cơ, ăn uống và tập lại]]: mau no nên ăn 5-6 bữa nhỏ nhiều đạm, tập tăng từng chút.
 - [[Xơ cứng bì, giữ ấm, ăn uống và tập tay]]: tập tay chỉ có ích khi làm đều, giữ ấm cả người, ăn bữa nhỏ.
+- [[Khớp lỏng lẻo toàn thân (Ehlers-Danlos), tập và sinh hoạt]]: tập cho khớp vững, tăng rất từ từ, không ép dẻo thêm.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
