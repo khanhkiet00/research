@@ -66,6 +66,8 @@ Bạn từng bị đánh lúc nhỏ và vẫn ổn thì không có nghĩa là đ
 - **Ăn vạ** liên quan [[Trẻ nhỏ xem điện thoại, tivi và chậm nói]] và [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]]
 - **Trẻ bị đánh** có thể gặp [[Bắt nạt ở trường và sức khỏe của trẻ]]
 
+- Khen và thưởng: [[Khen con, phần thưởng và bảng dán sao]]
+
 ## Bài báo
 
 - [[Spanking and Child Outcomes (Gershoff 2016)]]

@@ -236,4 +236,5 @@ tags: [chu-de]
 - [[Chấy rận, tóc và chăm da đầu cho trẻ]]: chải tóc ướt, bôi thuốc hai lần, con vẫn đi học
 - [[Trẻ tự mặc quần áo, buộc dây giày và nếp buổi sáng]]: soạn đồ từ tối, cho con chọn một trong hai, dạy từ bước cuối
 - [[Trẻ rửa tay, tự tắm và tập nếp vệ sinh]]: có xà phòng trong tầm tay, hát khi rửa, không để bé nhỏ một mình trong bồn
+- [[Khen con, phần thưởng và bảng dán sao]]: thấy gì khen nấy, bảng sao cho một việc trong 4 tuần rồi bỏ dần
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
