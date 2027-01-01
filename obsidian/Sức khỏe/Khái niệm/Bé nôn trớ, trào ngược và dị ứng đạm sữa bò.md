@@ -73,6 +73,8 @@ Chỉ khóc nhiều hoặc chỉ trớ thì **thường không phải** dị ứ
 - [[Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp]], [[Ăn dặm cho bé 6 đến 12 tháng]]
 - Trẻ lớn và người lớn: [[Trào ngược dạ dày]]
 
+- **Trẻ từng mổ thoát vị hoành:** xem [[Thoát vị hoành bẩm sinh, nuôi ăn, hô hấp và vận động]]
+
 ## Bài báo
 
 - [[Italian Reflux Guideline for Children (Salvatore 2026)]]

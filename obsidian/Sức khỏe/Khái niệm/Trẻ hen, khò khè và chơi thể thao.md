@@ -76,6 +76,8 @@ Mỗi lần khám, **xịt cho bác sĩ xem**. Ghi ngày mở lọ để biết 
 - [[Bụi mịn và không khí trong nhà]], [[Giữ nhà ít bụi, ít ẩm mốc để ngủ và thở dễ]], [[Khói nhang, khói bếp và thông gió trong nhà]]
 - [[Vận động cho trẻ em và thiếu niên]], [[Trẻ em tập tạ và chơi thể thao năng khiếu]], [[Nuôi thú cưng và sức khỏe]]
 
+- **Trẻ từng mổ thoát vị hoành:** xem [[Thoát vị hoành bẩm sinh, nuôi ăn, hô hấp và vận động]]
+
 ## Bài báo
 
 - [[Exercise for Children With Asthma (Jing 2023)]]
