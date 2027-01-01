@@ -223,4 +223,5 @@ tags: [chu-de]
 - [[Chuẩn bị cho con vào lớp 1, ăn ngủ và vận động]]: lo ngủ đủ, tự lo việc nhỏ và quen trường trước khi lo chữ
 - [[Trẻ ở nhà một mình và tự lo bữa ăn]]: nhìn vào việc con làm được, tập dần từ 10 phút, không khóa nhốt
 - [[Trại hè, con xa nhà lần đầu và nhớ nhà]]: nhớ nhà là bình thường, tập xa nhà từng đêm trước
+- [[Trẻ mất người thân và cách cha mẹ nói về cái chết]]: nói thật, nói ngắn, giữ giờ ăn giờ ngủ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

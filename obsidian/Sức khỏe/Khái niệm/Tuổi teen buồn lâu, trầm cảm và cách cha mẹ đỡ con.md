@@ -74,6 +74,8 @@ Con bệnh **không phải vì bạn là cha mẹ tồi**. Chia việc với ng�
 - [[Trầm cảm, lo âu và vận động]], [[Nói chuyện, lắng nghe và giảm xung đột trong nhà]], [[Bắt nạt ở trường và sức khỏe của trẻ]]
 - [[Cha mẹ ly hôn và cách đỡ con]], [[Trẻ học thêm nhiều, bài tập về nhà và thời gian chơi]], [[Khóc, buồn thoáng qua và cách để cảm xúc đi qua]]
 
+- Khi con mất người thân: [[Trẻ mất người thân và cách cha mẹ nói về cái chết]]
+
 ## Bài báo
 
 - [[Depression Symptoms in Ho Chi Minh City Students (Thai 2026)]]

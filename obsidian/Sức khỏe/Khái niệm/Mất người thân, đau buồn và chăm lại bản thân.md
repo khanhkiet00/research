@@ -69,6 +69,8 @@ Khám ở khoa tâm thần, phòng tâm lý lâm sàng của bệnh viện.
 - **Tim** xem [[Đau ngực, đau thành ngực hay đau tim]]
 - **Tiền bạc sau mất mát** xem [[Tiền bạc, lo tài chính và sức khỏe]]
 
+- Nói với trẻ: [[Trẻ mất người thân và cách cha mẹ nói về cái chết]]
+
 ## Bài báo
 
 - [[Widowhood and Mortality Hazard (Roelfs 2012)]]

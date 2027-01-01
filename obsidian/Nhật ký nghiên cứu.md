@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ mất người thân và cách cha mẹ nói về cái chết
-2. Chuyển trường, chuyển nhà và giữ nếp ăn ngủ cho trẻ
-3. Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Chuyển trường, chuyển nhà và giữ nếp ăn ngủ cho trẻ
+2. Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1153,3 +1152,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trại hè, con xa nhà lần đầu và nhớ nhà]] (10 bài báo mới)
 - 01/01/2027: [[Giờ thể dục ở trường và trẻ sợ môn thể dục]] (11 bài báo mới)
 - 01/01/2027: [[Trẻ đói bụng trước giờ ngủ và ăn khuya]] (10 bài báo mới)
+- 01/01/2027: [[Trẻ mất người thân và cách cha mẹ nói về cái chết]] (8 bài báo mới)
