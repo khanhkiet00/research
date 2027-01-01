@@ -73,6 +73,8 @@ Ghi 4 tuần: ngày giờ, đau chỗ nào, mức 0–10, ngủ mấy giờ, đ�
 - [[Trẻ học thêm nhiều, bài tập về nhà và thời gian chơi]], [[Vận động cho trẻ em và thiếu niên]]
 - [[Trẻ sốt, sốt co giật và cách hạ sốt tại nhà]], [[Ăn uống và vận động tuổi dậy thì]]
 
+- **Trẻ có ống dẫn lưu não mà đau đầu thì không chờ:** xem [[Não úng thủy, ống dẫn lưu, học tập và vận động]]
+
 ## Bài báo
 
 - [[Headache in Children Review (Szperka 2021)]]

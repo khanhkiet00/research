@@ -80,6 +80,8 @@ Các mẹo hằng ngày ở trên là lời khuyên chung. Mình chỉ đọc t�
 - Trước và trong thai kỳ: [[Ăn uống khi mang thai]]
 - Hay đi kèm: [[Chân khoèo bẩm sinh, mang nẹp và vận động]]
 
+- **Trẻ có ống dẫn lưu não:** xem [[Não úng thủy, ống dẫn lưu, học tập và vận động]]
+
 ## Bài báo
 
 - [[Spina Bifida Mobility Guideline (Wilson 2020)]]
