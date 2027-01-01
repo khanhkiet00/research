@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ thua cuộc hay khóc và tập chơi công bằng
 2. Trẻ dọn đồ chơi, góc chơi gọn và bớt đồ chơi
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ đánh bạn, cắn bạn và tập chia sẻ đồ chơi
+4. Đưa con đi nha sĩ lần đầu và trẻ sợ khám răng
+5. Trẻ hay hỏi vì sao, tò mò và cách trả lời con
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 

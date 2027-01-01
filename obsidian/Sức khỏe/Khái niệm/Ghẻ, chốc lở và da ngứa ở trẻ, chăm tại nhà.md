@@ -18,7 +18,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 |---|---|---|
 | Ghẻ có hiếm? | Không. Đông Nam Á là vùng bị nhiều nhất | Vừa, ước tính |
 | Lây cách nào? | Da chạm da lâu, ngủ chung. Có người gần đang ngứa là dấu mạnh nhất | Vừa |
-| Chữa mình con có đủ? | Không. Chữa **cả nhà** thì ghẻ giảm rõ | Cao, 35 làng |
+| Chữa mình con có đủ? | Không. Chữa **cả nhà** thì ghẻ giảm rõ | Vừa, 35 làng, chưa so thẳng với chữa một mình con |
 | Bôi rồi chưa hết? | Thêm thuốc uống có thể giúp, trẻ trên 15 kg | Thấp đến vừa |
 | Hết rồi mà còn ngứa? | Có thể tới 4, 6 tuần | Chuyên gia |
 
@@ -47,7 +47,7 @@ Chỉ là gợi ý. Bôi kem có corticoid vào ghẻ, nấm có thể làm **m�
 | **8** | Bôi lần hai y như vậy |
 | 14 đến 42 | Còn ngứa: dưỡng ẩm, khăn mát. **Có hột mới** thì khám lại |
 
-- Đồ không giặt được, thú bông: cột kín trong bao vài ngày. Không cần xịt thuốc lên nhà.
+- Đồ không giặt được, thú bông: cột kín trong bao 2 đến 3 ngày. Không cần xịt thuốc lên nhà.
 - Rửa tay con rồi thì **bôi lại ở tay**.
 - Bé dưới 2 tháng, mẹ bầu, cho con bú: bác sĩ chọn thuốc riêng.
 - Không dùng thuốc thú y, dầu hỏa, lá lạ để tắm.
