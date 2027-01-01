@@ -69,6 +69,8 @@ Phần lớn người tham gia là **nam trẻ**. Chưa rõ ở người lớn t
 - [[Đau thần kinh tọa và thoát vị đĩa đệm]]
 - [[Tập mông tại nhà và hip thrust cho đúng]]
 
+- **Đau ngay xương ngồi khi ngồi lâu** xem [[Đau gân đùi sau ngay xương ngồi, ngồi lâu đau mông và tập chậm]]
+
 ## Bài báo
 
 - [[Seated or Lying Leg Curl (Maeo 2021)]]
