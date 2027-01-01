@@ -456,4 +456,5 @@ tags: [chu-de]
 - [[Bệnh Huntington, ăn uống, thăng bằng và người chăm]]: giữ cân, ăn từng miếng nhỏ, tập đều có người đi cùng; xấu đi đột ngột thì tìm nguyên nhân khác.
 - [[Đau đa cơ dạng thấp (polymyalgia), vận động và giữ xương]]: trên 50 tuổi bỗng cứng hai vai hai hông thì đi khám; giữ xương và cơ ngay khi bắt đầu thuốc.
 - [[Xương thủy tinh, vận động an toàn và giữ xương]]: nằm yên làm xương yếu hơn; tập có hướng dẫn, không nhấc bé bằng cổ chân.
+- [[Hội chứng Marfan, vận động an toàn và sinh hoạt]]: đo động mạch chủ trước khi tập; tập vừa sức, không gồng nín thở.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

@@ -63,6 +63,8 @@ Bảng nên và hạn chế, cách tăng bài và mẹo sinh hoạt là lời kh
 - Chóng mặt khi đứng → [[Tim đập nhanh khi đứng dậy (POTS)]]
 - Ợ nóng → [[Trào ngược dạ dày]]
 
+- **Người rất cao, tay chân dài, khớp lỏng** xem [[Hội chứng Marfan, vận động an toàn và sinh hoạt]]
+
 ## Bài báo
 
 - [[Leg Therapies for Hypermobile Children (Peterson 2018)]]
