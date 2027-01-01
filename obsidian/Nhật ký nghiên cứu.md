@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt
-2. Viêm âm đạo, viêm vùng chậu, vệ sinh và sinh hoạt
-3. Đau vú và cục ở vú, khi nào khám và vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viêm âm đạo, viêm vùng chậu, vệ sinh và sinh hoạt
+2. Đau vú và cục ở vú, khi nào khám và vận động
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1421,3 +1420,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[U nang buồng trứng, khi nào cấp cứu và tập luyện]] (23 bài báo mới)
 - 01/01/2027: [[Quai bị, ăn uống, nghỉ ngơi và khi nào đi viện]] (16 bài báo mới)
 - 01/01/2027: [[Áp xe và rò hậu môn, vệ sinh, ăn uống và ngồi]] (19 bài báo mới)
+- 01/01/2027: [[Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt]] (17 bài báo mới)

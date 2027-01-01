@@ -375,4 +375,5 @@ tags: [chu-de]
 - [[U nang buồng trứng, khi nào cấp cứu và tập luyện]]: nang nhỏ thường tự hết; đau một bên đột ngột kèm nôn thì đi cấp cứu
 - [[Quai bị, ăn uống, nghỉ ngơi và khi nào đi viện]]: nghỉ ít nhất 5 ngày từ lúc sưng, để ý đau đầu cổ cứng, tinh hoàn và tai
 - [[Áp xe và rò hậu môn, vệ sinh, ăn uống và ngồi]]: sưng nóng đau cạnh hậu môn là ổ mủ, phải rạch, đừng tự uống kháng sinh chờ
+- [[Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt]]: chườm mát thay cho dụi, không tự mua thuốc nhỏ có corticoid
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

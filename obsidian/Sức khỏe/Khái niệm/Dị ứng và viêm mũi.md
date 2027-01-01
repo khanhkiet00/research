@@ -54,6 +54,8 @@ Triệu chứng trên 4 ngày mỗi tuần, mất ngủ, nghẹt một bên kéo
 
 - **Mua và dùng máy lọc không khí** xem [[Máy lọc không khí, có đáng mua và dùng sao cho đúng]]
 
+- **Ngứa, đỏ mắt** xem [[Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt]]
+
 ## Bài báo
 
 - [[Allergic Rhinitis Consensus (Wise 2018)]]
