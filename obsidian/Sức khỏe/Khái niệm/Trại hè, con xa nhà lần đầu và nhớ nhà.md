@@ -88,6 +88,8 @@ Cho con ngủ bù, tắm, xem da có vết cắn hay vết thương. Giữ lại
 - Bơi: [[Bơi, tắm biển và an toàn dưới nước]]
 - Lớn hơn, đi học xa: [[Sức khỏe cho sinh viên sống xa nhà]]
 
+- Tập từ một đêm: [[Trẻ ngủ lại nhà bạn, nhà ông bà và chuẩn bị cho con]]
+
 ## Bài báo
 
 - [[When Homesickness Peaks (Nauta 2019)]]
