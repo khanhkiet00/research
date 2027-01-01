@@ -77,6 +77,8 @@ Sa sút trí tuệ giai đoạn cuối: **đút tay từ từ, ăn vì thích** 
 
 - **Ăn qua ống** xem [[Nuôi ăn qua ống tại nhà, chuẩn bị món và ngừa sặc]]
 
+- **Nghẹn ở ngực, cả cơm lẫn nước** xem [[Co thắt tâm vị, nuốt nghẹn, ăn uống và tư thế ngủ]]
+
 ## Bài báo
 
 - [[Thickened Drinks and Hydration (Vinas 2022)]]
