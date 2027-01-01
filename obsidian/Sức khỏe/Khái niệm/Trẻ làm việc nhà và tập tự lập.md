@@ -60,6 +60,8 @@ Trẻ mỗi em một khác, nên nhìn con bạn chứ đừng chỉ nhìn tuổ
 
 - Vào bếp: [[Cho con vào bếp nấu ăn cùng cha mẹ]]
 
+- Tự mặc đồ, buổi sáng: [[Trẻ tự mặc quần áo, buộc dây giày và nếp buổi sáng]]
+
 ## Bài báo
 
 - [[Chores and Children Thinking Skills (Tepper 2022)]]

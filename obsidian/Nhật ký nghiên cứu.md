@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ tự mặc quần áo, buộc dây giày và nếp buổi sáng
-2. Trẻ rửa tay, tự tắm và tập nếp vệ sinh
-3. Bữa phụ và món ăn vặt ở nhà cho trẻ, chọn gì
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ rửa tay, tự tắm và tập nếp vệ sinh
+2. Bữa phụ và món ăn vặt ở nhà cho trẻ, chọn gì
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1205,3 +1204,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ ngậm cơm, ăn lâu và bữa ăn kéo dài]] (12 bài báo mới)
 - 01/01/2027: [[Trẻ trồng cây, làm vườn và chơi với đất]] (12 bài báo mới)
 - 01/01/2027: [[Chấy rận, tóc và chăm da đầu cho trẻ]] (12 bài báo mới)
+- 01/01/2027: [[Trẻ tự mặc quần áo, buộc dây giày và nếp buổi sáng]] (11 bài báo mới)
