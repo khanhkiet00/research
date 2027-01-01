@@ -61,6 +61,8 @@ Bảng vận động và gợi ý ăn uống có phần là lời khuyên chung.
 - [[Tập luyện khi loãng xương và sau gãy xương]]
 - [[Hoại tử chỏm xương đùi, đi lại, rượu và tập luyện]]
 
+- **Bệnh thiếu men khác:** xem [[Bệnh Fabry và mucopolysaccharidosis, sinh hoạt và vận động]]
+
 ## Bài báo
 
 - [[Nutritional Status in Gaucher Type 1 (Iaccarino Idelson 2022)]]
