@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Viêm gân cơ nhị đầu ở vai, đau trước vai, cách kéo tạ và tập lại
 2. Sỏi và viêm tuyến nước bọt, uống nước, món chua và xoa má
 3. Đau xương vừng dưới ngón chân cái, chạy nhảy, đệm lót và nghỉ tập
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Viêm gân bánh chè, đau dưới gối khi nhảy, squat chậm và giảm tải
+5. Tổn thương sụn tam giác cổ tay, đau cổ tay phía ngón út, nẹp và tập xoay tay
+6. Viêm bao hoạt dịch khuỷu và gối, tì đè, chườm, băng ép và khi nào chọc hút
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
