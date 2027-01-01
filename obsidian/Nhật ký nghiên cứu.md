@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ học xem giờ, biết ngày và tập quản lý thời gian
-2. Trẻ ngại giơ tay, sợ nói trước lớp
-3. Trẻ nói quá to, la hét và tập nói vừa đủ nghe
-4. Trẻ giấu đồ ăn, ăn lén và nhà có nhiều bánh kẹo
-5. Trẻ thích sưu tầm, chơi thẻ bài và đồ chơi hộp mù
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ ngại giơ tay, sợ nói trước lớp
+2. Trẻ nói quá to, la hét và tập nói vừa đủ nghe
+3. Trẻ giấu đồ ăn, ăn lén và nhà có nhiều bánh kẹo
+4. Trẻ thích sưu tầm, chơi thẻ bài và đồ chơi hộp mù
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1244,3 +1243,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ khó đọc, đọc chậm và cách đỡ con học chữ]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ sợ học toán và chơi với con số ở nhà]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ đau lưng, đau cổ và dạy con ngồi học]] (11 bài báo mới)
+- 01/01/2027: [[Trẻ học xem giờ, biết ngày và tập quản lý thời gian]] (8 bài báo mới)

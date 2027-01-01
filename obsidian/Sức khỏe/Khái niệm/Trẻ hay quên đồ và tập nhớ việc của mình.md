@@ -64,6 +64,8 @@ Các bảng việc nên làm là lời khuyên chung, suy từ nghiên cứu. B�
 - [[Khen con, phần thưởng và bảng dán sao]]
 - [[Hay quên, đãng trí và nếp sống giúp nhớ tốt]]: cho người lớn.
 
+- Dạy con xem giờ: [[Trẻ học xem giờ, biết ngày và tập quản lý thời gian]]
+
 ## Bài báo
 - [[Helping Children Remember What to Do (Cottini 2023)]]
 - [[Preschoolers Learn a Daily Habit of Remembering (Kelly 2023)]]
