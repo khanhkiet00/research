@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Tiền mặt, chìa khóa, điện thoại và đồ cầm tay có bẩn không
 2. Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Keo siêu dính, keo dán và dính keo vào da, mắt
+4. May vá, đan móc và ngồi máy may lâu
+5. Kính vỡ, cửa kính và mảnh thủy tinh trong nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
