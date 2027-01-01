@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Britt Katherine L. và cộng sự
+tac_gia: Troy Catherine Q. và cộng sự
 nam: 2026
 pmc: PMC13913696
 da_doc: false

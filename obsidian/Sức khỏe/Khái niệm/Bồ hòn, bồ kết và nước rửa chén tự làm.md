@@ -17,7 +17,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 | Câu hỏi | Kết quả | Mức tin |
 |---|---|---|
-| **Bồ hòn có rửa sạch không?** | Trong một thử nghiệm với bã nhờn: lấy đi 60%, chất tổng hợp Tween 80 là 77,6%, SDS tốt hơn hẳn | Vừa, thử trong phòng thí nghiệm |
+| **Bồ hòn có rửa sạch không?** | Trong một thử nghiệm với bã nhờn: lấy đi 60%, chất tổng hợp Tween 80 là 77,6%, SDS là 90,4% | Vừa, thử trong phòng thí nghiệm |
 | **Ít bọt có phải hàng dỏm?** | Không. Saponin hạt sở chỉ cho 37% lượng bọt so với SLS mà vẫn rửa được mức vừa | Vừa |
 | **Có lành với da không?** | 30 người dán thử 4 giờ không sưng, không dị ứng | Thấp, ít người, thử ngắn |
 | **Có lành với môi trường không?** | Dễ phân hủy, nhưng **độc với sinh vật dưới nước** | Vừa |
@@ -73,7 +73,7 @@ Cách nấu, cách cất và cách chia việc là lời khuyên thông thườn
 - [[Wet Hands at Home and Hand Eczema (Brands 2022)]]
 - [[Women, Wet Work and Hand Eczema (Lukaschek 2026)]]
 - [[Bleach Mixed With Vinegar, a Case (Benhamza 2021)]]
-- [[Teenager Drank a Household Cleaner (Britt 2026)]]
+- [[Teenager Drank a Household Cleaner (Troy 2026)]]
 - Đã có từ trước: [[Detergents and the Skin Barrier (Wright 2023)]], [[What People Know About Mixing Bleach (Gharpure 2020)]], [[Chronic Hand Eczema Review (Weisshaar 2024)]]
 
 ## Ghi chú của tôi
