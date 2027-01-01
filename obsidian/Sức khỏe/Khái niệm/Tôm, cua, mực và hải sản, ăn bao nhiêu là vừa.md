@@ -69,6 +69,8 @@ Trong khảo sát hơn 9.000 người lớn Việt Nam, dị ứng **tôm cua** 
 - **Cholesterol** xem [[Mỡ máu cao]]
 - **Đau bụng, tiêu chảy sau ăn** xem [[Ngộ độc thực phẩm và ăn uống khi hồi phục]]
 
+- **Cá nóc, cóc, hải sản có độc:** xem [[Cá nóc, cóc và hải sản có độc, nhận ra và cấp cứu]]
+
 ## Bài báo
 
 - [[Cholesterol in Shellfish (Phillips 2012)]]

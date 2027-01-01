@@ -70,6 +70,8 @@ Khoảng **1 trên 10 người** bị ruột kích thích trong năm sau. Thư�
 
 - **Nấm hái trong rừng:** xem [[Ngộ độc nấm rừng, nhận ra và hồi phục]]
 
+- **Cá nóc, cóc, hải sản có độc:** xem [[Cá nóc, cóc và hải sản có độc, nhận ra và cấp cứu]]
+
 ## Bài báo
 
 - [[Acute Gastroenteritis in Adults (Tay 2025)]]

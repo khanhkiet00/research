@@ -72,6 +72,8 @@ Số ở nước khác không đoán được số ở Việt Nam, nhưng đủ 
 - [[Dị ứng thức ăn]]
 - [[Nấu ăn và bảo quản thức ăn an toàn]]
 
+- **Cá nóc, cóc, hải sản có độc:** xem [[Cá nóc, cóc và hải sản có độc, nhận ra và cấp cứu]]
+
 ## Bài báo
 
 - [[Rat Lungworm in Southern Vietnam (McBride 2017)]]

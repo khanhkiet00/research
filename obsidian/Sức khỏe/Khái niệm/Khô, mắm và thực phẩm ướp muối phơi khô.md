@@ -61,6 +61,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Ngộ độc** xem [[Ngộ độc thực phẩm và ăn uống khi hồi phục]]
 - **Cá** xem [[Cá và omega-3]]
 
+- **Cá nóc, cóc, hải sản có độc:** xem [[Cá nóc, cóc và hải sản có độc, nhận ra và cấp cứu]]
+
 ## Bài báo
 
 - [[Salted Food and Nasopharyngeal Cancer Review (Okekpa 2019)]]

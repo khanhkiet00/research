@@ -76,6 +76,8 @@ Số cá mổ còn ít, nên đừng suy ra mọi con cá nục. **Chưa tìm th
 - [[Khô, mắm và thực phẩm ướp muối phơi khô]]
 - [[Nhiễm giun sán và ăn uống an toàn]]
 
+- **Cá nóc, cóc, hải sản có độc:** xem [[Cá nóc, cóc và hải sản có độc, nhận ra và cấp cứu]]
+
 ## Bài báo
 
 - [[Anisakis Worms in Vietnamese Sea Fish (Hien 2021)]]
