@@ -91,6 +91,8 @@ Phần kế hoạch tập, ăn uống và câu nói là lời khuyên chung. Cá
 - **Rối loạn cương** ít khi cần [[Viên tăng testosterone, mật nhân và bạch tật lê có tác dụng không]]
 - **Rối loạn cương** dễ gặp [[Thuốc giả và thực phẩm chức năng giả, cách nhận ra và mua an toàn]]
 
+- **Xuất tinh sớm**: xem [[Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý]]
+
 ## Bài báo
 
 - [[Exercise and Erection Problems Review (Patoulias 2022)]]

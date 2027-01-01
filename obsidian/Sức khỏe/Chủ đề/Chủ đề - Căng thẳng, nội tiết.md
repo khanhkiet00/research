@@ -396,4 +396,5 @@ tags: [chu-de]
 - [[Triệt sản nam và nữ, hồi phục và tập lại]]: thắt ống dẫn tinh không đổi hormone nam, nhưng phải thử tinh dịch sạch mới bỏ bao
 - [[Mê sảng sau mổ ở người lớn tuổi, người nhà giúp gì]]: lú lẫn đột ngột sau mổ là phải báo ngay; kính, máy nghe, nước, ngủ đêm và người quen giúp phòng
 - [[Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm]]: đau là dừng; gel phù hợp, tập thả lỏng sàn chậu và đi khám đều giúp được
+- [[Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý]]: tập dừng rồi tiếp, tập sàn chậu và nói với nhau; đừng mua thuốc kéo dài trên mạng
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
