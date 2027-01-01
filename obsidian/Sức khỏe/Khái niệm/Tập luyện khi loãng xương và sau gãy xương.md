@@ -79,6 +79,8 @@ Xương lành thường cần **6–12 tuần**, sức cơ cần **3–12 tháng
 - **Tập cơ** xem [[Tập sức mạnh sau 60 tuổi]]
 - **Đủ đạm** xem [[Đạm cho người lớn tuổi]]
 
+- **Gãy xương hông** xem [[Gãy xương hông ở người lớn tuổi, tập đi lại và ăn để hồi phục]]
+
 ## Bài báo
 
 - [[UK Osteoporosis Exercise Consensus (Brooke-Wavell 2022)]]

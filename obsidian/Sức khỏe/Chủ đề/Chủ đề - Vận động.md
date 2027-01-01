@@ -405,4 +405,5 @@ tags: [chu-de]
 - [[Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà]]: uống đủ thuốc chống tắc đúng số tháng, tập phục hồi đều.
 - [[Phù bạch huyết ở tay, chân, vận động và chăm da]]: tập nhẹ tăng dần được, giữ da lành và mang đồ ép đều.
 - [[Oxy tại nhà và giãn phế quản, tập thở, vận động và ăn uống]]: tống đàm mỗi ngày, đi bộ, giữ cân, không có lửa gần oxy.
+- [[Gãy xương hông ở người lớn tuổi, tập đi lại và ăn để hồi phục]]: dậy trong 1–2 ngày, ăn đủ đạm, tập đều nhiều tháng, chữa loãng xương.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
