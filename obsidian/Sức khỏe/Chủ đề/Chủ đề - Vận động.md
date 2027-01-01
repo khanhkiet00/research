@@ -393,4 +393,5 @@ tags: [chu-de]
 - [[Trẻ đau lưng, đau cổ và dạy con ngồi học]]: đổi dáng và chạy nhảy hơn là ngồi thẳng đơ, biết dấu hiệu cần khám.
 - [[Trẻ vụng về, hay té và tập khéo tay chân]]: khi nào là bình thường, cách dạy từng việc, khi nào cần khám
 - [[Ngồi sofa mềm, nằm dài xem điện thoại]]: ngả có tựa, máy ngang mắt, đứng dậy mỗi 20 đến 30 phút
+- [[Mở nắp hũ, vặn chai và bàn tay yếu]]: tăng độ bám, ấn rồi xoay; bỗng mở không nổi thì nên kiểm tra sức cơ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

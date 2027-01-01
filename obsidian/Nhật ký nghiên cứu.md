@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Mở nắp hũ, vặn chai và bàn tay yếu
-2. Khăn tắm, khăn mặt và dùng chung khăn
-3. Ở chung cư tầng cao, thang máy và chuyện vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Khăn tắm, khăn mặt và dùng chung khăn
+2. Ở chung cư tầng cao, thang máy và chuyện vận động
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1283,3 +1282,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Sơn nhà, mùi sơn và dọn vào nhà mới]] (17 bài báo mới)
 - 01/01/2027: [[Đệm sàn, ngủ chiếu, nằm sàn nhà]] (8 bài báo mới)
 - 01/01/2027: [[Ngồi sofa mềm, nằm dài xem điện thoại]] (13 bài báo mới)
+- 01/01/2027: [[Mở nắp hũ, vặn chai và bàn tay yếu]] (12 bài báo mới)

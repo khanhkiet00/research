@@ -64,6 +64,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Gút** xem [[Gút và acid uric]]
 - **Giảm đau và dạ dày** xem [[Dạ dày và thuốc giảm đau]]
 
+- **Mở hũ, vặn chai** xem [[Mở nắp hũ, vặn chai và bàn tay yếu]]
+
 ## Bài báo
 
 - [[Hand Osteoarthritis Treatments for EULAR (Kroon 2018)]]
