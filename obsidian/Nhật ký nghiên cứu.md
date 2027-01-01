@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động
 2. Viêm tủy xương, ăn đủ đạm, nghỉ và tập lại
 3. Toan hóa ống thận, ăn uống, xương và vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Đau dây thần kinh số V, nhai, đánh răng và sinh hoạt
+5. Viêm thực quản do thuốc, uống thuốc đúng tư thế và ăn uống
+6. Dính ruột sau mổ, ăn uống và đi lại
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
