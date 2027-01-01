@@ -75,6 +75,8 @@ Cả hai đều chữa được với chuyên viên tâm lý.
 
 - Cho trẻ em: [[Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con]]
 
+- **Ngượng vì chuyện khó nói** xem [[Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe]]
+
 ## Bài báo
 
 - [[Needle Fear Survey in Adults (Alsbrooks 2022)]]

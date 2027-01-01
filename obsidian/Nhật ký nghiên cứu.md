@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe
-2. Paracetamol, uống bao nhiêu là an toàn và quá liều
-3. Thuốc ngủ, dùng ngắn ngày và cách giảm dần
-4. Bảo hiểm y tế, chi phí khám và cách đỡ tốn
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Paracetamol, uống bao nhiêu là an toàn và quá liều
+2. Thuốc ngủ, dùng ngắn ngày và cách giảm dần
+3. Bảo hiểm y tế, chi phí khám và cách đỡ tốn
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1348,3 +1347,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà]] (12 bài báo mới)
 - 01/01/2027: [[Dị ứng thuốc, nhận biết và ghi lại cho đúng]] (14 bài báo mới)
 - 01/01/2027: [[Truyền máu, khi nào cần và chuẩn bị ra sao]] (16 bài báo mới)
+- 01/01/2027: [[Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe]] (10 bài báo mới)

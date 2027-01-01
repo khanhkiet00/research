@@ -343,4 +343,5 @@ tags: [chu-de]
 - [[Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà]]: không ép ăn, chăm miệng kỹ, hỏi trước số gọi ngoài giờ, chia ca cho người chăm.
 - [[Dị ứng thuốc, nhận biết và ghi lại cho đúng]]: chụp vỏ thuốc và chỗ nổi ban, ghi tên hoạt chất, không tự uống thử lại.
 - [[Truyền máu, khi nào cần và chuẩn bị ra sao]]: không phải thuốc bổ; kiểm tên và nhóm máu cùng điều dưỡng; rét run, khó thở là bấm chuông.
+- [[Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe]]: ghi ba dòng vào điện thoại rồi đưa bác sĩ xem, nói điều ngại nhất ở phút đầu.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
