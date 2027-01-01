@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dính ruột sau mổ, ăn uống và đi lại
-2. Đau đầu cụm, rượu, giấc ngủ và vận động
-3. Viêm dạ dày tự miễn, thiếu B12, ăn uống và mệt mỏi
-4. Hội chứng ống cổ chân, tê lòng bàn chân và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Đau đầu cụm, rượu, giấc ngủ và vận động
+2. Viêm dạ dày tự miễn, thiếu B12, ăn uống và mệt mỏi
+3. Hội chứng ống cổ chân, tê lòng bàn chân và vận động
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1587,3 +1586,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Toan hóa ống thận, ăn uống, xương và vận động]] (14 bài báo mới)
 - 02/01/2027: [[Đau dây thần kinh số V, nhai, đánh răng và sinh hoạt]] (16 bài báo mới)
 - 02/01/2027: [[Viêm thực quản do thuốc, uống thuốc đúng tư thế và ăn uống]] (13 bài báo mới)
+- 02/01/2027: [[Dính ruột sau mổ, ăn uống và đi lại]] (17 bài báo mới)

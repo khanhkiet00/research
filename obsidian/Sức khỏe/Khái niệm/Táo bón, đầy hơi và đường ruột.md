@@ -43,6 +43,8 @@ Hỏi bác sĩ về tầm soát ung thư đại tràng từ 45–50 tuổi.
 - **Táo bón, đầy hơi và đường ruột** cải thiện nhờ [[Vận động]]
 - **Táo bón, đầy hơi và đường ruột** cần đủ nước, xem [[Uống gì mỗi ngày]]
 
+- **Chướng, ói, không xì hơi được sau khi từng mổ bụng:** xem [[Dính ruột sau mổ, ăn uống và đi lại]]
+
 ## Bài báo
 
 - [[Dietetic Guideline for Constipation (Dimidi 2025)]]

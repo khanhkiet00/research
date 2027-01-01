@@ -75,6 +75,8 @@ Cách dùng thuốc, chăm vết và đi lại là lời khuyên chung. **Lời 
 
 - **Sẹo dày, cứng, ngứa về sau** xem [[Sẹo lồi và sẹo phì đại sau mổ, sau bỏng, chăm sao cho phẳng]]
 
+- **Từng mổ bụng, nay đau quặn và ói:** xem [[Dính ruột sau mổ, ăn uống và đi lại]]
+
 ## Bài báo
 
 - [[Early Bathing After Surgery, 11 Trials (Ren 2024)]]
