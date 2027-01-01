@@ -467,6 +467,7 @@ tags: [chu-de]
 - [[Trẻ ăn đậu phộng và các loại hạt, khi nào và cách nào]]: sớm nhưng ở dạng mịn, hạt nguyên để tới 5 tuổi
 - [[Trẻ uống nước lọc, uống bao nhiêu và tập thói quen]]: để nước trong tầm tay, nhìn màu nước tiểu, dưới 6 tháng không uống nước lọc
 - [[Trẻ ăn cay, ớt và gia vị mạnh, từ mấy tuổi]]: gia vị thơm từ lúc ăn dặm, ớt thì chờ con đòi thử
+- [[Trẻ ngậm cơm, ăn lâu và bữa ăn kéo dài]]: tìm lý do con ngậm, dọn bàn sau 30 phút, không đút nối
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

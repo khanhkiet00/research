@@ -85,6 +85,8 @@ Thống nhất ba câu: không rượt đút, không màn hình, không bánh tr
 
 - Siro ăn ngon và vitamin: [[Vitamin, siro ăn ngon và men tiêu hóa cho trẻ, có cần không]]
 
+- Ngậm cơm, ăn lâu: [[Trẻ ngậm cơm, ăn lâu và bữa ăn kéo dài]]
+
 ## Bài báo
 
 - [[Picky Eating Causes and Consequences (Taylor 2018)]]
