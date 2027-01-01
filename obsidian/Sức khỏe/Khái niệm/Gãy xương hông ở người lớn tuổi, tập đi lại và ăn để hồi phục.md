@@ -82,6 +82,8 @@ Bảng từng chặng, mức đạm, cách dùng gậy và sửa nhà là lời 
 - Gậy, khung → [[Nạng, gậy, xe lăn và đi lại khi bị thương ở chân]]
 - Nằm lâu → [[Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn]]
 
+- **Đau bẹn mà không gãy hông** có thể là gãy xương chậu, xem [[Gãy xương chậu, ngồi, đi lại và tập an toàn]]
+
 ## Bài báo
 
 - [[Getting Up Early After Hip Surgery (Mazarello Paes 2025)]]

@@ -416,4 +416,5 @@ tags: [chu-de]
 - [[Gãy mắt cá chân, chống nạng, tập lại và đi đứng]]: hỏi rõ được dồn bao nhiêu sức, cử động sớm khi được phép, để ý cục máu đông.
 - [[Gãy xương cánh tay gần vai, đeo đai và tập lại]]: nhiều ca không cần mổ, tập theo từng mốc để vai khỏi cứng
 - [[Gãy ngón tay, ngón chân và xương bàn chân, nẹp và tập lại]]: chụp phim trước khi tự dán, lót gạc giữa hai ngón, cử động sớm khi được cho
+- [[Gãy xương chậu, ngồi, đi lại và tập an toàn]]: đỡ đau để ngồi dậy sớm, chân chịu lực bao nhiêu do bác sĩ ghi rõ, chữa loãng xương
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
