@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bình nóng lạnh, máy nước nóng và tắm an toàn
 2. Nước xả vải, xà phòng giặt và da nhạy cảm
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Khăn quàng, váy dài, dây áo và vật dễ cuốn vào xe máy
+4. Rửa xe, vá xe và dừng xe bên đường cho an toàn
+5. Máy rửa chén, có đáng mua và dùng sao cho sạch
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
