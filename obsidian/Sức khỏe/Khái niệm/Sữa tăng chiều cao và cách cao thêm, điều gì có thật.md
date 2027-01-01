@@ -64,6 +64,8 @@ Chiều cao không quyết định giá trị hay sức khỏe của một ngư�
 
 - Sữa ở trường: [[Sữa học đường và bữa phụ ở trường]]
 
+- **Khi nào thấp là bệnh, tiêm hormone tăng trưởng** xem [[Trẻ thiếu hormone tăng trưởng, ăn ngủ và vận động]]
+
 ## Bài báo
 
 - [[Dairy and Bone in Children (Hidayat 2023)]]
