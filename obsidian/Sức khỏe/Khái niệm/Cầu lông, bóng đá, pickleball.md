@@ -61,6 +61,8 @@ Kiểu khởi động này ở bóng đá (FIFA 11+) giảm khoảng 30–46% ch
 
 - Trẻ chơi cầu lông: [[Trẻ chơi bóng rổ, cầu lông và các môn dùng vợt]]
 
+- **Đau mặt trong đùi sau cú sút** xem [[Căng cơ khép háng khi đá bóng, bài tập phòng ngừa và trở lại sân]]
+
 ## Bài báo
 
 - [[Health Benefits of Different Sports (Oja 2024)]]

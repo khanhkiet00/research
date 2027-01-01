@@ -515,4 +515,5 @@ tags: [chu-de]
 - [[Vôi hóa gân vai, cơn đau dữ ban đêm, tập vai và khi nào can thiệp]]: nhiều khi tự tiêu, chưa có lý do để kiêng canxi; qua cơn đau thì tập vai lại từ từ
 - [[Đau khớp cùng đòn ở người tập tạ, đổi bài đẩy ngực và ngủ nghiêng]]: đau trên đỉnh vai; bỏ tạm bài gây đau, không xuống sâu, nắm vừa
 - [[Đau gân đùi sau ngay xương ngồi, ngồi lâu đau mông và tập chậm]]: đau đúng xương ngồi thì bớt ngồi ghế cứng, bớt kéo giãn, tập gồng tĩnh rồi nâng hạ chậm.
+- [[Căng cơ khép háng khi đá bóng, bài tập phòng ngừa và trở lại sân]]: hết đau hẳn rồi mới về sân; bài Copenhagen vài phút mỗi buổi giúp bớt đau háng.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
