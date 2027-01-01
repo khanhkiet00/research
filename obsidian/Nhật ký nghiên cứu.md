@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hậu môn nhân tạo, ăn uống, vận động và tự tin trở lại
-2. Tăng nhãn áp (cườm nước), nhỏ thuốc đều và tập luyện sao cho an toàn
-3. Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà
-4. Phù bạch huyết ở tay, chân, vận động và chăm da
-5. Chấn thương tủy sống, vận động và chăm mình khi ngồi xe lăn
-6. Bạch biến, che nắng, ăn uống và tự tin
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Tăng nhãn áp (cườm nước), nhỏ thuốc đều và tập luyện sao cho an toàn
+2. Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà
+3. Phù bạch huyết ở tay, chân, vận động và chăm da
+4. Chấn thương tủy sống, vận động và chăm mình khi ngồi xe lăn
+5. Bạch biến, che nắng, ăn uống và tự tin
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1368,3 +1367,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Xin ý kiến bác sĩ thứ hai, khi nào nên và hỏi ra sao]] (11 bài báo mới)
 - 01/01/2027: [[Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ]] (12 bài báo mới)
 - 01/01/2027: [[Máy tạo nhịp tim và máy khử rung, sinh hoạt và tập luyện]] (19 bài báo mới)
+- 01/01/2027: [[Hậu môn nhân tạo, ăn uống, vận động và tự tin trở lại]] (15 bài báo mới)

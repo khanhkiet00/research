@@ -486,6 +486,7 @@ tags: [chu-de]
 - [[Cà phê muối, bạc xỉu và cà phê nhiều sữa]]: bạc xỉu ít cà phê nhưng không nhẹ đường, nói rõ số muỗng sữa đặc khi gọi
 - [[Răng giả, giữ sạch và ăn uống]]: chà mỗi ngày, tháo khi ngủ, lỏng thì đi chỉnh, mỗi bữa một món đạm mềm.
 - [[Uống viên sắt sao cho đỡ khó chịu bụng]]: một viên mỗi ngày là đủ, khó chịu thì cách ngày, chỉ uống khi thử máu thấy thiếu.
+- [[Hậu môn nhân tạo, ăn uống, vận động và tự tin trở lại]]: vài tuần đầu ăn mềm, nhai kỹ, loại ruột non phải bù nước và muối.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
