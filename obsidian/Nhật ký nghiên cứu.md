@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ đi bộ, đạp xe tới trường mỗi ngày
 2. Trẻ ăn cá, trứng và hải sản, bao nhiêu là vừa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ học võ, tự vệ và rèn tính kiên trì
+4. Trẻ học múa, ballet và nhảy hiện đại
+5. Trẻ tập yoga, hít thở và giãn cơ cho bớt căng thẳng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
