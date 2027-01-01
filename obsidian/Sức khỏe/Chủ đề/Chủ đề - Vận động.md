@@ -497,4 +497,5 @@ tags: [chu-de]
 - [[Liệt thần kinh quay, rũ cổ tay, tư thế ngủ và tập tay lại]]: ngủ dậy rũ cổ tay thì khám ngay, mang nẹp và giữ khớp mềm trong lúc chờ.
 - [[Rũ bàn chân do liệt thần kinh mác, ngồi vắt chân, nẹp và tập đi]]: ngồi xổm hay vắt chân lâu có thể làm rũ bàn chân; đổi tư thế sớm, yếu chân thì khám ngay.
 - [[U thần kinh Morton, đau mũi bàn chân, chọn giày và đi lại]]: rát giữa ngón 3 và 4, cởi giày là đỡ thì đổi giày mũi rộng trước.
+- [[Bàn chân vòm cao, chọn giày, lót giày và tập cổ chân]]: không đau thì khỏi chữa; mới cao lên hoặc một bên thì khám thần kinh.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
