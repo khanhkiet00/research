@@ -73,6 +73,8 @@ Rút sạc điện thoại thì nên, nhưng tiết kiệm rất ít.
 - [[Đi làm bằng xe máy, xe đạp và đi bộ]]
 - [[Xây thói quen tốt]]
 
+- **Phân loại và đổ rác** xem [[Thùng rác, đổ rác và phân loại rác trong nhà]]
+
 ## Bài báo
 
 - [[Green Habits and Mood (Pinho 2025)]]
