@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới
 2. Ghép giác mạc, chăm mắt và sinh hoạt sau mổ
 3. Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Tránh thai, cân nặng và tập luyện, chọn cách hợp với mình
+5. Rối loạn cương, tim mạch, vận động và ăn uống
+6. Làm IVF, ăn uống, vận động và những ngày chờ kết quả
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
