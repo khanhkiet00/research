@@ -293,4 +293,5 @@ tags: [chu-de]
 - [[Khăn tắm, khăn mặt và dùng chung khăn]]: mỗi người một khăn, treo khô, giặt đều
 - [[Bồn cầu, nắp bồn cầu và phòng vệ sinh sạch]]: đậy nắp rồi xả, rửa tay, giữ sàn khô, không trộn nước tẩy
 - [[Thùng rác, đổ rác và phân loại rác trong nhà]]: ba thùng, gói kỹ đồ nhọn, không đốt nhựa
+- [[Đồ cũ, quần áo đã qua sử dụng và cách làm sạch]]: đồ cũ dính ký sinh đều là đồ chưa giặt; giặt trước khi mặc, tránh nệm và sofa cũ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

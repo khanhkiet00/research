@@ -81,6 +81,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Dùng chung khăn** xem [[Khăn tắm, khăn mặt và dùng chung khăn]]
 
+- **Đồ cũ mới mua về** xem [[Đồ cũ, quần áo đã qua sử dụng và cách làm sạch]]
+
 ## Bài báo
 
 - [[Dust Mite Control Guideline (Portnoy 2013)]]
