@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Vỡ xương bánh chè, nẹp gối và tập gập duỗi
 2. Hoại tử chỏm xương đùi, đi lại, rượu và tập luyện
 3. Đau bàng quang kéo dài (viêm bàng quang kẽ), ăn uống và sinh hoạt
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Gãy xương gót sau té cao, tập đứng và đi lại
+5. Giác mạc hình chóp, dụi mắt và đeo kính
+6. Sau sảy thai, nghỉ ngơi, ăn uống và vận động lại
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
