@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chuẩn bị cho con vào lớp 1, ăn ngủ và vận động
 2. Đồ ăn nhanh và quán ăn sau giờ học của tuổi teen
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ gãy xương, bó bột, ăn uống và vận động khi lành
+4. Chọn môn thể thao cho con và khi con muốn nghỉ
+5. Giật mình khi sắp ngủ và cảm giác hụt chân
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
