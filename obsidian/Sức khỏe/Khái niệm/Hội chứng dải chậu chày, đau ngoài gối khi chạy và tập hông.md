@@ -62,6 +62,8 @@ Số hiệp, bậc chạy lại và cách giảm tải là lời khuyên chung. 
 - Hông và mông: [[Tập mông, đùi và bắp chân]], [[Đau hông, đau háng và đau mông]]
 - Lăn: [[Lăn foam, massage và súng massage]]
 
+- **Đau ngoài nhưng lệch ra sau gối, rõ khi xuống dốc** xem [[Đau gân khoeo, đau sau ngoài gối khi chạy xuống dốc và cách tập]]
+
 ## Bài báo
 
 - [[IT Band Care in Runners Review (Sanchez-Alvarado 2024)]]
