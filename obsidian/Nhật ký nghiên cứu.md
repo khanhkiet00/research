@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Dép lê, dép xỏ ngón và mang dép trong nhà
 2. Trẻ say mê một thứ, khủng long, tàu xe và hỏi mãi một chuyện
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Mắc khén, hạt dổi và gia vị vùng cao
+4. Áo mưa, chạy xe máy trời mưa và đồ ướt
+5. Ngủ trên xe giường nằm, tàu đêm và chuyến đi xa
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
