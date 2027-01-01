@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Viêm ruột hoại tử ở bé sinh non, sữa mẹ và ăn uống sau này
-2. Bệnh Gaucher và Pompe, ăn uống và vận động khi thiếu men
-3. Bệnh Perthes và đau gối tuổi lớn Osgood Schlatter, tập và chơi thể thao
-4. Hội chứng Rett và Angelman, ăn uống, ngủ và vận động
-5. Hẹp môn vị và lồng ruột ở bé, dấu hiệu và cho ăn lại
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Bệnh Gaucher và Pompe, ăn uống và vận động khi thiếu men
+2. Bệnh Perthes và đau gối tuổi lớn Osgood Schlatter, tập và chơi thể thao
+3. Hội chứng Rett và Angelman, ăn uống, ngủ và vận động
+4. Hẹp môn vị và lồng ruột ở bé, dấu hiệu và cho ăn lại
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1547,3 +1546,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Hội chứng Noonan, ăn uống, lớn lên và vận động]] (21 bài báo mới)
 - 02/01/2027: [[Hội chứng Williams, ăn uống, học tập và vận động]] (21 bài báo mới)
 - 02/01/2027: [[Hội chứng X dễ gãy, học tập, sinh hoạt và vận động]] (23 bài báo mới)
+- 02/01/2027: [[Viêm ruột hoại tử ở bé sinh non, sữa mẹ và ăn uống sau này]] (21 bài báo mới)

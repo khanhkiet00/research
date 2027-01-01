@@ -84,6 +84,8 @@ Sợ, buồn, thấy có lỗi là chuyện hay gặp, và **không phải lỗi
 
 - **Bé hở thành bụng bẩm sinh:** xem [[Hở thành bụng bẩm sinh, nuôi ăn và lớn lên]]
 
+- **Bụng chướng, nôn xanh, phân có máu ở bé non:** xem [[Viêm ruột hoại tử ở bé sinh non, sữa mẹ và ăn uống sau này]]
+
 ## Bài báo
 
 - [[Skin-to-Skin Care Saves Small Babies (Sivanandan 2023)]]

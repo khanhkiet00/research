@@ -529,6 +529,7 @@ tags: [chu-de]
 - [[Chỉ có một quả thận, uống nước, ăn uống và vận động]]: ăn nhạt vừa, đạm vừa, uống đều; vẫn chơi thể thao; mỗi năm đo huyết áp và thử nước tiểu.
 - [[Hội chứng Noonan, ăn uống, lớn lên và vận động]]: khó ăn nhất ở hai năm đầu rồi đỡ; kiểm tra tim và đông máu trước khi chơi mạnh hoặc mổ.
 - [[Hội chứng Williams, ăn uống, học tập và vận động]]: đo canxi máu rồi mới kiêng hay bổ sung; báo bệnh trước mọi lần gây mê.
+- [[Viêm ruột hoại tử ở bé sinh non, sữa mẹ và ăn uống sau này]]: sữa người bảo vệ ruột bé non, và những lần khám cần nhớ sau khi về nhà.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
