@@ -61,6 +61,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Giữ phòng vệ sinh sạch** xem [[Bồn cầu, nắp bồn cầu và phòng vệ sinh sạch]]
 
+- **Ngại nhà vệ sinh ngoài, khó tiểu chỗ đông** xem [[Nhà vệ sinh công cộng, dùng sao cho yên tâm]]
+
 ## Bài báo
 
 - [[Holding Urine and Bladder Infection (Jagtap 2022)]]

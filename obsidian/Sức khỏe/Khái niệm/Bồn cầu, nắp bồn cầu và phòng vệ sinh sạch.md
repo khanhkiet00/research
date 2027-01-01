@@ -77,6 +77,8 @@ Lịch cọ rửa, cách lau và phần lớn mẹo an toàn là lời khuyên c
 - **Trẻ tập đi vệ sinh** xem [[Đái dầm, bỏ tã và tập đi vệ sinh cho trẻ]]
 - **Khăn trong nhà tắm** xem [[Khăn tắm, khăn mặt và dùng chung khăn]]
 
+- **Ngại nhà vệ sinh ngoài, khó tiểu chỗ đông** xem [[Nhà vệ sinh công cộng, dùng sao cho yên tâm]]
+
 ## Bài báo
 
 - [[Toilet Hygiene Review (Abney 2021)]]
