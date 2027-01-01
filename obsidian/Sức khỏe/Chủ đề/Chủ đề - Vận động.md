@@ -459,4 +459,5 @@ tags: [chu-de]
 - [[Hội chứng Marfan, vận động an toàn và sinh hoạt]]: đo động mạch chủ trước khi tập; tập vừa sức, không gồng nín thở.
 - [[Vẹo cổ bẩm sinh ở bé, tập giãn và nằm sấp]]: khám và tập sớm trong những tuần đầu, không nắn bẻ cổ bé.
 - [[Bệnh Paget xương, vận động và giữ xương]]: tìm đúng chỗ đau trước; chưa có nghiên cứu về tập riêng cho bệnh này.
+- [[Chân khoèo bẩm sinh, mang nẹp và vận động]]: chân đã thẳng vẫn phải mang nẹp lúc ngủ nhiều năm; lớn lên chơi thể thao được.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

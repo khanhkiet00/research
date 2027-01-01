@@ -10,14 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chân khoèo bẩm sinh, mang nẹp và vận động
-2. Bạch tạng, che nắng, mắt và sinh hoạt
-3. Nứt đốt sống bẩm sinh, vận động, tiểu tiện và ăn uống
-4. Loạn sản khớp háng ở bé, đai nẹp, địu và quấn khăn
-5. Hội chứng Turner, ăn uống, giữ xương và vận động
-6. Trẻ thiếu hormone tăng trưởng, ăn ngủ và vận động
-7. Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt
-8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Bạch tạng, che nắng, mắt và sinh hoạt
+2. Nứt đốt sống bẩm sinh, vận động, tiểu tiện và ăn uống
+3. Loạn sản khớp háng ở bé, đai nẹp, địu và quấn khăn
+4. Hội chứng Turner, ăn uống, giữ xương và vận động
+5. Trẻ thiếu hormone tăng trưởng, ăn ngủ và vận động
+6. Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1516,3 +1515,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Vẹo cổ bẩm sinh ở bé, tập giãn và nằm sấp]] (18 bài báo mới)
 - 02/01/2027: [[Suy giáp bẩm sinh ở trẻ, uống thuốc, ăn uống và lớn lên]] (20 bài báo mới)
 - 02/01/2027: [[Bệnh Paget xương, vận động và giữ xương]] (20 bài báo mới)
+- 02/01/2027: [[Chân khoèo bẩm sinh, mang nẹp và vận động]] (19 bài báo mới)

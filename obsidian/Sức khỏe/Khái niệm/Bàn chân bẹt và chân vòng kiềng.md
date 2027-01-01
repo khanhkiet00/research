@@ -74,6 +74,8 @@ Nam thiếu niên đá bóng nhiều hay có chân vòng kiềng hơn, nhưng ch
 - **Trẻ em** xem [[Vận động cho trẻ em và thiếu niên]]
 - **Xương** xem [[Canxi, vitamin D và xương]]
 
+- **Bàn chân quặp vào trong từ lúc sinh** xem [[Chân khoèo bẩm sinh, mang nẹp và vận động]]
+
 ## Bài báo
 
 - [[Short Foot Exercise for Flat Feet (Huang 2022)]]
