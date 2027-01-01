@@ -69,6 +69,8 @@ Các mẹo về giờ tập, bơi, quạt và chỗ ngồi là lời khuyên chu
 - Nhận ra say nóng: [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]]
 - Thiếu vitamin D ở trẻ: [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]]
 
+- **Da cọ nhẹ cũng nổi bọng** xem [[Ly thượng bì bọng nước, chăm da, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Congenital Ichthyosis Practical Guide (Lilly 2023)]]
