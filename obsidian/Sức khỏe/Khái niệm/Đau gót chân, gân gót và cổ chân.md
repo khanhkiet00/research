@@ -61,6 +61,8 @@ Chưa đỡ sau khoảng 3 tháng tập đều thì hỏi bác sĩ về sóng xu
 - **Đau gót chân, gân gót và cổ chân** hay gặp khi [[Chạy bộ cho người mới|mới chạy bộ]]
 - **Đau gót chân, gân gót và cổ chân** dùng quy tắc đau trong [[Tập lại khi đang đau hoặc nghỉ lâu]]
 
+- **Nghe bụp sau gót, không nhón được** xem [[Đứt gân gót, mang giày nẹp, tập lại và trở lại thể thao]]
+
 ## Bài báo
 
 - [[Heel Pain Best Practice (Morrissey 2021)]]

@@ -418,4 +418,5 @@ tags: [chu-de]
 - [[Gãy ngón tay, ngón chân và xương bàn chân, nẹp và tập lại]]: chụp phim trước khi tự dán, lót gạc giữa hai ngón, cử động sớm khi được cho
 - [[Gãy xương chậu, ngồi, đi lại và tập an toàn]]: đỡ đau để ngồi dậy sớm, chân chịu lực bao nhiêu do bác sĩ ghi rõ, chữa loãng xương
 - [[Gãy xương đùi, tập đi lại và ăn uống cho mau liền]]: chịu lực theo mức bác sĩ cho, tập cơ hông kỹ, ăn đủ đạm và không hút thuốc
+- [[Đứt gân gót, mang giày nẹp, tập lại và trở lại thể thao]]: mổ hay không đều cần nẹp đúng và tập lâu, chơi lại thể thao mất gần một năm
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

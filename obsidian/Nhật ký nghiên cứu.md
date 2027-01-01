@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đứt gân gót, mang giày nẹp, tập lại và trở lại thể thao
-2. Gãy xương cẳng chân, chống nạng, ngừa cứng gối và tập lại
-3. Sẹo lồi và sẹo phì đại sau mổ, sau bỏng, chăm sao cho phẳng
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Gãy xương cẳng chân, chống nạng, ngừa cứng gối và tập lại
+2. Sẹo lồi và sẹo phì đại sau mổ, sau bỏng, chăm sao cho phẳng
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1403,3 +1402,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Gãy mũi và gãy xương hàm, ăn mềm và giữ răng miệng]] (19 bài báo mới)
 - 01/01/2027: [[Sụp mí mắt ở trẻ và người lớn, khi nào cần khám]] (25 bài báo mới)
 - 01/01/2027: [[Gãy xương đùi, tập đi lại và ăn uống cho mau liền]] (19 bài báo mới)
+- 01/01/2027: [[Đứt gân gót, mang giày nẹp, tập lại và trở lại thể thao]] (21 bài báo mới)
