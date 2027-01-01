@@ -72,6 +72,8 @@ Người ngại đám đông thử: bảo tàng sáng ngày thường, 45 phút,
 - [[Trầm cảm, lo âu và vận động]]
 - [[Cuối tuần, ngủ bù, tập dồn và ăn uống]]
 
+- **Chen lấn, dồn nén ở chỗ đông** xem [[Chỗ đông người, chen lấn và giữ an toàn]]
+
 ## Bài báo
 
 - [[Culture and Depression in Older Adults (Fancourt 2019)]]

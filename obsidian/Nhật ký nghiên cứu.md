@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chỗ đông người, chen lấn và giữ an toàn
-2. Lừa đảo qua điện thoại, giữ tiền và giữ bình tĩnh
-3. Chụp X-quang, CT, MRI, khi nào cần và có hại không
-4. Pháo hoa, tiếng nổ lớn và an toàn dịp lễ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Lừa đảo qua điện thoại, giữ tiền và giữ bình tĩnh
+2. Chụp X-quang, CT, MRI, khi nào cần và có hại không
+3. Pháo hoa, tiếng nổ lớn và an toàn dịp lễ
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1330,3 +1329,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Đeo nhẫn, vòng, bông tai khi làm việc và tập luyện]] (16 bài báo mới)
 - 01/01/2027: [[Vé số, cá cược và lúc nào là quá đà]] (17 bài báo mới)
 - 01/01/2027: [[Đi sông nước, áo phao và phòng đuối nước]] (14 bài báo mới)
+- 01/01/2027: [[Chỗ đông người, chen lấn và giữ an toàn]] (15 bài báo mới)
