@@ -74,6 +74,8 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 - **Trí nhớ** xem [[Giữ trí nhớ khi lớn tuổi]]
 - **Cô đơn** xem [[Bạn bè, cô đơn và sức khỏe]]
 
+- **Ngồi sofa, nằm xem điện thoại** xem [[Ngồi sofa mềm, nằm dài xem điện thoại]]
+
 ## Bài báo
 
 - [[Binge-Watching and Mental Health (Alimoradi 2022)]]
