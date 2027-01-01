@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Sốt mò khi đi rừng, làm vườn, nhận ra và phòng
 2. Thương hàn, ăn uống an toàn và hồi phục
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Viêm tuyến tiền liệt và đau vùng chậu ở nam, ngồi lâu và vận động
+4. Viêm não Nhật Bản, tiêm ngừa và phục hồi sau bệnh
+5. Kiến ba khoang, sâu róm và phỏng rát da do côn trùng
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
