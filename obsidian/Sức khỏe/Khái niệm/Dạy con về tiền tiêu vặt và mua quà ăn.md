@@ -62,6 +62,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Tiền của người lớn** xem [[Tiền bạc, lo tài chính và sức khỏe]] và [[Mua sắm theo cảm xúc, săn sale và giữ túi tiền, giữ tâm trạng]]
 - **Bị trấn tiền** xem [[Bắt nạt ở trường và sức khỏe của trẻ]]
 
+- Con dồn tiền mua thẻ, hộp mù: [[Trẻ thích sưu tầm, chơi thẻ bài và đồ chơi hộp mù]]
+
 ## Bài báo
 
 - [[Pocket Money and Weight in China (Ma Lu 2020)]]
