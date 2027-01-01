@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bệnh Kawasaki ở trẻ, tim mạch và vận động về sau
-2. Hội chứng Guillain-Barré, tập lại sau liệt
-3. Thừa sắt di truyền, ăn uống và sinh hoạt
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Hội chứng Guillain-Barré, tập lại sau liệt
+2. Thừa sắt di truyền, ăn uống và sinh hoạt
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1481,3 +1480,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Cá nóc, cóc và hải sản có độc, nhận ra và cấp cứu]] (15 bài báo mới)
 - 01/01/2027: [[Thấp tim sau viêm họng, phòng và vận động]] (17 bài báo mới)
 - 01/01/2027: [[Bệnh Wilson, ăn uống ít đồng và sống khỏe]] (15 bài báo mới)
+- 01/01/2027: [[Bệnh Kawasaki ở trẻ, tim mạch và vận động về sau]] (17 bài báo mới)

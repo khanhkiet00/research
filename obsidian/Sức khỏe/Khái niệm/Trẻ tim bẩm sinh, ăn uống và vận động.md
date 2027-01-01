@@ -92,6 +92,8 @@ Trẻ lớn: ăn như cả nhà, đủ đạm, bớt mặn. Con đã mổ tốt 
 - Hội chứng Down: [[Trẻ có hội chứng Down, ăn uống và vận động]]
 - Trời nóng: [[Trẻ chơi ngoài trời khi nắng nóng và uống nước]]
 
+- **Sốt từ 5 ngày, mắt đỏ, môi đỏ:** xem [[Bệnh Kawasaki ở trẻ, tim mạch và vận động về sau]]
+
 ## Bài báo
 
 - [[Sport for Children With Heart Defects (Dold 2023)]]

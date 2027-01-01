@@ -85,6 +85,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]. Cách đo và chọn nhi�
 
 - Động kinh ở trẻ: [[Trẻ động kinh, ăn ngủ và vận động]]
 
+- **Sốt từ 5 ngày, mắt đỏ, môi đỏ:** xem [[Bệnh Kawasaki ở trẻ, tim mạch và vận động về sau]]
+
 ## Bài báo
 
 - [[Febrile Seizures Overview (Leung 2018)]]
