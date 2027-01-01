@@ -78,6 +78,8 @@ Mẹo dán miếng che, thời gian làm quen kính và cách sinh hoạt là l�
 
 - **Mí che mắt ở trẻ** xem [[Sụp mí mắt ở trẻ và người lớn, khi nào cần khám]]
 
+- **Độ loạn tăng nhanh, đổi kính hoài vẫn mờ** xem [[Giác mạc hình chóp, dụi mắt và đeo kính]]
+
 ## Bài báo
 
 - [[Lazy Eye Treatments Compared (Martinez-Perez 2026)]]
