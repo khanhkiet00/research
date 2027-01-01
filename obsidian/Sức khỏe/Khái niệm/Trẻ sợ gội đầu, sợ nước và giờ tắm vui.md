@@ -97,6 +97,8 @@ Bảng đổi cách gội, thang bảy nấc và câu nói mẫu là lời khuy�
 - An toàn nước: [[Bơi, tắm biển và an toàn dưới nước]]
 - Chấy, da đầu: [[Chấy rận, tóc và chăm da đầu cho trẻ]]
 
+- Cắt tóc, cắt móng: [[Trẻ sợ cắt tóc, sợ tông đơ và cắt móng tay]]
+
 ## Bài báo
 
 - [[Touch and Sound Bother Anxious Children (Conelea 2014)]]
