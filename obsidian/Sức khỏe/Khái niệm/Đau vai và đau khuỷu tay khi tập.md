@@ -71,6 +71,8 @@ Bài tập cho vai, 3 buổi mỗi tuần, 2–3 hiệp 10–15 lần:
 
 - **Đau ngay trước vai khi cuốn, kéo tạ** xem [[Viêm gân cơ nhị đầu ở vai, đau trước vai, cách kéo tạ và tập lại]]
 
+- **Đau sau khuỷu, trên mỏm khuỷu** xem [[Viêm gân cơ tam đầu, đau sau khuỷu khi đẩy tạ và cách đổi bài]]
+
 ## Bài báo
 
 - [[Specific Exercises for Shoulder Pain (Wu D 2025)]]

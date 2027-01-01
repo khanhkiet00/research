@@ -518,4 +518,5 @@ tags: [chu-de]
 - [[Căng cơ khép háng khi đá bóng, bài tập phòng ngừa và trở lại sân]]: hết đau hẳn rồi mới về sân; bài Copenhagen vài phút mỗi buổi giúp bớt đau háng.
 - [[Căng rách cơ bắp chân khi chạy, chườm, đi lại và tập nhón gót]]: đau như bị đá vào bắp chân thì dừng, chườm lạnh, băng ép, chưa bóp chưa giãn; sưng một bên không rõ lý do thì đi siêu âm.
 - [[Rách sụn viền vai, ném bóng, tập tạ và tập vai sau chấn thương]]: phim ghi rách chưa có nghĩa phải mổ; tập bả vai và đổi bài vài tháng trước, trừ khi vai trật, lỏng.
+- [[Viêm gân cơ tam đầu, đau sau khuỷu khi đẩy tạ và cách đổi bài]]: đau trên mỏm khuỷu thì bỏ tạm skull crusher, dips; đau như xé rồi duỗi tay yếu thì khám ngay.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
