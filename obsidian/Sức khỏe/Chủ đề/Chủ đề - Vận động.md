@@ -457,4 +457,5 @@ tags: [chu-de]
 - [[Đau đa cơ dạng thấp (polymyalgia), vận động và giữ xương]]: trên 50 tuổi bỗng cứng hai vai hai hông thì đi khám; giữ xương và cơ ngay khi bắt đầu thuốc.
 - [[Xương thủy tinh, vận động an toàn và giữ xương]]: nằm yên làm xương yếu hơn; tập có hướng dẫn, không nhấc bé bằng cổ chân.
 - [[Hội chứng Marfan, vận động an toàn và sinh hoạt]]: đo động mạch chủ trước khi tập; tập vừa sức, không gồng nín thở.
+- [[Vẹo cổ bẩm sinh ở bé, tập giãn và nằm sấp]]: khám và tập sớm trong những tuần đầu, không nắn bẻ cổ bé.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
