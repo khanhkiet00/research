@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ngủ rũ, giấc ngủ, ăn uống và sinh hoạt an toàn
 2. Mở khí quản tại nhà, nói, ăn uống và vệ sinh
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Bệnh to đầu chi, khớp, giấc ngủ và vận động
+4. Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động
+5. Loạn trương lực cơ cổ (vẹo cổ), tập và sinh hoạt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
