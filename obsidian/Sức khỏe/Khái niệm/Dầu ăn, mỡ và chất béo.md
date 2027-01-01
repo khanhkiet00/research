@@ -47,6 +47,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Dầu ăn, mỡ và chất béo** liên quan tới [[Cá và omega-3]]
 - **Dầu ăn, mỡ và chất béo** cần đong khi [[Giảm cân bền và giữ cân]]
 
+- Cho trẻ: [[Chất béo cho trẻ, dầu ăn, bơ và mỡ]]
+
 ## Bài báo
 
 - [[Oils and Blood Lipids Network Analysis (Schwingshackl 2018)]]

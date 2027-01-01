@@ -462,6 +462,7 @@ tags: [chu-de]
 - [[Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết]]: giữ giờ ngủ và bữa chính, bánh kẹo cứ để con vui
 - [[Trẻ ăn cơm, bún, khoai và tinh bột, bao nhiêu là vừa]]: một nắm tay con mỗi bữa, cắt cơm không hơn chia phần vừa phải
 - [[Trẻ ăn mặn, nước chấm và cách nêm cho con]]: múc phần con ra trước khi nêm, cả nhà nhạt dần cùng nhau
+- [[Chất béo cho trẻ, dầu ăn, bơ và mỡ]]: dưới 2 tuổi không kiêng, từ 2 tuổi thì đổi loại chứ không cắt hết
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
