@@ -401,4 +401,5 @@ tags: [chu-de]
 - [[Cụt chân và chân giả, tập luyện và chăm mỏm cụt]]: soi da mỗi tối, tập hông và bụng, ổ chân cấn thì đi chỉnh.
 - [[Bạt nhún, tập vui và tránh chấn thương]]: mỗi lượt một người, không lộn nhào, người lớn chọn bạt mini có tay vịn.
 - [[Thay khớp gối, khớp háng, tập trước và sau mổ]]: tập chân trước mổ, đứng dậy sớm, canh dấu hiệu cục máu đông.
+- [[Máy tạo nhịp tim và máy khử rung, sinh hoạt và tập luyện]]: vẫn tập được, biết nhịp máy sốc, điện thoại cách máy 15 cm.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

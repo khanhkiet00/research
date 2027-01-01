@@ -79,6 +79,8 @@ Tập theo chương trình giúp **tái phát ít hơn khoảng 23%** và đi xa
 - **Nhịp tim** xem [[Nhịp tim khi tập và zone 2]]
 - **Dầu cá** xem [[Cá và omega-3]]
 
+- **Có máy trong người** xem [[Máy tạo nhịp tim và máy khử rung, sinh hoạt và tập luyện]]
+
 ## Bài báo
 
 - [[Exercise Rehab for Atrial Fibrillation (Shen 2026)]]
