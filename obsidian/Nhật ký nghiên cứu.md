@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Thú nhồi bông, chăn quen và giấc ngủ của bé
 2. Trẻ động kinh, ăn ngủ và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trại hè, con xa nhà lần đầu và nhớ nhà
+4. Giờ thể dục ở trường và trẻ sợ môn thể dục
+5. Trẻ đói bụng trước giờ ngủ và ăn khuya
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
