@@ -85,6 +85,8 @@ Hỏi nhau: "Bỏng thì làm gì đầu tiên?" Câu trả lời: **vòi nướ
 
 - Việc bếp theo tuổi: [[Cho con vào bếp nấu ăn cùng cha mẹ]]
 
+- **Nồi áp suất, nồi cơm điện** xem [[Nồi áp suất, nồi cơm điện và nấu an toàn]]
+
 ## Bài báo
 
 - [[Preventing Scalds at Home Review (Zou 2015)]]

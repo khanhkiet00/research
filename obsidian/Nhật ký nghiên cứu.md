@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nồi áp suất, nồi cơm điện và nấu an toàn
-2. Ống hút, ly mang đi và đồ uống ngoài đường
-3. Thùng rác, đổ rác và phân loại rác trong nhà
-4. Đồ cũ, quần áo đã qua sử dụng và cách làm sạch
-5. Máy giặt, máy sấy và an toàn khi giặt đồ
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Ống hút, ly mang đi và đồ uống ngoài đường
+2. Thùng rác, đổ rác và phân loại rác trong nhà
+3. Đồ cũ, quần áo đã qua sử dụng và cách làm sạch
+4. Máy giặt, máy sấy và an toàn khi giặt đồ
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1289,3 +1288,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Khăn tắm, khăn mặt và dùng chung khăn]] (11 bài báo mới)
 - 01/01/2027: [[Ở chung cư tầng cao, thang máy và chuyện vận động]] (13 bài báo mới)
 - 01/01/2027: [[Bồn cầu, nắp bồn cầu và phòng vệ sinh sạch]] (10 bài báo mới)
+- 01/01/2027: [[Nồi áp suất, nồi cơm điện và nấu an toàn]] (7 bài báo mới)
