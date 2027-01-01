@@ -77,6 +77,8 @@ Các số về xe điện **chỉ đếm người đã bỏng**. Chúng cho bi�
 - **Phòng cháy trong nhà** cần biết [[Sơ cứu tại nhà]] và [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]]
 - **Phòng cháy trong nhà** liên quan [[Xe đạp điện và đạp xe đi làm, có tính là vận động không]] và [[Khó vứt đồ, tích trữ và dọn bớt đồ trong nhà]]
 
+- **Trẻ nghịch bật lửa, đèn cầy** xem [[Bật lửa, diêm, đèn cầy và trẻ nghịch lửa]]
+
 ## Bài báo
 
 - [[Night Fires From E-bike Chargers (Wang Xiqiao 2024)]]

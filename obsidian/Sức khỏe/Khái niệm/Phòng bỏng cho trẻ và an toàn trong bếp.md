@@ -89,6 +89,8 @@ Hỏi nhau: "Bỏng thì làm gì đầu tiên?" Câu trả lời: **vòi nướ
 
 - **Bàn ủi, máy duỗi tóc, túi chườm** xem [[Bàn ủi, máy sấy tóc và đồ làm nóng trong nhà]]
 
+- **Trẻ nghịch bật lửa, đèn cầy** xem [[Bật lửa, diêm, đèn cầy và trẻ nghịch lửa]]
+
 ## Bài báo
 
 - [[Preventing Scalds at Home Review (Zou 2015)]]
