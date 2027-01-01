@@ -79,6 +79,8 @@ Tập có thể **giúp bớt mệt một chút**, chưa thấy làm bệnh nặ
 
 - **Xơ cứng bì** xem [[Xơ cứng bì, giữ ấm, ăn uống và tập tay]]
 
+- **Yếu đùi, vai hai bên tăng dần** xem [[Viêm đa cơ và viêm da cơ, yếu cơ, nuốt và tập lại]]
+
 ## Bài báo
 
 - [[British Lupus Guideline (Md Yusof 2026)]]
