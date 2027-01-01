@@ -68,6 +68,8 @@ Thuộc [[Chủ đề - Vận động]].
 - Mắt: [[Cận thị, thời gian ngoài trời và màn hình]]
 - Nhảy dây: [[Nhảy dây đúng cách và lịch tập nhảy dây 6 tuần]]
 
+- Trẻ sợ môn thể dục: [[Giờ thể dục ở trường và trẻ sợ môn thể dục]]
+
 ## Bài báo
 
 - [[Active Breaks and Attention Pooled (Infantes-Paniagua 2021)]]

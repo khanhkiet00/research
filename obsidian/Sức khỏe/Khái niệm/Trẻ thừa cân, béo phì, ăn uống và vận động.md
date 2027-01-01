@@ -59,6 +59,8 @@ Các chương trình tốt chỉ làm chỉ số cân nặng giảm **một chú
 
 [[Ăn uống cho trẻ em]] · [[Vận động cho trẻ em và thiếu niên]] · [[Ăn uống và vận động tuổi dậy thì]] · [[Rối loạn ăn uống và ám ảnh cân nặng, cơ bắp]] · [[Đường và sữa]] · [[Đồ siêu chế biến]] · [[Ngủ đủ]] · [[Dùng điện thoại và mạng xã hội]] · [[Ngáy và ngưng thở khi ngủ]]
 
+- Ngại giờ thể dục: [[Giờ thể dục ở trường và trẻ sợ môn thể dục]]
+
 ## Bài báo
 
 - [[Childhood Overweight in Vietnam Landscape (Van Minh Hoang 2023)]]
