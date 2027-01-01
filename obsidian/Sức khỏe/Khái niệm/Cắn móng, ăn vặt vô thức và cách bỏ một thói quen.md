@@ -60,6 +60,8 @@ Chảy máu, rụng mảng tóc, xấu hổ tới mức tránh người khác, h
 - [[Dùng điện thoại và mạng xã hội]]
 - [[Bỏ thuốc lá]]
 
+- Khi là trẻ em, và tật nháy mắt: [[Trẻ cắn móng tay, giật tóc và những tật nhỏ]]
+
 ## Bài báo
 
 - [[Breaking a Snacking Habit (Edgren 2026)]]
