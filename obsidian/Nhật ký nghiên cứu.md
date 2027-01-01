@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Cường aldosterone, ăn nhạt, kali và vận động
 2. Phù mạch di truyền, sinh hoạt, ăn uống và vận động
 3. Liệt chu kỳ do kali, ăn tinh bột, muối và vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Viêm màng ngoài tim, nghỉ tập và tập lại
+5. Tăng cholesterol gia đình, ăn uống và vận động từ nhỏ
+6. Viêm đường mật xơ cứng, ăn uống, mệt và vận động
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
