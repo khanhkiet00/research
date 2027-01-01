@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Đau thần kinh chẩm sau gáy, tư thế, gối ngủ và xoa cổ
 2. Co thắt thực quản, nuốt nghẹn, ăn chậm và căng thẳng
 3. Viêm gân cơ mác, đau mắt cá ngoài, tập thăng bằng và chọn giày
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Hội chứng dải chậu chày, đau ngoài gối khi chạy và tập hông
+5. Thoái hóa khớp gốc ngón tay cái, nẹp, mở nắp hũ và tập tay
+6. Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
