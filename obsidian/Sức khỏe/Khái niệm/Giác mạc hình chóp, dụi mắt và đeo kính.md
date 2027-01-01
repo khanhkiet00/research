@@ -71,6 +71,8 @@ Cách thay thế dụi mắt, chăm kính và chọn môn tập là lời khuyê
 - Trước khi mổ cận: [[Mổ cận bằng laser, có nên làm và chăm mắt sau mổ]]
 - Mắt khô rát: [[Khô mắt và khô miệng]]
 
+- **Giác mạc hình chóp** nặng có thể cần ghép: xem [[Ghép giác mạc, chăm mắt và sinh hoạt sau mổ]]
+
 ## Bài báo
 
 - [[Rubbing and Pressing the Worse Eye (Debourdeau 2022)]]
