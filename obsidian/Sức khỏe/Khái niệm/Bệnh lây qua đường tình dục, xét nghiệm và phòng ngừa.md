@@ -74,6 +74,8 @@ Lịch xét nghiệm, cách dùng bao và các câu nói là lời khuyên y kho
 - HIV: [[Ăn uống và vận động khi sống chung với HIV]]
 - Ngại nói: [[Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe]]
 
+- **Bao cao su** và các cách khác: xem [[Tránh thai, cân nặng và tập luyện, chọn cách hợp với mình]]
+
 ## Bài báo
 
 - [[People Treated for STIs in Hanoi (Pham Dung 2026)]]

@@ -391,4 +391,5 @@ tags: [chu-de]
 - [[Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới]]: uống nhiều mỗi ngày thì đừng tự ngưng đột ngột, co giật và mê sảng hay tới trong 3 ngày đầu
 - [[Ghép giác mạc, chăm mắt và sinh hoạt sau mổ]]: không tự ngưng thuốc nhỏ, đeo kính bảo vệ lâu dài, mắt đỏ hoặc mờ thì khám ngay trong ngày
 - [[Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài]]: sốt là cấp cứu suốt đời, tiêm ngừa đủ và mang thẻ "đã cắt lách"
+- [[Tránh thai, cân nặng và tập luyện, chọn cách hợp với mình]]: thuốc viên không làm mất cơ, thuốc tiêm tăng cân rõ nhất, que và vòng ít thất bại nhất
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
