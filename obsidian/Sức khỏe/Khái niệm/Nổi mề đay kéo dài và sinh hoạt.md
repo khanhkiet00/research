@@ -56,6 +56,8 @@ Rất khác nhau. Ước tính khoảng **1 trên 6 người hết sau 1 năm, g
 
 [[Dị ứng thức ăn]] · [[Dị ứng và viêm mũi]] · [[Uống thuốc an toàn]] · [[Xông hơi và tắm nước lạnh]] · [[Bơi, tắm biển và an toàn dưới nước]] · [[Tập khi trời nóng]] · [[Căng thẳng]] · [[Ngủ đủ]] · [[Sữa chua và đồ lên men]] · [[Tuyến giáp, i-ốt và ăn uống]] · [[Ăn uống và vận động khi uống corticoid lâu ngày]]
 
+- **Sưng mà không ngứa, không nổi mẩn, thuốc dị ứng không đỡ:** xem [[Phù mạch di truyền, sinh hoạt, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Urticaria Practical Guide (Ben-Shoshan 2024)]]

@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Phù mạch di truyền, sinh hoạt, ăn uống và vận động
-2. Liệt chu kỳ do kali, ăn tinh bột, muối và vận động
-3. Viêm màng ngoài tim, nghỉ tập và tập lại
-4. Tăng cholesterol gia đình, ăn uống và vận động từ nhỏ
-5. Viêm đường mật xơ cứng, ăn uống, mệt và vận động
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Liệt chu kỳ do kali, ăn tinh bột, muối và vận động
+2. Viêm màng ngoài tim, nghỉ tập và tập lại
+3. Tăng cholesterol gia đình, ăn uống và vận động từ nhỏ
+4. Viêm đường mật xơ cứng, ăn uống, mệt và vận động
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1575,3 +1574,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Suy tủy xương, ăn uống an toàn và vận động nhẹ]] (12 bài báo mới)
 - 02/01/2027: [[Homocystin niệu và cystinosis, ăn uống và sinh hoạt]] (26 bài báo mới)
 - 02/01/2027: [[Cường aldosterone, ăn nhạt, kali và vận động]] (15 bài báo mới)
+- 02/01/2027: [[Phù mạch di truyền, sinh hoạt, ăn uống và vận động]] (19 bài báo mới)

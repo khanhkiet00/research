@@ -417,4 +417,5 @@ tags: [chu-de]
 - [[Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà]]: không đốt than trong phòng; cả nhà cùng đau đầu thì ra ngoài ngay và đi viện.
 - [[Suy tuyến yên, sinh hoạt, ăn uống và vận động]]: không tự ngưng thuốc thay cortisol; có sẵn bản hướng dẫn ngày ốm.
 - [[U tủy thượng thận, ăn uống, vận động và cơn tăng huyết áp]]: đau đầu, tim nhanh, vã mồ hôi cùng lúc thì đo huyết áp và đi khám.
+- [[Phù mạch di truyền, sinh hoạt, ăn uống và vận động]]: sưng cổ họng hay đổi giọng thì gọi 115 ngay; thuốc dị ứng không có tác dụng.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
