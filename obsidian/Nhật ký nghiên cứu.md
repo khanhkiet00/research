@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Cảm giác vướng họng kéo dài, ăn uống, căng thẳng và trào ngược
 2. Tê rát mặt ngoài đùi, quần chật, cân nặng và vận động
 3. Chèn ép thần kinh trụ ở khuỷu, tê ngón út, tư thế ngủ và tập tay
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Nứt khóe miệng và lưỡi bản đồ, thiếu chất, ăn uống và chăm miệng
+5. Liệt thần kinh quay, rũ cổ tay, tư thế ngủ và tập tay lại
+6. Hội chứng nhai lại, ợ thức ăn lên miệng, thở bụng và ăn uống
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
