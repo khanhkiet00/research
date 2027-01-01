@@ -66,6 +66,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Corticoid** xem [[Ăn uống và vận động khi uống corticoid lâu ngày]]
 - **Té ngã** xem [[Thăng bằng và ngừa té ngã]]
 
+- **Mổ đục thủy tinh thể** xem [[Đục thủy tinh thể, khi nào mổ và chăm mắt sau mổ]]
+
 ## Bài báo
 
 - [[Diet and Cataracts (Falkowska 2023)]]
