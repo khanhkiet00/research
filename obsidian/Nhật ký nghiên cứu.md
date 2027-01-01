@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tàu lượn, công viên nước và trò chơi cảm giác mạnh
-2. Vật lý trị liệu và tập đúng bài được giao ở nhà
-3. Thuốc kháng sinh, khi nào cần và uống sao cho đúng
-4. Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Vật lý trị liệu và tập đúng bài được giao ở nhà
+2. Thuốc kháng sinh, khi nào cần và uống sao cho đúng
+3. Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1342,3 +1341,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Hiến tạng, hiến mô và nói trước với gia đình]] (17 bài báo mới)
 - 01/01/2027: [[Nội soi dạ dày, đại tràng, chuẩn bị ruột và sau khi soi]] (14 bài báo mới)
 - 01/01/2027: [[Siêu âm, khi nào cần và đọc kết quả sao cho khỏi hoảng]] (14 bài báo mới)
+- 01/01/2027: [[Tàu lượn, công viên nước và trò chơi cảm giác mạnh]] (11 bài báo mới)

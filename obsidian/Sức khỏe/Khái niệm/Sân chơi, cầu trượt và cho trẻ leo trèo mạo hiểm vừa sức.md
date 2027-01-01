@@ -92,6 +92,8 @@ Con sợ thì không ép. Con liều quá thì giao luật rõ: "Cao tới vai m
 - Đi lạc: [[Trẻ đi lạc và an toàn nơi đông người]]
 - Mức vận động: [[Vận động cho trẻ em và thiếu niên]]
 
+- **Công viên trò chơi, nhà hơi, máng nước** xem [[Tàu lượn, công viên nước và trò chơi cảm giác mạnh]]
+
 ## Bài báo
 
 - [[Risky Outdoor Play and Health (Brussoni 2015)]]
