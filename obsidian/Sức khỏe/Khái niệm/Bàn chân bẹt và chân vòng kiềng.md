@@ -78,6 +78,8 @@ Nam thiếu niên đá bóng nhiều hay có chân vòng kiềng hơn, nhưng ch
 
 - **Ngược lại, vòm quá cao:** xem [[Bàn chân vòm cao, chọn giày, lót giày và tập cổ chân]]
 
+- **Vòm sụp dần khi đã lớn, đau mặt trong cổ chân:** xem [[Viêm gân chày sau, sụp vòm ở người lớn, lót giày và tập nhón gót]]
+
 ## Bài báo
 
 - [[Short Foot Exercise for Flat Feet (Huang 2022)]]
