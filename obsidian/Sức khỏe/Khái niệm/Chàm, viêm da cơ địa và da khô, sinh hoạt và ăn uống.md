@@ -64,6 +64,8 @@ Hay gặp ở người lớn tuổi, phòng máy lạnh, tắm nước nóng lâ
 
 - **Chọn nước giặt, nước xả** xem [[Nước xả vải, xà phòng giặt và da nhạy cảm]]
 
+- **Da khô đóng vảy từ nhỏ, gần như quanh năm:** xem [[Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt]]
+
 ## Bài báo
 
 - [[Steroid Cream Safety in Eczema (Axon 2021)]]
