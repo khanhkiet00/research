@@ -83,6 +83,8 @@ Tập nặng có thể làm **men gan tăng tạm** vì cơ. Nghỉ tập nặng
 
 - **Gan ứ đồng (bệnh Wilson):** xem [[Bệnh Wilson, ăn uống ít đồng và sống khỏe]]
 
+- **Viêm gan không do virus mà do miễn dịch:** xem [[Viêm gan tự miễn và xơ gan mật nguyên phát, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Hepatitis B, Alcohol and Liver Cancer (Pathania 2026)]]
