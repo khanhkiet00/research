@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Sốt rét, ngủ mùng, đi rừng và hồi phục
 2. Viêm gan C, ăn uống, rượu bia và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. HPV, phòng ung thư cổ tử cung, tiêm ngừa và sinh hoạt
+4. Ung thư vú, vận động và ăn uống sau điều trị
+5. Viêm màng bồ đào, giữ thị lực và sinh hoạt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
