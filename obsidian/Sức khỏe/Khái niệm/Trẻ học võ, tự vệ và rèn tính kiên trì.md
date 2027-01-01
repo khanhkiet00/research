@@ -79,6 +79,7 @@ Nói trước: "Võ không dùng để đánh bạn. Đánh bạn là nghỉ t�
 
 ## Quan hệ
 
+- Lỡ bị trúng đầu: [[Chấn động não khi chơi thể thao và quay lại tập]]
 - Võ cho người lớn: [[Võ thuật, boxing và ép cân, tập an toàn]]
 - Chọn môn: [[Chọn môn thể thao cho con và khi con muốn nghỉ]]
 - Bắt nạt: [[Bắt nạt ở trường và sức khỏe của trẻ]]
