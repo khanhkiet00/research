@@ -75,6 +75,8 @@ Chỉ khóc nhiều hoặc chỉ trớ thì **thường không phải** dị ứ
 
 - **Trẻ từng mổ thoát vị hoành:** xem [[Thoát vị hoành bẩm sinh, nuôi ăn, hô hấp và vận động]]
 
+- **Nôn vọt mà vẫn đói, hoặc khóc thét từng cơn:** xem [[Hẹp môn vị và lồng ruột ở bé, dấu hiệu và cho ăn lại]]
+
 ## Bài báo
 
 - [[Italian Reflux Guideline for Children (Salvatore 2026)]]
