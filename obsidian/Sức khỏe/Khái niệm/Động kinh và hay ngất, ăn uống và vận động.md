@@ -80,6 +80,8 @@ Khó phân biệt bằng mắt. **Quay video** giúp bác sĩ rất nhiều.
 
 - Ở trẻ em: [[Trẻ động kinh, ăn ngủ và vận động]]
 
+- **Co giật do u não, sinh hoạt tại nhà** xem [[U não, đi lại, trí nhớ và sinh hoạt tại nhà]]
+
 ## Bài báo
 
 - [[Sport Guidance for People with Epilepsy (Williams 2026)]]
