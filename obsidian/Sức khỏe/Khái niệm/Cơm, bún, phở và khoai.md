@@ -52,6 +52,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Cơm, bún, phở và khoai** cần cho [[Ăn uống khi tập gym|người tập gym]]
 - **Cơm, bún, phở và khoai** nằm trong [[Thực đơn một tuần kiểu Việt]]
 
+- Cho trẻ em: [[Trẻ ăn cơm, bún, khoai và tinh bột, bao nhiêu là vừa]]
+
 ## Bài báo
 
 - [[White Rice, Brown Rice and Diabetes (Yu 2022)]]

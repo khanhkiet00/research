@@ -460,6 +460,7 @@ tags: [chu-de]
 - [[Trẻ ăn trái cây, nước ép và sinh tố mỗi ngày]]: nguyên miếng hơn nước ép, 2 nắm tay con mỗi ngày
 - [[Ăn uống cho trẻ chơi thể thao, trước và sau buổi tập]]: cơm đủ và nước lọc, dưới 60 phút không cần nước thể thao
 - [[Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết]]: giữ giờ ngủ và bữa chính, bánh kẹo cứ để con vui
+- [[Trẻ ăn cơm, bún, khoai và tinh bột, bao nhiêu là vừa]]: một nắm tay con mỗi bữa, cắt cơm không hơn chia phần vừa phải
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

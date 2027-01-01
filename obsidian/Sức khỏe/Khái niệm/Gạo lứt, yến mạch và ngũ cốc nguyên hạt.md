@@ -71,6 +71,8 @@ Uống đủ nước. Đầy bụng thì lùi một bước.
 - **Đổi loại cơm** chỉ là một phần của [[Ăn uống và vận động khi tiểu đường]]
 - **Bữa sáng yến mạch** xem [[Bữa sáng, ăn khuya và nhịn ăn gián đoạn]]
 
+- Cho trẻ em: [[Trẻ ăn cơm, bún, khoai và tinh bột, bao nhiêu là vừa]]
+
 ## Bài báo
 
 - [[White and Brown Rice in US Adults (Sun 2010)]]
