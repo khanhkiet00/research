@@ -503,6 +503,7 @@ tags: [chu-de]
 - [[Ung thư tụy, ăn uống, men tụy và giữ cơ]]: phân mỡ, đầy hơi thì hỏi về men tụy; uống trong bữa; bữa nhỏ, tập cơ nhẹ
 - [[Ghép tủy xương, về nhà ăn uống, phòng bệnh và tập lại]]: sốt là cấp cứu; ăn chín, tránh bưởi khi uống thuốc chống thải ghép; tập từng chút
 - [[Thuốc giả và thực phẩm chức năng giả, cách nhận ra và mua an toàn]]: nhìn vỏ hộp không đủ; mua đúng chỗ, lấy hóa đơn, tra số đăng ký
+- [[Mất mùi, mất vị, tập ngửi lại và ăn cho ngon]]: tập ngửi 4 mùi ngày 2 lần, ăn nhờ giòn, chua, cay; lắp máy báo khói và gas
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

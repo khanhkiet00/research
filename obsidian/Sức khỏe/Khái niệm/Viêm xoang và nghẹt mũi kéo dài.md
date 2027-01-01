@@ -60,6 +60,8 @@ Chưa có món nào chữa viêm xoang. Uống đủ nước, canh ấm dễ ch�
 
 - **Rửa mũi, thuốc xịt và nghẹt mũi khi ngủ** xem [[Rửa mũi, xịt mũi nước muối và nghẹt mũi khi ngủ]]
 
+- **Mất mùi, tập ngửi lại**: xem [[Mất mùi, mất vị, tập ngửi lại và ăn cho ngon]]
+
 ## Bài báo
 
 - [[Nasal Irrigation Guideline (Park 2022)]]
