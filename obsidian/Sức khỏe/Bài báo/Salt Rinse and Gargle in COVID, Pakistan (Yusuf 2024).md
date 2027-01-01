@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Yusuf và cộng sự
+tac_gia: Yusuf Osman M. và cộng sự
 nam: 2024
 pmc: PMC11636951
 da_doc: false
