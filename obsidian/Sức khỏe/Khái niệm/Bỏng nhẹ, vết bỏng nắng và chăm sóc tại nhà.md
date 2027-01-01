@@ -67,6 +67,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 [[Sơ cứu tại nhà]] · [[Kem chống nắng]] · [[Tập khi trời nóng]] · [[Vết thương nhỏ, côn trùng và rắn cắn]] · [[Sức khỏe cho người làm bếp, bán hàng và phục vụ]] · [[Khám sức khỏe và tiêm ngừa cho người lớn]] · [[Uống thuốc an toàn]] · [[Nguồn đạm hợp túi tiền]] · [[Ung thư da]]
 
+- Phòng bỏng cho trẻ: [[Phòng bỏng cho trẻ và an toàn trong bếp]]
+
 ## Bài báo
 
 - [[Burn First Aid Guidelines (McLure 2021)]]

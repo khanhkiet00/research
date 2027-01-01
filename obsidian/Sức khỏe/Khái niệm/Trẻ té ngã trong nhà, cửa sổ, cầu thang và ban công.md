@@ -71,6 +71,8 @@ Trẻ tập đi **té là bình thường**. Mục tiêu là chặn cú rơi n�
 - **Trẻ té ngã** cần biết [[Sơ cứu tại nhà]] và [[Chấn động não khi chơi thể thao và quay lại tập]]
 - **Trẻ té ngã** đi cùng [[Trẻ nuốt pin cúc áo, nam châm và ngộ độc tại nhà]]
 
+- Góc bếp và đồ nóng: [[Phòng bỏng cho trẻ và an toàn trong bếp]]
+
 ## Bài báo
 
 - [[Toddler Falls and Head Injury in the US (Haarbauer-Krupa 2019)]]

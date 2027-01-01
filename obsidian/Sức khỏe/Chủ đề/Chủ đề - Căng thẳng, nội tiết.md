@@ -219,4 +219,5 @@ tags: [chu-de]
 - [[Tuổi teen buồn lâu, trầm cảm và cách cha mẹ đỡ con]]: buồn hoặc cáu trên 2 tuần thì hỏi, nghe và đưa con đi khám; vận động giúp thêm.
 - [[Tuổi teen, rượu bia và thuốc lá điện tử, cha mẹ nói gì]]: không cho con nhấp thử, nói sớm và ngắn, luật rõ, hứa tới đón khi con gọi.
 - [[Tuổi teen, ngoại hình và so sánh cơ thể trên mạng]]: thôi bình phẩm cân nặng ở nhà, dọn lại thứ con xem trên mạng
+- [[Phòng bỏng cho trẻ và an toàn trong bếp]]: đồ nóng xa mép bàn, vùng cấm quanh bếp, xả nước mát 20 phút
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
