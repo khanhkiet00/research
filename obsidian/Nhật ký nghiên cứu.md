@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Vi khuẩn phát triển quá mức ở ruột non, ăn uống và sinh hoạt
 2. Giật mí mắt và co thắt nửa mặt, ngủ, cà phê và căng thẳng
 3. Nóng rát miệng lưỡi kéo dài, ăn uống và sinh hoạt
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Hội chứng đau vùng phức hợp sau chấn thương, tập lại và sinh hoạt
+5. Tăng tiểu cầu nguyên phát, ăn uống, vận động và phòng cục máu đông
+6. Sốt Địa Trung Hải gia đình, ăn uống, căng thẳng và vận động
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
