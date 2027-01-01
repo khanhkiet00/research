@@ -65,6 +65,8 @@ Trà sữa, bánh tráng trộn, khoai tây chiên, xúc xích chiên, cá viên
 - **Ăn khuya** xem [[Bữa sáng, ăn khuya và nhịn ăn gián đoạn]]
 - **Buổi chiều buồn ngủ** xem [[Ăn trưa văn phòng và buồn ngủ sau ăn]]
 
+- Trẻ đói trước giờ ngủ: [[Trẻ đói bụng trước giờ ngủ và ăn khuya]]
+
 ## Bài báo
 
 - [[Yogurt Versus Crackers and Chocolate Snacks (Ortinau 2014)]]

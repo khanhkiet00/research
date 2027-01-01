@@ -79,6 +79,8 @@ Thống nhất ba câu: không rượt đút, không màn hình, không bánh tr
 
 - Khi bé tụt cân hoặc đứng cân: [[Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp]]
 
+- Con chê bữa tối rồi đòi ăn khuya: [[Trẻ đói bụng trước giờ ngủ và ăn khuya]]
+
 ## Bài báo
 
 - [[Picky Eating Causes and Consequences (Taylor 2018)]]
