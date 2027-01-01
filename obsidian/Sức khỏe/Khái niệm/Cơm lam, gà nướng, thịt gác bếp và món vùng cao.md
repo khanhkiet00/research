@@ -80,6 +80,8 @@ Nói khéo: "Bụng em yếu, cho em ăn món chín." Chủ nhà hiểu.
 - [[Rượu bia]]
 - [[Thịt heo, thịt bò, chọn phần nào và ăn bao nhiêu]]
 
+- Mắc khén, hạt dổi: [[Mắc khén, hạt dổi và gia vị vùng cao]]
+
 ## Bài báo
 
 - [[Trichinella After a Tet Feast (Vu Thi Nga 2013)]]
