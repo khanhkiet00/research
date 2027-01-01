@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bồ hòn, bồ kết và nước rửa chén tự làm
-2. Trẻ đi sở thú, bảo tàng và buổi cuối tuần đi chơi có học
-3. Cốm, kẹo lạc, kẹo mạch nha và quà quê
-4. Khăn ướt, khăn giấy, giấy vệ sinh và da nhạy cảm
-5. Tăm xỉa răng, chỉ nha khoa và kẽ răng hay giắt đồ ăn
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ đi sở thú, bảo tàng và buổi cuối tuần đi chơi có học
+2. Cốm, kẹo lạc, kẹo mạch nha và quà quê
+3. Khăn ướt, khăn giấy, giấy vệ sinh và da nhạy cảm
+4. Tăm xỉa răng, chỉ nha khoa và kẽ răng hay giắt đồ ăn
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1259,3 +1258,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Giò thủ, thịt đông và món nấu từ da, gân, sụn]] (9 bài báo mới)
 - 01/01/2027: [[Trẻ sáng tạo, vẽ bậy, tự bịa truyện và làm đồ từ đồ bỏ]] (11 bài báo mới)
 - 01/01/2027: [[Nước vo gạo, nước cơm và lời đồn cho bé uống thay sữa]] (12 bài báo mới)
+- 01/01/2027: [[Bồ hòn, bồ kết và nước rửa chén tự làm]] (9 bài báo mới)

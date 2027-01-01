@@ -61,6 +61,8 @@ Dùng **một loại mỗi lần**, xả nước sạch rồi mới dùng loại
 - **Tay khô nứt** xem [[Chăm sóc da tay và chai tay]]
 - **Dị ứng bụi nhà** xem [[Dị ứng và viêm mũi]]
 
+- Nước rửa chén tự làm từ bồ hòn: [[Bồ hòn, bồ kết và nước rửa chén tự làm]]
+
 ## Bài báo
 
 - [[Heavy Cleaning Product Use and Lungs (Dai 2026)]]
