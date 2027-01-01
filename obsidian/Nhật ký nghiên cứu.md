@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Tăng áp phổi, vận động an toàn và ăn nhạt
 2. Bệnh thận IgA, ăn nhạt, đạm và vận động
 3. Liệt dạ dày, bữa nhỏ, món mềm và vận động nhẹ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động
+5. Viêm tủy xương, ăn đủ đạm, nghỉ và tập lại
+6. Toan hóa ống thận, ăn uống, xương và vận động
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
