@@ -69,6 +69,8 @@ Cân và huyết áp mỗi tuần. Đường huyết, kali, mỡ máu, mắt và
 - **Kem bôi** xem [[Kem trộn, corticoid]]
 - **Thuốc** xem [[Uống thuốc an toàn]]
 
+- **Đau háng khi đang hoặc từng dùng corticoid** xem [[Hoại tử chỏm xương đùi, đi lại, rượu và tập luyện]]
+
 ## Bài báo
 
 - [[Stopping Long-Term Steroids Guideline (Beuschlein 2024)]]

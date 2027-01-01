@@ -76,6 +76,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Đau hông, đau háng và đau mông** dùng quy tắc đau trong [[Tập lại khi đang đau hoặc nghỉ lâu]]
 - **Đau hông, đau háng và đau mông** liên quan [[Đau khớp gối và thoái hóa khớp]] và [[Cầu lông, bóng đá, pickleball]]
 
+- **Đau háng ở người uống rượu nhiều hoặc dùng corticoid** xem [[Hoại tử chỏm xương đùi, đi lại, rượu và tập luyện]]
+
 ## Bài báo
 
 - [[Gluteal Tendinopathy Imaging and LEAP (Grimaldi 2025)]]

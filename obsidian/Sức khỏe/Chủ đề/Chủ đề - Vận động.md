@@ -422,4 +422,5 @@ tags: [chu-de]
 - [[Gãy xương cẳng chân, chống nạng, ngừa cứng gối và tập lại]]: đau tăng dữ dội là cấp cứu, tập gối sớm, đặt lực đúng mức được phép
 - [[Sau sinh mổ, đi lại, ăn uống và tập lại]]: đi sớm từng quãng ngắn, ăn đủ rau và đạm, tăng dần ít nhất 6 tuần
 - [[Vỡ xương bánh chè, nẹp gối và tập gập duỗi]]: còn nhấc thẳng chân được không, và tập đùi trước thật lâu
+- [[Hoại tử chỏm xương đùi, đi lại, rượu và tập luyện]]: đau háng kéo dài ở người uống rượu nhiều hoặc dùng corticoid thì khám sớm
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
