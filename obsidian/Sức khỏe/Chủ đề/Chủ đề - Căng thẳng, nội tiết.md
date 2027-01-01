@@ -227,4 +227,5 @@ tags: [chu-de]
 - [[Chuyển trường, chuyển nhà và giữ nếp ăn ngủ cho trẻ]]: dọn giường con trước, giữ giờ ăn ngủ, tìm một người bạn
 - [[Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ]]: chia ca đêm, mỗi bé một chỗ ngủ, nhận giúp đỡ
 - [[Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con]]: nói thật, chơi khám gấu, ở sát bên con
+- [[Con một, chơi với bạn và nếp sống trong nhà]]: không cô đơn hơn, nhưng để ý cân nặng và bạn chạy chơi
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

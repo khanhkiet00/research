@@ -54,6 +54,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]].
 - Tè dầm lại: [[Đái dầm, bỏ tã và tập đi vệ sinh cho trẻ]]
 - Ông bà chăm cháu: [[Sống chung nhiều thế hệ, ông bà chăm cháu]]
 
+- Nhà chỉ có một con: [[Con một, chơi với bạn và nếp sống trong nhà]]
+
 ## Bài báo
 
 - [[Firstborns After a Sibling Is Born (Volling 2012)]]
