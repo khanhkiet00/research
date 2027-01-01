@@ -541,6 +541,7 @@ tags: [chu-de]
 - [[Cường aldosterone, ăn nhạt, kali và vận động]]: huyết áp khó hạ thì hỏi xét nghiệm; đang uống thuốc giữ kali thì tránh muối thay thế chứa kali.
 - [[Tăng cholesterol gia đình, ăn uống và vận động từ nhỏ]]: ăn lành giúp thêm nhưng đa số vẫn cần thuốc; người thân ruột nên thử mỡ máu.
 - [[Viêm đường mật xơ cứng, ăn uống, mệt và vận động]]: chưa có món nào chữa được; ăn đủ chất, giữ lịch soi ruột, sốt kèm vàng da thì đi cấp cứu.
+- [[Bệnh thận IgA, ăn nhạt, đạm và vận động]]: dưới 5 g muối mỗi ngày, đạm vừa đủ, tiểu đỏ sau viêm họng thì đi thử nước tiểu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

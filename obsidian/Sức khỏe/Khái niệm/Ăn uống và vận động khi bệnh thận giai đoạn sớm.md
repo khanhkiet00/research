@@ -80,6 +80,8 @@ Khế và nước ép khế có thể gây **ngộ độc thần kinh và suy th
 
 - **Sống với một quả thận:** xem [[Chỉ có một quả thận, uống nước, ăn uống và vận động]]
 
+- **Tiểu màu trà sau viêm họng:** xem [[Bệnh thận IgA, ăn nhạt, đạm và vận động]]
+
 ## Bài báo
 
 - [[Plant-Based Diets and Kidneys (Kim 2024)]]
