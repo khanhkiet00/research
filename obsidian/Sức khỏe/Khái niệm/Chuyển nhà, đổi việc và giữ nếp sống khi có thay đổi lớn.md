@@ -64,6 +64,8 @@ Dọn **giường ngủ trước tiên**, rồi tới bếp. Đồ khác để s
 - **Bê đồ khi dọn nhà** xem [[Bê đồ nặng và đau lưng cấp]]
 - **Về hưu** xem [[Nghỉ hưu khỏe, nếp sống, bạn bè và vận động]]
 
+- Khi có con nhỏ: [[Chuyển trường, chuyển nhà và giữ nếp ăn ngủ cho trẻ]]
+
 ## Bài báo
 
 - [[Life Events and Physical Activity (Gropper 2020)]]
