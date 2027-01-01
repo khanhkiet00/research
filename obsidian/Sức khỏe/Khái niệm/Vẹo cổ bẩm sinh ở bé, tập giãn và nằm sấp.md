@@ -72,6 +72,8 @@ Phần chơi, bế, bú ở trên là lời khuyên chung dựa theo hướng d�
 
 - **Một tay buông thõng sau sinh** xem [[Liệt đám rối cánh tay ở bé sơ sinh, tập tay và chơi]]
 
+- **Bé bẹt đầu hoặc nghi dính khớp sọ:** xem [[Bé méo đầu, dính khớp sọ, nằm sấp chơi và tư thế ngủ]]
+
 ## Bài báo
 
 - [[Infant Torticollis Therapy Guideline (Kaplan 2018)]]

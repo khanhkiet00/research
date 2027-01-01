@@ -92,6 +92,8 @@ Chặn cầu thang, bịt ổ điện, cất **pin cúc áo, thuốc, hóa chấ
 
 - **Vết đỏ lớn nhanh sau sinh** xem [[U máu và bớt mạch máu ở bé, theo dõi và sinh hoạt]]
 
+- **Bé bẹt đầu hoặc nghi dính khớp sọ:** xem [[Bé méo đầu, dính khớp sọ, nằm sấp chơi và tư thế ngủ]]
+
 ## Bài báo
 
 - [[Tummy Time and Milestones (Carson 2022)]]
