@@ -67,6 +67,8 @@ Lượng ướp, thời gian rang, thời hạn cất và bảng phân biệt l�
 - Nướng: [[Ăn cay, đồ nướng và thịt chế biến]]
 - Trẻ và món cay: [[Trẻ ăn cay, ớt và gia vị mạnh, từ mấy tuổi]]
 
+- Cất khô, tránh mốc: [[Đồ khô bị mốc, độc tố nấm và cất gạo, hạt, gia vị]]
+
 ## Bài báo
 
 - [[Aroma of Northern Thai Zanthoxylum Spices (Sriwichai 2021)]]
