@@ -264,4 +264,5 @@ tags: [chu-de]
 - [[Trẻ khó đọc, đọc chậm và cách đỡ con học chữ]]: dạy ghép âm với chữ mỗi ngày, không cần kính màu.
 - [[Trẻ sợ học toán và chơi với con số ở nhà]]: đếm ngón tay không hại, trò có số chơi đều, kèm bài nhẹ giọng.
 - [[Trẻ học xem giờ, biết ngày và tập quản lý thời gian]]: cho con nhìn thấy thời gian trước khi dạy đọc kim.
+- [[Trẻ ngại giơ tay, sợ nói trước lớp]]: tập từng nấc nhỏ, không ép, không nói thay con mãi.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

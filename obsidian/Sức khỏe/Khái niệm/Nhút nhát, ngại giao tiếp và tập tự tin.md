@@ -68,6 +68,8 @@ Né tránh nhiều tháng, tim đập, run, đỏ mặt mỗi lần gặp ngư�
 
 - Với trẻ em: [[Trẻ kết bạn, giữ bạn và khi con không có bạn chơi]]
 
+- Trẻ sợ phát biểu: [[Trẻ ngại giơ tay, sợ nói trước lớp]]
+
 ## Bài báo
 
 - [[Social Anxiety in Seven Countries (Jefferies 2020)]]
