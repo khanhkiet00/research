@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ trượt patin, xe scooter và ván trượt
-2. Trẻ uống sữa, ăn sữa chua và phô mai mỗi ngày
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ uống sữa, ăn sữa chua và phô mai mỗi ngày
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1192,3 +1191,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Chất béo cho trẻ, dầu ăn, bơ và mỡ]] (8 bài báo mới)
 - 01/01/2027: [[Trẻ được nhận nuôi, ăn ngủ và gắn bó với gia đình mới]] (18 bài báo mới)
 - 01/01/2027: Góc học tập, ánh sáng và nghỉ mắt cho trẻ, gộp vào [[Mắt kính, đèn học và chỗ ngồi học ở nhà]] (5 bài báo mới)
+- 01/01/2027: [[Trẻ trượt patin, xe scooter và ván trượt]] (11 bài báo mới)

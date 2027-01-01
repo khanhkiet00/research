@@ -55,6 +55,8 @@ Mỗi lần 10–20 phút. Trẻ sợ thì nghỉ, hôm khác tập tiếp.
 
 - Đạp xe tới trường: [[Trẻ đi bộ, đạp xe tới trường mỗi ngày]]
 
+- Patin, scooter: [[Trẻ trượt patin, xe scooter và ván trượt]]
+
 ## Bài báo
 
 - [[Balance Bike Versus Training Wheels Course (Merce 2025)]]
