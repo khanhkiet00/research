@@ -63,6 +63,8 @@ Người bị thalassemia có thể thừa sắt, nên không tự uống sắt.
 
 - **Thiếu máu kèm vàng mắt, tiểu sậm:** xem [[Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động]]
 
+- **Uống sắt mãi không lên:** xem [[Viêm dạ dày tự miễn, thiếu B12, ăn uống và mệt mỏi]]
+
 ## Bài báo
 
 - [[Iron Deficiency Expert Recommendations (Benson 2025)]]

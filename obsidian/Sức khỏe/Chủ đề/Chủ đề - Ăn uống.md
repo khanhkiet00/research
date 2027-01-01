@@ -545,6 +545,7 @@ tags: [chu-de]
 - [[Liệt dạ dày, bữa nhỏ, món mềm và vận động nhẹ]]: 4–6 bữa nhỏ, món mềm ít béo, không nằm ngay sau ăn.
 - [[Toan hóa ống thận, ăn uống, xương và vận động]]: uống thuốc kiềm đều, nhiều rau, ăn nhạt; không thay thuốc bằng baking soda hay nước kiềm.
 - [[Dính ruột sau mổ, ăn uống và đi lại]]: không triệu chứng thì ăn bình thường; đau quặn, ói, không xì hơi thì đi cấp cứu.
+- [[Viêm dạ dày tự miễn, thiếu B12, ăn uống và mệt mỏi]]: thiếu sắt hay B12 cứ tái lại dù ăn đủ thì kiểm dạ dày.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

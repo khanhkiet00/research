@@ -52,6 +52,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Vitamin tổng hợp và vitamin B12** liên quan [[Thiếu máu và thiếu sắt]]
 - **Vitamin tổng hợp và vitamin B12** không thay được [[Rau giàu dinh dưỡng|rau]] và [[Trái cây]]
 
+- **Thiếu B12 dù ăn đủ thịt cá:** xem [[Viêm dạ dày tự miễn, thiếu B12, ăn uống và mệt mỏi]]
+
 ## Bài báo
 
 - [[Multivitamins and Mortality in US Cohorts (Loftfield 2024)]]
