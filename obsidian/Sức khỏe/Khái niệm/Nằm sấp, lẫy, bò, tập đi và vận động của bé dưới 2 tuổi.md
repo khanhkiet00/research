@@ -88,6 +88,8 @@ Chặn cầu thang, bịt ổ điện, cất **pin cúc áo, thuốc, hóa chấ
 
 - **Bé chỉ nghiêng đầu một bên, đầu bẹt một bên** xem [[Vẹo cổ bẩm sinh ở bé, tập giãn và nằm sấp]]
 
+- **Háng dang không đều, đi khập khiễng, cách địu và quấn** xem [[Loạn sản khớp háng ở bé, đai nẹp, địu và quấn khăn]]
+
 ## Bài báo
 
 - [[Tummy Time and Milestones (Carson 2022)]]

@@ -461,4 +461,5 @@ tags: [chu-de]
 - [[Bệnh Paget xương, vận động và giữ xương]]: tìm đúng chỗ đau trước; chưa có nghiên cứu về tập riêng cho bệnh này.
 - [[Chân khoèo bẩm sinh, mang nẹp và vận động]]: chân đã thẳng vẫn phải mang nẹp lúc ngủ nhiều năm; lớn lên chơi thể thao được.
 - [[Nứt đốt sống bẩm sinh, vận động, tiểu tiện và ăn uống]]: chịu lực lên chân mỗi ngày, giữ da, giữ thận; tránh cao su latex.
+- [[Loạn sản khớp háng ở bé, đai nẹp, địu và quấn khăn]]: đừng quấn bé duỗi thẳng chân; sinh ngôi mông thì hỏi siêu âm khớp háng.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
