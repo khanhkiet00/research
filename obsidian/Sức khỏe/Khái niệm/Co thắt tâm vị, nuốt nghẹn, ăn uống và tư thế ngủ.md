@@ -76,6 +76,8 @@ Cách ăn, tư thế ngủ, vận động và mốc giờ là lời khuyên chun
 - Rượu: [[Rượu bia]]
 - Thuốc lá: [[Bỏ thuốc lá]]
 
+- **Nghẹn lúc có lúc không, kèm đau thắt:** xem [[Co thắt thực quản, nuốt nghẹn, ăn chậm và căng thẳng]]
+
 ## Bài báo
 
 - [[Modern Treatment of Achalasia (Conner 2026)]]

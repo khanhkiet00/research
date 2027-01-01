@@ -551,6 +551,7 @@ tags: [chu-de]
 - [[Nứt khóe miệng và lưỡi bản đồ, thiếu chất, ăn uống và chăm miệng]]: nứt khóe thì giữ khô, ngừng liếm môi; lưỡi bản đồ lành, chỉ kiêng món làm mình rát.
 - [[Hội chứng nhai lại, ợ thức ăn lên miệng, thở bụng và ăn uống]]: ăn xong thức ăn tự trào lên mà không buồn nôn thì học thở bụng.
 - [[Lưỡi trắng và lưỡi đen có lông, cạo lưỡi, ăn uống và hút thuốc]]: thường lành; chải lưỡi nhẹ, uống đủ nước, bớt thuốc lá và trà đặc
+- [[Co thắt thực quản, nuốt nghẹn, ăn chậm và căng thẳng]]: đau ngực thì loại trừ tim trước; ăn chậm, miếng nhỏ, thở bụng
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
