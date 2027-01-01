@@ -398,4 +398,5 @@ tags: [chu-de]
 - [[Nạng, gậy, xe lăn và đi lại khi bị thương ở chân]]: chống bằng bàn tay, không tì nách; chỉnh đúng chiều cao và tập trước khi về
 - [[Kính thực tế ảo, tập luyện, giảm đau và chóng mặt]]: trò đấm, chém nhịp nhanh mệt như tập thật nhưng không bắt buộc phải có; bắt đầu 10 phút, dọn trống phòng.
 - [[Vật lý trị liệu và tập đúng bài được giao ở nhà]]: xin tối đa ba bài, gắn vào việc có sẵn trong ngày; máy chỉ dịu đau tạm.
+- [[Cụt chân và chân giả, tập luyện và chăm mỏm cụt]]: soi da mỗi tối, tập hông và bụng, ổ chân cấn thì đi chỉnh.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

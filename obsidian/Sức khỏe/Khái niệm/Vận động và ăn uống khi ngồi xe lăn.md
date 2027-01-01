@@ -70,6 +70,8 @@ Sốt, nước tiểu đục hôi, da rách hoặc đen, chân sưng, co cứng 
 
 - Trẻ em: [[Trẻ bại não, tập vận động và ăn uống]]
 
+- **Cụt chân, tập với chân giả** xem [[Cụt chân và chân giả, tập luyện và chăm mỏm cụt]]
+
 ## Bài báo
 
 - [[Exercise After Spinal Cord Injury (Hodgkiss 2023)]]
