@@ -63,6 +63,8 @@ Các chương trình tốt chỉ làm chỉ số cân nặng giảm **một chú
 
 - Con tự ăn kiêng: [[Tuổi teen ăn kiêng giảm cân và bỏ bữa]]
 
+- **Lúc sơ sinh rất mềm và bú yếu, lớn lên đói không biết no:** xem [[Hội chứng Prader-Willi, ăn uống, vận động và giữ cân]]
+
 ## Bài báo
 
 - [[Childhood Overweight in Vietnam Landscape (Van Minh Hoang 2023)]]
