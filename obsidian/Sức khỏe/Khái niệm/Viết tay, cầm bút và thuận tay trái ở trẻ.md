@@ -61,6 +61,8 @@ Trẻ đã học một thời gian mà viết rất chậm, đau tay, chữ khô
 
 - Chuẩn bị trước lớp 1: [[Chuẩn bị cho con vào lớp 1, ăn ngủ và vận động]]
 
+- Cầm đũa: [[Trẻ tập tự xúc, dùng đũa và nhai kỹ]]
+
 ## Bài báo
 
 - [[Pencil or Keyboard in Kindergarten (Kiefer 2015)]]

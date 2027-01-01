@@ -84,6 +84,8 @@ Cả hai đều được, trộn cũng được. Tự bốc không thấy hóc n
 - **Nấu an toàn** xem [[Nấu ăn và bảo quản thức ăn an toàn]]
 - **Hóc** xem [[Sơ cứu tại nhà]]
 
+- Tập tự xúc và dùng đũa: [[Trẻ tập tự xúc, dùng đũa và nhai kỹ]]
+
 ## Bài báo
 
 - [[Infant Feeding Guideline to Prevent Allergy (Vale 2026)]]

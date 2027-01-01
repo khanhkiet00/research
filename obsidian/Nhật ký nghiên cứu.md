@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ tập tự xúc, dùng đũa và nhai kỹ
-2. Trẻ tim bẩm sinh, ăn uống và vận động
-3. Tuổi teen muốn có cơ, tập gym, whey và creatine
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ tim bẩm sinh, ăn uống và vận động
+2. Tuổi teen muốn có cơ, tập gym, whey và creatine
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1162,3 +1161,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ dị ứng thức ăn, ăn ở trường và đi chơi an toàn]] (12 bài báo mới)
 - 01/01/2027: [[Trẻ uống nước ngọt, trà sữa và nước tăng lực]] (5 bài báo mới)
 - 01/01/2027: [[Trẻ chơi ngoài trời khi nắng nóng và uống nước]] (10 bài báo mới)
+- 01/01/2027: [[Trẻ tập tự xúc, dùng đũa và nhai kỹ]] (10 bài báo mới)
