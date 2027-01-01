@@ -61,6 +61,8 @@ Vitamin B2, magie, coenzyme Q10 có thể giảm cơn chút ít, bằng chứng 
 
 - **Nôn từng cơn, họ hàng với đau nửa đầu:** xem [[Hội chứng nôn chu kỳ, giấc ngủ, căng thẳng và ăn uống]]
 
+- **Nhói như điện từ gáy lên đầu:** xem [[Đau thần kinh chẩm sau gáy, tư thế, gối ngủ và xoa cổ]]
+
 ## Bài báo
 
 - [[Lifestyle and Migraine Attacks (Quartetti 2025)]]

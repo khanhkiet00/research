@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau thần kinh chẩm sau gáy, tư thế, gối ngủ và xoa cổ
-2. Co thắt thực quản, nuốt nghẹn, ăn chậm và căng thẳng
-3. Viêm gân cơ mác, đau mắt cá ngoài, tập thăng bằng và chọn giày
-4. Hội chứng dải chậu chày, đau ngoài gối khi chạy và tập hông
-5. Thoái hóa khớp gốc ngón tay cái, nẹp, mở nắp hũ và tập tay
-6. Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Co thắt thực quản, nuốt nghẹn, ăn chậm và căng thẳng
+2. Viêm gân cơ mác, đau mắt cá ngoài, tập thăng bằng và chọn giày
+3. Hội chứng dải chậu chày, đau ngoài gối khi chạy và tập hông
+4. Thoái hóa khớp gốc ngón tay cái, nẹp, mở nắp hũ và tập tay
+5. Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1614,3 +1613,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Cứng khớp ngón chân cái, đế giày cong, tập và đi bộ]] (16 bài báo mới)
 - 02/01/2027: [[Viêm gân chày sau, sụp vòm ở người lớn, lót giày và tập nhón gót]] (13 bài báo mới)
 - 02/01/2027: [[Co cứng gan bàn tay Dupuytren, rượu, thuốc lá và tập tay]] (16 bài báo mới)
+- 02/01/2027: [[Đau thần kinh chẩm sau gáy, tư thế, gối ngủ và xoa cổ]] (13 bài báo mới)

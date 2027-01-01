@@ -502,4 +502,5 @@ tags: [chu-de]
 - [[Cứng khớp ngón chân cái, đế giày cong, tập và đi bộ]]: giày mũi rộng, đế không bẻ gập; vẫn đi bộ đường phẳng
 - [[Viêm gân chày sau, sụp vòm ở người lớn, lót giày và tập nhón gót]]: đau mặt trong cổ chân, vòm thấp dần; giảm tải, giày chắc gót, tập theo bậc
 - [[Co cứng gan bàn tay Dupuytren, rượu, thuốc lá và tập tay]]: không úp phẳng bàn tay được thì khám; bớt rượu bia
+- [[Đau thần kinh chẩm sau gáy, tư thế, gối ngủ và xoa cổ]]: nhói như điện sau gáy; bỏ tư thế ép gáy, chườm ấm, không bẻ cổ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
