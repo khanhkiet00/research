@@ -67,6 +67,8 @@ Người già sống một mình là người dễ gặp nguy nhất. Rét đậ
 - [[Mặc ấm, giữ ấm trong nhà những ngày lạnh]] khí CO xem [[Khói nhang, khói bếp và thông gió trong nhà]]
 - [[Mặc ấm, giữ ấm trong nhà những ngày lạnh]] giúp cả [[Trở trời đau nhức, thời tiết có làm đau khớp không]]
 
+- **Túi chườm, chăn điện, miếng dán giữ nhiệt** xem [[Túi chườm nóng, chăn điện và miếng dán giữ nhiệt]]
+
 ## Bài báo
 
 - [[Cold Homes in England (Shiue 2016)]]

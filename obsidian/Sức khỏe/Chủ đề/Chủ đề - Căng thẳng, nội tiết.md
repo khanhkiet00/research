@@ -317,4 +317,5 @@ tags: [chu-de]
 - [[Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình]]: chia ca để ai cũng có đêm ngủ ở nhà, rửa tay ngay trước khi chạm người bệnh
 - [[Bật lửa, diêm, đèn cầy và trẻ nghịch lửa]]: cất bật lửa trên cao có khóa, cúp điện thì dùng đèn pin, xoa gel cồn khô hẳn rồi mới châm lửa
 - [[Máy tạo ẩm, máy hút ẩm và độ ẩm trong nhà]]: đo bằng ẩm kế trước khi mua; không bao giờ pha thuốc diệt khuẩn hay tinh dầu vào máy tạo ẩm
+- [[Túi chườm nóng, chăn điện và miếng dán giữ nhiệt]]: ấm vừa, lót vải, 15–20 phút, không ngủ cùng; bỏng nhiệt độ thấp thường sâu.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -73,6 +73,8 @@ Suy tim, bệnh mạch máu chân, giãn tĩnh mạch nặng, đang mang thai, m
 - [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]]
 - [[Ăn uống và vận động khi tiểu đường]]
 
+- **Túi chườm, chăn điện, miếng dán giữ nhiệt** xem [[Túi chườm nóng, chăn điện và miếng dán giữ nhiệt]]
+
 ## Bài báo
 
 - [[Warm Footbath and Sleep (Chang 2025)]]
