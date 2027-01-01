@@ -68,6 +68,8 @@ Bạn từng bị đánh lúc nhỏ và vẫn ổn thì không có nghĩa là đ
 
 - Khen và thưởng: [[Khen con, phần thưởng và bảng dán sao]]
 
+- Khi con đánh, cắn bạn: [[Trẻ đánh bạn, cắn bạn và tập chia sẻ đồ chơi]]
+
 ## Bài báo
 
 - [[Spanking and Child Outcomes (Gershoff 2016)]]

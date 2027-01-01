@@ -241,4 +241,5 @@ tags: [chu-de]
 - [[Trẻ buồn chán, chơi tự do và để con tự nghĩ trò]]: hỏi đói, mệt, nhớ mình không, rồi để con tự nghĩ trò 15 phút
 - [[Trẻ thua cuộc hay khóc và tập chơi công bằng]]: cho con thua nhỏ, ngắn, nhiều lần, có người lớn bên cạnh
 - [[Trẻ dọn đồ chơi, góc chơi gọn và bớt đồ chơi]]: bày ít món, nói một việc rõ, cùng dọn 5 phút
+- [[Trẻ đánh bạn, cắn bạn và tập chia sẻ đồ chơi]]: rất thường ở 1, 2 tuổi; chặn tay, lo bạn đau trước, dạy câu để xin
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
