@@ -484,4 +484,5 @@ tags: [chu-de]
 - [[Đa hồng cầu, uống nước, vận động và ngừa cục máu đông]]: uống đủ, bỏ thuốc lá, mỗi giờ đứng dậy; không tự uống viên sắt.
 - [[Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động]]: tập theo sức từng ngày; vàng mắt, tiểu sậm thì thử máu trong ngày.
 - [[Viêm gan tự miễn và xơ gan mật nguyên phát, ăn uống và vận động]]: tập tại nhà 12 tuần có thể bớt mệt; tránh viên nghệ và thảo dược mát gan.
+- [[Suy tủy xương, ăn uống an toàn và vận động nhẹ]]: sốt từ 38 độ là đi viện ngay; tập nhẹ theo kết quả máu mới nhất.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

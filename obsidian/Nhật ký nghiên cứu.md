@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Suy tủy xương, ăn uống an toàn và vận động nhẹ
-2. Homocystin niệu và cystinosis, ăn uống và sinh hoạt
-3. Cường aldosterone, ăn nhạt, kali và vận động
-4. Phù mạch di truyền, sinh hoạt, ăn uống và vận động
-5. Liệt chu kỳ do kali, ăn tinh bột, muối và vận động
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Homocystin niệu và cystinosis, ăn uống và sinh hoạt
+2. Cường aldosterone, ăn nhạt, kali và vận động
+3. Phù mạch di truyền, sinh hoạt, ăn uống và vận động
+4. Liệt chu kỳ do kali, ăn tinh bột, muối và vận động
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1572,3 +1571,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động]] (14 bài báo mới)
 - 02/01/2027: [[U tủy thượng thận, ăn uống, vận động và cơn tăng huyết áp]] (17 bài báo mới)
 - 02/01/2027: [[Viêm gan tự miễn và xơ gan mật nguyên phát, ăn uống và vận động]] (20 bài báo mới)
+- 02/01/2027: [[Suy tủy xương, ăn uống an toàn và vận động nhẹ]] (12 bài báo mới)

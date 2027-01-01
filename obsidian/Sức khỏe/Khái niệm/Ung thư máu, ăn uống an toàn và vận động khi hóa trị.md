@@ -73,6 +73,8 @@ Danh sách món ăn, cách chăm miệng, mức tập và mốc sốt là lời 
 
 - **Sau ghép tủy, về nhà** xem [[Ghép tủy xương, về nhà ăn uống, phòng bệnh và tập lại]]
 
+- **Tủy làm ít máu nhưng không phải ung thư:** xem [[Suy tủy xương, ăn uống an toàn và vận động nhẹ]]
+
 ## Bài báo
 
 - [[Supervised Exercise During Leukemia Chemo (Alibhai 2012)]]
