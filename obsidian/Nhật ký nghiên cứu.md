@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thai ngoài tử cung, hồi phục sau điều trị và vận động lại
-2. Gãy xương thuyền ở cổ tay, bó bột và tập tay lại
-3. U nang buồng trứng, khi nào cấp cứu và tập luyện
-4. Quai bị, ăn uống, nghỉ ngơi và khi nào đi viện
-5. Áp xe và rò hậu môn, vệ sinh, ăn uống và ngồi
-6. Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Gãy xương thuyền ở cổ tay, bó bột và tập tay lại
+2. U nang buồng trứng, khi nào cấp cứu và tập luyện
+3. Quai bị, ăn uống, nghỉ ngơi và khi nào đi viện
+4. Áp xe và rò hậu môn, vệ sinh, ăn uống và ngồi
+5. Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1419,3 +1418,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Ốm nghén, ăn uống và nghỉ ngơi trong ba tháng đầu]] (18 bài báo mới)
 - 01/01/2027: [[Đau tinh hoàn, khi nào cấp cứu, đồ lót và vận động]] (16 bài báo mới)
 - 01/01/2027: [[Co thắt tâm vị, nuốt nghẹn, ăn uống và tư thế ngủ]] (18 bài báo mới)
+- 01/01/2027: [[Thai ngoài tử cung, hồi phục sau điều trị và vận động lại]] (17 bài báo mới)

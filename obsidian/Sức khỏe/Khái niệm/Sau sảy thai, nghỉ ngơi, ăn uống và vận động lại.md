@@ -90,6 +90,8 @@ Ngưỡng ra máu, mốc nghỉ, cách tập, ăn uống, axit folic và các c�
 - Mất máu: [[Thiếu máu và thiếu sắt]]
 - Ca đêm: [[Ngủ trưa và làm ca đêm]]
 
+- **Thai nằm ngoài tử cung** xem [[Thai ngoài tử cung, hồi phục sau điều trị và vận động lại]]
+
 ## Bài báo
 
 - [[Mood in the Months After Early Loss (Farren 2016)]]
