@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Người cha chăm con, chơi với con và sức khỏe của cha
 2. Tuổi teen tập chạy bộ, sức bền và phòng chấn thương
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ không chịu ăn rau và cách tập cho con
+4. Vitamin, siro ăn ngon và men tiêu hóa cho trẻ, có cần không
+5. Trẻ ăn nhiều bánh kẹo và đồ ngọt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
