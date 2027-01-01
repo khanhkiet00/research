@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Mòn men răng do đồ chua, nước ngọt, giờ chải răng và cách ăn
-2. Đau khớp cùng đòn ở người tập tạ, đổi bài đẩy ngực và ngủ nghiêng
-3. Đau gân đùi sau ngay xương ngồi, ngồi lâu đau mông và tập chậm
-4. Căng cơ khép háng khi đá bóng, bài tập phòng ngừa và trở lại sân
-5. Nứt răng, mẻ răng, ê buốt răng, cách nhai và bảo vệ răng
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Đau khớp cùng đòn ở người tập tạ, đổi bài đẩy ngực và ngủ nghiêng
+2. Đau gân đùi sau ngay xương ngồi, ngồi lâu đau mông và tập chậm
+3. Căng cơ khép háng khi đá bóng, bài tập phòng ngừa và trở lại sân
+4. Nứt răng, mẻ răng, ê buốt răng, cách nhai và bảo vệ răng
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1626,3 +1625,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Tổn thương sụn tam giác cổ tay, đau cổ tay phía ngón út, nẹp và tập xoay tay]] (12 bài báo mới)
 - 02/01/2027: [[Viêm bao hoạt dịch khuỷu và gối, tì đè, chườm, băng ép và khi nào chọc hút]] (14 bài báo mới)
 - 02/01/2027: [[Vôi hóa gân vai, cơn đau dữ ban đêm, tập vai và khi nào can thiệp]] (12 bài báo mới)
+- 02/01/2027: [[Mòn men răng do đồ chua, nước ngọt, giờ chải răng và cách ăn]] (15 bài báo mới)
