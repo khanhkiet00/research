@@ -63,6 +63,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Magie, kali và chuột rút** hay gặp khi [[Tập khi trời nóng]]
 - **Magie, kali và chuột rút** hay gặp khi [[Suy giãn tĩnh mạch chân|suy tĩnh mạch]] và [[Vận động khi mang thai và sau sinh|mang thai]]
 
+- **Kết quả máu báo kali cao hoặc thấp:** xem [[Kali máu cao hoặc thấp, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Electrolytes and Muscle Cramps (Patil 2026)]]
