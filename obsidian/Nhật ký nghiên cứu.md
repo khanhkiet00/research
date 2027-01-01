@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ hay quên đồ và tập nhớ việc của mình
 2. Trẻ đi xe buýt, xe đưa đón tới trường an toàn
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ hát, múa và chơi nhạc cùng cha mẹ ở nhà
+4. Trẻ nuôi thú cưng và tập chăm con vật
+5. Trẻ hay dỗi, nôn nóng và tập chờ đợi
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
