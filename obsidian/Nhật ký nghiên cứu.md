@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Ung thư vòm họng và đầu cổ, ăn nuốt và tập hàm cổ sau xạ trị
 2. Ung thư tụy, ăn uống, men tụy và giữ cơ
 3. Sợ ung thư tái phát, tái khám và sống sau điều trị
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Ung thư buồng trứng và nội mạc tử cung, hồi phục và vận động
+5. U não, đi lại, trí nhớ và sinh hoạt tại nhà
+6. Ghép tủy xương, về nhà ăn uống, phòng bệnh và tập lại
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
