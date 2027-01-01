@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Vôi hóa gân vai, cơn đau dữ ban đêm, tập vai và khi nào can thiệp
 2. Mòn men răng do đồ chua, nước ngọt, giờ chải răng và cách ăn
 3. Đau khớp cùng đòn ở người tập tạ, đổi bài đẩy ngực và ngủ nghiêng
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Đau gân đùi sau ngay xương ngồi, ngồi lâu đau mông và tập chậm
+5. Căng cơ khép háng khi đá bóng, bài tập phòng ngừa và trở lại sân
+6. Nứt răng, mẻ răng, ê buốt răng, cách nhai và bảo vệ răng
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
