@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thừa sắt di truyền, ăn uống và sinh hoạt
-2. Thận đa nang di truyền, uống nước, ăn uống và vận động
-3. Xơ cứng teo cơ (ALS), ăn uống, thở và tập nhẹ
-4. Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thận đa nang di truyền, uống nước, ăn uống và vận động
+2. Xơ cứng teo cơ (ALS), ăn uống, thở và tập nhẹ
+3. Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1484,3 +1483,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Bệnh Wilson, ăn uống ít đồng và sống khỏe]] (15 bài báo mới)
 - 01/01/2027: [[Bệnh Kawasaki ở trẻ, tim mạch và vận động về sau]] (17 bài báo mới)
 - 01/01/2027: [[Hội chứng Guillain-Barré, tập lại sau liệt]] (17 bài báo mới)
+- 01/01/2027: [[Thừa sắt di truyền, ăn uống và sinh hoạt]] (12 bài báo mới)

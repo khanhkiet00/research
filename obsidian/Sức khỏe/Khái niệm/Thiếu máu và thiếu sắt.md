@@ -59,6 +59,8 @@ Người bị thalassemia có thể thừa sắt, nên không tự uống sắt.
 
 - **Uống viên sắt cho đỡ khó chịu** xem [[Uống viên sắt sao cho đỡ khó chịu bụng]]
 
+- **Ferritin cao, thừa sắt:** xem [[Thừa sắt di truyền, ăn uống và sinh hoạt]]
+
 ## Bài báo
 
 - [[Iron Deficiency Expert Recommendations (Benson 2025)]]
