@@ -48,6 +48,8 @@ Cải xoong 100 · cải thìa, cải thảo 92 · rau chân vịt 86 · xà lá
 - **Rau giàu dinh dưỡng** là phần chính của [[Kiểu ăn]] tốt và là nguồn [[Chất xơ]]
 - **Rau giàu dinh dưỡng** thay bớt [[Đồ siêu chế biến]]
 
+- Trẻ không chịu ăn rau: [[Trẻ không chịu ăn rau và cách tập cho con]]
+
 ## Bài báo
 
 - [[Powerhouse Vegetables Nutrient Density Ranking (Di Noia 2014)]]

@@ -81,6 +81,8 @@ Thống nhất ba câu: không rượt đút, không màn hình, không bánh tr
 
 - Con chê bữa tối rồi đòi ăn khuya: [[Trẻ đói bụng trước giờ ngủ và ăn khuya]]
 
+- Riêng chuyện rau: [[Trẻ không chịu ăn rau và cách tập cho con]]
+
 ## Bài báo
 
 - [[Picky Eating Causes and Consequences (Taylor 2018)]]
