@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ học xem giờ, biết ngày và tập quản lý thời gian
 2. Trẻ ngại giơ tay, sợ nói trước lớp
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ nói quá to, la hét và tập nói vừa đủ nghe
+4. Trẻ giấu đồ ăn, ăn lén và nhà có nhiều bánh kẹo
+5. Trẻ thích sưu tầm, chơi thẻ bài và đồ chơi hộp mù
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
