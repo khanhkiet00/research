@@ -77,6 +77,8 @@ Lần đầu khoảng 1 tuổi, rồi mỗi 6 tháng. Hỏi về **vecni fluor**
 - [[Bé khóc dạ đề, mọc răng và hăm tã]], [[Mút tay, ngậm núm vú giả và bú bình ban đêm]]
 - [[Dạy con về tiền tiêu vặt và mua quà ăn]], [[Ăn uống cho trẻ em]]
 
+- Bánh kẹo: [[Trẻ ăn nhiều bánh kẹo và đồ ngọt]]
+
 ## Bài báo
 
 - [[Tooth Decay in Sa Pa Schoolchildren (Le 2025)]]

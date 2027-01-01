@@ -83,6 +83,8 @@ Vài khảo sát nói người ăn kẹo không nặng hơn. Nhưng hai nghiên 
 - [[Hạ đường huyết và run tay khi đói]]
 - [[Ăn chậm và ăn theo cảm xúc]]
 
+- Cho trẻ em: [[Trẻ ăn nhiều bánh kẹo và đồ ngọt]]
+
 ## Bài báo
 
 - [[Dark or Milk Chocolate and Diabetes (Liu 2024)]]
