@@ -81,6 +81,8 @@ Người đổi sang đồ uống không ngọt trong 12 tháng **thích vị nh
 - [[Uống gì mỗi ngày]]
 - [[Mỡ máu cao]]
 
+- **Bạc xỉu, cà phê muối và nghiên cứu ở Việt Nam:** xem [[Cà phê muối, bạc xỉu và cà phê nhiều sữa]]
+
 ## Bài báo
 
 - [[Black or Sweet Coffee and Mortality (Zhou 2025)]]
