@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Kiến ba khoang, sâu róm và phỏng rát da do côn trùng
-2. Bệnh phong, nhận ra sớm, chăm tay chân và sống bình thường
-3. Ong đốt, sơ cứu và khi nào là cấp cứu
-4. Nhiễm độc chì trong nhà, nguồn chì và ăn uống
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Bệnh phong, nhận ra sớm, chăm tay chân và sống bình thường
+2. Ong đốt, sơ cứu và khi nào là cấp cứu
+3. Nhiễm độc chì trong nhà, nguồn chì và ăn uống
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1469,3 +1468,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Thương hàn, ăn uống an toàn và hồi phục]] (19 bài báo mới)
 - 01/01/2027: [[Viêm tuyến tiền liệt và đau vùng chậu ở nam, ngồi lâu và vận động]] (17 bài báo mới)
 - 01/01/2027: [[Viêm não Nhật Bản, tiêm ngừa và phục hồi sau bệnh]] (16 bài báo mới)
+- 01/01/2027: [[Kiến ba khoang, sâu róm và phỏng rát da do côn trùng]] (20 bài báo mới)

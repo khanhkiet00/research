@@ -56,6 +56,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Mắt** xem [[Giữ mắt khỏe khi lớn tuổi]]
 - **Uống thuốc** xem [[Uống thuốc an toàn]]
 
+- **Vệt rát đỏ sau khi ngủ dậy, chạm sâu róm:** xem [[Kiến ba khoang, sâu róm và phỏng rát da do côn trùng]]
+
 ## Bài báo
 
 - [[Shingles Risk Factors (Steinmann 2024)]]

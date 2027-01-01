@@ -399,4 +399,5 @@ tags: [chu-de]
 - [[Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý]]: tập dừng rồi tiếp, tập sàn chậu và nói với nhau; đừng mua thuốc kéo dài trên mạng
 - [[Hẹp bao quy đầu, cắt bao quy đầu và chăm sóc ở nhà]]: đừng nong mạnh cho bé; thử kem theo đơn trước khi mổ; bị kẹt phía sau là cấp cứu
 - [[Viêm não Nhật Bản, tiêm ngừa và phục hồi sau bệnh]]: chưa có thuốc đặc trị nhưng có vắc xin tốt; xem lại sổ tiêm và ngủ mùng, người có di chứng vẫn nên tập.
+- [[Kiến ba khoang, sâu róm và phỏng rát da do côn trùng]]: kiến ba khoang không cắn, chỉ gây bỏng khi bị chà nát; thổi đi rồi rửa xà phòng, tắt bớt đèn gần cửa sổ.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
