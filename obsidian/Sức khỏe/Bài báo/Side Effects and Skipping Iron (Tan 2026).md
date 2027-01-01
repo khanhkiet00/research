@@ -8,7 +8,7 @@ da_doc: false
 
 # Oral iron preparations: gastrointestinal adverse events and medication adherence in female patients with iron deficiency anemia
 
-**Phát hiện chính:** Kết hợp kho báo cáo phản ứng thuốc và 148 người bệnh thiếu máu để xem khó chịu đường ruột ảnh hưởng việc uống đều ra sao.
+**Phát hiện chính:** 148 phụ nữ thiếu máu: 65% uống đều. Khó chịu đường ruột không phải yếu tố chính; lo ngại về thuốc và quan hệ với bác sĩ quan trọng hơn.
 
 **Loại bằng chứng và giới hạn:** Kho báo cáo tự nguyện không cho biết tỉ lệ thật.
 

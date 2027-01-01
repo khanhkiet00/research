@@ -21,7 +21,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 | **Uống hai lần một ngày có tốt hơn?** | Khó chịu **66%** so với 23% khi uống một lần | Thấp đến vừa |
 | **Cách ngày có được không?** | Máu lên gần như nhau, có thể chậm hơn chút; bụng dễ chịu hơn hoặc tương đương | Vừa |
 | **Cần thêm vitamin C?** | Hướng dẫn của Anh **không khuyên**, vì không lợi thêm | Vừa |
-| **Vì sao hay bỏ?** | **Quên** và khó chịu | Vừa |
+| **Vì sao hay bỏ?** | **Quên** và khó chịu. Một khảo sát 148 người lại thấy **lo ngại về thuốc** quan trọng hơn khó chịu | Vừa |
 | **Nhắc có ích không?** | Có, tin nhắn và gọi điện giúp uống đều hơn | Vừa |
 
 Về uống cách ngày, các nghiên cứu **chưa thống nhất**: có bài thấy dễ chịu hơn nhiều, bài gộp 11 thử nghiệm lại thấy ngang nhau.

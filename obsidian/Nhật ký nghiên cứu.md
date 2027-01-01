@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Sinh thiết, vì sao làm và chuẩn bị ra sao
 2. Hồ sơ sức khỏe gia đình, ghi gì và cất ở đâu
 3. Bạt nhún, tập vui và tránh chấn thương
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Thay khớp gối, khớp háng, tập trước và sau mổ
+5. Đục thủy tinh thể, khi nào mổ và chăm mắt sau mổ
+6. Kính lão và mắt nhìn gần sau 40 tuổi
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
