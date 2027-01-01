@@ -87,6 +87,8 @@ Hỏi nhau: "Bỏng thì làm gì đầu tiên?" Câu trả lời: **vòi nướ
 
 - **Nồi áp suất, nồi cơm điện** xem [[Nồi áp suất, nồi cơm điện và nấu an toàn]]
 
+- **Bàn ủi, máy duỗi tóc, túi chườm** xem [[Bàn ủi, máy sấy tóc và đồ làm nóng trong nhà]]
+
 ## Bài báo
 
 - [[Preventing Scalds at Home Review (Zou 2015)]]
