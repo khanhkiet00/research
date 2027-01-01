@@ -64,6 +64,8 @@ Gọi là **hội chứng sau huyết khối**. Cách sống chung:
 - **Ngồi nhiều** xem [[Đi bộ và ngồi ít lại]]
 - **Nằm viện** xem [[Ăn uống và vận động khi nằm viện hoặc sau mổ]]
 
+- **Máu đặc vì quá nhiều hồng cầu:** xem [[Đa hồng cầu, uống nước, vận động và ngừa cục máu đông]]
+
 ## Bài báo
 
 - [[Exercise Advice After Clots (Chan 2025)]]
