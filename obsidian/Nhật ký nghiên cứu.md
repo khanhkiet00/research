@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Giả gút (lắng đọng canxi ở khớp), ăn uống và vận động
 2. Bệnh Huntington, ăn uống, thăng bằng và người chăm
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Đau đa cơ dạng thấp (polymyalgia), vận động và giữ xương
+4. Xơ nang, ăn đủ năng lượng, tập thở và vận động
+5. Xương thủy tinh, vận động an toàn và giữ xương
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
