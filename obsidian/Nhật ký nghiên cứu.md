@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trào ngược bàng quang niệu quản ở trẻ, uống nước và đi tiểu
-2. Tăng sản thượng thận bẩm sinh, uống thuốc, ăn mặn và vận động
-3. Thoát vị hoành bẩm sinh, nuôi ăn, hô hấp và vận động
-4. Hội chứng ruột ngắn, ăn uống và sinh hoạt
-5. Bé méo đầu, dính khớp sọ, nằm sấp chơi và tư thế ngủ
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Tăng sản thượng thận bẩm sinh, uống thuốc, ăn mặn và vận động
+2. Thoát vị hoành bẩm sinh, nuôi ăn, hô hấp và vận động
+3. Hội chứng ruột ngắn, ăn uống và sinh hoạt
+4. Bé méo đầu, dính khớp sọ, nằm sấp chơi và tư thế ngủ
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1537,3 +1536,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Hở thành bụng bẩm sinh, nuôi ăn và lớn lên]] (26 bài báo mới)
 - 02/01/2027: [[Dính ngón, thừa ngón và khuyết chi, tập tay và tự lập]] (25 bài báo mới)
 - 02/01/2027: [[Teo thực quản bẩm sinh, tập ăn và lớn lên]] (25 bài báo mới)
+- 02/01/2027: [[Trào ngược bàng quang niệu quản ở trẻ, uống nước và đi tiểu]] (21 bài báo mới)

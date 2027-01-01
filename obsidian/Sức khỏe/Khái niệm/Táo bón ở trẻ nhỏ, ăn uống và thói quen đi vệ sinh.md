@@ -61,6 +61,8 @@ Thuốc làm mềm phân thường phải dùng vài tháng rồi giảm dần. 
 
 - **Táo bón nặng từ lúc mới sinh, bụng chướng, chậm đi phân su:** xem [[Phình đại tràng bẩm sinh, ăn uống và đi vệ sinh sau mổ]]
 
+- **Trẻ bị trào ngược bàng quang niệu quản:** xem [[Trào ngược bàng quang niệu quản ở trẻ, uống nước và đi tiểu]]
+
 ## Bài báo
 
 - [[Treating Childhood Constipation (Koppen 2015)]]

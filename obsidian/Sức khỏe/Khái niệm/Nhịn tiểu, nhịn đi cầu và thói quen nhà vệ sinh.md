@@ -63,6 +63,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Ngại nhà vệ sinh ngoài, khó tiểu chỗ đông** xem [[Nhà vệ sinh công cộng, dùng sao cho yên tâm]]
 
+- **Trẻ bị trào ngược bàng quang niệu quản:** xem [[Trào ngược bàng quang niệu quản ở trẻ, uống nước và đi tiểu]]
+
 ## Bài báo
 
 - [[Holding Urine and Bladder Infection (Jagtap 2022)]]

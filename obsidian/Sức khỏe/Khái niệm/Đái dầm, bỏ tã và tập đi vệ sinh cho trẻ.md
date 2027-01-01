@@ -76,6 +76,8 @@ Bế bé đi tiểu lúc nửa đêm giúp nệm khô, nhưng không dạy bé t
 
 - Tiểu buốt, sốt không rõ lý do: [[Trẻ nhiễm trùng tiểu, uống nước và thói quen đi tiểu]]
 
+- **Trẻ bị trào ngược bàng quang niệu quản:** xem [[Trào ngược bàng quang niệu quản ở trẻ, uống nước và đi tiểu]]
+
 ## Bài báo
 
 - [[Alarm or Desmopressin for Bedwetting (Peng 2018)]]

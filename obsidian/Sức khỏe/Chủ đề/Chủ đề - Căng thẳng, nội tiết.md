@@ -409,4 +409,5 @@ tags: [chu-de]
 - [[Tinh hoàn ẩn và lỗ tiểu lệch, chăm trước và sau mổ]]: Tới 6 tháng chưa thấy tinh hoàn trong bìu thì đi khám, đừng chờ lớn. Lỗ tiểu lệch thì chưa cắt bao quy đầu trước khi gặp bác sĩ.
 - [[Liệt dây thanh, nuốt an toàn và tập giọng]]: đa số người hồi phục trong 6–9 tháng đầu; uống nước hay sặc thì xin soi nuốt sớm, đừng chờ.
 - [[Xơ cứng củ, sinh hoạt, da và học tập]]: bé giật gập người thành chuỗi thì quay video và đi khám trong ngày; hỏi về học, ngủ, hành vi mỗi năm.
+- [[Trào ngược bàng quang niệu quản ở trẻ, uống nước và đi tiểu]]: chữa táo bón, đi tiểu mỗi 2–3 giờ; đã biết trào ngược mà sốt thì thử nước tiểu trong 48 giờ.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
