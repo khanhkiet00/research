@@ -88,6 +88,8 @@ Cả hai đều được, trộn cũng được. Tự bốc không thấy hóc n
 
 - Đậu phộng: [[Trẻ ăn đậu phộng và các loại hạt, khi nào và cách nào]]
 
+- Nước cơm, nước vo gạo: [[Nước vo gạo, nước cơm và lời đồn cho bé uống thay sữa]]
+
 ## Bài báo
 
 - [[Infant Feeding Guideline to Prevent Allergy (Vale 2026)]]
