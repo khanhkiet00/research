@@ -81,6 +81,8 @@ Hỏi nhau: "Bỏng thì làm gì đầu tiên?" Câu trả lời: **vòi nướ
 
 [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]] · [[Sơ cứu tại nhà]] · [[Trà nóng, canh nóng và thói quen ăn uống quá nóng]] · [[Phòng cháy trong nhà, rò gas và sạc xe điện]] · [[Trẻ té ngã trong nhà, cửa sổ, cầu thang và ban công]] · [[Trẻ nuốt pin cúc áo, nam châm và ngộ độc tại nhà]] · [[Tắm bé, dưỡng da và chăm bé hằng ngày]] · [[Trẻ làm việc nhà và tập tự lập]] · [[Pha sữa công thức, trữ sữa mẹ và vệ sinh bình]]
 
+- Con ở nhà một mình: [[Trẻ ở nhà một mình và tự lo bữa ăn]]
+
 ## Bài báo
 
 - [[Preventing Scalds at Home Review (Zou 2015)]]

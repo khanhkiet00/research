@@ -221,4 +221,5 @@ tags: [chu-de]
 - [[Tuổi teen, ngoại hình và so sánh cơ thể trên mạng]]: thôi bình phẩm cân nặng ở nhà, dọn lại thứ con xem trên mạng
 - [[Phòng bỏng cho trẻ và an toàn trong bếp]]: đồ nóng xa mép bàn, vùng cấm quanh bếp, xả nước mát 20 phút
 - [[Chuẩn bị cho con vào lớp 1, ăn ngủ và vận động]]: lo ngủ đủ, tự lo việc nhỏ và quen trường trước khi lo chữ
+- [[Trẻ ở nhà một mình và tự lo bữa ăn]]: nhìn vào việc con làm được, tập dần từ 10 phút, không khóa nhốt
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

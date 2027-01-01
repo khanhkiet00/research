@@ -56,6 +56,8 @@ Trẻ mỗi em một khác, nên nhìn con bạn chứ đừng chỉ nhìn tuổ
 - Lịch học dày: [[Trẻ học thêm nhiều, bài tập về nhà và thời gian chơi]]
 - An toàn trong nhà: [[Trẻ nuốt pin cúc áo, nam châm và ngộ độc tại nhà]]
 
+- Ở nhà một mình, tự lo bữa: [[Trẻ ở nhà một mình và tự lo bữa ăn]]
+
 ## Bài báo
 
 - [[Chores and Children Thinking Skills (Tepper 2022)]]
