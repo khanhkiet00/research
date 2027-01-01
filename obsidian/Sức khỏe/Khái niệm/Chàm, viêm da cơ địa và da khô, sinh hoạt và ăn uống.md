@@ -62,6 +62,8 @@ Hay gặp ở người lớn tuổi, phòng máy lạnh, tắm nước nóng lâ
 
 - Riêng cho trẻ em, từng bước tắm và bôi: [[Trẻ bị chàm, tắm và dưỡng ẩm mỗi ngày]]
 
+- **Chọn nước giặt, nước xả** xem [[Nước xả vải, xà phòng giặt và da nhạy cảm]]
+
 ## Bài báo
 
 - [[Steroid Cream Safety in Eczema (Axon 2021)]]

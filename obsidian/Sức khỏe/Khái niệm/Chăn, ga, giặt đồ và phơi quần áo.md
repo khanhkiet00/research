@@ -85,6 +85,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **An toàn với máy giặt, máy sấy** xem [[Máy giặt, máy sấy và an toàn khi giặt đồ]]
 
+- **Nước xả vải và da hay ngứa** xem [[Nước xả vải, xà phòng giặt và da nhạy cảm]]
+
 ## Bài báo
 
 - [[Dust Mite Control Guideline (Portnoy 2013)]]
