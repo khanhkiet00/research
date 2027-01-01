@@ -91,6 +91,8 @@ Bảng chọn cách, phần tập luyện và bao cao su là lời khuyên chung
 - **Tránh thai** nội tiết có thể đỡ [[Đau bụng kinh và tập theo chu kỳ]]
 - **Ngưng tránh thai** thì xem [[Chuẩn bị có con và hiếm muộn, ăn uống và vận động]]
 
+- **Chắc chắn không sinh thêm** thì xem [[Triệt sản nam và nữ, hồi phục và tập lại]]
+
 ## Bài báo
 
 - [[Contraceptive Failure in 43 Countries (Polis 2016)]]
