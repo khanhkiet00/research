@@ -12,7 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Phồng rộp, tím móng chân khi chạy và đi bộ đường dài, chọn vớ và giày
 2. Buồn nôn, đau bụng, đi ngoài khi chạy dài và cách tập ruột quen ăn uống
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Tập nhiều mà ăn thiếu (RED-S), mất kinh, mệt mỏi, gãy mệt và cách ăn đủ
+4. Đệm mỡ gót mỏng, đau giữa gót khi đi sàn cứng, chọn dép và miếng lót
+5. Giày chạy đế dày, đế carbon, khi nào nên thay và có đáng tiền không
+6. Nếp màng trong gối (plica), gối lục cục, nhói khi ngồi lâu và cách tập
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
