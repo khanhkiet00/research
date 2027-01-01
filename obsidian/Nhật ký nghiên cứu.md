@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đi tàu, ra đảo và say sóng
-2. Trẻ sợ cắt tóc, gội đầu và cắt móng tay
-3. Cua đồng, rạm và canh cua, ăn sao cho lành
-4. Dép lê, dép xỏ ngón và mang dép trong nhà
-5. Trẻ say mê một thứ, khủng long, tàu xe và hỏi mãi một chuyện
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ sợ cắt tóc, gội đầu và cắt móng tay
+2. Cua đồng, rạm và canh cua, ăn sao cho lành
+3. Dép lê, dép xỏ ngón và mang dép trong nhà
+4. Trẻ say mê một thứ, khủng long, tàu xe và hỏi mãi một chuyện
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1265,3 +1264,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Khăn ướt, khăn giấy, giấy vệ sinh và da nhạy cảm]] (13 bài báo mới)
 - 01/01/2027: [[Tăm xỉa răng, chỉ nha khoa và kẽ răng hay giắt đồ ăn]] (11 bài báo mới)
 - 01/01/2027: [[Viên ngậm, kẹo the và xịt họng khi rát cổ]] (12 bài báo mới)
+- 01/01/2027: [[Đi tàu, ra đảo và say sóng]] (10 bài báo mới)

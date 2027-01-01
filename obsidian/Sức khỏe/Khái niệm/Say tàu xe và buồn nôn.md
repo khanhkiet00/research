@@ -75,6 +75,8 @@ Nghỉ mỗi 15 đến 20 phút, ngồi xa màn hình, bật đèn phòng, giả
 
 [[Đi du lịch khỏe]] · [[Chóng mặt và tụt huyết áp khi đứng dậy]] · [[Ù tai và bệnh tai trong]] · [[Đau đầu và đau nửa đầu]] · [[Nghệ, gừng, tỏi]] · [[Sức khỏe cho tài xế và shipper]] · [[Sức khỏe cho người chơi game và thể thao điện tử]] · [[Thư giãn và tập thở]] · [[Mất nước và bù nước]] · [[Ăn uống khi mang thai]]
 
+- Đi tàu biển, cano và áo phao: [[Đi tàu, ra đảo và say sóng]]
+
 ## Bài báo
 
 - [[Motion Sickness Overview (Leung 2019)]]

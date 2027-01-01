@@ -278,4 +278,5 @@ tags: [chu-de]
 - [[Khăn ướt, khăn giấy, giấy vệ sinh và da nhạy cảm]]: nước rồi thấm khô là đủ; ngứa dai thì bỏ khăn ướt trước
 - [[Tăm xỉa răng, chỉ nha khoa và kẽ răng hay giắt đồ ăn]]: giắt hoài một chỗ thì đi nha sĩ; lỡ nuốt tăm thì tới viện ngay
 - [[Viên ngậm, kẹo the và xịt họng khi rát cổ]]: đỡ rát một lúc, không khỏi nhanh hơn; không cho trẻ dưới 6 tuổi
+- [[Đi tàu, ra đảo và say sóng]]: ngồi giữa hoặc phía sau, uống thuốc trước, mặc áo phao từ lúc rời bến
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
