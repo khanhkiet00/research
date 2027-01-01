@@ -22,7 +22,7 @@ Thuộc [[Chủ đề - Vận động]]
 | **Giày làm riêng ngừa loét?** | Giảm khoảng một nửa, bớt dần theo thời gian | Vừa |
 | **Đo nhiệt độ chân?** | Ít loét lại hơn **35–50%** khi chịu nghỉ lúc có chỗ nóng | Thấp đến vừa |
 | **Loét rồi có tập được?** | **Tập khi ngồi** đi kèm lành nhiều hơn | Thấp đến vừa |
-| **Ăn uống?** | Nhiều người thiếu đạm, kẽm, xơ. Uống thêm viên chưa chắc giúp lành | Thấp |
+| **Ăn uống?** | Nhiều người bị loét ăn thiếu đạm, kẽm, chất xơ | Thấp |
 | **Ở Việt Nam?** | Chợ Rẫy: gần **30%** loét lại sau 2 năm. Hai phần ba đi chân đất | Vừa |
 
 **Chưa tìm thấy** thử nghiệm về giày hay đo nhiệt độ chân ở Việt Nam.
