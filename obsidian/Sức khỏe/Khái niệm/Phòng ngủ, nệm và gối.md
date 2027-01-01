@@ -58,6 +58,8 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 - **Phòng ngủ, nệm và gối** liên quan [[Đau cổ vai gáy và đau lưng khi ngồi nhiều|đau cổ, đau lưng]]
 - **Phòng ngủ, nệm và gối** đi cùng [[Ánh sáng màn hình]]
 
+- Gối ôm và gối kẹp chân: [[Gối ôm, kê gối và nằm nghiêng khi ngủ]]
+
 ## Bài báo
 
 - [[Bedroom Air, Heat, Noise and Sleep (Basner 2023)]]

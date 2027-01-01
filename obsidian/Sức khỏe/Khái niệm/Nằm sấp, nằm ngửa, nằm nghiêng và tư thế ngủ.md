@@ -70,6 +70,8 @@ Chỉnh độ cao gối, một nửa người đau cổ thấy đỡ. Nghiên c�
 - [[Ngủ khi có con nhỏ và ngủ chung giường]]
 - [[Tê tay và hội chứng ống cổ tay]]
 
+- Kê gối, gối ôm khi nằm nghiêng: [[Gối ôm, kê gối và nằm nghiêng khi ngủ]]
+
 ## Bài báo
 
 - [[Waking More on the Back (Rayward 2024)]]
