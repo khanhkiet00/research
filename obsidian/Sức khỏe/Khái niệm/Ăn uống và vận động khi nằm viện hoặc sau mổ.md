@@ -86,6 +86,8 @@ Mang dép chống trượt, dọn dây truyền dịch, bật đèn khi đi vệ
 
 - **Người lớn tuổi lú lẫn sau mổ**: xem [[Mê sảng sau mổ ở người lớn tuổi, người nhà giúp gì]]
 
+- **Sau khi nằm hồi sức** xem [[Sau nằm hồi sức (ICU), yếu cơ, ăn uống và tập lại]]
+
 ## Bài báo
 
 - [[Nutrition Support for Hospital Patients (Gomes 2019)]]

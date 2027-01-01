@@ -90,6 +90,8 @@ Bảng theo buổi, cách nói chuyện và phần về nhà là lời khuyên c
 - **Mê sảng** làm tăng nguy cơ té, xem [[Thăng bằng và ngừa té ngã]]
 - **Mê sảng** do ngưng rượu, xem [[Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới]]
 
+- **Sau khi nằm hồi sức** xem [[Sau nằm hồi sức (ICU), yếu cơ, ăn uống và tập lại]]
+
 ## Bài báo
 
 - [[Multi-Part Prevention Before Planned Surgery (Yang Xu 2026)]]

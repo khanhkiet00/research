@@ -445,4 +445,5 @@ tags: [chu-de]
 - [[Hội chứng Guillain-Barré, tập lại sau liệt]]: yếu hai chân tăng dần thì đi cấp cứu, tập lại chậm và dừng trước khi kiệt sức
 - [[Xơ cứng teo cơ (ALS), ăn uống, thở và tập nhẹ]]: tập 5 buổi mỗi tuần không hơn 2 buổi, giữ cân và theo dõi hơi thở sớm.
 - [[Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống]]: đạp xe nhẹ và tập thở hợp hơn nhảy, đề phòng tăng cân rồi sụt cân.
+- [[Sau nằm hồi sức (ICU), yếu cơ, ăn uống và tập lại]]: mau no nên ăn 5-6 bữa nhỏ nhiều đạm, tập tăng từng chút.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
