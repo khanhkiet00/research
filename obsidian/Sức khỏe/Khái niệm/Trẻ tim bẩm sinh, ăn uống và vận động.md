@@ -96,6 +96,8 @@ Trẻ lớn: ăn như cả nhà, đủ đạm, bớt mặn. Con đã mổ tốt 
 
 - **Trẻ có hội chứng Noonan:** xem [[Hội chứng Noonan, ăn uống, lớn lên và vận động]]
 
+- **Chỉ có một thất, đã mổ Fontan:** xem [[Sống với trái tim một thất sau mổ Fontan, tập và ăn uống]]
+
 ## Bài báo
 
 - [[Sport for Children With Heart Defects (Dold 2023)]]

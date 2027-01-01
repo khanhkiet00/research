@@ -475,4 +475,5 @@ tags: [chu-de]
 - [[Bệnh Perthes và đau gối tuổi lớn, tập và chơi thể thao]]: khập khiễng phải khám háng; đau dưới gối thì bớt nhảy và tăng lại từng bước.
 - [[Trượt chỏm xương đùi ở tuổi dậy thì, cân nặng và vận động lại]]: tuổi dậy thì đau gối kèm khập khiễng thì chụp háng; tập lại từng bước sau mổ.
 - [[Cứng đa khớp bẩm sinh, tập khớp, đi lại và tự chăm sóc]]: kéo giãn nhẹ, nẹp đúng giờ, lấy việc tự làm được làm mục tiêu.
+- [[Sống với trái tim một thất sau mổ Fontan, tập và ăn uống]]: tập chân nhẹ, thở ra khi gắng sức, khám đều dù thấy khỏe.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
