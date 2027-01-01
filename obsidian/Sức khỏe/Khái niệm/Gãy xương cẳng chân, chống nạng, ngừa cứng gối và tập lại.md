@@ -75,6 +75,8 @@ Phần lịch tập, sinh hoạt và ăn uống là lời khuyên chung. Mình c
 - **Liền xương** chậm khi hút thuốc, xem [[Bỏ thuốc lá]]
 - **Trẻ em** xem [[Trẻ gãy xương, bó bột, ăn uống và vận động khi lành]]
 
+- **Vỡ ngay trên gối** xem [[Vỡ xương bánh chè, nẹp gối và tập gập duỗi]]
+
 ## Bài báo
 
 - [[Who Gets Compartment Syndrome After Tibia Fracture (Shadgan 2014)]]
