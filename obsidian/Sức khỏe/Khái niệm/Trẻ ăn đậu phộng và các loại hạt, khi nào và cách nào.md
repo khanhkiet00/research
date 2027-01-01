@@ -22,7 +22,7 @@ Thuộc [[Chủ đề - Ăn uống]]
 | Ai hay hóc hạt? | Trẻ dưới 3 tuổi, nhất là 1 đến 2 tuổi | Vừa, loạt ca bệnh |
 | Ăn hạt có thông minh hơn? | Chưa chắc | Thấp |
 
-**Chưa tìm thấy** thử nghiệm ăn đậu phộng sớm ở trẻ Việt Nam. Dị ứng đậu phộng ở châu Á có vẻ ít hơn phương Tây, nên lợi ích thật có thể nhỏ hơn.
+**Chưa tìm thấy** thử nghiệm ăn đậu phộng sớm ở trẻ Việt Nam. Các thử nghiệm chính đều ở Anh, nên chưa rõ lợi ích ở Việt Nam lớn tới đâu.
 
 ## Bắt đầu thế nào
 

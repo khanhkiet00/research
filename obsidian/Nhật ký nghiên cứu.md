@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ tập chạy, chơi rượt đuổi và chạy bộ cùng cha mẹ
 2. Trẻ đeo kính, chịu đeo và chơi thể thao khi đeo kính
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ ngậm cơm, ăn lâu và bữa ăn kéo dài
+4. Trẻ trồng cây, làm vườn và chơi với đất
+5. Chấy rận, tóc và chăm da đầu cho trẻ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
