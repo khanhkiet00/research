@@ -87,6 +87,8 @@ Hỏi bác sĩ về vắc xin cúm và phế cầu, và loại vắc xin sống 
 
 - **Trẻ bị loạn dưỡng cơ, teo cơ tủy** xem [[Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống]]
 
+- **Mệt khi gắng sức do bệnh ty thể:** xem [[Bệnh ty thể, ăn uống, nghỉ ngơi và tập vừa sức]]
+
 ## Bài báo
 
 - [[Exercise Safety in Multiple Sclerosis (Learmonth 2023)]]
