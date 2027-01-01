@@ -61,6 +61,8 @@ CPAP cần làm quen vài tuần. Chỉnh mặt nạ cho vừa quan trọng hơn
 
 - Riêng cho trẻ em: [[Trẻ ngủ ngáy, thở miệng và amidan to]]
 
+- **Mới dùng máy CPAP** xem [[Máy thở CPAP khi ngủ, tập quen và giữ sạch]]
+
 ## Bài báo
 
 - [[Sleep Apnea Treatments Umbrella Review (Figard 2025)]]
