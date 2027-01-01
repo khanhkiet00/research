@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Say độ cao khi leo núi, lịch lên dốc, ăn và uống
-2. Mất mùi, mất vị, tập ngửi lại và ăn cho ngon
-3. Giãn tĩnh mạch tinh, tập tạ và chuyện có con
-4. Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Mất mùi, mất vị, tập ngửi lại và ăn cho ngon
+2. Giãn tĩnh mạch tinh, tập tạ và chuyện có con
+3. Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1460,3 +1459,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Sốt tuyến bạch cầu, nghỉ ngơi và ngày chơi thể thao lại]] (13 bài báo mới)
 - 01/01/2027: [[Mê sảng sau mổ ở người lớn tuổi, người nhà giúp gì]] (28 bài báo mới)
 - 01/01/2027: [[Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm]] (23 bài báo mới)
+- 01/01/2027: [[Say độ cao khi leo núi, lịch lên dốc, ăn và uống]] (15 bài báo mới)

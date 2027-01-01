@@ -81,6 +81,8 @@ Bệnh tim, từng nhồi máu, khó thở khi gắng sức, huyết áp chưa �
 
 - Đi cùng con: [[Trẻ đi bộ đường dài, leo núi và cắm trại cùng cha mẹ]]
 
+- **Say độ cao**, lịch lên dốc và ăn uống: xem [[Say độ cao khi leo núi, lịch lên dốc, ăn và uống]]
+
 ## Bài báo
 
 - [[Hiking Falls in the Alps (Faulhaber 2017)]]
