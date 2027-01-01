@@ -79,6 +79,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - [[Chàm, viêm da cơ địa và da khô, sinh hoạt và ăn uống]]
 - [[An toàn sức khỏe mùa mưa, ngập lụt và bão]]
 
+- **Dùng chung khăn** xem [[Khăn tắm, khăn mặt và dùng chung khăn]]
+
 ## Bài báo
 
 - [[Dust Mite Control Guideline (Portnoy 2013)]]
