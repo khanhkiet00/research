@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Mất điện, máy phát điện và đêm nóng không quạt
-2. Ngâm đậu, ngâm hạt qua đêm và chuyện kháng dinh dưỡng
-3. Gọi điện, gọi video cho người thân ở xa
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Ngâm đậu, ngâm hạt qua đêm và chuyện kháng dinh dưỡng
+2. Gọi điện, gọi video cho người thân ở xa
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1274,3 +1273,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Đồ khô bị mốc, độc tố nấm và cất gạo, hạt, gia vị]] (11 bài báo mới)
 - 01/01/2027: [[Thang cuốn, thang máy và cửa tự động, đi sao cho an toàn]] (11 bài báo mới)
 - 01/01/2027: [[Gối ôm, kê gối và nằm nghiêng khi ngủ]] (8 bài báo mới)
+- 01/01/2027: [[Mất điện, máy phát điện và đêm nóng không quạt]] (17 bài báo mới)

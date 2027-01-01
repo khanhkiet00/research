@@ -64,6 +64,8 @@ Thường do **khô, gió thổi thẳng, quá lạnh hoặc phòng bí**. Tăng
 - **Tắm trước ngủ** xem [[Tắm đêm, gội đầu và thói quen tắm rửa]]
 - **Người già** xem [[Chăm sóc người già ở nhà]]
 
+- Khi cúp điện: [[Mất điện, máy phát điện và đêm nóng không quạt]]
+
 ## Bài báo
 
 - [[Bedroom Temperature and Older Sleepers (Baniassadi 2023)]]

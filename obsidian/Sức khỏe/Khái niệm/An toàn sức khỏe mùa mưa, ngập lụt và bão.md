@@ -69,6 +69,8 @@ Tập trong nhà với dây, trọng lượng cơ thể, leo cầu thang. Đư�
 
 - Động đất, sóng thần: [[Động đất, sóng thần và dạy con biết cách núp]]
 
+- Mất điện và máy phát: [[Mất điện, máy phát điện và đêm nóng không quạt]]
+
 ## Bài báo
 
 - [[Health After the Hanoi Flood (Bich 2011)]]
