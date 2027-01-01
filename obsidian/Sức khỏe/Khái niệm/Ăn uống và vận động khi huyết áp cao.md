@@ -48,6 +48,8 @@ Ngồi nghỉ 5 phút, tay ngang tim, không uống cà phê và không tập tr
 
 - Riêng cho trẻ em: [[Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động]]
 
+- **Uống ba thuốc vẫn cao, hoặc cao từ trẻ:** xem [[Cường aldosterone, ăn nhạt, kali và vận động]]
+
 ## Bài báo
 
 - [[Exercise Training and Blood Pressure (Cornelissen 2013)]]
