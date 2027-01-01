@@ -54,6 +54,8 @@ Phần lớn đỡ nhiều trong vài tuần. Đau chưa đỡ sau 4–6 tuần 
 - **Bê đồ nặng và đau lưng cấp** dùng [[Kỹ thuật các động tác gym|kỹ thuật hip hinge]]
 - **Bê đồ nặng và đau lưng cấp** khác với [[Bong gân và căng cơ]]
 
+- Hành lý khi đi xa: [[Kéo vali, xách hành lý nặng khi đi xa]]
+
 ## Bài báo
 
 - [[Lifting Techniques Commentary (Washmuth 2022)]]

@@ -287,4 +287,5 @@ tags: [chu-de]
 - [[Mất điện, máy phát điện và đêm nóng không quạt]]: máy phát để ngoài trời, xa nhà; nóng thì làm ướt da; tủ lạnh quá 4 giờ bỏ thịt cá
 - [[Gọi điện, gọi video cho người thân ở xa]]: gọi đều và lắng nghe hơn gọi lâu; hẹn một việc vui cho cuộc sau
 - [[Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà]]: không đứng ghế xoay, ghế nhựa; rốn nằm giữa hai thành thang; khoan đục thì đeo kính
+- [[Kéo vali, xách hành lý nặng khi đi xa]]: chia hai túi vừa; nhấc từ sàn lên kệ cao là lúc nặng lưng nhất
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

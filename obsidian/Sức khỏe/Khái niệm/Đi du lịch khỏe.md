@@ -66,6 +66,8 @@ Cơ thể tự chỉnh khoảng **1 giờ mỗi ngày khi bay về đông**, 2 g
 - **Đi du lịch khỏe** cần giữ [[Ngủ đều]]
 - **Đi du lịch khỏe** liên quan [[Nghệ, gừng, tỏi|gừng]]
 
+- Vali, hành lý nặng: [[Kéo vali, xách hành lý nặng khi đi xa]]
+
 ## Bài báo
 
 - [[Motion Sickness Overview (Leung 2019)]]
