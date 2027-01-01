@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Gãy xương gót sau té cao, tập đứng và đi lại
 2. Giác mạc hình chóp, dụi mắt và đeo kính
 3. Sau sảy thai, nghỉ ngơi, ăn uống và vận động lại
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Ốm nghén, ăn uống và nghỉ ngơi trong ba tháng đầu
+5. Đau tinh hoàn, khi nào cấp cứu, đồ lót và vận động
+6. Co thắt tâm vị, nuốt nghẹn, ăn uống và tư thế ngủ
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
