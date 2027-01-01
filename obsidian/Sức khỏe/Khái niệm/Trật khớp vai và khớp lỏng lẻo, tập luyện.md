@@ -67,6 +67,8 @@ Thời gian tùy từng người, theo bác sĩ hoặc chuyên viên vật lý t
 
 - **Khớp lỏng toàn thân** xem [[Khớp lỏng lẻo toàn thân (Ehlers-Danlos), tập và sinh hoạt]]
 
+- **Phim ghi rách sụn viền** xem [[Rách sụn viền vai, ném bóng, tập tạ và tập vai sau chấn thương]]
+
 ## Bài báo
 
 - [[Risk Factors for Shoulder Redislocation (Olds 2015)]]

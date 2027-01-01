@@ -517,4 +517,5 @@ tags: [chu-de]
 - [[Đau gân đùi sau ngay xương ngồi, ngồi lâu đau mông và tập chậm]]: đau đúng xương ngồi thì bớt ngồi ghế cứng, bớt kéo giãn, tập gồng tĩnh rồi nâng hạ chậm.
 - [[Căng cơ khép háng khi đá bóng, bài tập phòng ngừa và trở lại sân]]: hết đau hẳn rồi mới về sân; bài Copenhagen vài phút mỗi buổi giúp bớt đau háng.
 - [[Căng rách cơ bắp chân khi chạy, chườm, đi lại và tập nhón gót]]: đau như bị đá vào bắp chân thì dừng, chườm lạnh, băng ép, chưa bóp chưa giãn; sưng một bên không rõ lý do thì đi siêu âm.
+- [[Rách sụn viền vai, ném bóng, tập tạ và tập vai sau chấn thương]]: phim ghi rách chưa có nghĩa phải mổ; tập bả vai và đổi bài vài tháng trước, trừ khi vai trật, lỏng.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
