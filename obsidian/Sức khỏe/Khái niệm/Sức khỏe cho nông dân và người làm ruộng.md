@@ -77,6 +77,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 
 - **Sốt sau khi ở bụi cỏ:** xem [[Sốt mò khi đi rừng, làm vườn, nhận ra và phòng]]
 
+- **Mùa cúm gia cầm, gà vịt ốm chết:** xem [[Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]

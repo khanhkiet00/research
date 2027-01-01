@@ -84,6 +84,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - Cho trẻ em: [[Trẻ ăn cá, trứng và hải sản, bao nhiêu là vừa]]
 
+- **Mùa cúm gia cầm, gà vịt ốm chết:** xem [[Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn]]
+
 ## Bài báo
 
 - [[The Golden Egg (Rehault-Godbert 2019)]]

@@ -68,6 +68,8 @@ Hết sốt, ăn uống được, đi lại không mệt thì bắt đầu bằn
 - **Sốt xuất huyết và cúm mùa** phòng bằng [[Khám sức khỏe và tiêm ngừa cho người lớn|tiêm ngừa]]
 - **Sốt xuất huyết và cúm mùa** cần [[Uống thuốc an toàn]]
 
+- **Mùa cúm gia cầm, gà vịt ốm chết:** xem [[Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn]]
+
 ## Bài báo
 
 - [[Dengue Review for Emergency Clinicians (Pajor 2024)]]

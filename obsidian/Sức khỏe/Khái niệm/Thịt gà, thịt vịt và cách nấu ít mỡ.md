@@ -62,6 +62,8 @@ Mỗi bữa **một lòng bàn tay** (100–120 g chín). Đổi món: cá, đ�
 - **Tập gym** xem [[Ăn uống khi tập gym]]
 - **Gút** xem [[Gút và acid uric]]
 
+- **Mùa cúm gia cầm, gà vịt ốm chết:** xem [[Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn]]
+
 ## Bài báo
 
 - [[White Meat and Mortality (Lupoli 2021)]]
