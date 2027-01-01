@@ -412,4 +412,5 @@ tags: [chu-de]
 - [[Trào ngược bàng quang niệu quản ở trẻ, uống nước và đi tiểu]]: chữa táo bón, đi tiểu mỗi 2–3 giờ; đã biết trào ngược mà sốt thì thử nước tiểu trong 48 giờ.
 - [[Tăng sản thượng thận bẩm sinh, uống thuốc, ăn mặn và vận động]]: có phiếu dặn ngày ốm, nôn không giữ được thuốc là cấp cứu; trẻ thể mất muối không theo lời khuyên ăn nhạt chung.
 - [[Không có hậu môn bẩm sinh, đi cầu và lớn lên sau mổ]]: són vì táo bón và són vì cơ yếu cần cách ăn ngược nhau; đi cầu theo giờ, không tự mua thuốc làm mềm phân.
+- [[Hội chứng X dễ gãy, học tập, sinh hoạt và vận động]]: lịch bằng hình, lời ngắn, xem sách tranh mỗi tối; cả nhà nên được tư vấn di truyền.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

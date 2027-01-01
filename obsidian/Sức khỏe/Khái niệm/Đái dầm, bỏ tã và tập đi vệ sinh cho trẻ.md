@@ -78,6 +78,8 @@ Bế bé đi tiểu lúc nửa đêm giúp nệm khô, nhưng không dạy bé t
 
 - **Trẻ bị trào ngược bàng quang niệu quản:** xem [[Trào ngược bàng quang niệu quản ở trẻ, uống nước và đi tiểu]]
 
+- **Hội chứng X dễ gãy:** xem [[Hội chứng X dễ gãy, học tập, sinh hoạt và vận động]]
+
 ## Bài báo
 
 - [[Alarm or Desmopressin for Bedwetting (Peng 2018)]]

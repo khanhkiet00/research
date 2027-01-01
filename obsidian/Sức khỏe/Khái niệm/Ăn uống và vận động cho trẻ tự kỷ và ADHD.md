@@ -79,6 +79,8 @@ Tập buổi sáng 20–30 phút, đặt chuông nhắc ăn, chuẩn bị đồ 
 
 - **Khó tập trung kèm nhiều đốm màu cà phê sữa trên da:** xem [[U xơ thần kinh, vận động, da và học tập]]
 
+- **Hội chứng X dễ gãy:** xem [[Hội chứng X dễ gãy, học tập, sinh hoạt và vận động]]
+
 ## Bài báo
 
 - [[Exercise and Self-Control in ADHD (Liu 2025)]]
