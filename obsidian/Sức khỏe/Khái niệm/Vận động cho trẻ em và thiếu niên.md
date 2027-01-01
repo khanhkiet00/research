@@ -64,6 +64,8 @@ Nên thử nhiều môn thay vì tập một môn quanh năm quá sớm. Mỗi t
 
 - Sân chơi và leo trèo: [[Sân chơi, cầu trượt và cho trẻ leo trèo mạo hiểm vừa sức]]
 
+- Đi bộ, đạp xe tới trường: [[Trẻ đi bộ, đạp xe tới trường mỗi ngày]]
+
 ## Bài báo
 
 - [[WHO Activity Guideline for Children (Chaput 2020)]]

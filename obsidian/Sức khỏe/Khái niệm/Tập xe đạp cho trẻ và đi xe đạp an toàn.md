@@ -53,6 +53,8 @@ Mỗi lần 10–20 phút. Trẻ sợ thì nghỉ, hôm khác tập tiếp.
 - Xe đạp điện: [[Xe đạp điện và đạp xe đi làm, có tính là vận động không]]
 - Đi chơi cùng nhau: [[Tập thể dục cùng con và trò chơi vận động trong nhà]]
 
+- Đạp xe tới trường: [[Trẻ đi bộ, đạp xe tới trường mỗi ngày]]
+
 ## Bài báo
 
 - [[Balance Bike Versus Training Wheels Course (Merce 2025)]]

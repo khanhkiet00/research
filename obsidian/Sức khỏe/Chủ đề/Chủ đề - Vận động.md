@@ -376,4 +376,5 @@ tags: [chu-de]
 - [[Tuổi teen muốn có cơ, tập gym, whey và creatine]]: 3 buổi mỗi tuần, ăn đủ, ngủ đủ, chưa cần creatine
 - [[Sân chơi, cầu trượt và cho trẻ leo trèo mạo hiểm vừa sức]]: cho con thử hơi khó, không bế con trượt cầu trượt
 - [[Tuổi teen tập chạy bộ, sức bền và phòng chấn thương]]: chạy chậm, tăng từ từ, ăn và ngủ đủ
+- [[Trẻ đi bộ, đạp xe tới trường mỗi ngày]]: thêm khoảng chục phút vận động mỗi ngày, chọn đường an toàn
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
