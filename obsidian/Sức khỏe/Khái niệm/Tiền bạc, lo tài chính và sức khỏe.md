@@ -66,6 +66,8 @@ Buồn, mất ngủ, chán ăn hoặc không muốn làm gì **quá 2 tuần**. 
 
 - **Vé số, cá độ, cờ bạc** xem [[Vé số, cá cược và lúc nào là quá đà]]
 
+- **Bảo hiểm y tế và viện phí** xem [[Bảo hiểm y tế, chi phí khám và cách đỡ tốn]]
+
 ## Bài báo
 
 - [[Financial Stress and Depression (Guan 2022)]]

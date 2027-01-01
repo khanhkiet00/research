@@ -345,4 +345,5 @@ tags: [chu-de]
 - [[Truyền máu, khi nào cần và chuẩn bị ra sao]]: không phải thuốc bổ; kiểm tên và nhóm máu cùng điều dưỡng; rét run, khó thở là bấm chuông.
 - [[Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe]]: ghi ba dòng vào điện thoại rồi đưa bác sĩ xem, nói điều ngại nhất ở phút đầu.
 - [[Paracetamol, uống bao nhiêu là an toàn và quá liều]]: mỗi lúc chỉ một loại có paracetamol; lỡ quá liều thì đi viện ngay dù thấy khỏe.
+- [[Bảo hiểm y tế, chi phí khám và cách đỡ tốn]]: giữ thẻ liên tục, khám gần nhà trước, hỏi cái nào cần làm hôm nay và có thuốc generic không.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

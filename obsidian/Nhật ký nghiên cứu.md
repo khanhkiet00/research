@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bảo hiểm y tế, chi phí khám và cách đỡ tốn
-2. Khám từ xa, khi nào đủ và khi nào phải gặp bác sĩ
-3. Răng giả, giữ sạch và ăn uống
-4. Uống viên sắt sao cho đỡ khó chịu bụng
-5. Khuyết tật vận động, tập luyện và sinh hoạt hằng ngày
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Khám từ xa, khi nào đủ và khi nào phải gặp bác sĩ
+2. Răng giả, giữ sạch và ăn uống
+3. Uống viên sắt sao cho đỡ khó chịu bụng
+4. Khuyết tật vận động, tập luyện và sinh hoạt hằng ngày
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1352,3 +1351,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe]] (10 bài báo mới)
 - 01/01/2027: [[Paracetamol, uống bao nhiêu là an toàn và quá liều]] (10 bài báo mới)
 - 01/01/2027: [[Thuốc ngủ, dùng ngắn ngày và cách giảm dần]] (15 bài báo mới)
+- 01/01/2027: [[Bảo hiểm y tế, chi phí khám và cách đỡ tốn]] (13 bài báo mới)
