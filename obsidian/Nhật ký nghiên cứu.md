@@ -13,7 +13,9 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Bé méo đầu, dính khớp sọ, nằm sấp chơi và tư thế ngủ
 2. Chỉ có một quả thận, uống nước, ăn uống và vận động
 3. Không có hậu môn bẩm sinh, đi cầu và lớn lên sau mổ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Hội chứng Noonan, ăn uống, lớn lên và vận động
+5. Hội chứng Williams, ăn uống, học tập và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
