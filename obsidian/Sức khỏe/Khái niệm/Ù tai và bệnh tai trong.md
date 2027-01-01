@@ -73,6 +73,8 @@ Hơi chóng mặt lúc tập là bình thường, nên dịu lại trong khoản
 
 - **Điếc đột ngột** xem [[Điếc đột ngột, chữa sớm và giữ tai còn lại]]
 
+- **Bệnh Ménière** xem kỹ hơn ở [[Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt]]
+
 ## Bài báo
 
 - [[Chronic Tinnitus Guideline (Mazurek 2022)]]

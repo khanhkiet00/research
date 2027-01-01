@@ -79,6 +79,8 @@ Mỗi ngày **10–20 phút**, chia hai lần. Dễ rồi thì nhanh hơn chút.
 - Tai: [[Ù tai và bệnh tai trong]], [[Say tàu xe và buồn nôn]]
 - Cấp cứu: [[Đột quỵ và nhồi máu cơ tim]]
 
+- **Chóng mặt từng cơn kèm ù tai** xem [[Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt]]
+
 ## Bài báo
 
 - [[Two Home Exercises for Positional Vertigo (Hanapi 2026)]]

@@ -402,4 +402,5 @@ tags: [chu-de]
 - [[Kiến ba khoang, sâu róm và phỏng rát da do côn trùng]]: kiến ba khoang không cắn, chỉ gây bỏng khi bị chà nát; thổi đi rồi rửa xà phòng, tắt bớt đèn gần cửa sổ.
 - [[Bệnh phong, nhận ra sớm, chăm tay chân và sống bình thường]]: mảng da đổi màu mà tê, bôi thuốc nấm không hết thì nên khám; bệnh chữa khỏi được, phát hiện muộn mới để lại tàn tật.
 - [[Hội chứng Cushing, cân nặng, cơ xương và tập lại]]: cơ và xương hồi chậm sau khi khỏi, cẩn thận corticoid giấu trong thuốc "thảo dược".
+- [[Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt]]: ăn nhạt chưa được chứng minh ngăn cơn, an toàn khi lên cơn và ngủ đều quan trọng hơn.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
