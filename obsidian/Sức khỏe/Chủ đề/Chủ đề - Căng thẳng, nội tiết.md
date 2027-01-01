@@ -416,4 +416,5 @@ tags: [chu-de]
 - [[Hội chứng Rett và Angelman, ăn uống, ngủ và vận động]]: ăn an toàn, giờ ngủ đều, vận động từng lúc ngắn và chờ con trả lời bằng mắt.
 - [[Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà]]: không đốt than trong phòng; cả nhà cùng đau đầu thì ra ngoài ngay và đi viện.
 - [[Suy tuyến yên, sinh hoạt, ăn uống và vận động]]: không tự ngưng thuốc thay cortisol; có sẵn bản hướng dẫn ngày ốm.
+- [[U tủy thượng thận, ăn uống, vận động và cơn tăng huyết áp]]: đau đầu, tim nhanh, vã mồ hôi cùng lúc thì đo huyết áp và đi khám.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -59,6 +59,8 @@ Cơn lặp lại, lo cơn kế tiếp suốt cả tháng, hoặc bắt đầu n�
 - [[Cơn hoảng loạn, xử trí lúc lên cơn và cách bớt tái lại]] để ý [[Caffeine]]
 - [[Cơn hoảng loạn, xử trí lúc lên cơn và cách bớt tái lại]] đi cùng [[Lo lắng về bệnh và tra bệnh trên mạng]]
 
+- **Cơn kèm huyết áp vọt cao, đau đầu, vã mồ hôi:** xem [[U tủy thượng thận, ăn uống, vận động và cơn tăng huyết áp]]
+
 ## Bài báo
 
 - [[Panic Attacks in 25 Countries (de Jonge 2016)]]
