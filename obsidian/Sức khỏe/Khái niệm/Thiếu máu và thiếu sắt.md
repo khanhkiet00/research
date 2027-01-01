@@ -57,6 +57,8 @@ Người bị thalassemia có thể thừa sắt, nên không tự uống sắt.
 
 - **Khi nào mới cần truyền máu** xem [[Truyền máu, khi nào cần và chuẩn bị ra sao]]
 
+- **Uống viên sắt cho đỡ khó chịu** xem [[Uống viên sắt sao cho đỡ khó chịu bụng]]
+
 ## Bài báo
 
 - [[Iron Deficiency Expert Recommendations (Benson 2025)]]

@@ -485,6 +485,7 @@ tags: [chu-de]
 - [[Máy rửa chén, có đáng mua và dùng sao cho sạch]]: đỡ công và đỡ ướt tay khi chạy đầy mẻ; nhớ lau gioăng cửa và lưới lọc
 - [[Cà phê muối, bạc xỉu và cà phê nhiều sữa]]: bạc xỉu ít cà phê nhưng không nhẹ đường, nói rõ số muỗng sữa đặc khi gọi
 - [[Răng giả, giữ sạch và ăn uống]]: chà mỗi ngày, tháo khi ngủ, lỏng thì đi chỉnh, mỗi bữa một món đạm mềm.
+- [[Uống viên sắt sao cho đỡ khó chịu bụng]]: một viên mỗi ngày là đủ, khó chịu thì cách ngày, chỉ uống khi thử máu thấy thiếu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

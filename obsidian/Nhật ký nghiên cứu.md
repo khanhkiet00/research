@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Uống viên sắt sao cho đỡ khó chịu bụng
-2. Khuyết tật vận động, tập luyện và sinh hoạt hằng ngày
-3. Máy trợ thính và lãng tai ở người lớn tuổi
-4. Sinh thiết, vì sao làm và chuẩn bị ra sao
-5. Hồ sơ sức khỏe gia đình, ghi gì và cất ở đâu
-6. Bạt nhún, tập vui và tránh chấn thương
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Khuyết tật vận động, tập luyện và sinh hoạt hằng ngày
+2. Máy trợ thính và lãng tai ở người lớn tuổi
+3. Sinh thiết, vì sao làm và chuẩn bị ra sao
+4. Hồ sơ sức khỏe gia đình, ghi gì và cất ở đâu
+5. Bạt nhún, tập vui và tránh chấn thương
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1356,3 +1355,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Bảo hiểm y tế, chi phí khám và cách đỡ tốn]] (13 bài báo mới)
 - 01/01/2027: [[Khám từ xa, khi nào đủ và khi nào phải gặp bác sĩ]] (12 bài báo mới)
 - 01/01/2027: [[Răng giả, giữ sạch và ăn uống]] (15 bài báo mới)
+- 01/01/2027: [[Uống viên sắt sao cho đỡ khó chịu bụng]] (12 bài báo mới)
