@@ -11,9 +11,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Phù bạch huyết ở tay, chân, vận động và chăm da
-2. Chấn thương tủy sống, vận động và chăm mình khi ngồi xe lăn
+2. Mổ cận bằng laser, có nên làm và chăm mắt sau mổ
 3. Bạch biến, che nắng, ăn uống và tự tin
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Tiêm insulin tại nhà, ngừa hạ đường huyết khi ăn và khi tập
+5. Xạ trị, chăm da, ăn uống và giữ sức
+6. Máy thở CPAP khi ngủ, tập quen và giữ sạch
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
