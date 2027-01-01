@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ trồng cây, làm vườn và chơi với đất
 2. Chấy rận, tóc và chăm da đầu cho trẻ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ tự mặc quần áo, buộc dây giày và nếp buổi sáng
+4. Trẻ rửa tay, tự tắm và tập nếp vệ sinh
+5. Bữa phụ và món ăn vặt ở nhà cho trẻ, chọn gì
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
