@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Mở khí quản tại nhà, nói, ăn uống và vệ sinh
-2. Bệnh to đầu chi, khớp, giấc ngủ và vận động
-3. Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động
-4. Loạn trương lực cơ cổ (vẹo cổ), tập và sinh hoạt
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Bệnh to đầu chi, khớp, giấc ngủ và vận động
+2. Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động
+3. Loạn trương lực cơ cổ (vẹo cổ), tập và sinh hoạt
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1496,3 +1495,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Bệnh sarcoid, mệt mỏi, ăn uống và vận động]] (24 bài báo mới)
 - 01/01/2027: [[Hội chứng Sjögren, khô mắt khô miệng, ăn uống và mệt mỏi]] (25 bài báo mới)
 - 01/01/2027: [[Ngủ rũ, giấc ngủ, ăn uống và sinh hoạt an toàn]] (20 bài báo mới)
+- 01/01/2027: [[Mở khí quản tại nhà, nói, ăn uống và vệ sinh]] (21 bài báo mới)

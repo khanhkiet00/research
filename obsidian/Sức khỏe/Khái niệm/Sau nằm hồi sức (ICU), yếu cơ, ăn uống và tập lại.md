@@ -68,6 +68,8 @@ Bảng tập, cách chia bữa, lái xe và chia ca là lời khuyên chung. Mì
 - Phổi yếu → [[Phổi khỏe khi bị COPD và hậu COVID]]
 - Nằm nhiều → [[Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn]]
 
+- **Về nhà còn ống ở cổ** xem [[Mở khí quản tại nhà, nói, ăn uống và vệ sinh]]
+
 ## Bài báo
 
 - [[Physical Rehab in Critical Illness (Wang 2026)]]
