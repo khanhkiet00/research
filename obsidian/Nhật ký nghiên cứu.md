@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt
 2. Bệnh sarcoid, mệt mỏi, ăn uống và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Hội chứng Sjögren, khô mắt khô miệng, ăn uống và mệt mỏi
+4. Ngủ rũ, giấc ngủ, ăn uống và sinh hoạt an toàn
+5. Mở khí quản tại nhà, nói, ăn uống và vệ sinh
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
