@@ -58,6 +58,8 @@ Thử **2 tuần**, ghi giờ ngủ và tâm trạng, rồi giữ cách nào h�
 - **Dùng điện thoại và mạng xã hội** giảm được bằng [[Xây thói quen tốt]]
 - **Dùng điện thoại và mạng xã hội** liên quan [[Trầm cảm, lo âu và vận động]]
 
+- **Cuộc gọi lừa đảo, đòi mã và chuyển tiền** xem [[Lừa đảo qua điện thoại, giữ tiền và giữ bình tĩnh]]
+
 ## Bài báo
 
 - [[Less Social Media and Depression (May 2025)]]

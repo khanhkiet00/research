@@ -328,4 +328,5 @@ tags: [chu-de]
 - [[Vé số, cá cược và lúc nào là quá đà]]: chơi để gỡ, vay để chơi, giấu người nhà là dấu hiệu quá đà; suýt trúng không có nghĩa là sắp trúng.
 - [[Đi sông nước, áo phao và phòng đuối nước]]: mặc áo phao từ lúc bước xuống ghe, đò quá đông hay trời giông thì đợi; cứu người bằng sào, dây, phao, đừng nhảy theo.
 - [[Chỗ đông người, chen lấn và giữ an toàn]]: chật tới mức khó giơ tay lên mặt là phải rời đi; giữ chân đứng, tay co trước ngực, đi chéo dần ra rìa.
+- [[Lừa đảo qua điện thoại, giữ tiền và giữ bình tĩnh]]: gấp, bí mật, đòi tiền hay mã, dọa hoặc dụ: gặp một trong bốn là cúp máy, rồi tự gọi lại bằng số có sẵn.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
