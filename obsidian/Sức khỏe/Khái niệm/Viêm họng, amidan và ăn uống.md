@@ -75,6 +75,8 @@ Nghĩ tới **trào ngược, chảy mũi sau, không khí khô, khói thuốc, 
 
 - **Đau họng, sốt, mệt** quá một tuần: xem [[Sốt tuyến bạch cầu, nghỉ ngơi và ngày chơi thể thao lại]]
 
+- **Thấp tim sau viêm họng:** xem [[Thấp tim sau viêm họng, phòng và vận động]]
+
 ## Bài báo
 
 - [[Sore Throat Consensus in Malaysia (Abdullah 2024)]]

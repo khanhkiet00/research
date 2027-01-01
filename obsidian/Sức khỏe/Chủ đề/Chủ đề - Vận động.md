@@ -440,4 +440,5 @@ tags: [chu-de]
 - [[Ong đốt, sơ cứu và khi nào là cấp cứu]]: lấy ngòi ra ngay, chườm mát, nhiều vết hoặc khó thở thì gọi 115
 - [[Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động]]: phần lớn lành, giữ ấm cả người, bỏ thuốc lá, tập có vung tay
 - [[Sứa đốt khi tắm biển, sơ cứu và phòng]]: rửa nước biển, gỡ xúc tu, ngâm nước nóng, khó thở thì gọi 115
+- [[Thấp tim sau viêm họng, phòng và vận động]]: chữa viêm họng liên cầu cho đúng, tiêm phòng đúng hẹn, tập theo mức van tim
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

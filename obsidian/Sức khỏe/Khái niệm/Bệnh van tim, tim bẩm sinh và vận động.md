@@ -62,6 +62,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - Trẻ em: [[Trẻ tim bẩm sinh, ăn uống và vận động]]
 
+- **Thấp tim sau viêm họng:** xem [[Thấp tim sau viêm họng, phòng và vận động]]
+
 ## Bài báo
 
 - [[Valve Disease in Athletes (Petek 2021)]]
