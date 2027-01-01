@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Porphyria, ăn uống, nắng và sinh hoạt
-2. Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động
-3. U tủy thượng thận, ăn uống, vận động và cơn tăng huyết áp
-4. Viêm gan tự miễn và xơ gan mật nguyên phát, ăn uống và vận động
-5. Suy tủy xương, ăn uống an toàn và vận động nhẹ
-6. Homocystin niệu và cystinosis, ăn uống và sinh hoạt
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động
+2. U tủy thượng thận, ăn uống, vận động và cơn tăng huyết áp
+3. Viêm gan tự miễn và xơ gan mật nguyên phát, ăn uống và vận động
+4. Suy tủy xương, ăn uống an toàn và vận động nhẹ
+5. Homocystin niệu và cystinosis, ăn uống và sinh hoạt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1569,3 +1568,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Viêm thực quản tăng bạch cầu ái toan, ăn uống và nuốt dễ hơn]] (18 bài báo mới)
 - 02/01/2027: [[Suy tuyến yên, sinh hoạt, ăn uống và vận động]] (16 bài báo mới)
 - 02/01/2027: [[Đa hồng cầu, uống nước, vận động và ngừa cục máu đông]] (16 bài báo mới)
+- 02/01/2027: [[Porphyria, ăn uống, nắng và sinh hoạt]] (21 bài báo mới)

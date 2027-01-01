@@ -59,6 +59,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Gan nhiễm mỡ** cần giảm cân và vận động, xem [[Gan nhiễm mỡ]]
 - **Bớt rượu** xem [[Rượu bia]]
 
+- **Người tuyệt đối không nên nhịn ăn:** xem [[Porphyria, ăn uống, nắng và sinh hoạt]]
+
 ## Bài báo
 
 - [[Detox Teas for Weight Loss (Noor 2026)]]
