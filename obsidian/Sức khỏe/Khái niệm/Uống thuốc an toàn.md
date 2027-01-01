@@ -57,6 +57,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Uống thuốc an toàn** liên quan [[Đau đầu và đau nửa đầu]] và [[Đau khớp gối và thoái hóa khớp|đau khớp]]
 - **Uống thuốc an toàn** cần để ý khi dùng [[Vitamin tổng hợp và vitamin B12]] và [[Nghệ, gừng, tỏi]]
 
+- Thuốc cho con: [[Cho trẻ uống thuốc đúng liều và khi con không chịu uống]]
+
 ## Bài báo
 
 - [[Antibiotic Self-medication in Vietnam (Doan 2025)]]

@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cho trẻ uống thuốc đúng liều và khi con không chịu uống
-2. Trẻ ở nhà một mình lần đầu và chuẩn bị cho con
-3. Trẻ sợ cắt tóc, sợ khám răng và cách chuẩn bị
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ ở nhà một mình lần đầu và chuẩn bị cho con
+2. Trẻ sợ cắt tóc, sợ khám răng và cách chuẩn bị
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1238,3 +1237,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ nói tục, nói trống không và cách chỉnh nhẹ]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ cắn móng tay, giật tóc và những tật nhỏ]] (11 bài báo mới)
 - 01/01/2027: [[Đăng hình con lên mạng và giữ riêng tư cho con]] (7 bài báo mới)
+- 01/01/2027: [[Cho trẻ uống thuốc đúng liều và khi con không chịu uống]] (14 bài báo mới)
