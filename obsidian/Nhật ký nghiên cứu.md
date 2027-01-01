@@ -12,7 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bệnh Behçet, loét miệng, ăn uống và mệt mỏi
 2. Phenylketon niệu, ăn ít phenylalanin và sinh hoạt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Đái tháo nhạt, uống nước và sinh hoạt
+4. Vẹo cổ bẩm sinh ở bé, tập giãn và nằm sấp
+5. Suy giáp bẩm sinh ở trẻ, uống thuốc, ăn uống và lớn lên
+6. Bệnh Paget xương, vận động và giữ xương
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
