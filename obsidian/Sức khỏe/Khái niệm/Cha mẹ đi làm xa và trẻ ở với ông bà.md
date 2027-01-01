@@ -60,6 +60,8 @@ Trẻ có thể lạ, giận hoặc bám chặt. Cho con thời gian, chơi cùn
 - Điện thoại của con: [[Con có điện thoại riêng và dùng mạng xã hội]]
 - An toàn trong nhà: [[Trẻ té ngã trong nhà, cửa sổ, cầu thang và ban công]]
 
+- Con về gia đình mới: [[Trẻ được nhận nuôi, ăn ngủ và gắn bó với gia đình mới]]
+
 ## Bài báo
 
 - [[Health of Children Left Behind Pooled (Fellmeth 2018)]]
