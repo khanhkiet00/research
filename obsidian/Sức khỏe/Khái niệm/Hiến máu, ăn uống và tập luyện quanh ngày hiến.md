@@ -65,6 +65,8 @@ Một lần hiến có thể làm **dự trữ sắt giảm tới một nửa**.
 - **Ăn chay** xem [[Ăn chay đủ chất]]
 - **Xét nghiệm** xem [[Đọc kết quả xét nghiệm máu]]
 
+- **Hiến tạng, giác mạc và nói trước với nhà** xem [[Hiến tạng, hiến mô và nói trước với gia đình]]
+
 ## Bài báo
 
 - [[Blood Donation and Exercise Review (Johnson 2019)]]

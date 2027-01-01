@@ -335,4 +335,5 @@ tags: [chu-de]
 - [[Gây mê, gây tê và chuẩn bị trước ngày mổ]]: nhịn ăn 6 giờ, nước trong tới 2 giờ nếu bệnh viện cho phép; nói thật về thuốc, rượu, thuốc lá.
 - [[Tin đồn sức khỏe trong nhóm chat gia đình và cách kiểm lại]]: dừng một nhịp trước khi chuyển tiếp; với người nhà thì cảm ơn trước, đưa điều đúng sau.
 - [[Đau sau mổ, chăm vết mổ và những ngày đầu về nhà]]: đau phải giảm dần; tắm vòi sen sớm không thấy tăng nhiễm trùng với vết sạch; đỏ lan, mủ, sốt thì đi khám ngay.
+- [[Hiến tạng, hiến mô và nói trước với gia đình]]: hiến hay không là lựa chọn riêng; nói ý mình với ít nhất hai người nhà từ lúc còn khỏe.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
