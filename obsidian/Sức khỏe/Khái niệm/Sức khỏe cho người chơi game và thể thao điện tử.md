@@ -81,6 +81,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Điện thoại** xem [[Dùng điện thoại và mạng xã hội]]
 - **Nghỉ ngắn** xem [[Vận động ngắn trong ngày]]
 
+- **Kính thực tế ảo để tập và giảm đau** xem [[Kính thực tế ảo, tập luyện, giảm đau và chóng mặt]]
+
 ## Bài báo
 
 - [[Pain in Esports Players (Soffner 2026)]]

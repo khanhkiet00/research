@@ -10,9 +10,8 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Kính thực tế ảo, tập luyện, giảm đau và chóng mặt
-2. Hiến tạng, hiến mô và nói trước với gia đình
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Hiến tạng, hiến mô và nói trước với gia đình
+2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1336,3 +1335,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Gây mê, gây tê và chuẩn bị trước ngày mổ]] (22 bài báo mới)
 - 01/01/2027: [[Tin đồn sức khỏe trong nhóm chat gia đình và cách kiểm lại]] (15 bài báo mới)
 - 01/01/2027: [[Đau sau mổ, chăm vết mổ và những ngày đầu về nhà]] (18 bài báo mới)
+- 01/01/2027: [[Kính thực tế ảo, tập luyện, giảm đau và chóng mặt]] (18 bài báo mới)

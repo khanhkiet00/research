@@ -396,4 +396,5 @@ tags: [chu-de]
 - [[Mở nắp hũ, vặn chai và bàn tay yếu]]: tăng độ bám, ấn rồi xoay; bỗng mở không nổi thì nên kiểm tra sức cơ
 - [[Ở chung cư tầng cao, thang máy và chuyện vận động]]: thang bộ vài tầng, xuống sân mỗi ngày, biết lối thoát hiểm
 - [[Nạng, gậy, xe lăn và đi lại khi bị thương ở chân]]: chống bằng bàn tay, không tì nách; chỉnh đúng chiều cao và tập trước khi về
+- [[Kính thực tế ảo, tập luyện, giảm đau và chóng mặt]]: trò đấm, chém nhịp nhanh mệt như tập thật nhưng không bắt buộc phải có; bắt đầu 10 phút, dọn trống phòng.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
