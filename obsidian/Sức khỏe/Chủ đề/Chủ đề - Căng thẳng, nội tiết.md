@@ -252,4 +252,5 @@ tags: [chu-de]
 - [[Trẻ hay quên đồ và tập nhớ việc của mình]]: nhắc bằng hình nhìn thấy, trạm ở cửa, soạn từ tối.
 - [[Trẻ đi xe buýt, xe đưa đón tới trường an toàn]]: để ý lúc lên xuống xe, kiểm tra từng ghế sau chuyến, tập con bấm còi.
 - [[Trẻ hát, múa và chơi nhạc cùng cha mẹ ở nhà]]: hát dở vẫn được; bé vui hơn, trẻ hợp tác hơn chút, không làm con thông minh.
+- [[Trẻ nuôi thú cưng và tập chăm con vật]]: nuôi vì thương, người lớn chăm chính; nhà có bé dưới 5 tuổi tránh rùa, bò sát, gà vịt con.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

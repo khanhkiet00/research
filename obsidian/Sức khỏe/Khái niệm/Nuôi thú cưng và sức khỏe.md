@@ -63,6 +63,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Té ngã** xem [[Thăng bằng và ngừa té ngã]]
 - **Mang thai** xem [[Ăn uống khi mang thai]]
 
+- Việc theo tuổi cho con: [[Trẻ nuôi thú cưng và tập chăm con vật]]
+
 ## Bài báo
 
 - [[Pets, Activity and Mood (Martins 2023)]]
