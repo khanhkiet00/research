@@ -68,6 +68,8 @@ Cách gói bốn ngăn, giữ lạnh và giờ bảo quản xem [[Ăn uống cho
 
 - Hộp sữa và món phụ giữa buổi: [[Sữa học đường và bữa phụ ở trường]]
 
+- Con bị dị ứng: [[Trẻ dị ứng thức ăn, ăn ở trường và đi chơi an toàn]]
+
 ## Bài báo
 
 - [[School Meals and Growth in Poorer Countries (Wang 2021)]]

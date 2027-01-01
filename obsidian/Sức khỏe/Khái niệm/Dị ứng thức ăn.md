@@ -60,6 +60,8 @@ Có người ăn bánh mì hay tôm bình thường, nhưng **ăn rồi đi tậ
 
 - Bé dưới 1 tuổi và sữa bò: [[Bé nôn trớ, trào ngược và dị ứng đạm sữa bò]]
 
+- Trẻ ăn ở trường: [[Trẻ dị ứng thức ăn, ăn ở trường và đi chơi an toàn]]
+
 ## Bài báo
 
 - [[Food Allergy in Vietnamese Adults (Le 2020)]]
