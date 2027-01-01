@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Ống thông tiểu tại nhà, giữ sạch và sinh hoạt
 2. Nuôi ăn qua ống tại nhà, chuẩn bị món và ngừa sặc
 3. Rách gân chóp xoay vai, tập hồi phục và sinh hoạt
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Bàn chân tiểu đường, chăm vết loét và đi lại an toàn
+5. Biến chứng mắt do tiểu đường, giữ đường huyết và khám mắt
+6. Bong võng mạc, ruồi bay trước mắt và sinh hoạt sau mổ
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
