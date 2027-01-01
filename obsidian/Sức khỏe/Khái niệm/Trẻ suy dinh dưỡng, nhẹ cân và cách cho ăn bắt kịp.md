@@ -71,6 +71,8 @@ Cân mỗi tháng (đang chữa thì mỗi 1–2 tuần), đo cao mỗi 3 tháng
 - [[Trẻ tiêu chảy, nôn ói và cách pha oresol đúng]], [[Trẻ hay ốm vặt khi mới đi nhà trẻ]], [[Bé sinh non, bú, tăng cân và vận động]]
 - [[Bữa ăn bán trú, căng tin và hộp cơm cho học sinh]], [[Vận động cho trẻ em và thiếu niên]]
 
+- **Bé hở thành bụng bẩm sinh:** xem [[Hở thành bụng bẩm sinh, nuôi ăn và lớn lên]]
+
 ## Bài báo
 
 - [[Local Foods for Moderate Malnutrition (Kassahun 2026)]]

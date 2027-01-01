@@ -82,6 +82,8 @@ Sợ, buồn, thấy có lỗi là chuyện hay gặp, và **không phải lỗi
 
 - Khi bé có dấu hiệu bại não: [[Trẻ bại não, tập vận động và ăn uống]]
 
+- **Bé hở thành bụng bẩm sinh:** xem [[Hở thành bụng bẩm sinh, nuôi ăn và lớn lên]]
+
 ## Bài báo
 
 - [[Skin-to-Skin Care Saves Small Babies (Sivanandan 2023)]]
