@@ -79,6 +79,8 @@ Sa sút trí tuệ giai đoạn cuối: **đút tay từ từ, ăn vì thích** 
 
 - **Nghẹn ở ngực, cả cơm lẫn nước** xem [[Co thắt tâm vị, nuốt nghẹn, ăn uống và tư thế ngủ]]
 
+- **Ung thư thực quản** xem [[Ung thư thực quản, ăn nuốt và hồi phục]]
+
 ## Bài báo
 
 - [[Thickened Drinks and Hydration (Vinas 2022)]]

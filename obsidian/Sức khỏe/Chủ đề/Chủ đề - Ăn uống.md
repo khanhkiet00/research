@@ -496,6 +496,7 @@ tags: [chu-de]
 - [[Ốm nghén, ăn uống và nghỉ ngơi trong ba tháng đầu]]: ăn được gì thì ăn nấy từng chút, không giữ được nước thì đi viện
 - [[Co thắt tâm vị, nuốt nghẹn, ăn uống và tư thế ngủ]]: nghẹn cả cơm lẫn nước, uống thuốc trào ngược không hết thì hỏi đo áp lực thực quản
 - [[Viêm gan C, ăn uống, rượu bia và vận động]]: chữa khỏi được bằng thuốc uống khoảng 12 tuần, bỏ hẳn rượu bia
+- [[Ung thư thực quản, ăn nuốt và hồi phục]]: nuốt nghẹn quá 2 tuần thì nội soi; sau mổ ăn 6 đến 8 bữa nhỏ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
