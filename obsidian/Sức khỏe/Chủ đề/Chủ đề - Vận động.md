@@ -394,4 +394,5 @@ tags: [chu-de]
 - [[Trẻ vụng về, hay té và tập khéo tay chân]]: khi nào là bình thường, cách dạy từng việc, khi nào cần khám
 - [[Ngồi sofa mềm, nằm dài xem điện thoại]]: ngả có tựa, máy ngang mắt, đứng dậy mỗi 20 đến 30 phút
 - [[Mở nắp hũ, vặn chai và bàn tay yếu]]: tăng độ bám, ấn rồi xoay; bỗng mở không nổi thì nên kiểm tra sức cơ
+- [[Ở chung cư tầng cao, thang máy và chuyện vận động]]: thang bộ vài tầng, xuống sân mỗi ngày, biết lối thoát hiểm
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

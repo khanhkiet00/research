@@ -67,6 +67,8 @@ Trong một nghiên cứu ở phụ nữ trẻ ít vận động, tăng dần t�
 - **Đau gối** xem [[Đau khớp gối và thoái hóa khớp]]
 - **Giày** xem [[Chọn giày và chăm sóc bàn chân]]
 
+- **Ở chung cư, thang máy** xem [[Ở chung cư tầng cao, thang máy và chuyện vận động]]
+
 ## Bài báo
 
 - [[Prolonged Standing Risks and Fixes (Waters 2014)]]
