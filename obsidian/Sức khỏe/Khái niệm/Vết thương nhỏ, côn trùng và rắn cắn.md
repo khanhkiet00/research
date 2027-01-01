@@ -59,6 +59,8 @@ Rắn cạp nia cắn có thể **không đau, không sưng**, nhưng sau đó s
 
 - **Bị kính cắt, dọn kính vỡ** xem [[Kính vỡ, cửa kính và mảnh thủy tinh trong nhà]]
 
+- **Giẫm đinh, dằm đâm, lịch nhắc uốn ván** xem [[Giẫm đinh, dằm đâm và vết thương sâu, khi nào cần tiêm uốn ván]]
+
 ## Bài báo
 
 - [[Snakebite First Aid Review (Avau 2016)]]
