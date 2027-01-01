@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Rửa xe, vá xe và dừng xe bên đường cho an toàn
 2. Máy rửa chén, có đáng mua và dùng sao cho sạch
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Hầm để xe, khói xe và nổ máy trong nhà kín
+4. Tiền mặt, chìa khóa, điện thoại và đồ cầm tay có bẩn không
+5. Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
