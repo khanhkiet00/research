@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ uống nước ngọt, trà sữa và nước tăng lực
 2. Trẻ chơi ngoài trời khi nắng nóng và uống nước
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ tập tự xúc, dùng đũa và nhai kỹ
+4. Trẻ tim bẩm sinh, ăn uống và vận động
+5. Tuổi teen muốn có cơ, tập gym, whey và creatine
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
