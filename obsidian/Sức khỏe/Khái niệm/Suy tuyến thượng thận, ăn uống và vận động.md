@@ -52,6 +52,8 @@ Thuộc [[Chủ đề - Ăn uống]] · [[Chủ đề - Vận động]]
 - **Suy tuyến thượng thận** gây [[Huyết áp thấp, ăn uống và vận động|huyết áp thấp]]
 - **Suy tuyến thượng thận** có thể gây [[Hạ đường huyết và run tay khi đói|hạ đường huyết]]
 
+- **Tăng sản thượng thận bẩm sinh ở trẻ:** xem [[Tăng sản thượng thận bẩm sinh, uống thuốc, ăn mặn và vận động]]
+
 ## Bài báo
 
 - [[Adrenal Crisis Prevention (Dineen 2019)]]

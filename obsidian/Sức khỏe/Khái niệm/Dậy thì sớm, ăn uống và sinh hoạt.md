@@ -69,6 +69,8 @@ Bác sĩ thường đo chiều cao, chụp **tuổi xương** ở bàn tay, th�
 
 [[Trẻ thừa cân, béo phì, ăn uống và vận động]] · [[Ăn uống và vận động tuổi dậy thì]] · [[Ăn uống cho trẻ em]] · [[Vận động cho trẻ em và thiếu niên]] · [[Đường và sữa]] · [[Đậu, đậu phụ và các loại hạt]] · [[Hộp nhựa, đồ nóng và chảo chống dính]] · [[Ngủ đủ]]
 
+- **Tăng sản thượng thận bẩm sinh ở trẻ:** xem [[Tăng sản thượng thận bẩm sinh, uống thuốc, ăn mặn và vận động]]
+
 ## Bài báo
 
 - [[Childhood Obesity and Early Puberty (Zhou 2022)]]
