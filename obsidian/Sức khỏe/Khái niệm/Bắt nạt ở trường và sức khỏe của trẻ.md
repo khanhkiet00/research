@@ -71,6 +71,8 @@ Chặn, báo cáo, lưu bằng chứng, không trả lời. Khóa trang cá nhâ
 
 - Khi con buồn lâu: [[Tuổi teen buồn lâu, trầm cảm và cách cha mẹ đỡ con]]
 
+- Đừng chê con mách lẻo: [[Trẻ hay mách và tập tự giải quyết chuyện nhỏ]]
+
 ## Bài báo
 
 - [[Bullying in Hanoi Schools (Ngo 2021)]]
