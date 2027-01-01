@@ -55,6 +55,8 @@ Chưa chứng minh được ở người ăn đủ. **Canxi, magie chủ yếu �
 - [[Sỏi thận]]
 - [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Nước giếng, nước mưa, bể chứa** xem [[Nước giếng, nước mưa, bể chứa và dùng nước cho an toàn]]
+
 ## Bài báo
 
 - [[Alkaline Water, Fact or Marketing (Alebrahim 2026)]]

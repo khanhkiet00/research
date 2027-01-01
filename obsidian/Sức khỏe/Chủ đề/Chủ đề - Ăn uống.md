@@ -481,6 +481,7 @@ tags: [chu-de]
 - [[Đồ khô bị mốc, độc tố nấm và cất gạo, hạt, gia vị]]: mốc là bỏ cả túi; rang, rửa không hết độc tố
 - [[Nồi áp suất, nồi cơm điện và nấu an toàn]]: xả hết hơi mới mở nắp, lỗ hơi nồi cơm xa tay trẻ
 - [[Ống hút, ly mang đi và đồ uống ngoài đường]]: bớt đường trước, đồ nóng đừng đựng nhựa, trẻ ngồi yên khi uống
+- [[Nước giếng, nước mưa, bể chứa và dùng nước cho an toàn]]: đun sôi không bỏ được asen, giếng khoan phải xét nghiệm; nước trữ cần nắp kín và vòi
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

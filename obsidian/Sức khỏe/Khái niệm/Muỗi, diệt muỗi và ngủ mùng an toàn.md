@@ -80,6 +80,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - [[Bụi mịn và không khí trong nhà]]
 - [[Dọn nhà, ngăn nắp và chất tẩy rửa an toàn]]
 
+- **Đậy lu, bể chứa nước** xem [[Nước giếng, nước mưa, bể chứa và dùng nước cho an toàn]]
+
 ## Bài báo
 
 - [[Picaridin and DEET in Cambodia (Van Roey 2014)]]
