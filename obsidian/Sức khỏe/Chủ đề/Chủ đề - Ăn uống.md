@@ -476,6 +476,7 @@ tags: [chu-de]
 - [[Giò thủ, thịt đông và món nấu từ da, gân, sụn]]: mỡ và đạm trong giò, collagen có lên cơ không, hớt mỡ và cất lạnh
 - [[Nước vo gạo, nước cơm và lời đồn cho bé uống thay sữa]]: vì sao không thay sữa, theo tuổi của bé, nước vo dùng vào việc gì
 - [[Cốm, kẹo lạc, kẹo mạch nha và quà quê]]: cốm tính như cơm, kẹo lạc 1–2 thanh, lạc mốc thì bỏ cả gói
+- [[Cua đồng, rạm và canh cua, ăn sao cho lành]]: cua còn sống, sôi kỹ; cua suối nướng tái dễ có sán lá phổi
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

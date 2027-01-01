@@ -79,6 +79,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - [[Nhiễm giun sán và ăn uống an toàn]]
 - [[Muối]]
 
+- Cua đồng, canh cua: [[Cua đồng, rạm và canh cua, ăn sao cho lành]]
+
 ## Bài báo
 
 - [[Which Meals Are Saltiest (Shinozaki 2025)]]
