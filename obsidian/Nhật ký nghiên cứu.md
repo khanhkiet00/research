@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn
 2. Thoái hóa điểm vàng, ăn uống và sống khi mắt mờ giữa
 3. Oxy tại nhà và giãn phế quản, tập thở, vận động và ăn uống
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Gãy xương hông ở người lớn tuổi, tập đi lại và ăn để hồi phục
+5. Hẹp động mạch chân, đi bộ bị đau bắp chân và cách tập
+6. Bình xịt hen và COPD, xịt đúng cách và sống khỏe
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
