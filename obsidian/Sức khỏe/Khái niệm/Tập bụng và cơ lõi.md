@@ -60,6 +60,8 @@ Có người khỏe mạnh mà không thấy rõ múi, do gen và chỗ trữ m�
 - **Tập bụng và cơ lõi** giúp [[Đau cổ vai gáy và đau lưng khi ngồi nhiều|đau lưng]]
 - **Tập bụng và cơ lõi** cần điều chỉnh khi [[Vận động khi mang thai và sau sinh|sau sinh]]
 
+- **Đau trước hông khi nâng chân** xem [[Đau gân cơ gập hông, hông kêu lục cục khi đá chân, leo dốc và tập bụng]]
+
 ## Bài báo
 
 - [[Ab Exercise and Spot Reduction (Brobakken 2023)]]

@@ -519,4 +519,5 @@ tags: [chu-de]
 - [[Căng rách cơ bắp chân khi chạy, chườm, đi lại và tập nhón gót]]: đau như bị đá vào bắp chân thì dừng, chườm lạnh, băng ép, chưa bóp chưa giãn; sưng một bên không rõ lý do thì đi siêu âm.
 - [[Rách sụn viền vai, ném bóng, tập tạ và tập vai sau chấn thương]]: phim ghi rách chưa có nghĩa phải mổ; tập bả vai và đổi bài vài tháng trước, trừ khi vai trật, lỏng.
 - [[Viêm gân cơ tam đầu, đau sau khuỷu khi đẩy tạ và cách đổi bài]]: đau trên mỏm khuỷu thì bỏ tạm skull crusher, dips; đau như xé rồi duỗi tay yếu thì khám ngay.
+- [[Đau gân cơ gập hông, hông kêu lục cục khi đá chân, leo dốc và tập bụng]]: hông kêu mà không đau thường không cần chữa; kêu kèm đau thì bớt nâng chân, đá cao vài tuần rồi tập lại từng bậc.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

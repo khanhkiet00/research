@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau gân cơ gập hông, hông kêu lục cục khi đá chân, leo dốc và tập bụng
-2. Bật ngửa ngón chân cái (turf toe), đá bóng, đế giày và tập lại
-3. Căng cơ, đau gân cơ tứ đầu khi sút bóng, squat và cách tập lại
-4. Đau căng tức cẳng chân khi chạy, hội chứng khoang mạn và cách đổi kiểu chạy
-5. Viêm gân gấp và gân duỗi cổ tay, gõ phím, tập tạ và nẹp
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Bật ngửa ngón chân cái (turf toe), đá bóng, đế giày và tập lại
+2. Căng cơ, đau gân cơ tứ đầu khi sút bóng, squat và cách tập lại
+3. Đau căng tức cẳng chân khi chạy, hội chứng khoang mạn và cách đổi kiểu chạy
+4. Viêm gân gấp và gân duỗi cổ tay, gõ phím, tập tạ và nẹp
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1634,3 +1633,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Căng rách cơ bắp chân khi chạy, chườm, đi lại và tập nhón gót]] (11 bài báo mới)
 - 02/01/2027: [[Rách sụn viền vai, ném bóng, tập tạ và tập vai sau chấn thương]] (14 bài báo mới)
 - 02/01/2027: [[Viêm gân cơ tam đầu, đau sau khuỷu khi đẩy tạ và cách đổi bài]] (16 bài báo mới)
+- 02/01/2027: [[Đau gân cơ gập hông, hông kêu lục cục khi đá chân, leo dốc và tập bụng]] (14 bài báo mới)
