@@ -295,4 +295,5 @@ tags: [chu-de]
 - [[Thùng rác, đổ rác và phân loại rác trong nhà]]: ba thùng, gói kỹ đồ nhọn, không đốt nhựa
 - [[Đồ cũ, quần áo đã qua sử dụng và cách làm sạch]]: đồ cũ dính ký sinh đều là đồ chưa giặt; giặt trước khi mặc, tránh nệm và sofa cũ
 - [[Máy giặt, máy sấy và an toàn khi giặt đồ]]: lồng chưa dừng hẳn thì tay chưa vào; đừng tắt khóa nắp, dọn xơ vải sau mỗi mẻ sấy
+- [[Gián, chuột, kiến trong nhà và cách trị an toàn]]: cắt đồ ăn, bịt lỗ rồi mới đặt bả hoặc bẫy; trẻ nuốt thuốc chuột thì đi viện ngay dù còn khỏe
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

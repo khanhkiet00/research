@@ -84,6 +84,8 @@ Cách chia thùng, gói đồ nhọn, khử hôi và xử trí kim đâm là ki�
 - **Sạc, cháy** xem [[Phòng cháy trong nhà, rò gas và sạc xe điện]]
 - **Ở chung cư** xem [[Ở chung cư tầng cao, thang máy và chuyện vận động]]
 
+- **Gián, chuột, kiến** xem [[Gián, chuột, kiến trong nhà và cách trị an toàn]]
+
 ## Bài báo
 
 - [[Waste Sorting Survey in Hai Phong (Khuc 2026)]]

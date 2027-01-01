@@ -70,6 +70,8 @@ Pin nhét **mũi, tai** cũng gây bỏng, đi viện ngay.
 
 - Chọn đồ chơi, hạt nở: [[Chọn đồ chơi an toàn và hợp tuổi cho trẻ]]
 
+- **Thuốc chuột và bả** xem [[Gián, chuột, kiến trong nhà và cách trị an toàn]]
+
 ## Bài báo
 
 - [[Swallowed Objects in Children, Position Paper (Ledder 2026)]]
