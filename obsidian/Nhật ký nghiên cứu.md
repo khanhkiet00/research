@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. May vá, đan móc và ngồi máy may lâu
 2. Kính vỡ, cửa kính và mảnh thủy tinh trong nhà
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Nạng, gậy, xe lăn và đi lại khi bị thương ở chân
+4. Thông cống, nước thông bồn rửa và mùi hôi ống nước
+5. Máy in, mực in và không khí trong phòng làm việc
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
