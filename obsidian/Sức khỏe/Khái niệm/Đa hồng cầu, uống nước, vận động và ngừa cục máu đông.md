@@ -63,6 +63,8 @@ Phần nước, mẹo tắm, lịch tập và đi xa là lời khuyên chung. Ph
 - [[Ngáy và ngưng thở khi ngủ]]
 - [[Thiếu máu và thiếu sắt]]
 
+- **Bệnh cùng nhóm, tiểu cầu cao:** xem [[Tăng tiểu cầu nguyên phát, ăn uống, vận động và phòng cục máu đông]]
+
 ## Bài báo
 
 - [[Exercise Wishes in Polycythemia Vera (Felser 2023)]]
