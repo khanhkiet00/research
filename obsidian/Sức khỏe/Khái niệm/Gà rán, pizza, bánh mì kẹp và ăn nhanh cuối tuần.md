@@ -76,6 +76,8 @@ Muối trong một combo thường gần hết hoặc vượt mức cả ngày.
 - [[Cuối tuần, ngủ bù, tập dồn và ăn uống]]
 - [[Xả cơ, siết cơ và ngày ăn thả]]
 
+- Cho bạn tuổi teen và cha mẹ: [[Đồ ăn nhanh và quán ăn sau giờ học của tuổi teen]]
+
 ## Bài báo
 
 - [[Western Fast Food in Singapore (Odegaard 2012)]]

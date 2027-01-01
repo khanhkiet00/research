@@ -80,6 +80,8 @@ Trang này cho khoảng 10–18 tuổi. Trẻ nhỏ hơn xem [[Ăn uống cho tr
 - **Nước tăng lực** xem [[Nước tăng lực và nước thể thao]]
 - **Điện thoại** xem [[Dùng điện thoại và mạng xã hội]]
 
+- Ăn quán sau giờ học: [[Đồ ăn nhanh và quán ăn sau giờ học của tuổi teen]]
+
 ## Bài báo
 
 - [[Vietnamese Growth Spurt Timing (Ho 2026)]]

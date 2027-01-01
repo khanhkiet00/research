@@ -443,6 +443,7 @@ tags: [chu-de]
 - [[Trẻ đang chữa ung thư, ăn uống và vận động nhẹ]]: đồ ăn sạch và chín thay vì kiêng hết, cân mỗi tuần, vận động nhẹ; sốt từ 38 độ là đi viện.
 - [[Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động]]: đo lại đúng vòng bít, cả nhà bớt mặn và nước ngọt; trẻ gầy mà LDL rất cao thì nghĩ tới bệnh di truyền.
 - [[Sữa học đường và bữa phụ ở trường]]: chọn loại không đường, đừng mong cao vọt, gợi ý món phụ giữa buổi
+- [[Đồ ăn nhanh và quán ăn sau giờ học của tuổi teen]]: ăn nhẹ trước khi ra quán, đổi ly nước, thống nhất số lần thay vì cấm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
