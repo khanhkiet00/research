@@ -62,6 +62,8 @@ Nhà có người mắc ung thư, bệnh tim sớm thì hỏi bác sĩ để ki�
 
 - **Chụp X-quang, CT, MRI** xem [[Chụp X-quang, CT, MRI, khi nào cần và có hại không]]
 
+- **Tiêm HPV, tầm soát cổ tử cung** xem [[HPV, phòng ung thư cổ tử cung, tiêm ngừa và sinh hoạt]]
+
 ## Bài báo
 
 - [[Do General Health Checks Work (Wang 2026)]]
