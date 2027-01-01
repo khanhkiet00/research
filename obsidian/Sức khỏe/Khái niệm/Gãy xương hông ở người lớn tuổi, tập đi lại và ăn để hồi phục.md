@@ -84,6 +84,8 @@ Bảng từng chặng, mức đạm, cách dùng gậy và sửa nhà là lời 
 
 - **Đau bẹn mà không gãy hông** có thể là gãy xương chậu, xem [[Gãy xương chậu, ngồi, đi lại và tập an toàn]]
 
+- **Gãy thân hoặc đầu dưới xương đùi** xem [[Gãy xương đùi, tập đi lại và ăn uống cho mau liền]]
+
 ## Bài báo
 
 - [[Getting Up Early After Hip Surgery (Mazarello Paes 2025)]]
