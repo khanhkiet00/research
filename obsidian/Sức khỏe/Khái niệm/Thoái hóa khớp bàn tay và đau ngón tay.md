@@ -66,6 +66,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Mở hũ, vặn chai** xem [[Mở nắp hũ, vặn chai và bàn tay yếu]]
 
+- **Đau riêng gốc ngón cái** xem [[Thoái hóa khớp gốc ngón tay cái, nẹp, mở nắp hũ và tập tay]]
+
 ## Bài báo
 
 - [[Hand Osteoarthritis Treatments for EULAR (Kroon 2018)]]

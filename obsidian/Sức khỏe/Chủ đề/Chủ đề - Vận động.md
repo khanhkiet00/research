@@ -505,4 +505,5 @@ tags: [chu-de]
 - [[Đau thần kinh chẩm sau gáy, tư thế, gối ngủ và xoa cổ]]: nhói như điện sau gáy; bỏ tư thế ép gáy, chườm ấm, không bẻ cổ
 - [[Viêm gân cơ mác, đau mắt cá ngoài, tập thăng bằng và chọn giày]]: đau sau mắt cá ngoài; giảm tải, tránh đường nghiêng, tập cơ mác và thăng bằng
 - [[Hội chứng dải chậu chày, đau ngoài gối khi chạy và tập hông]]: dừng trước quãng đau, tập cơ hông, tăng lại từ từ
+- [[Thoái hóa khớp gốc ngón tay cái, nẹp, mở nắp hũ và tập tay]]: xoay nắp bằng cả lòng bàn tay, tập chữ O tròn, nẹp khi cần
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
