@@ -409,4 +409,5 @@ tags: [chu-de]
 - [[Rách gân chóp xoay vai, tập hồi phục và sinh hoạt]]: rách một phần thì tập 12 tuần trước, té mà không giơ tay được thì khám trong vài ngày.
 - [[Bàn chân tiểu đường, chăm vết loét và đi lại an toàn]]: xem chân mỗi tối, không đi chân đất, có vết hở thì khám trong 24 giờ.
 - [[Xơ phổi, tập thở, vận động và ăn uống]]: đi bộ ngắt quãng, tập chân, thở mím môi, và đừng để sụt cân.
+- [[Chuẩn bị cơ thể trước khi mổ, tập thở, đi bộ và ăn đủ đạm]]: 2–6 tuần đi bộ, tập thở, ăn đủ đạm, bỏ thuốc lá, làm đều.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

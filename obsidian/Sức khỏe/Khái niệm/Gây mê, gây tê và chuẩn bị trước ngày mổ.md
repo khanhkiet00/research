@@ -86,6 +86,8 @@ Danh sách chuẩn bị và phần sau mổ là lời khuyên chung. **Lời d�
 
 - **Những ngày đầu sau mổ ở nhà** xem [[Đau sau mổ, chăm vết mổ và những ngày đầu về nhà]]
 
+- **Tập và ăn trước ngày mổ** xem [[Chuẩn bị cơ thể trước khi mổ, tập thở, đi bộ và ăn đủ đạm]]
+
 ## Bài báo
 
 - [[Fasting Before Surgery, World Consensus (Ruggeberg 2026)]]
