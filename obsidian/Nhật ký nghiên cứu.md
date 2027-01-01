@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Hội chứng nôn chu kỳ, giấc ngủ, căng thẳng và ăn uống
 2. Lưỡi trắng và lưỡi đen có lông, cạo lưỡi, ăn uống và hút thuốc
 3. Hội chứng lối thoát ngực, tê tay khi giơ cao, tư thế và tập vai
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Cứng khớp ngón chân cái, đế giày cong, tập và đi bộ
+5. Viêm gân chày sau, sụp vòm ở người lớn, lót giày và tập nhón gót
+6. Co cứng gan bàn tay Dupuytren, rượu, thuốc lá và tập tay
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
