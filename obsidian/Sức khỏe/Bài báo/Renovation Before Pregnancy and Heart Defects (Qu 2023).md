@@ -6,7 +6,7 @@ pmc: PMC10111801
 da_doc: false
 ---
 
-# Maternal exposure to housing renovation during the periconceptional period and the risk of offspring with isolated congenital heart disease:
+# Maternal exposure to housing renovation during the periconceptional period and the risk of offspring with isolated congenital heart disease: a case-control study
 
 **Phát hiện chính:** 587 bé có tim bẩm sinh so với 1.180 bé khỏe ở Tây An: mẹ sống trong nhà mới sửa quanh lúc mang thai thì tỉ số chênh là 1,77.
 

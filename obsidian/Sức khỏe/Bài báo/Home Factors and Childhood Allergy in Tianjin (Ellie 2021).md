@@ -6,7 +6,7 @@ pmc: PMC8070727
 da_doc: false
 ---
 
-# Prevalence of Childhood Asthma and Allergies and Their Associations with Perinatal Exposure to Home Environmental Factors: A Cross-Sectional
+# Prevalence of Childhood Asthma and Allergies and Their Associations with Perinatal Exposure to Home Environmental Factors: A Cross-Sectional Study in Tianjin, China
 
 **Phát hiện chính:** 7.366 trẻ: nhà có sửa chữa gắn với viêm mũi dị ứng nhiều hơn, tỉ số chênh tới 1,67. Ẩm mốc và khói thuốc gắn mạnh hơn.
 

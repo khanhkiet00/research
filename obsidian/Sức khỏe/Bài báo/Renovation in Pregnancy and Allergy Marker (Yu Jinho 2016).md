@@ -6,7 +6,7 @@ pmc: PMC4695407
 da_doc: false
 ---
 
-# The Interaction Between Prenatal Exposure to Home Renovation and Reactive Oxygen Species Genes in Cord Blood IgE Response is Modified by Mat
+# The Interaction Between Prenatal Exposure to Home Renovation and Reactive Oxygen Species Genes in Cord Blood IgE Response is Modified by Maternal Atopy
 
 **Phát hiện chính:** 1.002 cặp mẹ con Hàn Quốc: sửa nhà trước hoặc trong thai kỳ gắn với chỉ số dị ứng cao hơn ở máu dây rốn, chỉ khi mẹ có cơ địa dị ứng.
 

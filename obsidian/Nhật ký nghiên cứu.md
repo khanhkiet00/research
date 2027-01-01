@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đệm sàn, ngủ chiếu, nằm sàn nhà
 2. Ngồi sofa mềm, nằm dài xem điện thoại
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Mở nắp hũ, vặn chai và bàn tay yếu
+4. Khăn tắm, khăn mặt và dùng chung khăn
+5. Ở chung cư tầng cao, thang máy và chuyện vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 

@@ -6,7 +6,7 @@ pmc: PMC4575460
 da_doc: false
 ---
 
-# A prospective pilot cohort analysis of crash characteristics and pattern of injuries in riders and pillion passengers involved in motorcycle
+# A prospective pilot cohort analysis of crash characteristics and pattern of injuries in riders and pillion passengers involved in motorcycle crashes in an urban area in Cameroon: lessons for prevention
 
 **Phát hiện chính:** 621 người bị thương vì xe máy ở Cameroon: người ngồi sau đa số là phụ nữ trên 40 tuổi, và bị thương ở chân nhiều ngang người lái.
 

@@ -6,7 +6,7 @@ pmc: PMC3639153
 da_doc: false
 ---
 
-# Association between maternal exposure to housing renovation and offspring with congenital heart disease: a multi-hospital case–control stu
+# Association between maternal exposure to housing renovation and offspring with congenital heart disease: a multi-hospital case–control study
 
 **Phát hiện chính:** 346 ca tim bẩm sinh so với 408 thai khỏe ở Trung Quốc: dọn vào trong vòng một tháng sau khi trang trí, ở ba tháng đầu thai kỳ, thì tỉ số chênh là 4,0.
 
