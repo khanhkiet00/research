@@ -63,6 +63,8 @@ Hát karaoke gia đình, sáo trúc, đàn cũ, thư viện, nhà văn hóa phư
 - [[Trẻ học thêm nhiều, bài tập về nhà và thời gian chơi]], [[Chọn đồ chơi an toàn và hợp tuổi cho trẻ]], [[Viết tay, cầm bút và thuận tay trái ở trẻ]]
 - [[Khiêu vũ, aerobic và thái cực quyền]], [[Vận động cho trẻ em và thiếu niên]]
 
+- Học múa, nhảy: [[Trẻ học múa, ballet và nhảy hiện đại]]
+
 ## Bài báo
 
 - [[Does Chess Make You Smarter (Sala 2017)]]

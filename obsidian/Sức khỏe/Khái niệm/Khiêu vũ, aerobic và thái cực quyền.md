@@ -53,6 +53,8 @@ Mỗi buổi: 5 phút khởi động, 5 phút hạ nhịp. Tập ở nhà theo v
 - **Nhảy nhanh** tính theo [[Nhịp tim khi tập và zone 2]]
 - **Nhảy với nhóm** giúp đỡ [[Bạn bè, cô đơn và sức khỏe|cô đơn]]
 
+- Cho trẻ em: [[Trẻ học múa, ballet và nhảy hiện đại]]
+
 ## Bài báo
 
 - [[Dance and Fitness in Older Adults (Kamilova 2026)]]
