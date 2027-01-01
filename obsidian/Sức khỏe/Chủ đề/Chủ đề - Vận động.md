@@ -501,4 +501,5 @@ tags: [chu-de]
 - [[Hội chứng lối thoát ngực, tê tay khi giơ cao, tư thế và tập vai]]: tê tay khi giơ cao; bớt việc trên đầu, tập bả vai; tay sưng tím thì cấp cứu
 - [[Cứng khớp ngón chân cái, đế giày cong, tập và đi bộ]]: giày mũi rộng, đế không bẻ gập; vẫn đi bộ đường phẳng
 - [[Viêm gân chày sau, sụp vòm ở người lớn, lót giày và tập nhón gót]]: đau mặt trong cổ chân, vòm thấp dần; giảm tải, giày chắc gót, tập theo bậc
+- [[Co cứng gan bàn tay Dupuytren, rượu, thuốc lá và tập tay]]: không úp phẳng bàn tay được thì khám; bớt rượu bia
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

@@ -79,6 +79,8 @@ Bé có ngón cái **gập không duỗi thẳng được**: đi khám nhi hoặ
 - **Tiểu đường** xem [[Ăn uống và vận động khi tiểu đường]]
 - **Nghề dùng tay** xem [[Sức khỏe cho thợ tóc, thợ móng và spa]]
 
+- **Ngón cong dần do dải xơ ở gan bàn tay:** xem [[Co cứng gan bàn tay Dupuytren, rượu, thuốc lá và tập tay]]
+
 ## Bài báo
 
 - [[Trigger Finger Review (Villarreal Acha 2025)]]
