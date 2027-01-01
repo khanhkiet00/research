@@ -77,6 +77,8 @@ Sau 2 tuần tháo bột mà khớp không nhúc nhích thêm, đau tăng, sưng
 
 - **Gãy cổ tay** xem [[Gãy xương cổ tay, tập lại bàn tay và ngừa cứng khớp]]
 
+- **Tháo bột mà vẫn đau rát, sưng, đổi màu:** xem [[Hội chứng đau vùng phức hợp sau chấn thương, tập lại và sinh hoạt]]
+
 ## Bài báo
 
 - [[Protein While a Limb Is Immobilized (Hughes 2024)]]

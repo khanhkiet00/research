@@ -490,4 +490,5 @@ tags: [chu-de]
 - [[Tăng áp phổi, vận động an toàn và ăn nhạt]]: đi bộ nhẹ có giám sát, không nín thở gồng nặng, choáng thì dừng ngay.
 - [[Viêm tủy xương, ăn đủ đạm, nghỉ và tập lại]]: uống thuốc đủ ngày, ăn đủ đạm, chỉ chịu lực khi bác sĩ cho phép.
 - [[Hội chứng ống cổ chân, tê lòng bàn chân và vận động]]: tê rát lòng bàn chân khi đứng lâu, đổi giày, bớt đứng, tập nhẹ.
+- [[Hội chứng đau vùng phức hợp sau chấn thương, tập lại và sinh hoạt]]: đau rát, sưng, đổi màu sau chấn thương thì khám sớm và tập nhẹ đều.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
