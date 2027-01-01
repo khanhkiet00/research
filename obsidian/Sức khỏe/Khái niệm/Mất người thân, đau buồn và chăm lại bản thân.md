@@ -71,6 +71,8 @@ Khám ở khoa tâm thần, phòng tâm lý lâm sàng của bệnh viện.
 
 - Nói với trẻ: [[Trẻ mất người thân và cách cha mẹ nói về cái chết]]
 
+- **Những ngày trước đó, chăm tại nhà** xem [[Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà]]
+
 ## Bài báo
 
 - [[Widowhood and Mortality Hazard (Roelfs 2012)]]
