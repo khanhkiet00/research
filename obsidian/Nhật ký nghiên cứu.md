@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ học bơi và tập bơi theo đội
 2. Thả diều, chơi ngoài đồng và vận động cùng con theo mùa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ ăn mặn, nước chấm và cách nêm cho con
+4. Chất béo cho trẻ, dầu ăn, bơ và mỡ
+5. Trẻ được nhận nuôi, ăn ngủ và gắn bó với gia đình mới
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
