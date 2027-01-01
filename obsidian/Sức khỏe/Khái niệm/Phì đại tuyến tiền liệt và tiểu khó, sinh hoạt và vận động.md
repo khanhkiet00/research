@@ -67,6 +67,8 @@ Bác sĩ có thuốc giúp dễ tiểu. Vài loại làm tụt huyết áp khi �
 
 - **Mang ống tiểu ở nhà** xem [[Ống thông tiểu tại nhà, giữ sạch và sinh hoạt]]
 
+- **Ung thư tuyến tiền liệt** xem [[Ung thư tuyến tiền liệt, vận động khi trị nội tiết]]
+
 ## Bài báo
 
 - [[Prostate Guide for Family Doctors (Vasanwala 2017)]]
