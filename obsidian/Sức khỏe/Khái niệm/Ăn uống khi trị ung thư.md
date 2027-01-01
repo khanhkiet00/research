@@ -71,6 +71,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Gầy** xem [[Người gầy muốn tăng cân khỏe mạnh]]
 - **Quảng cáo** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- Riêng cho trẻ em: [[Trẻ đang chữa ung thư, ăn uống và vận động nhẹ]]
+
 ## Bài báo
 
 - [[Nutrition Support in Cancer (Caccialanza 2022)]]

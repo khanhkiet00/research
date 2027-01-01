@@ -74,6 +74,8 @@ Nhắm dần tới 90–150 phút mỗi tuần. Chưa tới được cũng khôn
 - **Vận động khi trị ung thư và sau mổ** đi cùng [[Ăn uống khi trị ung thư]]
 - **Vận động khi trị ung thư và sau mổ** liên quan [[Trầm cảm, lo âu và vận động]]
 
+- Riêng cho trẻ em: [[Trẻ đang chữa ung thư, ăn uống và vận động nhẹ]]
+
 ## Bài báo
 
 - [[Exercise and Colon Cancer Survival (Shida 2026)]]
