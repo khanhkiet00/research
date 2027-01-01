@@ -84,6 +84,8 @@ Danh sách chuẩn bị và phần sau mổ là lời khuyên chung. **Lời d�
 - Ngáy, ngưng thở → [[Ngáy và ngưng thở khi ngủ]]
 - Con sắp nằm viện → [[Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con]]
 
+- **Những ngày đầu sau mổ ở nhà** xem [[Đau sau mổ, chăm vết mổ và những ngày đầu về nhà]]
+
 ## Bài báo
 
 - [[Fasting Before Surgery, World Consensus (Ruggeberg 2026)]]

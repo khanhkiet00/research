@@ -334,4 +334,5 @@ tags: [chu-de]
 - [[Giẫm đinh, dằm đâm và vết thương sâu, khi nào cần tiêm uốn ván]]: rửa vòi nước 5–10 phút, không rút vật cắm sâu, vết bẩn mà mũi uốn ván đã quá 5 năm thì đi nhắc.
 - [[Gây mê, gây tê và chuẩn bị trước ngày mổ]]: nhịn ăn 6 giờ, nước trong tới 2 giờ nếu bệnh viện cho phép; nói thật về thuốc, rượu, thuốc lá.
 - [[Tin đồn sức khỏe trong nhóm chat gia đình và cách kiểm lại]]: dừng một nhịp trước khi chuyển tiếp; với người nhà thì cảm ơn trước, đưa điều đúng sau.
+- [[Đau sau mổ, chăm vết mổ và những ngày đầu về nhà]]: đau phải giảm dần; tắm vòi sen sớm không thấy tăng nhiễm trùng với vết sạch; đỏ lan, mủ, sốt thì đi khám ngay.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
