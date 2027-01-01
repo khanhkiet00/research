@@ -18,7 +18,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 | Câu hỏi | Kết quả | Mức tin |
 |---|---|---|
-| **Dép lê có làm người già té không?** | Hơn nửa số lần té trong nhà xảy ra khi chân trần, mang vớ hoặc dép lê. Người té lúc đó dễ chấn thương nặng hơn (tỉ số chênh là 2,27) | Vừa, chỉ quan sát |
+| **Dép lê có làm người già té không?** | Hơn nửa số lần té trong nhà xảy ra khi chân trần, mang vớ hoặc dép lê. Người té lúc đó dễ chấn thương nặng hơn (tỉ số chênh là 2,27). Nhưng người quen mang dép lê **không** té nhiều hơn người khác, nên chưa chắc do dép | Vừa, chỉ quan sát |
 | **Dép xỏ ngón có hỏng dáng đi?** | Có đổi chút ít ở cổ chân. Chưa thấy bằng chứng gây tật | Thấp, nghiên cứu nhỏ |
 | **Đi trên sàn trơn?** | 18 nam trẻ: dép xỏ ngón, dép nhựa bít mũi làm cơ chân phải gồng nhiều hơn | Thấp đến vừa |
 | **Đau gót thì mang dép gì?** | 150 người: sandal **có vòm đỡ** tốt hơn dép phẳng, ngang với lót giày | Vừa, hãng đồng tài trợ |
