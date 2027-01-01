@@ -74,6 +74,7 @@ tags: [chu-de]
 - [[Ngủ trên xe giường nằm, tàu đêm và chuyến đi xa]]: cài dây, nằm tầng dưới giữa xe; coi là nghỉ thêm, không thay một đêm ngủ
 - [[Gối ôm, kê gối và nằm nghiêng khi ngủ]]: đáng thử vì rẻ, chưa ai chứng minh chữa đau lưng; kê từ đầu gối tới cổ chân
 - [[Đệm sàn, ngủ chiếu, nằm sàn nhà]]: nằm sàn không chữa đau lưng; lót vừa đủ dày
+- [[Rửa mũi, xịt mũi nước muối và nghẹt mũi khi ngủ]]: nước muối đẳng trương, nước tiệt trùng; thuốc co mạch tối đa 3–5 ngày.
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.

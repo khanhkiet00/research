@@ -66,6 +66,8 @@ Mới **mổ mũi, xoang, mắt, tai**, mới gãy xương mặt: **không xì m
 - **Rửa tay** xem [[Rửa tay, nước rửa tay khô và khăn lau, rửa sao cho đúng]]
 - **Ho kéo dài** xem [[Giữ giọng nói và ho kéo dài]]
 
+- **Rửa mũi, thuốc xịt và nghẹt mũi khi ngủ** xem [[Rửa mũi, xịt mũi nước muối và nghẹt mũi khi ngủ]]
+
 ## Bài báo
 
 - [[Air in the Skull After a Held Sneeze (Munshi 2023)]]

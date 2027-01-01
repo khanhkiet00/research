@@ -58,6 +58,8 @@ Chưa có món nào chữa viêm xoang. Uống đủ nước, canh ấm dễ ch�
 
 [[Dị ứng và viêm mũi]] · [[Ngáy và ngưng thở khi ngủ]] · [[Hen suyễn và vận động]] · [[Răng miệng và ăn uống]] · [[Đau đầu và đau nửa đầu]] · [[Bụi mịn và không khí trong nhà]] · [[Bỏ thuốc lá]] · [[Giữ giọng nói và ho kéo dài]] · [[Ăn uống khi bị cảm, sốt, tiêu chảy]] · [[Tập hay nghỉ khi ốm, mất ngủ, say rượu]]
 
+- **Rửa mũi, thuốc xịt và nghẹt mũi khi ngủ** xem [[Rửa mũi, xịt mũi nước muối và nghẹt mũi khi ngủ]]
+
 ## Bài báo
 
 - [[Nasal Irrigation Guideline (Park 2022)]]
