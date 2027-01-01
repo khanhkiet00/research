@@ -66,6 +66,8 @@ Thợ lát gạch, lau sàn, làm vườn, tụng kinh lâu: **lót đệm gối
 
 [[Đau khớp gối và thoái hóa khớp]] · [[Đứt dây chằng chéo và rách sụn chêm gối]] · [[Gút và acid uric]] · [[Viêm khớp dạng thấp và đau nhiều khớp]] · [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi]] · [[Đau cổ tay và đau trước gối khi tập gym]] · [[Tập lại sau bó bột và teo cơ]] · [[Sức khỏe cho thợ xây và người làm việc trên cao]]
 
+- **Túi nước ngay trước xương bánh chè hoặc mỏm khuỷu:** xem [[Viêm bao hoạt dịch khuỷu và gối, tì đè, chườm, băng ép và khi nào chọc hút]]
+
 ## Bài báo
 
 - [[Ruptured Bakers Cyst (Zmerly 2026)]]
