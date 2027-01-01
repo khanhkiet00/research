@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Tiêm insulin tại nhà, ngừa hạ đường huyết khi ăn và khi tập
 2. Xạ trị, chăm da, ăn uống và giữ sức
 3. Máy thở CPAP khi ngủ, tập quen và giữ sạch
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn
+5. Thoái hóa điểm vàng, ăn uống và sống khi mắt mờ giữa
+6. Oxy tại nhà và giãn phế quản, tập thở, vận động và ăn uống
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 

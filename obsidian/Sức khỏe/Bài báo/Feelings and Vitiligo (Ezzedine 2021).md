@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** 168 nghiên cứu: buồn, lo, thấy bị kỳ thị, ngủ kém hay gặp hơn người khác. Nữ, dưới 30 tuổi và vết ở chỗ lộ ra thì nặng lòng hơn.
 
-**Loại bằng chứng và giới hạn:** Con số chênh nhau rất nhiều giữa các nghiên cứu.
+**Loại bằng chứng và giới hạn:** Con số chênh nhau rất nhiều giữa các nghiên cứu. Do Incyte, hãng làm thuốc bôi ruxolitinib, tài trợ.
 
 Khái niệm: [[Bạch biến, che nắng, ăn uống và tự tin]]
 
