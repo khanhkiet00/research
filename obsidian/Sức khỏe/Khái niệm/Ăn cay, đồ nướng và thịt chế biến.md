@@ -65,6 +65,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Ăn cay** ảnh hưởng [[Trào ngược dạ dày]]
 - **Thịt chế biến** là một loại [[Đồ siêu chế biến]]
 
+- Cho trẻ: [[Trẻ ăn cay, ớt và gia vị mạnh, từ mấy tuổi]]
+
 ## Bài báo
 
 - [[Chili Pepper and Mortality (Yamani 2021)]]
