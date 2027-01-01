@@ -71,6 +71,8 @@ Kiểm tra **thính lực** trước. Rồi **chuyên viên âm ngữ trị li�
 - [[Đọc sách cho con nghe và chơi cùng con mỗi ngày]], [[Mút tay, ngậm núm vú giả và bú bình ban đêm]]
 - [[Bắt nạt ở trường và sức khỏe của trẻ]], [[Nhút nhát, ngại giao tiếp và tập tự tin]]
 
+- Khi trẻ có khe hở môi, vòm: [[Trẻ sứt môi, hở hàm ếch, bú và ăn uống]]
+
 ## Bài báo
 
 - [[How Clearly Children Speak by Age (Hustad 2021)]]

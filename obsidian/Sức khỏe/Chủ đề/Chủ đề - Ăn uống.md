@@ -438,6 +438,7 @@ tags: [chu-de]
 - [[Bé nôn trớ, trào ngược và dị ứng đạm sữa bò]]: trớ mà vẫn vui, vẫn lên cân thì chỉnh cách bú; kiêng sữa bò 2–4 tuần phải thử lại mới chắc.
 - [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]]: bé dưới 1 tuổi thường cần 400 IU vitamin D mỗi ngày; xét nghiệm trước khi uống sắt liều chữa.
 - [[Trẻ bị tiểu đường típ 1, ăn uống và chơi thể thao]]: khát, tiểu nhiều, sụt cân thì thử đường ngay; không bỏ insulin; luôn có đồ ngọt khi chơi.
+- [[Trẻ sứt môi, hở hàm ếch, bú và ăn uống]]: bình bóp mềm, bế gần thẳng, cân mỗi tuần; đủ sắt để không phải hoãn mổ.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

@@ -100,6 +100,8 @@ Uống **một loại viên bầu** là đủ, đừng cộng nhiều loại. S�
 - **Đường huyết** xem [[Ăn uống và vận động khi tiểu đường]]
 - **Ăn an toàn** xem [[Nấu ăn và bảo quản thức ăn an toàn]]
 
+- Axit folic và khe hở môi, vòm: [[Trẻ sứt môi, hở hàm ếch, bú và ăn uống]]
+
 ## Bài báo
 
 - [[Diet in Pregnancy Briefing (Hart 2025)]]
