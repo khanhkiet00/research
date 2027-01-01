@@ -67,6 +67,8 @@ Bài tập cho vai, 3 buổi mỗi tuần, 2–3 hiệp 10–15 lần:
 - **Đau vai và đau khuỷu tay khi tập** hay gặp khi chơi [[Cầu lông, bóng đá, pickleball]]
 - **Đau vai và đau khuỷu tay khi tập** có thể liên quan [[Đau cổ vai gáy và đau lưng khi ngồi nhiều|đau cổ]]
 
+- **Rách gân chóp xoay** xem [[Rách gân chóp xoay vai, tập hồi phục và sinh hoạt]]
+
 ## Bài báo
 
 - [[Specific Exercises for Shoulder Pain (Wu D 2025)]]

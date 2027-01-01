@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Rách gân chóp xoay vai, tập hồi phục và sinh hoạt
-2. Bàn chân tiểu đường, chăm vết loét và đi lại an toàn
-3. Biến chứng mắt do tiểu đường, giữ đường huyết và khám mắt
-4. Bong võng mạc, ruồi bay trước mắt và sinh hoạt sau mổ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Bàn chân tiểu đường, chăm vết loét và đi lại an toàn
+2. Biến chứng mắt do tiểu đường, giữ đường huyết và khám mắt
+3. Bong võng mạc, ruồi bay trước mắt và sinh hoạt sau mổ
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1383,3 +1382,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Bình xịt hen và COPD, xịt đúng cách và sống khỏe]] (18 bài báo mới)
 - 01/01/2027: [[Ống thông tiểu tại nhà, giữ sạch và sinh hoạt]] (9 bài báo mới)
 - 01/01/2027: [[Nuôi ăn qua ống tại nhà, chuẩn bị món và ngừa sặc]] (13 bài báo mới)
+- 01/01/2027: [[Rách gân chóp xoay vai, tập hồi phục và sinh hoạt]] (12 bài báo mới)
