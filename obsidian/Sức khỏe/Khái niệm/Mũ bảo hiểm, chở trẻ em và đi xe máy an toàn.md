@@ -66,6 +66,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - Khăn, váy dài, dây áo: [[Khăn quàng, váy dài, dây áo và vật dễ cuốn vào xe máy]]
 
+- **Bơm vá lốp, rửa xe, dừng bên đường** xem [[Rửa xe, vá xe và dừng xe bên đường cho an toàn]]
+
 ## Bài báo
 
 - [[Child Helmet Campaign in Vietnam (Nhan 2017)]]

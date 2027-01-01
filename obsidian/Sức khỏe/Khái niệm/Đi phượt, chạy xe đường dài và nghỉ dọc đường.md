@@ -90,6 +90,8 @@ Nghỉ một ngày rồi hãy đi làm nếu được. Đi bộ nhẹ, giãn lư
 - [[Ngồi lâu trên xe khách, máy bay và cách vận động]]
 - [[Vết thương nhỏ, côn trùng và rắn cắn]]
 
+- **Xe hư, xẹp lốp dọc đường** xem [[Rửa xe, vá xe và dừng xe bên đường cho an toàn]]
+
 ## Bài báo
 
 - [[Long Night Driving (Sagaspe 2008)]]
