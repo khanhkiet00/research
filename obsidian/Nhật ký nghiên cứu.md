@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Hồng cầu hình liềm, uống nước, vận động và ngừa cơn đau
 2. Bệnh Fabry và mucopolysaccharidosis, sinh hoạt và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Cường cận giáp và canxi máu cao, uống nước, ăn uống và vận động
+4. Ruột xoay bất thường và xoắn ruột ở trẻ, dấu hiệu và ăn lại
+5. Bệnh moyamoya, sinh hoạt, uống nước và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 

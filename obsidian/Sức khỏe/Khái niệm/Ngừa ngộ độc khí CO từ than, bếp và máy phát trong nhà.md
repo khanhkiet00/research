@@ -58,7 +58,7 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]. Đây là trang gom lại
 
 Trong vài tuần đầu, nhờ người nhà để ý: hay quên, tính khí đổi khác, đi loạng choạng, tiểu không tự chủ, co giật. Có thì quay lại viện ngay. Chưa dùng lại thiết bị cho tới khi thợ kiểm tra xong.
 
-**Câu nói sẵn với ông bà:** "Mẹ con con ấm rồi. Than trong phòng kín có khí độc không mùi, con dùng túi chườm thay nhé."
+**Câu nói sẵn với ông bà:** "Than trong phòng kín có khí độc không mùi, hại cả mẹ lẫn bé. Mình dùng chăn và túi chườm thay nhé."
 
 Bảng từng nguồn và cách đặt máy báo là lời khuyên an toàn chung. Phần lớn bài chỉ đọc tóm tắt và các đoạn cần.
 

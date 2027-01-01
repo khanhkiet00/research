@@ -50,6 +50,7 @@ Thuộc [[Chủ đề - Vận động]]. Ty thể là "nhà máy năng lượng"
 
 - Mang giấy ghi tên bệnh, thuốc đang uống và số của bác sĩ.
 - Trước khi mổ, hỏi cách nhịn ăn **ngắn nhất có thể** và có cần truyền dịch không.
+- Có co giật: hỏi bác sĩ về valproate, vì thuốc này phải tránh ở bệnh do gen POLG ([[Ketogenic Therapy and Mitochondria Review (Na 2026)]]). Đang uống thì **không tự ngưng**.
 - Trước thuốc mới, nói câu này: "Tôi có bệnh ty thể. Thuốc này có an toàn không?"
 
 **Câu nói sẵn cho gia đình:** "Hôm nay con hết pin rồi. Con nghỉ một lát chứ không phải lười."
