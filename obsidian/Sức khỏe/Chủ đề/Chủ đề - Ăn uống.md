@@ -441,6 +441,7 @@ tags: [chu-de]
 - [[Trẻ sứt môi, hở hàm ếch, bú và ăn uống]]: bình bóp mềm, bế gần thẳng, cân mỗi tuần; đủ sắt để không phải hoãn mổ.
 - [[Trẻ bị hội chứng thận hư, ăn nhạt và vận động]]: ăn nhạt khi đang phù, không ăn bù nhiều đạm, không tự ngưng steroid, vẫn vận động.
 - [[Trẻ đang chữa ung thư, ăn uống và vận động nhẹ]]: đồ ăn sạch và chín thay vì kiêng hết, cân mỗi tuần, vận động nhẹ; sốt từ 38 độ là đi viện.
+- [[Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động]]: đo lại đúng vòng bít, cả nhà bớt mặn và nước ngọt; trẻ gầy mà LDL rất cao thì nghĩ tới bệnh di truyền.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

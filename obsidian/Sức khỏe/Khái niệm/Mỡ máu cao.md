@@ -45,6 +45,8 @@ Mục tiêu của mỗi người khác nhau, tùy tuổi, huyết áp, tiểu đ
 - **Mỡ máu cao** cải thiện nhờ [[Chất xơ]] và [[Đậu, đậu phụ và các loại hạt]]
 - **Mỡ máu cao** hay đi cùng [[Gan nhiễm mỡ]], [[Ăn uống và vận động khi tiểu đường]]
 
+- Riêng cho trẻ em và bệnh di truyền: [[Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Soluble Fiber and Cholesterol (Ghavami 2023)]]

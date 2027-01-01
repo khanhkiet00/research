@@ -46,6 +46,8 @@ Ngồi nghỉ 5 phút, tay ngang tim, không uống cà phê và không tập tr
 - **Ăn uống và vận động khi huyết áp cao** bắt đầu từ [[Muối]] và [[Kiểu ăn]]
 - **Ăn uống và vận động khi huyết áp cao** dùng [[Đi bộ và ngồi ít lại]] và [[Tập sức mạnh sau 60 tuổi]]
 
+- Riêng cho trẻ em: [[Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Exercise Training and Blood Pressure (Cornelissen 2013)]]
