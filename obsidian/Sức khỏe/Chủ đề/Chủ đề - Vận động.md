@@ -400,4 +400,5 @@ tags: [chu-de]
 - [[Vật lý trị liệu và tập đúng bài được giao ở nhà]]: xin tối đa ba bài, gắn vào việc có sẵn trong ngày; máy chỉ dịu đau tạm.
 - [[Cụt chân và chân giả, tập luyện và chăm mỏm cụt]]: soi da mỗi tối, tập hông và bụng, ổ chân cấn thì đi chỉnh.
 - [[Bạt nhún, tập vui và tránh chấn thương]]: mỗi lượt một người, không lộn nhào, người lớn chọn bạt mini có tay vịn.
+- [[Thay khớp gối, khớp háng, tập trước và sau mổ]]: tập chân trước mổ, đứng dậy sớm, canh dấu hiệu cục máu đông.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

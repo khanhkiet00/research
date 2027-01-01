@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thay khớp gối, khớp háng, tập trước và sau mổ
-2. Đục thủy tinh thể, khi nào mổ và chăm mắt sau mổ
-3. Kính lão và mắt nhìn gần sau 40 tuổi
-4. Xin ý kiến bác sĩ thứ hai, khi nào nên và hỏi ra sao
-5. Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Đục thủy tinh thể, khi nào mổ và chăm mắt sau mổ
+2. Kính lão và mắt nhìn gần sau 40 tuổi
+3. Xin ý kiến bác sĩ thứ hai, khi nào nên và hỏi ra sao
+4. Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1361,3 +1360,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Sinh thiết, vì sao làm và chuẩn bị ra sao]] (12 bài báo mới)
 - 01/01/2027: [[Hồ sơ sức khỏe gia đình, ghi gì và cất ở đâu]] (14 bài báo mới)
 - 01/01/2027: [[Bạt nhún, tập vui và tránh chấn thương]] (8 bài báo mới)
+- 01/01/2027: [[Thay khớp gối, khớp háng, tập trước và sau mổ]] (15 bài báo mới)

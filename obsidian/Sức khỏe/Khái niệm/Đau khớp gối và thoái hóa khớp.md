@@ -59,6 +59,8 @@ Không có một môn tốt nhất cho mọi người. Chọn môn làm được
 - **Đau khớp gối và thoái hóa khớp** cải thiện nhờ [[Giảm cân bền và giữ cân]]
 - **Đau khớp gối và thoái hóa khớp** liên quan tới [[Thăng bằng và ngừa té ngã]]
 
+- **Khi phải thay khớp** xem [[Thay khớp gối, khớp háng, tập trước và sau mổ]]
+
 ## Bài báo
 
 - [[Exercise Types for Knee Osteoarthritis (Diao 2026)]]
