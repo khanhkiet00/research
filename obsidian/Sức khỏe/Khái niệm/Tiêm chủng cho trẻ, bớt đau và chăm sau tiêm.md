@@ -75,6 +75,8 @@ Chơi bình thường ngày hôm đó nếu con muốn. Cử động nhẹ tay c
 
 - Khi con phải nằm viện: [[Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con]]
 
+- **Viêm não do muỗi truyền:** xem [[Viêm não Nhật Bản, tiêm ngừa và phục hồi sau bệnh]]
+
 ## Bài báo
 
 - [[Breastfeeding and Sweet Drops During Shots (Shah 2026)]]

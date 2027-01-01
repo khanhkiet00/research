@@ -86,6 +86,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Đi rừng, sốt rét** xem [[Sốt rét, ngủ mùng, đi rừng và hồi phục]]
 
+- **Viêm não do muỗi truyền:** xem [[Viêm não Nhật Bản, tiêm ngừa và phục hồi sau bệnh]]
+
 ## Bài báo
 
 - [[Picaridin and DEET in Cambodia (Van Roey 2014)]]

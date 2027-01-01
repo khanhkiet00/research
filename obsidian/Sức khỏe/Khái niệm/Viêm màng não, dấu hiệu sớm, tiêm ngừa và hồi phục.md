@@ -64,6 +64,8 @@ Lịch hồi phục, cách thử bằng ly và các câu nói là lời khuyên 
 - Tiêm ngừa người lớn: [[Khám sức khỏe và tiêm ngừa cho người lớn]]
 - Giữ tai: [[Tiếng ồn, tai nghe và giữ thính lực]]
 
+- **Viêm não do muỗi truyền:** xem [[Viêm não Nhật Bản, tiêm ngừa và phục hồi sau bệnh]]
+
 ## Bài báo
 
 - [[One Year After Meningococcal Meningitis (Duval 2022)]]
