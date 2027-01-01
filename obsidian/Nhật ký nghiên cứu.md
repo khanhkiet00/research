@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Cứng khớp ngón chân cái, đế giày cong, tập và đi bộ
 2. Viêm gân chày sau, sụp vòm ở người lớn, lót giày và tập nhón gót
 3. Co cứng gan bàn tay Dupuytren, rượu, thuốc lá và tập tay
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Đau thần kinh chẩm sau gáy, tư thế, gối ngủ và xoa cổ
+5. Co thắt thực quản, nuốt nghẹn, ăn chậm và căng thẳng
+6. Viêm gân cơ mác, đau mắt cá ngoài, tập thăng bằng và chọn giày
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
