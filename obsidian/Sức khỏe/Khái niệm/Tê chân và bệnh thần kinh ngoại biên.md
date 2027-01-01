@@ -68,6 +68,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Mảng da tê, mất cảm giác tay chân:** xem [[Bệnh phong, nhận ra sớm, chăm tay chân và sống bình thường]]
 
+- **Yếu hai chân tăng nhanh trong vài ngày:** xem [[Hội chứng Guillain-Barré, tập lại sau liệt]]
+
 ## Bài báo
 
 - [[Diagnosis of Peripheral Neuropathy (Lehmann 2020)]]

@@ -442,4 +442,5 @@ tags: [chu-de]
 - [[Sứa đốt khi tắm biển, sơ cứu và phòng]]: rửa nước biển, gỡ xúc tu, ngâm nước nóng, khó thở thì gọi 115
 - [[Thấp tim sau viêm họng, phòng và vận động]]: chữa viêm họng liên cầu cho đúng, tiêm phòng đúng hẹn, tập theo mức van tim
 - [[Bệnh Kawasaki ở trẻ, tim mạch và vận động về sau]]: sốt từ 5 ngày thì nghĩ tới, mạch vành bình thường thì vận động như bạn bè
+- [[Hội chứng Guillain-Barré, tập lại sau liệt]]: yếu hai chân tăng dần thì đi cấp cứu, tập lại chậm và dừng trước khi kiệt sức
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

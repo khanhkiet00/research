@@ -81,6 +81,8 @@ Hỏi bác sĩ về vắc xin cúm và phế cầu, và loại vắc xin sống 
 - **Tiêu cơ** xem [[Tiêu cơ vân, thoát vị và chấn thương nặng khi tập]]
 - **Trời nóng** xem [[Tập khi trời nóng]]
 
+- **Yếu hai chân tăng nhanh trong vài ngày:** xem [[Hội chứng Guillain-Barré, tập lại sau liệt]]
+
 ## Bài báo
 
 - [[Exercise Safety in Multiple Sclerosis (Learmonth 2023)]]
