@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Sợ ung thư tái phát, tái khám và sống sau điều trị
-2. Ung thư buồng trứng và nội mạc tử cung, hồi phục và vận động
-3. U não, đi lại, trí nhớ và sinh hoạt tại nhà
-4. Ghép tủy xương, về nhà ăn uống, phòng bệnh và tập lại
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Ung thư buồng trứng và nội mạc tử cung, hồi phục và vận động
+2. U não, đi lại, trí nhớ và sinh hoạt tại nhà
+3. Ghép tủy xương, về nhà ăn uống, phòng bệnh và tập lại
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1443,3 +1442,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Ung thư bàng quang và ung thư thận, hồi phục và sinh hoạt]] (21 bài báo mới)
 - 01/01/2027: [[Ung thư vòm họng và đầu cổ, ăn nuốt và tập hàm cổ sau xạ trị]] (21 bài báo mới)
 - 01/01/2027: [[Ung thư tụy, ăn uống, men tụy và giữ cơ]] (21 bài báo mới)
+- 01/01/2027: [[Sợ ung thư tái phát, tái khám và sống sau điều trị]] (30 bài báo mới)

@@ -78,6 +78,8 @@ Nhắm dần tới 90–150 phút mỗi tuần. Chưa tới được cũng khôn
 
 - **Ung thư phổi** xem [[Ung thư phổi, tập thở, vận động và ăn uống]]
 
+- **Sợ tái phát, sống sau điều trị** xem [[Sợ ung thư tái phát, tái khám và sống sau điều trị]]
+
 ## Bài báo
 
 - [[Exercise and Colon Cancer Survival (Shida 2026)]]

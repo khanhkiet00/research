@@ -385,4 +385,5 @@ tags: [chu-de]
 - [[Bệnh lây qua đường tình dục, xét nghiệm và phòng ngừa]]: thường không có dấu hiệu, xét nghiệm mới biết; dùng bao đúng cách
 - [[Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc]]: hóa chất vào mắt thì rửa nước ngay 15 đến 30 phút; vật đâm thì không rút
 - [[Ung thư bàng quang và ung thư thận, hồi phục và sinh hoạt]]: tiểu ra máu một lần cũng đi khám; bỏ thuốc lá; một quả thận vẫn tập được
+- [[Sợ ung thư tái phát, tái khám và sống sau điều trị]]: hơn một nửa người bệnh có; ghi sẵn dấu hiệu cần khám, hẹn giờ lo; nặng thì có cách chữa
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
