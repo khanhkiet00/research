@@ -78,6 +78,8 @@ Bằng chứng còn ít, nhưng dễ làm và an toàn:
 
 - **Đau kéo dài mà cấy nước tiểu âm tính** xem [[Đau bàng quang kéo dài (viêm bàng quang kẽ), ăn uống và sinh hoạt]]
 
+- **Ngứa, khí hư lạ** xem [[Viêm âm đạo, viêm vùng chậu, vệ sinh và sinh hoạt]]
+
 ## Bài báo
 
 - [[Recurrent UTI Care Update (Sanyaolu 2026)]]
