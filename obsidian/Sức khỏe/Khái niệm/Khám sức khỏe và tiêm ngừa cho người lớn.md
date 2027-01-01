@@ -60,6 +60,8 @@ Nhà có người mắc ung thư, bệnh tim sớm thì hỏi bác sĩ để ki�
 - **Khám sức khỏe và tiêm ngừa** giúp phòng [[Đột quỵ và nhồi máu cơ tim]]
 - **Khám sức khỏe và tiêm ngừa** đi cùng [[Sống khỏe]] và [[Sức khỏe nam giới sau 40 tuổi]]
 
+- **Chụp X-quang, CT, MRI** xem [[Chụp X-quang, CT, MRI, khi nào cần và có hại không]]
+
 ## Bài báo
 
 - [[Do General Health Checks Work (Wang 2026)]]

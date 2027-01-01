@@ -329,4 +329,5 @@ tags: [chu-de]
 - [[Đi sông nước, áo phao và phòng đuối nước]]: mặc áo phao từ lúc bước xuống ghe, đò quá đông hay trời giông thì đợi; cứu người bằng sào, dây, phao, đừng nhảy theo.
 - [[Chỗ đông người, chen lấn và giữ an toàn]]: chật tới mức khó giơ tay lên mặt là phải rời đi; giữ chân đứng, tay co trước ngực, đi chéo dần ra rìa.
 - [[Lừa đảo qua điện thoại, giữ tiền và giữ bình tĩnh]]: gấp, bí mật, đòi tiền hay mã, dọa hoặc dụ: gặp một trong bốn là cúp máy, rồi tự gọi lại bằng số có sẵn.
+- [[Chụp X-quang, CT, MRI, khi nào cần và có hại không]]: MRI và siêu âm không có tia xạ, CT nhiều tia hơn X-quang rất nhiều; hỏi kết quả có làm đổi cách chữa không.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
