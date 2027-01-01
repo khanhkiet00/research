@@ -13,6 +13,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Chánh niệm** làm giảm [[Căng thẳng]]
 - **Chánh niệm** chưa chắc làm giảm [[Cortisol]]
 
+- Cho trẻ em: [[Trẻ tập yoga, hít thở và giãn cơ cho bớt căng thẳng]]
+
 ## Bài báo
 
 - [[Mindfulness and Perceived Stress (Rajan 2026)]]: Căng thẳng tự cảm nhận giảm ở mức vừa so với nhóm chứng.

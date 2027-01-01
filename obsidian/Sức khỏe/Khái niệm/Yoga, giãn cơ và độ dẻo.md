@@ -43,6 +43,8 @@ Không hoàn toàn. Yoga giúp thăng bằng và khỏe chân so với không t�
 - **Yoga, giãn cơ và độ dẻo** giúp [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]]
 - **Yoga, giãn cơ và độ dẻo** đi cùng [[Khởi động, đau cơ và hồi phục]]
 
+- Cho trẻ em: [[Trẻ tập yoga, hít thở và giãn cơ cho bớt căng thẳng]]
+
 ## Bài báo
 
 - [[Strength Training vs Stretching (Afonso 2021)]]
