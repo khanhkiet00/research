@@ -80,6 +80,8 @@ Tập giúp khỏe, bớt mệt và **không làm bệnh nặng hơn** trong cá
 
 - **Ruột non bị cắt ngắn:** xem [[Hội chứng ruột ngắn, ăn uống và sinh hoạt]]
 
+- **Kèm men gan cao, ngứa hoặc vàng da:** xem [[Viêm đường mật xơ cứng, ăn uống, mệt và vận động]]
+
 ## Bài báo
 
 - [[Diet Guideline for Bowel Inflammation (Lomer 2022)]]
