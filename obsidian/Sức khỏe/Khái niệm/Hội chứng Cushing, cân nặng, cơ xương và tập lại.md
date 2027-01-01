@@ -66,6 +66,8 @@ Bảng tập, món ăn và cách nhận ra thuốc đáng nghi là lời khuyên
 - Xương yếu → [[Tập luyện khi loãng xương và sau gãy xương]]
 - Mua thuốc an toàn → [[Thuốc giả và thực phẩm chức năng giả, cách nhận ra và mua an toàn]]
 
+- **Bệnh tuyến yên làm tay chân to ra** xem [[Bệnh to đầu chi, khớp, giấc ngủ và vận động]]
+
 ## Bài báo
 
 - [[Cushing Muscle Weakness Review (Reincke 2021)]]
