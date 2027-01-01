@@ -75,6 +75,8 @@ Lịch sau mổ, mẹo giảm cương đêm và cách rửa là lời khuyên ch
 - **Đặt ống tiểu** xem [[Ống thông tiểu tại nhà, giữ sạch và sinh hoạt]]
 - **Xuất tinh sớm** xem [[Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý]]
 
+- **Lỗ tiểu nằm thấp hoặc chưa thấy tinh hoàn trong bìu:** xem [[Tinh hoàn ẩn và lỗ tiểu lệch, chăm trước và sau mổ]]
+
 ## Bài báo
 
 - [[Tight Foreskin in Adults (Rosato 2024)]]
