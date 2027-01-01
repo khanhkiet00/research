@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** 66 thai phụ đau vùng chậu về đêm. Nhóm thêm nệm và gối mút đàn hồi đỡ đau hơn 16,5 trên 100 điểm sau 4 tuần, ngủ dài hơn 26 phút, nhóm kia dài hơn 14 phút.
 
-**Loại bằng chứng và giới hạn:** 35% người ở nhóm nệm bỏ giữa chừng. Là nệm và gối đầu, không phải gối ôm. Có tác giả khai liên quan tới nghiên cứu khác về nệm và gối.
+**Loại bằng chứng và giới hạn:** 35% người ở nhóm nệm bỏ giữa chừng. Là nệm và gối đầu, không phải gối ôm. Một tác giả là chủ của loại nệm và gối dùng cho ngưng thở khi ngủ, nên có xung đột lợi ích.
 
 Khái niệm: [[Gối ôm, kê gối và nằm nghiêng khi ngủ]]
 

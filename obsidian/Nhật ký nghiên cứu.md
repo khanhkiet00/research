@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ngâm đậu, ngâm hạt qua đêm và chuyện kháng dinh dưỡng
 2. Gọi điện, gọi video cho người thân ở xa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà
+4. Kéo vali, xách hành lý nặng khi đi xa
+5. Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
