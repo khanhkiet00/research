@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Gãy xương cánh tay gần vai, đeo đai và tập lại
 2. Mổ tuyến giáp và bướu cổ, ăn uống, giọng nói và sinh hoạt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Mắt lác ở trẻ và người lớn, đeo kính, tập mắt hay mổ
+4. Gãy ngón tay, ngón chân và xương bàn chân, nẹp và tập lại
+5. Gãy xương chậu, ngồi, đi lại và tập an toàn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
