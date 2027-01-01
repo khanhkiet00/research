@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Động đất, sóng thần và dạy con biết cách núp
-2. Lá chuối, lá dong gói thức ăn so với hộp xốp và túi nilon
-3. Giò thủ, thịt đông và món nấu từ da, gân, sụn
-4. Trẻ sáng tạo, vẽ bậy, tự bịa truyện và làm đồ từ đồ bỏ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Lá chuối, lá dong gói thức ăn so với hộp xốp và túi nilon
+2. Giò thủ, thịt đông và món nấu từ da, gân, sụn
+3. Trẻ sáng tạo, vẽ bậy, tự bịa truyện và làm đồ từ đồ bỏ
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1253,3 +1252,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ lấy đồ của người khác và dạy con trả lại]] (8 bài báo mới)
 - 01/01/2027: [[Trẻ xem phim sợ, cảnh đánh nhau và tin xấu]] (12 bài báo mới)
 - 01/01/2027: [[Trẻ học lập trình, robot và trò lắp ráp]] (9 bài báo mới)
+- 01/01/2027: [[Động đất, sóng thần và dạy con biết cách núp]] (11 bài báo mới)

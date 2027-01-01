@@ -67,6 +67,8 @@ Tập trong nhà với dây, trọng lượng cơ thể, leo cầu thang. Đư�
 - **Chất tẩy** xem [[Dọn nhà, ngăn nắp và chất tẩy rửa an toàn]]
 - **Tập trong nhà** xem [[Tập bằng dây kháng lực và trọng lượng cơ thể]]
 
+- Động đất, sóng thần: [[Động đất, sóng thần và dạy con biết cách núp]]
+
 ## Bài báo
 
 - [[Health After the Hanoi Flood (Bich 2011)]]

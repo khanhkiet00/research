@@ -271,4 +271,5 @@ tags: [chu-de]
 - [[Trẻ lấy đồ của người khác và dạy con trả lại]]: sáu bước khi vừa phát hiện, tìm lý do, khi nào đáng lo
 - [[Trẻ xem phim sợ, cảnh đánh nhau và tin xấu]]: chọn phim trước, lỡ thấy thì làm gì, nói về tin xấu
 - [[Trẻ học lập trình, robot và trò lắp ráp]]: lợi tới đâu, trò không cần máy, chọn lớp, pin và nam châm
+- [[Động đất, sóng thần và dạy con biết cách núp]]: cúi, núp, giữ; dấu hiệu sóng thần; tập cùng con mà không dọa
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
