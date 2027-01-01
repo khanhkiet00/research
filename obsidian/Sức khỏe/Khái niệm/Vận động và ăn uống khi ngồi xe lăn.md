@@ -74,6 +74,8 @@ Sốt, nước tiểu đục hôi, da rách hoặc đen, chân sưng, co cứng 
 
 - **Da, tiêu tiểu và cấp cứu khi chấn thương tủy sống** xem [[Chấn thương tủy sống, tập tay, da và sinh hoạt trên xe lăn]]
 
+- **Trẻ và người lớn bị nứt đốt sống bẩm sinh** xem [[Nứt đốt sống bẩm sinh, vận động, tiểu tiện và ăn uống]]
+
 ## Bài báo
 
 - [[Exercise After Spinal Cord Injury (Hodgkiss 2023)]]
