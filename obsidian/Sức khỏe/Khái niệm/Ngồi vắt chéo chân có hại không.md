@@ -66,6 +66,8 @@ Ngồi nghỉ 5 phút, lưng tựa, **hai chân đặt sàn**, tay kê ngang tim
 - [[Ăn uống và vận động khi huyết áp cao]]
 - [[Ngồi xổm, ngồi bệt và độ linh hoạt của khớp]]
 
+- **Bàn chân không nhấc lên được:** xem [[Rũ bàn chân do liệt thần kinh mác, ngồi vắt chân, nẹp và tập đi]]
+
 ## Bài báo
 
 - [[Hours of Leg Crossing and Posture (Park 2014)]]

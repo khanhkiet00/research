@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Rũ bàn chân do liệt thần kinh mác, ngồi vắt chân, nẹp và tập đi
-2. U thần kinh Morton, đau mũi bàn chân, chọn giày và đi lại
-3. Bàn chân vòm cao, chọn giày, lót giày và tập cổ chân
-4. Hội chứng nôn chu kỳ, giấc ngủ, căng thẳng và ăn uống
-5. Lưỡi trắng và lưỡi đen có lông, cạo lưỡi, ăn uống và hút thuốc
-6. Hội chứng lối thoát ngực, tê tay khi giơ cao, tư thế và tập vai
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. U thần kinh Morton, đau mũi bàn chân, chọn giày và đi lại
+2. Bàn chân vòm cao, chọn giày, lót giày và tập cổ chân
+3. Hội chứng nôn chu kỳ, giấc ngủ, căng thẳng và ăn uống
+4. Lưỡi trắng và lưỡi đen có lông, cạo lưỡi, ăn uống và hút thuốc
+5. Hội chứng lối thoát ngực, tê tay khi giơ cao, tư thế và tập vai
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1605,3 +1604,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Nứt khóe miệng và lưỡi bản đồ, thiếu chất, ăn uống và chăm miệng]] (17 bài báo mới)
 - 02/01/2027: [[Liệt thần kinh quay, rũ cổ tay, tư thế ngủ và tập tay lại]] (20 bài báo mới)
 - 02/01/2027: [[Hội chứng nhai lại, ợ thức ăn lên miệng, thở bụng và ăn uống]] (14 bài báo mới)
+- 02/01/2027: [[Rũ bàn chân do liệt thần kinh mác, ngồi vắt chân, nẹp và tập đi]] (18 bài báo mới)
