@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nứt răng, mẻ răng, ê buốt răng, cách nhai và bảo vệ răng
-2. Căng rách cơ bắp chân khi chạy, chườm, đi lại và tập nhón gót
-3. Rách sụn viền vai, ném bóng, tập tạ và tập vai sau chấn thương
-4. Viêm gân gốc ngón cái (De Quervain), bế con, bấm điện thoại và nẹp
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Căng rách cơ bắp chân khi chạy, chườm, đi lại và tập nhón gót
+2. Rách sụn viền vai, ném bóng, tập tạ và tập vai sau chấn thương
+3. Viêm gân gốc ngón cái (De Quervain), bế con, bấm điện thoại và nẹp
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1629,3 +1628,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Đau khớp cùng đòn ở người tập tạ, đổi bài đẩy ngực và ngủ nghiêng]] (10 bài báo mới)
 - 02/01/2027: [[Đau gân đùi sau ngay xương ngồi, ngồi lâu đau mông và tập chậm]] (12 bài báo mới)
 - 02/01/2027: [[Căng cơ khép háng khi đá bóng, bài tập phòng ngừa và trở lại sân]] (13 bài báo mới)
+- 02/01/2027: [[Nứt răng, mẻ răng, ê buốt răng, cách nhai và bảo vệ răng]] (19 bài báo mới)

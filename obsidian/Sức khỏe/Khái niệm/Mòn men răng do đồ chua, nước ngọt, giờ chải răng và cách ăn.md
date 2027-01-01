@@ -61,6 +61,8 @@ Dấu hiệu cần khám, cách uống, giờ chải và bảng đổi món là 
 - Trào ngược: [[Trào ngược dạ dày]]
 - Nghiến răng: [[Đau khớp hàm và nghiến răng]]
 
+- **Nứt, mẻ hoặc ê một răng** xem [[Nứt răng, mẻ răng, ê buốt răng, cách nhai và bảo vệ răng]]
+
 ## Bài báo
 
 - [[Fizzy Drinks and Enamel Review (Inchingolo 2023)]]
