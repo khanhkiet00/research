@@ -424,4 +424,5 @@ tags: [chu-de]
 - [[Vỡ xương bánh chè, nẹp gối và tập gập duỗi]]: còn nhấc thẳng chân được không, và tập đùi trước thật lâu
 - [[Hoại tử chỏm xương đùi, đi lại, rượu và tập luyện]]: đau háng kéo dài ở người uống rượu nhiều hoặc dùng corticoid thì khám sớm
 - [[Gãy xương gót sau té cao, tập đứng và đi lại]]: té cao chạm gót thì kiểm tra luôn cột sống, rồi kiên nhẫn chờ ngày đặt lực
+- [[Gãy xương thuyền ở cổ tay, bó bột và tập tay lại]]: té chống tay, ấn hõm gốc ngón cái đau thì khám lại sau 2 tuần dù phim bình thường
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

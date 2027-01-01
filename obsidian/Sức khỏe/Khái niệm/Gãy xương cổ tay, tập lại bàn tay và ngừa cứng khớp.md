@@ -74,6 +74,8 @@ Lịch tập, cách sinh hoạt một tay và mốc thời gian là hướng d�
 - Ngừa té → [[Thăng bằng và ngừa té ngã]]
 - Tê tay → [[Tê tay và hội chứng ống cổ tay]]
 
+- **Đau ở hõm gốc ngón cái sau khi té** xem [[Gãy xương thuyền ở cổ tay, bó bột và tập tay lại]]
+
 ## Bài báo
 
 - [[Hand Therapy After Wrist Fracture in Older Adults (Chung 2019)]]
