@@ -72,6 +72,8 @@ Thuộc [[Chủ đề - Vận động]].
 
 - Đau khi chơi bóng: [[Trẻ đá bóng, đá cầu và phòng chấn thương]]
 
+- **Khập khiễng hoặc đau gối khi chơi thể thao:** xem [[Bệnh Perthes và đau gối tuổi lớn, tập và chơi thể thao]]
+
 ## Bài báo
 
 - [[Growing Pains and When to Worry (Lehman 2017)]]
