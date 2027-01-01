@@ -77,6 +77,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - [[Quản lý thời gian, nghỉ giữa giờ và làm việc tập trung]]
 - [[Tư thế và gù lưng]]
 
+- Con không chịu đeo, chơi thể thao: [[Trẻ đeo kính, chịu đeo và chơi thể thao khi đeo kính]]
+
 ## Bài báo
 
 - [[Free Glasses and School Scores (Ma 2014)]]
