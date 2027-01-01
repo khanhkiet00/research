@@ -78,6 +78,8 @@ Hình dáng bắp chân phần lớn do bẩm sinh, chỗ gân dài hay ngắn. 
 - [[Tập khớp cổ chân, bàn chân và bật nhẹ cho dẻo dai]]
 - [[Tập đùi trước, đạp đùi và duỗi gối cho gối khỏe]]
 
+- **Đau nhói, rách cơ khi đang chạy** xem [[Căng rách cơ bắp chân khi chạy, chườm, đi lại và tập nhón gót]]
+
 ## Bài báo
 
 - [[Standing or Seated Calf Raises (Kinoshita 2023)]]
