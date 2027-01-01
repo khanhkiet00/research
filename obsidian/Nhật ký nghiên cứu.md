@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm
 2. Say độ cao khi leo núi, lịch lên dốc, ăn và uống
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Mất mùi, mất vị, tập ngửi lại và ăn cho ngon
+4. Giãn tĩnh mạch tinh, tập tạ và chuyện có con
+5. Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
