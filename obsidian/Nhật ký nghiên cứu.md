@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Hội chứng Turner, ăn uống, giữ xương và vận động
 3. Trẻ thiếu hormone tăng trưởng, ăn ngủ và vận động
 4. Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Não úng thủy, ống dẫn lưu, học tập và vận động
+6. Teo đường mật ở bé, ăn uống và chăm sau mổ
+7. U xơ thần kinh, vận động, da và học tập
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
