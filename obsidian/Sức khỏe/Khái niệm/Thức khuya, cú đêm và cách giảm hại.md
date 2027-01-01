@@ -80,6 +80,8 @@ Thử 4–6 tuần không dời được mà ảnh hưởng học, làm. Ngáy t
 - [[Bữa sáng, ăn khuya và nhịn ăn gián đoạn]]
 - [[Tiền tiểu đường, ăn uống và vận động]]
 
+- Riêng cho học sinh: [[Tuổi teen thiếu ngủ, giờ vào học và điện thoại ban đêm]]
+
 ## Bài báo
 
 - [[One Week of Short Sleep in Men (Buxton 2010)]]

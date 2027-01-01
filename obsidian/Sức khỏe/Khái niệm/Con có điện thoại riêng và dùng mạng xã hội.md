@@ -60,6 +60,8 @@ Trẻ bỏ ăn, bỏ ngủ, bỏ học hay bỏ bạn vì máy, nổi giận d�
 - Mắt: [[Cận thị, thời gian ngoài trời và màn hình]]
 - Tự bảo vệ: [[Dạy trẻ về cơ thể, vùng riêng tư và cách tự bảo vệ]]
 
+- Điện thoại ban đêm: [[Tuổi teen thiếu ngủ, giờ vào học và điện thoại ban đêm]]
+
 ## Bài báo
 
 - [[Smartphone Ownership at Age 12 (Barzilay 2026)]]
