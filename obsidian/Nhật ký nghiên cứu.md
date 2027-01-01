@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Viêm thực quản tăng bạch cầu ái toan, ăn uống và nuốt dễ hơn
 2. Suy tuyến yên, sinh hoạt, ăn uống và vận động
 3. Đa hồng cầu, uống nước, vận động và ngừa cục máu đông
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Porphyria, ăn uống, nắng và sinh hoạt
+5. Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động
+6. U tủy thượng thận, ăn uống, vận động và cơn tăng huyết áp
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
