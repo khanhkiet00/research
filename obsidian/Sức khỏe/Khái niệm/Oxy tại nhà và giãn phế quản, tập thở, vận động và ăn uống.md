@@ -93,6 +93,8 @@ Các bước tống đàm, lịch tập, khoảng cách an toàn và cách giữ
 
 - **Xơ phổi** xem [[Xơ phổi, tập thở, vận động và ăn uống]]
 
+- **Giãn phế quản từ nhỏ, chậm lớn, da mặn** xem [[Xơ nang, ăn đủ năng lượng, tập thở và vận động]]
+
 ## Bài báo
 
 - [[Breathing Muscle Training in Bronchiectasis (Martin-Valero 2020)]]
