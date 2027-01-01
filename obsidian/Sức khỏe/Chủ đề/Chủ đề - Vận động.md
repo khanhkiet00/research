@@ -530,4 +530,5 @@ tags: [chu-de]
 - [[Đệm mỡ gót mỏng, đau giữa gót khi đi sàn cứng, chọn dép và miếng lót]]: đau giữa gót, tăng khi đi chân trần thì mang dép đế dày ôm gót trong nhà và lót gót trước.
 - [[Giày chạy đế dày, đế carbon, khi nào nên thay và có đáng tiền không]]: carbon đỡ tốn sức 2–3%, chỉ đáng khi đi thi; chọn đôi êm, vừa và thấy thích, thay khi mòn lệch hoặc xẹp.
 - [[Nếp màng trong gối (plica), gối lục cục, nhói khi ngồi lâu và cách tập]]: đa số gối có nếp này mà không sao; nhói khi ngồi lâu thì bớt gập sâu và tập 2–3 tháng trước khi bàn mổ.
+- [[Chạy sớm, chạy tối ngoài phố, đèn, áo phản quang và chạy an toàn một mình]]: đường có đèn, phản quang ở cổ chân cổ tay, chạy ngược chiều xe và báo người nhà giờ về.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

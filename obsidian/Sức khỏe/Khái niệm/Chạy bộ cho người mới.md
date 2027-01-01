@@ -58,6 +58,8 @@ Thấy mệt thì **lặp lại tuần đó**. Nhiều người bỏ giữa ch�
 
 - **Chọn giày, giày carbon và khi nào thay** xem [[Giày chạy đế dày, đế carbon, khi nào nên thay và có đáng tiền không]]
 
+- **Chạy lúc trời tối hoặc chạy một mình** xem [[Chạy sớm, chạy tối ngoài phố, đèn, áo phản quang và chạy an toàn một mình]]
+
 ## Bài báo
 
 - [[Running and Longevity (Lee 2014)]]
