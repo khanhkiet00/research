@@ -11,7 +11,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Túi chườm nóng, chăn điện và miếng dán giữ nhiệt
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Máy lọc không khí, có đáng mua và dùng sao cho đúng
+3. Rửa mũi, xịt mũi nước muối và nghẹt mũi khi ngủ
+4. Pin sạc dự phòng, pin cũ và sạc điện thoại ban đêm
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
