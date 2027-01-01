@@ -65,6 +65,8 @@ Kiệt sức: nghỉ hết ngày đó, hôm sau làm nhẹ. Từng sốc nhiệt
 - **Say nắng** nguy hiểm hơn khi [[Ăn uống và vận động khi suy tim|suy tim]]
 - **Say nắng** cần biết [[Sơ cứu tại nhà]]
 
+- Trẻ em chơi nắng: [[Trẻ chơi ngoài trời khi nắng nóng và uống nước]]
+
 ## Bài báo
 
 - [[Heatstroke for Emergency Clinicians (Bridwell 2026)]]

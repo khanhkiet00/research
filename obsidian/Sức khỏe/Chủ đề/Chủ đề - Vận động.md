@@ -371,4 +371,5 @@ tags: [chu-de]
 - [[Trẻ động kinh, ăn ngủ và vận động]]: thuốc đều, ngủ đủ, luôn có người kèm khi gần nước
 - [[Giờ thể dục ở trường và trẻ sợ môn thể dục]]: tìm đúng chỗ con sợ, tập riêng 10 phút, đừng xin miễn hẳn
 - [[Trẻ khiếm thị hoặc khiếm thính, vận động và ăn uống]]: chỉ bằng lời và tay chạm, hoặc bằng mắt và thăng bằng
+- [[Trẻ chơi ngoài trời khi nắng nóng và uống nước]]: giờ mát, uống mỗi 15–20 phút, không để con trong xe
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

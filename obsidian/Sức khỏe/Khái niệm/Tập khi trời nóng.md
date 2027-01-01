@@ -54,6 +54,8 @@ Trẻ nhỏ, người trên 65 tuổi, bệnh tim, đang uống thuốc lợi ti
 - **Tập khi trời nóng** quan trọng với [[Chạy bộ cho người mới]]
 - **Tập khi trời nóng** cần chú ý với [[Đạp xe, bơi lội và nhảy dây]]
 
+- Trẻ em: [[Trẻ chơi ngoài trời khi nắng nóng và uống nước]]
+
 ## Bài báo
 
 - [[Training in the Heat Consensus (Racinais 2015)]]
