@@ -77,6 +77,8 @@ Tập nặng có thể làm **men gan tăng tạm** vì cơ. Nghỉ tập nặng
 - **Thuốc** xem [[Uống thuốc an toàn]]
 - **Xét nghiệm** xem [[Đọc kết quả xét nghiệm máu]]
 
+- **Viêm gan C** xem [[Viêm gan C, ăn uống, rượu bia và vận động]]
+
 ## Bài báo
 
 - [[Hepatitis B, Alcohol and Liver Cancer (Pathania 2026)]]
