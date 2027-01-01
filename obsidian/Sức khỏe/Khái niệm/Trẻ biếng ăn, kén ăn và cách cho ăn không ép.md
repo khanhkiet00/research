@@ -83,6 +83,8 @@ Thống nhất ba câu: không rượt đút, không màn hình, không bánh tr
 
 - Riêng chuyện rau: [[Trẻ không chịu ăn rau và cách tập cho con]]
 
+- Siro ăn ngon và vitamin: [[Vitamin, siro ăn ngon và men tiêu hóa cho trẻ, có cần không]]
+
 ## Bài báo
 
 - [[Picky Eating Causes and Consequences (Taylor 2018)]]

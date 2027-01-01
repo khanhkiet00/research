@@ -62,6 +62,8 @@ Rau, đậu, trái cây, ngũ cốc nguyên hạt mỗi ngày. Một hũ sữa c
 - **Khó tiêu** xem [[Khó tiêu và đau dạ dày cơ năng]]
 - **Trẻ biếng ăn** xem [[Trẻ biếng ăn, kén ăn và cách cho ăn không ép]]
 
+- Cho trẻ em: [[Vitamin, siro ăn ngon và men tiêu hóa cho trẻ, có cần không]]
+
 ## Bài báo
 
 - [[Probiotics With Antibiotics in Children Overview (Yang 2023)]]

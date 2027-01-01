@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Vitamin, siro ăn ngon và men tiêu hóa cho trẻ, có cần không
-2. Trẻ ăn nhiều bánh kẹo và đồ ngọt
-3. Trẻ vừa ăn vừa xem tivi, điện thoại
-4. Trẻ đi bộ, đạp xe tới trường mỗi ngày
-5. Trẻ ăn cá, trứng và hải sản, bao nhiêu là vừa
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ ăn nhiều bánh kẹo và đồ ngọt
+2. Trẻ vừa ăn vừa xem tivi, điện thoại
+3. Trẻ đi bộ, đạp xe tới trường mỗi ngày
+4. Trẻ ăn cá, trứng và hải sản, bao nhiêu là vừa
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1174,3 +1173,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Người cha chăm con, chơi với con và sức khỏe của cha]] (10 bài báo mới)
 - 01/01/2027: [[Tuổi teen tập chạy bộ, sức bền và phòng chấn thương]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ không chịu ăn rau và cách tập cho con]] (9 bài báo mới)
+- 01/01/2027: [[Vitamin, siro ăn ngon và men tiêu hóa cho trẻ, có cần không]] (10 bài báo mới)
