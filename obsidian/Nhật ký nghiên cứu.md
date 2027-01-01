@@ -14,7 +14,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Đục thủy tinh thể, khi nào mổ và chăm mắt sau mổ
 3. Kính lão và mắt nhìn gần sau 40 tuổi
 4. Xin ý kiến bác sĩ thứ hai, khi nào nên và hỏi ra sao
-5. Nhóm đi bộ và bạn tập, tập chung có bền hơn tập một mình không
+5. Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
