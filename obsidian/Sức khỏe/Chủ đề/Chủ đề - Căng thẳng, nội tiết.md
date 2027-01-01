@@ -239,4 +239,5 @@ tags: [chu-de]
 - [[Khen con, phần thưởng và bảng dán sao]]: thấy gì khen nấy, bảng sao cho một việc trong 4 tuần rồi bỏ dần
 - [[Ghẻ, chốc lở và da ngứa ở trẻ, chăm tại nhà]]: ghẻ thì chữa cả nhà cùng một ngày, bôi lại sau một tuần
 - [[Trẻ buồn chán, chơi tự do và để con tự nghĩ trò]]: hỏi đói, mệt, nhớ mình không, rồi để con tự nghĩ trò 15 phút
+- [[Trẻ thua cuộc hay khóc và tập chơi công bằng]]: cho con thua nhỏ, ngắn, nhiều lần, có người lớn bên cạnh
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

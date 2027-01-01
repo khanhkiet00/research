@@ -72,6 +72,8 @@ Mệt thì chỉ cần **một câu mỗi tối**: "Hôm nay mẹ thấy con …
 - [[Trẻ không chịu ăn rau và cách tập cho con]], [[Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày]]
 - [[Đái dầm, bỏ tã và tập đi vệ sinh cho trẻ]], [[Xây thói quen tốt]]
 
+- Khi con thua: [[Trẻ thua cuộc hay khóc và tập chơi công bằng]]
+
 ## Bài báo
 
 [[Praise, Time-Out and Compliance (Leijten 2018)]], [[Early Praise and Fourth Grade Scores (Gunderson 2017)]], [[Praise and Criticism at School Age (Gunderson 2018)]], [[Praise and Persistence at 18 Months (Lucca 2019)]], [[Feedback During Play at Age 4 (Carver 2022)]], [[Smart or Hard Work Comments in Math (Barger 2022)]], [[Overvaluing Parents and Self-Important Children (Coppola 2020)]], [[Encouraging Babies to Help (Dahl 2016)]], [[Helping Feels Good at Age Two (Hepach 2022)]], [[Korean American Parents on Sticker Charts (Kim 2016)]], [[Autonomy Parenting Program Trial (Joussemet 2025)]]
