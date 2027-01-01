@@ -402,4 +402,5 @@ tags: [chu-de]
 - [[Bạt nhún, tập vui và tránh chấn thương]]: mỗi lượt một người, không lộn nhào, người lớn chọn bạt mini có tay vịn.
 - [[Thay khớp gối, khớp háng, tập trước và sau mổ]]: tập chân trước mổ, đứng dậy sớm, canh dấu hiệu cục máu đông.
 - [[Máy tạo nhịp tim và máy khử rung, sinh hoạt và tập luyện]]: vẫn tập được, biết nhịp máy sốc, điện thoại cách máy 15 cm.
+- [[Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà]]: uống đủ thuốc chống tắc đúng số tháng, tập phục hồi đều.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

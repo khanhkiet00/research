@@ -75,6 +75,8 @@ Buồn, lo, mệt sau bệnh rất hay gặp. Nói với bác sĩ nếu kéo dà
 - **Bỏ thuốc lá** xem [[Bỏ thuốc lá]]
 - **Ngừa té** xem [[Thăng bằng và ngừa té ngã]]
 
+- **Mới đặt stent hoặc mổ bắc cầu** xem [[Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà]]
+
 ## Bài báo
 
 - [[Cardiac Rehab Meta-analysis (Dibben 2023)]]
