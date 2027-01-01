@@ -68,6 +68,8 @@ Huyết áp cao, suy tim, bệnh thận, từng đột quỵ. Trẻ dưới 1 tu
 - **Nước mắm, nước chấm và gia vị Việt** liên quan [[Ăn uống và vận động khi huyết áp cao]]
 - **Nước mắm, nước chấm và gia vị Việt** liên quan [[Tuyến giáp, i-ốt và ăn uống|i-ốt]] và [[Sỏi thận]]
 
+- Nêm cho trẻ: [[Trẻ ăn mặn, nước chấm và cách nêm cho con]]
+
 ## Bài báo
 
 - [[Salt Sources and Substitutes in Vietnam (Taylor 2021)]]
