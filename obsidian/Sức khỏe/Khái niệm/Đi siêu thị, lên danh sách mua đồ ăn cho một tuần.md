@@ -79,6 +79,8 @@ Mua theo mùa, đi chợ gần giờ tan nhưng xem kỹ độ tươi, đổi v�
 - [[Tiền bạc, lo tài chính và sức khỏe]]
 - [[Ăn vặt lành mạnh]]
 
+- Đi cùng con: [[Trẻ đòi mua đồ ở siêu thị và cách nói không]]
+
 ## Bài báo
 
 - [[Grocery Lists and Diet (Dubowitz 2015)]]

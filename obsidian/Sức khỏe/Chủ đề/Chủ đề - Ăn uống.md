@@ -470,6 +470,7 @@ tags: [chu-de]
 - [[Trẻ ngậm cơm, ăn lâu và bữa ăn kéo dài]]: tìm lý do con ngậm, dọn bàn sau 30 phút, không đút nối
 - [[Bữa phụ và món ăn vặt ở nhà cho trẻ, chọn gì]]: bữa phụ có giờ, một món no lâu ghép một món tươi, để sẵn trong tầm tay
 - [[Trẻ ăn đất, ăn giấy và món không phải thức ăn]]: lặp lại trên một tháng thì khám, thử sắt
+- [[Trẻ đòi mua đồ ở siêu thị và cách nói không]]: hẹn trước ở nhà, nói không ngắn và rõ; im lặng thường thành mua.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
