@@ -54,6 +54,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Bụi mịn và không khí trong nhà** cần để ý khi [[Chạy bộ cho người mới|chạy bộ]]
 - **Bụi mịn và không khí trong nhà** tốt hơn khi [[Bỏ thuốc lá]]
 
+- Nhà mới sơn: [[Sơn nhà, mùi sơn và dọn vào nhà mới]]
+
 ## Bài báo
 
 - [[Exercise and Air Pollution (Ku 2025)]]

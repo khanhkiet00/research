@@ -65,6 +65,8 @@ Dùng **một loại mỗi lần**, xả nước sạch rồi mới dùng loại
 
 - Với đồ trên cao, leo thang: [[Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà]]
 
+- Sơn nhà, dọn nhà mới: [[Sơn nhà, mùi sơn và dọn vào nhà mới]]
+
 ## Bài báo
 
 - [[Heavy Cleaning Product Use and Lungs (Dai 2026)]]

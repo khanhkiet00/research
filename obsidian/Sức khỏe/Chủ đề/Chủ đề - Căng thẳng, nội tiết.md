@@ -289,4 +289,5 @@ tags: [chu-de]
 - [[Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà]]: không đứng ghế xoay, ghế nhựa; rốn nằm giữa hai thành thang; khoan đục thì đeo kính
 - [[Kéo vali, xách hành lý nặng khi đi xa]]: chia hai túi vừa; nhấc từ sàn lên kệ cao là lúc nặng lưng nhất
 - [[Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi]]: ngồi xuống trước rồi xoay chân vào; xe dừng hẳn mới đứng dậy; ngồi sau vẫn cài quai mũ
+- [[Sơn nhà, mùi sơn và dọn vào nhà mới]]: gió lùa là cách chắc nhất; chờ vài tuần mới ngủ; sơn cũ thì làm ướt rồi mới cạo
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
