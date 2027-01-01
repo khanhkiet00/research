@@ -41,6 +41,8 @@ Viên sỏi rơi ra được thì giữ lại để xét nghiệm. Mỗi loại 
 - **Sỏi thận** nhiều hơn khi ăn mặn, xem [[Muối]]
 - **Sỏi thận** liên quan tới [[Gút và acid uric]]
 
+- **Thận nhiều nang, có người nhà bị:** xem [[Thận đa nang di truyền, uống nước, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[High Fluid Intake and Kidney Stones (Cheungpasitporn 2016)]]
