@@ -310,4 +310,5 @@ tags: [chu-de]
 - [[Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn]]: đeo kính, giữ tấm che lưỡi, rút điện trước khi thay lưỡi; cắt và mài thì gọi thợ
 - [[Keo siêu dính, keo dán và dính keo vào da, mắt]]: dính da thì ngâm nước ấm, dính mắt thì rửa nước rồi đi khám, đổ lên đồ cotton có thể bỏng
 - [[May vá, đan móc và ngồi máy may lâu]]: giúp thư giãn, nhưng ngồi cúi liền trên 2 giờ thì dễ đau cổ; đếm kim trước và sau khi may
+- [[Kính vỡ, cửa kính và mảnh thủy tinh trong nhà]]: vết cắt do kính hay sâu hơn vẻ ngoài, còn đau hay tê thì đi khám; cửa kính nên dán nhãn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

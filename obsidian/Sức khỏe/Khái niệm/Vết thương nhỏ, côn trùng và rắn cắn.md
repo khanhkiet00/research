@@ -57,6 +57,8 @@ Rắn cạp nia cắn có thể **không đau, không sưng**, nhưng sau đó s
 - **Vết thương nhỏ, côn trùng và rắn cắn** cần [[Khám sức khỏe và tiêm ngừa cho người lớn|tiêm ngừa uốn ván]]
 - **Vết thương nhỏ, côn trùng và rắn cắn** hay gặp khi [[Chạy bộ cho người mới|chạy bộ]] và [[Đi du lịch khỏe|đi chơi]]
 
+- **Bị kính cắt, dọn kính vỡ** xem [[Kính vỡ, cửa kính và mảnh thủy tinh trong nhà]]
+
 ## Bài báo
 
 - [[Snakebite First Aid Review (Avau 2016)]]
