@@ -80,6 +80,8 @@ Mài răng, nhổ răng, niềng răng, tiêm botox hoặc mổ khớp hàm **ch
 - **Ngáy** xem [[Ngáy và ngưng thở khi ngủ]]
 - **Đau mạn** xem [[Đau cơ xơ hóa và đau mạn, vận động, ngủ và ăn uống]]
 
+- **Hàm đau sau khi té, va đập** xem [[Gãy mũi và gãy xương hàm, ăn mềm và giữ răng miệng]]
+
 ## Bài báo
 
 - [[Self-Care for Jaw Pain, Review of Reviews (Bijelic 2025)]]

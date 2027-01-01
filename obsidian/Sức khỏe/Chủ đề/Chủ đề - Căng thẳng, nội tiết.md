@@ -364,4 +364,5 @@ tags: [chu-de]
 - [[Loạn thị và nhược thị, đeo kính và tập mắt đúng cách]]: kính đúng độ trước, che mắt tốt sớm và đều, đừng dụi mắt.
 - [[Mổ tuyến giáp và bướu cổ, ăn uống, giọng nói và sinh hoạt]]: canh cổ sưng và tê quanh miệng, uống hormone đúng cách, tập cổ và giữ giọng
 - [[Mắt lác ở trẻ và người lớn, đeo kính, tập mắt hay mổ]]: đột ngột nhìn đôi thì khám ngay, có loại chỉ cần kính, người lớn vẫn mổ được
+- [[Gãy mũi và gãy xương hàm, ăn mềm và giữ răng miệng]]: nắn mũi trong 1 đến 2 tuần, ăn lỏng đủ năng lượng, sạch miệng và không hút thuốc
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
