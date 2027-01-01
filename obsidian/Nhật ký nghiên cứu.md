@@ -13,7 +13,9 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Triệt sản nam và nữ, hồi phục và tập lại
 2. Sốt tuyến bạch cầu, nghỉ ngơi và ngày chơi thể thao lại
 3. Mê sảng sau mổ ở người lớn tuổi, người nhà giúp gì
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm
+5. Say độ cao khi leo núi, lịch lên dốc, ăn và uống
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
