@@ -46,6 +46,8 @@ Cạo vôi 6–12 tháng một lần. Đi sớm khi: đau răng, buốt kéo dà
 - **Răng miệng và ăn uống** xấu đi khi hút thuốc, xem [[Bỏ thuốc lá]]
 - **Răng miệng và ăn uống** bị axit làm mòn khi [[Trào ngược dạ dày]]
 
+- Tăm, chỉ và kẽ răng giắt đồ ăn: [[Tăm xỉa răng, chỉ nha khoa và kẽ răng hay giắt đồ ăn]]
+
 ## Bài báo
 
 - [[Sugary Foods and Tooth Decay in Children (Large 2024)]]

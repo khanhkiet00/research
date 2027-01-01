@@ -276,4 +276,5 @@ tags: [chu-de]
 - [[Bồ hòn, bồ kết và nước rửa chén tự làm]]: rửa được nhưng chỉ ở mức vừa; hại tay nhất là ngâm nước lâu
 - [[Trẻ đi sở thú, bảo tàng và buổi cuối tuần đi chơi có học]]: hỏi câu mở, để con tự làm, chạm thú xong rửa tay
 - [[Khăn ướt, khăn giấy, giấy vệ sinh và da nhạy cảm]]: nước rồi thấm khô là đủ; ngứa dai thì bỏ khăn ướt trước
+- [[Tăm xỉa răng, chỉ nha khoa và kẽ răng hay giắt đồ ăn]]: giắt hoài một chỗ thì đi nha sĩ; lỡ nuốt tăm thì tới viện ngay
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
