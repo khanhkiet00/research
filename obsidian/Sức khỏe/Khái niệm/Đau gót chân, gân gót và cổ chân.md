@@ -63,6 +63,8 @@ Chưa đỡ sau khoảng 3 tháng tập đều thì hỏi bác sĩ về sóng xu
 
 - **Nghe bụp sau gót, không nhón được** xem [[Đứt gân gót, mang giày nẹp, tập lại và trở lại thể thao]]
 
+- **Đau gót ngay sau khi té** xem [[Gãy xương gót sau té cao, tập đứng và đi lại]]
+
 ## Bài báo
 
 - [[Heel Pain Best Practice (Morrissey 2021)]]
