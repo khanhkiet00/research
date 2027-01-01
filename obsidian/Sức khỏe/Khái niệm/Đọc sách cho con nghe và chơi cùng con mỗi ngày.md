@@ -52,6 +52,8 @@ Cho trẻ vừa đi vừa nghe, đọc hai trang rồi thôi, hoặc đổi sang
 
 - Con hay hỏi vì sao: [[Trẻ hay hỏi vì sao, tò mò và cách trả lời con]]
 
+- Khi con đọc chậm: [[Trẻ khó đọc, đọc chậm và cách đỡ con học chữ]]
+
 ## Bài báo
 
 - [[Interactive Reading and Storytelling (Xing 2025)]]

@@ -261,4 +261,5 @@ tags: [chu-de]
 - [[Trẻ cắn móng tay, giật tóc và những tật nhỏ]]: cắn móng thì tập động tác thay, nháy mắt thì đừng nhắc.
 - [[Đăng hình con lên mạng và giữ riêng tư cho con]]: hỏi con trước, không lộ trường lớp, chỉ cho người nhà xem.
 - [[Cho trẻ uống thuốc đúng liều và khi con không chịu uống]]: đong bằng xi lanh, đọc ml, không dùng muỗng ăn.
+- [[Trẻ khó đọc, đọc chậm và cách đỡ con học chữ]]: dạy ghép âm với chữ mỗi ngày, không cần kính màu.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
