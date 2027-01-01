@@ -76,6 +76,8 @@ Bằng chứng còn ít, nhưng dễ làm và an toàn:
 
 - Riêng cho trẻ em: [[Trẻ nhiễm trùng tiểu, uống nước và thói quen đi tiểu]]
 
+- **Đau kéo dài mà cấy nước tiểu âm tính** xem [[Đau bàng quang kéo dài (viêm bàng quang kẽ), ăn uống và sinh hoạt]]
+
 ## Bài báo
 
 - [[Recurrent UTI Care Update (Sanyaolu 2026)]]

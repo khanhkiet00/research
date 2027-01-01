@@ -367,4 +367,5 @@ tags: [chu-de]
 - [[Gãy mũi và gãy xương hàm, ăn mềm và giữ răng miệng]]: nắn mũi trong 1 đến 2 tuần, ăn lỏng đủ năng lượng, sạch miệng và không hút thuốc
 - [[Sụp mí mắt ở trẻ và người lớn, khi nào cần khám]]: đột ngột kèm đau đầu hay nhìn đôi là cấp cứu, trẻ cần đo thị lực sớm
 - [[Sẹo lồi và sẹo phì đại sau mổ, sau bỏng, chăm sao cho phẳng]]: dán băng giảm căng khoảng 12 tuần, khám sớm khi sẹo cứng và ngứa, không chỉ cắt bỏ sẹo lồi
+- [[Đau bàng quang kéo dài (viêm bàng quang kẽ), ăn uống và sinh hoạt]]: cấy nước tiểu âm tính mà đau hoài thì khám chuyên khoa, thử từng món, thả lỏng sàn chậu
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
