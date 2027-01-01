@@ -61,6 +61,8 @@ Nguyên nhân khác: thở miệng, ngáy, uống ít nước, rượu, thuốc 
 
 - **Khô kèm rát lưỡi:** xem [[Nóng rát miệng lưỡi kéo dài, ăn uống và sinh hoạt]]
 
+- **Sưng dưới hàm hoặc má mỗi lần ăn:** xem [[Sỏi và viêm tuyến nước bọt, uống nước, món chua và xoa má]]
+
 ## Bài báo
 
 - [[Omega-3 for Dry Eye Trial (DREAM 2018)]]
