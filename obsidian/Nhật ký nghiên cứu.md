@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Não úng thủy, ống dẫn lưu, học tập và vận động
 3. Teo đường mật ở bé, ăn uống và chăm sau mổ
 4. U xơ thần kinh, vận động, da và học tập
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Lùn do loạn sản sụn, vận động, cân nặng và sinh hoạt
+6. Phình đại tràng bẩm sinh, ăn uống và đi vệ sinh sau mổ
+7. Tinh hoàn ẩn và lỗ tiểu lệch, chăm trước và sau mổ
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
