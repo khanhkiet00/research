@@ -59,6 +59,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - Thuốc cho con: [[Cho trẻ uống thuốc đúng liều và khi con không chịu uống]]
 
+- **Kháng sinh: khi nào cần, uống mấy ngày** xem [[Thuốc kháng sinh, khi nào cần và uống sao cho đúng]]
+
 ## Bài báo
 
 - [[Antibiotic Self-medication in Vietnam (Doan 2025)]]

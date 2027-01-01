@@ -339,4 +339,5 @@ tags: [chu-de]
 - [[Nội soi dạ dày, đại tràng, chuẩn bị ruột và sau khi soi]]: hôm trước ăn ít bã là được, chia thuốc xổ hai lần, có an thần thì 24 giờ không lái xe.
 - [[Siêu âm, khi nào cần và đọc kết quả sao cho khỏi hoảng]]: nang, nhân và polyp nhỏ rất hay gặp; hỏi bác sĩ "lành, theo dõi hay làm thêm" trước khi lo.
 - [[Tàu lượn, công viên nước và trò chơi cảm giác mạnh]]: tựa sát đầu vào ghế, trượt máng nước từng người một, nhà hơi ít trẻ cùng cỡ tuổi.
+- [[Thuốc kháng sinh, khi nào cần và uống sao cho đúng]]: cảm và hầu hết viêm họng không cần; khi cần thì uống đúng số ngày bác sĩ định, không để dành.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
