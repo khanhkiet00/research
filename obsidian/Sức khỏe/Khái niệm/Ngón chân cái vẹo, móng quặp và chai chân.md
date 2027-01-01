@@ -51,6 +51,8 @@ Khớp ngón cái **sưng đỏ đột ngột ban đêm** thì nghĩ tới gút.
 - **Nấm chân** xem [[Mồ hôi, mùi cơ thể và vệ sinh khi tập]]
 - **Đứng lâu** xem [[Sức khỏe cho người làm bếp, bán hàng và phục vụ]]
 
+- **Ngón chân đau sau cú vấp, kẹt** xem [[Gãy ngón tay, ngón chân và xương bàn chân, nẹp và tập lại]]
+
 ## Bài báo
 
 - [[Bunion Care Without Surgery Compared (Ying 2021)]]
