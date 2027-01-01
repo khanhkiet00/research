@@ -81,6 +81,8 @@ Các bước mỗi tối, cách chọn giày, thay băng và lịch tập là h�
 
 - **Mảng da tê, mất cảm giác tay chân:** xem [[Bệnh phong, nhận ra sớm, chăm tay chân và sống bình thường]]
 
+- **Vết loét sâu, chảy mủ hoặc thấy xương:** xem [[Viêm tủy xương, ăn đủ đạm, nghỉ và tập lại]]
+
 ## Bài báo
 
 - [[Full Cast or Removable Boot for Foot Ulcers (Li Bin 2023)]]

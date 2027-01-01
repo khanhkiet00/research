@@ -488,4 +488,5 @@ tags: [chu-de]
 - [[Liệt chu kỳ do kali, ăn tinh bột, muối và vận động]]: tập đều và hạ nhịp từ từ; bỗng liệt chân thì đi cấp cứu thử kali.
 - [[Viêm màng ngoài tim, nghỉ tập và tập lại]]: hết đau và chỉ số viêm bình thường rồi mới tập lại từng bậc.
 - [[Tăng áp phổi, vận động an toàn và ăn nhạt]]: đi bộ nhẹ có giám sát, không nín thở gồng nặng, choáng thì dừng ngay.
+- [[Viêm tủy xương, ăn đủ đạm, nghỉ và tập lại]]: uống thuốc đủ ngày, ăn đủ đạm, chỉ chịu lực khi bác sĩ cho phép.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
