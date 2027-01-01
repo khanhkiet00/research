@@ -81,6 +81,8 @@ Tuổi chỉ để gợi ý. Con hay chạy ào ra đường thì đợi thêm.
 - Trẻ cần vận động bao nhiêu: [[Vận động cho trẻ em và thiếu niên]]
 - Người lớn đi làm: [[Đi làm bằng xe máy, xe đạp và đi bộ]]
 
+- Con đi xe đưa đón: [[Trẻ đi xe buýt, xe đưa đón tới trường an toàn]]
+
 ## Bài báo
 
 - [[Switching to Walking in England (Smith 2012)]]
