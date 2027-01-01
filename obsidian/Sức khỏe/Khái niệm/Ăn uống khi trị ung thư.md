@@ -75,6 +75,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Đang xạ trị** xem [[Xạ trị, chăm da, ăn uống và giữ sức]]
 
+- **Sau cắt dạ dày** xem [[Cắt dạ dày, ăn lại từng bước và ngừa sụt cân]]
+
 ## Bài báo
 
 - [[Nutrition Support in Cancer (Caccialanza 2022)]]
