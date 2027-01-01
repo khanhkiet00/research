@@ -53,6 +53,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Ợ cả thức ăn lên miệng:** xem [[Hội chứng nhai lại, ợ thức ăn lên miệng, thở bụng và ăn uống]]
 
+- **Lưỡi trắng, lưỡi đen, cách cạo lưỡi:** xem [[Lưỡi trắng và lưỡi đen có lông, cạo lưỡi, ăn uống và hút thuốc]]
+
 ## Bài báo
 
 - [[Halitosis Causes and Care (Khounganian 2023)]]
