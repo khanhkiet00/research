@@ -89,6 +89,8 @@ Báo cô giáo: cho con **ra lớp sớm vài phút**, có bạn xách cặp, mi
 
 - **Gãy xương đòn** xem [[Gãy xương đòn, đeo đai và tập lại vai]]
 
+- **Trẻ gãy xương nhiều lần dù va chạm nhẹ** xem [[Xương thủy tinh, vận động an toàn và giữ xương]]
+
 ## Bài báo
 
 - [[Skin Problems Under Casts in Children (Callahan 2026)]]
