@@ -537,6 +537,7 @@ tags: [chu-de]
 - [[Ruột xoay bất thường và xoắn ruột ở trẻ, dấu hiệu và ăn lại]]: bé nôn xanh lá là cấp cứu; sau mổ ăn lại từng ít một.
 - [[Viêm thực quản tăng bạch cầu ái toan, ăn uống và nuốt dễ hơn]]: phải chan nước mới nuốt được thì đi khám, đừng tự bỏ món.
 - [[Porphyria, ăn uống, nắng và sinh hoạt]]: dạng cơn cấp không được nhịn ăn hay ăn keto; dạng đau nắng cần vải dày.
+- [[Homocystin niệu và cystinosis, ăn uống và sinh hoạt]]: hai bệnh tên giống nhau nhưng cách ăn khác hẳn.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

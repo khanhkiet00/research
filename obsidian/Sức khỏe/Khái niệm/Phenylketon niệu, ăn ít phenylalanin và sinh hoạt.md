@@ -60,6 +60,8 @@ Bảng món ăn là lời khuyên chung để hình dung, **không thay được
 - [[Ăn uống khi thiếu men G6PD hoặc thalassemia]]: bệnh khác cũng được thử gót chân.
 - [[Canxi, vitamin D và xương]]: giữ xương.
 
+- **Bệnh khác cũng phải ăn ít đạm tự nhiên:** xem [[Homocystin niệu và cystinosis, ăn uống và sinh hoạt]]
+
 ## Bài báo
 
 - [[Adults With PKU Nutrition and Activity (Kalkan 2026)]]
