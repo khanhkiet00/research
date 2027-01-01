@@ -74,6 +74,8 @@ Lịch leo thang, cách rủ nhau xuống sân và phần xử trí cháy là l�
 - **Ép tim** xem [[Học ép tim và dùng máy sốc tim cho người thường]]
 - **Ồn tầng trên** xem [[Hàng xóm, tiếng ồn khu trọ và sống chung đông người]]
 
+- **Hầm để xe chung cư** xem [[Hầm để xe, khói xe và nổ máy trong nhà kín]]
+
 ## Bài báo
 
 - [[Mortality by Floor in Switzerland (Panczak 2013)]]

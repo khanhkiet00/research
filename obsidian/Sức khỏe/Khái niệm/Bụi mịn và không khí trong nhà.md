@@ -56,6 +56,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - Nhà mới sơn: [[Sơn nhà, mùi sơn và dọn vào nhà mới]]
 
+- **Để xe trong nhà, hầm xe** xem [[Hầm để xe, khói xe và nổ máy trong nhà kín]]
+
 ## Bài báo
 
 - [[Exercise and Air Pollution (Ku 2025)]]

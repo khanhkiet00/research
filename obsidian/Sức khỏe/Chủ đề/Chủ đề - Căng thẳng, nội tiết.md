@@ -305,4 +305,5 @@ tags: [chu-de]
 - [[Nước xả vải, xà phòng giặt và da nhạy cảm]]: da hay ngứa thì bỏ hương thơm, bớt bột giặt, xả kỹ trong 2 tuần rồi xét lại
 - [[Khăn quàng, váy dài, dây áo và vật dễ cuốn vào xe máy]]: khăn, vạt váy, quai túi và chân con đều phải gọn trước khi xe lăn bánh
 - [[Rửa xe, vá xe và dừng xe bên đường cho an toàn]]: đứng xa lốp đang bơm, không để tia nước áp lực cao chạm da, xe hư thì đứng ngoài làn xe
+- [[Hầm để xe, khói xe và nổ máy trong nhà kín]]: đi qua hầm vài phút không đáng lo, còn nổ máy trong nhà thì nguy hiểm, mở cửa cũng chưa chắc đủ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
