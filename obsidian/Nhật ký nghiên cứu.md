@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Đau dây thần kinh số V, nhai, đánh răng và sinh hoạt
 2. Viêm thực quản do thuốc, uống thuốc đúng tư thế và ăn uống
 3. Dính ruột sau mổ, ăn uống và đi lại
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Đau đầu cụm, rượu, giấc ngủ và vận động
+5. Viêm dạ dày tự miễn, thiếu B12, ăn uống và mệt mỏi
+6. Hội chứng ống cổ chân, tê lòng bàn chân và vận động
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
