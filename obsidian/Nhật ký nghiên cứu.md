@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại
-2. Viêm gân cơ nhị đầu ở vai, đau trước vai, cách kéo tạ và tập lại
-3. Sỏi và viêm tuyến nước bọt, uống nước, món chua và xoa má
-4. Đau xương vừng dưới ngón chân cái, chạy nhảy, đệm lót và nghỉ tập
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viêm gân cơ nhị đầu ở vai, đau trước vai, cách kéo tạ và tập lại
+2. Sỏi và viêm tuyến nước bọt, uống nước, món chua và xoa má
+3. Đau xương vừng dưới ngón chân cái, chạy nhảy, đệm lót và nghỉ tập
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1617,3 +1616,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Viêm gân cơ mác, đau mắt cá ngoài, tập thăng bằng và chọn giày]] (14 bài báo mới)
 - 02/01/2027: [[Hội chứng dải chậu chày, đau ngoài gối khi chạy và tập hông]] (10 bài báo mới)
 - 02/01/2027: [[Thoái hóa khớp gốc ngón tay cái, nẹp, mở nắp hũ và tập tay]] (11 bài báo mới)
+- 02/01/2027: [[Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại]] (16 bài báo mới)

@@ -506,4 +506,5 @@ tags: [chu-de]
 - [[Viêm gân cơ mác, đau mắt cá ngoài, tập thăng bằng và chọn giày]]: đau sau mắt cá ngoài; giảm tải, tránh đường nghiêng, tập cơ mác và thăng bằng
 - [[Hội chứng dải chậu chày, đau ngoài gối khi chạy và tập hông]]: dừng trước quãng đau, tập cơ hông, tăng lại từ từ
 - [[Thoái hóa khớp gốc ngón tay cái, nẹp, mở nắp hũ và tập tay]]: xoay nắp bằng cả lòng bàn tay, tập chữ O tròn, nẹp khi cần
+- [[Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại]]: tay tự siết khi cầm bút thì đừng gồng luyện thêm; cầm lỏng, nghỉ tay, khám thần kinh
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

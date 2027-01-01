@@ -57,6 +57,8 @@ Chọn bài mình thích, có thầy hoặc bạn chơi chung, để đàn ở c
 - **Tê tay** xem [[Tê tay và hội chứng ống cổ tay]]
 - **Giữ tai** xem [[Tiếng ồn, tai nghe và giữ thính lực]]
 
+- **Tay tự co khi viết hoặc chơi đàn:** xem [[Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại]]
+
 ## Bài báo
 
 - [[Piano Versus Music Listening (Lister 2023)]]
