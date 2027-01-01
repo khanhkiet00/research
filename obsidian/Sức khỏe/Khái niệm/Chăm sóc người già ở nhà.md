@@ -96,6 +96,8 @@ Các mốc giờ là hướng dẫn chuyên gia. Bằng chứng về số giờ 
 
 - **Người nuôi bệnh giữ sức** xem [[Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình]]
 
+- **Người nằm một chỗ** xem [[Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn]]
+
 ## Bài báo
 
 - [[Care of the Bedridden Patient (Lee 2025)]]

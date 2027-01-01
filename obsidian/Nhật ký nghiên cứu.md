@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn
-2. Thoái hóa điểm vàng, ăn uống và sống khi mắt mờ giữa
-3. Oxy tại nhà và giãn phế quản, tập thở, vận động và ăn uống
-4. Gãy xương hông ở người lớn tuổi, tập đi lại và ăn để hồi phục
-5. Hẹp động mạch chân, đi bộ bị đau bắp chân và cách tập
-6. Bình xịt hen và COPD, xịt đúng cách và sống khỏe
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thoái hóa điểm vàng, ăn uống và sống khi mắt mờ giữa
+2. Oxy tại nhà và giãn phế quản, tập thở, vận động và ăn uống
+3. Gãy xương hông ở người lớn tuổi, tập đi lại và ăn để hồi phục
+4. Hẹp động mạch chân, đi bộ bị đau bắp chân và cách tập
+5. Bình xịt hen và COPD, xịt đúng cách và sống khỏe
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1377,3 +1376,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Tiêm insulin tại nhà, ngừa hạ đường huyết khi ăn và khi tập]] (13 bài báo mới)
 - 01/01/2027: [[Xạ trị, chăm da, ăn uống và giữ sức]] (14 bài báo mới)
 - 01/01/2027: [[Máy thở CPAP khi ngủ, tập quen và giữ sạch]] (12 bài báo mới)
+- 01/01/2027: [[Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn]] (8 bài báo mới)
