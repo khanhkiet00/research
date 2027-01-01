@@ -379,4 +379,5 @@ tags: [chu-de]
 - [[Trẻ đi bộ, đạp xe tới trường mỗi ngày]]: thêm khoảng chục phút vận động mỗi ngày, chọn đường an toàn
 - [[Trẻ học võ, tự vệ và rèn tính kiên trì]]: tốt cho thăng bằng, chưa vội đấu đối kháng
 - [[Trẻ học múa, ballet và nhảy hiện đại]]: lợi ích ngang giờ thể dục, không ăn kiêng để múa
+- [[Trẻ đá bóng, đá cầu và phòng chấn thương]]: khởi động đúng bài có thể giảm gần một nửa chấn thương
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

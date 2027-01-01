@@ -70,6 +70,8 @@ Thuộc [[Chủ đề - Vận động]].
 
 - Khi khớp sưng, cứng buổi sáng: [[Viêm khớp thiếu niên, tập luyện và ăn uống]]
 
+- Đau khi chơi bóng: [[Trẻ đá bóng, đá cầu và phòng chấn thương]]
+
 ## Bài báo
 
 - [[Growing Pains and When to Worry (Lehman 2017)]]

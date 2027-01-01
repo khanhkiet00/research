@@ -57,6 +57,8 @@ Kiểu khởi động này ở bóng đá (FIFA 11+) giảm khoảng 30–46% ch
 - **Cầu lông, bóng đá, pickleball** cần [[Kháng lực và tăng cơ]]
 - **Cầu lông, bóng đá, pickleball** cần cẩn thận khi [[Tập khi trời nóng]]
 
+- Trẻ em đá bóng: [[Trẻ đá bóng, đá cầu và phòng chấn thương]]
+
 ## Bài báo
 
 - [[Health Benefits of Different Sports (Oja 2024)]]
