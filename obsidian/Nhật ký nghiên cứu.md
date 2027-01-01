@@ -11,7 +11,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Pin sạc dự phòng, pin cũ và sạc điện thoại ban đêm
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Kẹt tay vào cửa, cửa kính và góc nhọn trong nhà
+3. Nhà vệ sinh công cộng, dùng sao cho yên tâm
+4. Bồn tắm, ngâm mình và an toàn khi tắm
+5. Chậu cây, đất trồng và làm vườn ban công
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
