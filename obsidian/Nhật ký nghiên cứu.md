@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Xơ cứng teo cơ (ALS), ăn uống, thở và tập nhẹ
 2. Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Sau nằm hồi sức (ICU), yếu cơ, ăn uống và tập lại
+4. Xơ cứng bì, giữ ấm, ăn uống và tập tay
+5. Khớp lỏng lẻo toàn thân (Ehlers-Danlos), tập và sinh hoạt
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
