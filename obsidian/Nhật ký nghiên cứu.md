@@ -11,7 +11,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Dị ứng thuốc, nhận biết và ghi lại cho đúng
+3. Truyền máu, khi nào cần và chuẩn bị ra sao
+4. Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
