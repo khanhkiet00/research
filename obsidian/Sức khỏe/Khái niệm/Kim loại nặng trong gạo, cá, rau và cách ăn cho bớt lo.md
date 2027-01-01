@@ -66,6 +66,8 @@ Các nghiên cứu này hay chọn **nơi đã nghi ô nhiễm**, nên không c�
 - **"Thải độc"** xem [[Detox, thải độc và nhịn ăn thanh lọc]]
 - **Thuốc cam** xem [[Rượu thuốc, cao động vật và thuốc nam không rõ nguồn gốc]]
 
+- **Nghi nhiễm chì, tìm nguồn trong nhà:** xem [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]
+
 ## Bài báo
 
 - [[Metals in Vietnamese Rice (Chu Dinh Binh 2021)]]

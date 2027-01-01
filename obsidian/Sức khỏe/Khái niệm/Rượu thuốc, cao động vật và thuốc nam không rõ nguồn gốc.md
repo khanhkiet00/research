@@ -63,6 +63,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Sâm** xem [[Nhân sâm, hồng sâm và đông trùng hạ thảo, lợi tới đâu]]
 - **Quảng cáo** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Nghi nhiễm chì, tìm nguồn trong nhà:** xem [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]
+
 ## Bài báo
 
 - [[Acute Liver Failure at Bach Mai Hospital (Nguyen Long Cong 2026)]]

@@ -69,6 +69,8 @@ Mốc tuần và cách chọn đồ là lời khuyên chung, suy từ tốc đ�
 - Leo thang, khoan đục: [[Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà]]
 - Cháy: [[Phòng cháy trong nhà, rò gas và sạc xe điện]]
 
+- **Nghi nhiễm chì, tìm nguồn trong nhà:** xem [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]
+
 ## Bài báo
 
 - [[What Water-Based Coatings Give Off (Ruzickova 2025)]]

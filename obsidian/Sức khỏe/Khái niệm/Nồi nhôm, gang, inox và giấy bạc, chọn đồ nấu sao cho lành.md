@@ -61,6 +61,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Có thai** xem [[Ăn uống khi mang thai]]
 - **Thalassemia** xem [[Ăn uống khi thiếu men G6PD hoặc thalassemia]]
 
+- **Nghi nhiễm chì, tìm nguồn trong nhà:** xem [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]
+
 ## Bài báo
 
 - [[Metals Leaching From Cookware (Ali 2023)]]
