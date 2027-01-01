@@ -66,6 +66,8 @@ Thường do **khô, gió thổi thẳng, quá lạnh hoặc phòng bí**. Tăng
 
 - Khi cúp điện: [[Mất điện, máy phát điện và đêm nóng không quạt]]
 
+- **Nhà mái tôn, chống nóng cho nhà** xem [[Nhà mái tôn, nhà nóng và cách làm mát ít tốn điện]]
+
 ## Bài báo
 
 - [[Bedroom Temperature and Older Sleepers (Baniassadi 2023)]]

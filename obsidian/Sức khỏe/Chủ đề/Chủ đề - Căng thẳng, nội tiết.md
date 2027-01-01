@@ -300,4 +300,5 @@ tags: [chu-de]
 - [[Máy hút bụi, lau nhà và bụi trong phòng]]: nhà gạch chỉ cần khăn ẩm và cây lau vắt kỹ; máy hút đáng mua khi có thảm, nệm vải, thú nuôi, dị ứng
 - [[Bàn ủi, máy sấy tóc và đồ làm nóng trong nhà]]: bàn ủi rút điện rồi vẫn bỏng lâu; túi chườm chỉ ấm cũng gây bỏng sâu nếu áp khi ngủ
 - [[Xe đẩy, kệ tủ cao và đồ đạc dễ đổ khi nhà có trẻ]]: bắt tủ, tivi vào tường trước khi bé biết vịn đứng; xe đẩy luôn cài dây, không lên thang cuốn
+- [[Nhà mái tôn, nhà nóng và cách làm mát ít tốn điện]]: che nắng bên ngoài và sơn mái sáng màu trước, mở cửa hai phía ban đêm, rồi mới tới máy lạnh
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
