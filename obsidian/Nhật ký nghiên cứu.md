@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chọn môn thể thao cho con và khi con muốn nghỉ
 2. Giật mình khi sắp ngủ và cảm giác hụt chân
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ ở nhà một mình và tự lo bữa ăn
+4. Thú nhồi bông, chăn quen và giấc ngủ của bé
+5. Trẻ động kinh, ăn ngủ và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
