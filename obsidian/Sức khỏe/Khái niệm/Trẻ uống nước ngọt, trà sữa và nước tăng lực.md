@@ -84,6 +84,8 @@ Cả nhà cùng làm. Cha mẹ uống nước ngọt thì con khó bỏ.
 - Thiếu ngủ: [[Tuổi teen thiếu ngủ, giờ vào học và điện thoại ban đêm]]
 - Caffeine: [[Caffeine]]
 
+- Tập uống nước lọc: [[Trẻ uống nước lọc, uống bao nhiêu và tập thói quen]]
+
 ## Bài báo
 
 - [[Cutting Sugary Drinks in Children (Abdel Rahman 2018)]]

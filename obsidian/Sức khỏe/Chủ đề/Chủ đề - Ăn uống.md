@@ -465,6 +465,7 @@ tags: [chu-de]
 - [[Chất béo cho trẻ, dầu ăn, bơ và mỡ]]: dưới 2 tuổi không kiêng, từ 2 tuổi thì đổi loại chứ không cắt hết
 - [[Trẻ uống sữa, ăn sữa chua và phô mai mỗi ngày]]: khoảng 2 phần không đường, trẻ nhỏ đừng quá 500 ml sữa
 - [[Trẻ ăn đậu phộng và các loại hạt, khi nào và cách nào]]: sớm nhưng ở dạng mịn, hạt nguyên để tới 5 tuổi
+- [[Trẻ uống nước lọc, uống bao nhiêu và tập thói quen]]: để nước trong tầm tay, nhìn màu nước tiểu, dưới 6 tháng không uống nước lọc
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
