@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Teo thực quản bẩm sinh, tập ăn và lớn lên
 3. Trào ngược bàng quang niệu quản ở trẻ, uống nước và đi tiểu
 4. Tăng sản thượng thận bẩm sinh, uống thuốc, ăn mặn và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Thoát vị hoành bẩm sinh, nuôi ăn, hô hấp và vận động
+6. Hội chứng ruột ngắn, ăn uống và sinh hoạt
+7. Bé méo đầu, dính khớp sọ, nằm sấp chơi và tư thế ngủ
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
