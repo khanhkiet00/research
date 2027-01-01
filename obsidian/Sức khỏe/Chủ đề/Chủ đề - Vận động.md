@@ -435,4 +435,5 @@ tags: [chu-de]
 - [[Sốt tuyến bạch cầu, nghỉ ngơi và ngày chơi thể thao lại]]: ít nhất 3 tuần không chạy nhảy vì lách dễ vỡ, hết sốt thì đi bộ nhẹ được
 - [[Say độ cao khi leo núi, lịch lên dốc, ăn và uống]]: lên chậm, nhức đầu và buồn nôn thì dừng, loạng choạng hay khó thở khi nghỉ thì xuống ngay
 - [[Giãn tĩnh mạch tinh, tập tạ và chuyện có con]]: không phải bỏ gym, tập vừa và đừng nín thở rặn; mong con thì làm tinh dịch đồ
+- [[Sốt mò khi đi rừng, làm vườn, nhận ra và phòng]]: sốt trong hai tuần sau khi đi rừng hay ngồi bãi cỏ thì kể ngay với bác sĩ; gần một nửa người bệnh không có vết loét đen.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

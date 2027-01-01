@@ -83,6 +83,8 @@ Bệnh tim, từng nhồi máu, khó thở khi gắng sức, huyết áp chưa �
 
 - **Say độ cao**, lịch lên dốc và ăn uống: xem [[Say độ cao khi leo núi, lịch lên dốc, ăn và uống]]
 
+- **Sốt sau khi ở bụi cỏ:** xem [[Sốt mò khi đi rừng, làm vườn, nhận ra và phòng]]
+
 ## Bài báo
 
 - [[Hiking Falls in the Alps (Faulhaber 2017)]]

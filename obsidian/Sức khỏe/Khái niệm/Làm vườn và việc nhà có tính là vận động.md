@@ -69,6 +69,8 @@ Việc nhà dồn vào một người dễ gây mệt và căng thẳng. Chia th
 - **Sở thích** xem [[Đọc sách, sở thích và nghỉ ngơi]]
 - **Vết thương** xem [[Vết thương nhỏ, côn trùng và rắn cắn]]
 
+- **Sốt sau khi ở bụi cỏ:** xem [[Sốt mò khi đi rừng, làm vườn, nhận ra và phòng]]
+
 ## Bài báo
 
 - [[Housework and Frailty in Singapore (Lee 2022)]]

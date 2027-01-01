@@ -75,6 +75,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 
 - **Xoắn khuẩn vàng da và Whitmore** xem [[Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà]]
 
+- **Sốt sau khi ở bụi cỏ:** xem [[Sốt mò khi đi rừng, làm vườn, nhận ra và phòng]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]

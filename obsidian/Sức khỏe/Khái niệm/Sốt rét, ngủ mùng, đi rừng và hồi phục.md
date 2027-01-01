@@ -69,6 +69,8 @@ Cách mặc, treo mùng, lịch ăn và tập là lời khuyên y khoa chung. Ph
 - Thiếu men: [[Ăn uống khi thiếu men G6PD hoặc thalassemia]]
 - Đi rừng chơi: [[Leo núi, đi bộ đường dài và cắm trại]]
 
+- **Sốt sau khi ở bụi cỏ:** xem [[Sốt mò khi đi rừng, làm vườn, nhận ra và phòng]]
+
 ## Bài báo
 
 - [[Malaria Risk in Ninh Thuan (Thang 2008)]]
