@@ -89,6 +89,8 @@ Sau cắt polyp: ăn nhẹ 1–2 ngày, không nâng nặng, không uống rư�
 
 - **Sau mổ có hậu môn nhân tạo** xem [[Hậu môn nhân tạo, ăn uống, vận động và tự tin trở lại]]
 
+- **Sau khi đã mắc bệnh** xem [[Ung thư đại trực tràng, đường ruột sau mổ và vận động]]
+
 ## Bài báo
 
 - [[Diet and Colorectal Cancer Umbrella Review (Veettil 2021)]]
