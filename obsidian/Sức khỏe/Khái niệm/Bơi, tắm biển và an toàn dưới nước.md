@@ -87,6 +87,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - Dạy con bơi: [[Trẻ học bơi và tập bơi theo đội]]
 
+- Ngày đi biển có con nhỏ: [[Trẻ chơi cát, tắm biển và ngày đi biển cùng con]]
+
 ## Bài báo
 
 - [[Drowning a Leading Killer (Meddings 2021)]]
