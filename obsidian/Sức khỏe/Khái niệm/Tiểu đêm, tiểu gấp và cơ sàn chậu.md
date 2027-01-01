@@ -74,6 +74,8 @@ Thở ra lúc nhấc, giảm tạ, tạm đổi nhảy thành đạp xe. Giảm 
 - **Tập cơ sàn chậu** cần khi [[Vận động khi mang thai và sau sinh|sau sinh]] và [[Ăn uống và vận động khi mãn kinh|mãn kinh]]
 - **Tiểu khó ở nam** xem [[Sức khỏe nam giới sau 40 tuổi]]
 
+- **Đau tức đáy chậu kéo dài ở nam:** xem [[Viêm tuyến tiền liệt và đau vùng chậu ở nam, ngồi lâu và vận động]]
+
 ## Bài báo
 
 - [[Nocturia Practical Approach (Oelke 2017)]]

@@ -70,6 +70,8 @@ Cách sống chung với đau âm ỉ, chọn đồ lót, mốc 1 giờ sau va �
 
 - **Giãn tĩnh mạch tinh, tập tạ**: xem [[Giãn tĩnh mạch tinh, tập tạ và chuyện có con]]
 
+- **Đau tức đáy chậu kéo dài ở nam:** xem [[Viêm tuyến tiền liệt và đau vùng chậu ở nam, ngồi lâu và vận động]]
+
 ## Bài báo
 
 - [[Delays in Testicular Torsion (George 2025)]]

@@ -79,6 +79,8 @@ Kế hoạch tập, số giây và câu nói là gợi ý chung dựa trên các
 - **Bạn đời bị đau** xem [[Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm]]
 - **Bớt lo** nhờ [[Chánh niệm]]
 
+- **Đau tức đáy chậu kéo dài ở nam:** xem [[Viêm tuyến tiền liệt và đau vùng chậu ở nam, ngồi lâu và vận động]]
+
 ## Bài báo
 
 - [[Pelvic Floor Rehab, Long Follow-up (Pastore 2018)]]

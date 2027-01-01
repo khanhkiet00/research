@@ -69,6 +69,8 @@ Bác sĩ có thuốc giúp dễ tiểu. Vài loại làm tụt huyết áp khi �
 
 - **Ung thư tuyến tiền liệt** xem [[Ung thư tuyến tiền liệt, vận động khi trị nội tiết]]
 
+- **Đau tức đáy chậu kéo dài ở nam:** xem [[Viêm tuyến tiền liệt và đau vùng chậu ở nam, ngồi lâu và vận động]]
+
 ## Bài báo
 
 - [[Prostate Guide for Family Doctors (Vasanwala 2017)]]

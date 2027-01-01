@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Viêm tuyến tiền liệt và đau vùng chậu ở nam, ngồi lâu và vận động
-2. Viêm não Nhật Bản, tiêm ngừa và phục hồi sau bệnh
-3. Kiến ba khoang, sâu róm và phỏng rát da do côn trùng
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viêm não Nhật Bản, tiêm ngừa và phục hồi sau bệnh
+2. Kiến ba khoang, sâu róm và phỏng rát da do côn trùng
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1466,3 +1465,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Hẹp bao quy đầu, cắt bao quy đầu và chăm sóc ở nhà]] (17 bài báo mới)
 - 01/01/2027: [[Sốt mò khi đi rừng, làm vườn, nhận ra và phòng]] (21 bài báo mới)
 - 01/01/2027: [[Thương hàn, ăn uống an toàn và hồi phục]] (19 bài báo mới)
+- 01/01/2027: [[Viêm tuyến tiền liệt và đau vùng chậu ở nam, ngồi lâu và vận động]] (17 bài báo mới)
