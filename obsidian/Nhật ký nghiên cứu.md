@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Thông cống, nước thông bồn rửa và mùi hôi ống nước
 2. Máy in, mực in và không khí trong phòng làm việc
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Nuôi cá cảnh, hồ cá trong nhà và thư giãn
+4. Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình
+5. Bật lửa, diêm, đèn cầy và trẻ nghịch lửa
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
