@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ về quê, chơi ở vườn ao và an toàn cho con
 2. Trẻ ghen tị khi bạn có đồ mới và dạy con biết đủ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ đi bộ đường dài, leo núi và cắm trại cùng cha mẹ
+4. Trẻ nhạy cảm với tiếng ồn, nhãn áo và món ăn lạ miệng
+5. Trẻ hay mách và tập tự giải quyết chuyện nhỏ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
