@@ -69,6 +69,8 @@ Phần chọn máy, bảo trì, thứ tự mở nước, mẫu nhắn chủ nhà
 - **Khí CO từ bếp, than** xem [[Khói nhang, khói bếp và thông gió trong nhà]]
 - **Phòng bỏng cho trẻ** xem [[Phòng bỏng cho trẻ và an toàn trong bếp]]
 
+- **Ngâm bồn:** xem [[Bồn tắm, ngâm mình và an toàn khi tắm]]
+
 ## Bài báo
 
 - [[Gas Geyser Syndrome in India (Correia 2013)]]

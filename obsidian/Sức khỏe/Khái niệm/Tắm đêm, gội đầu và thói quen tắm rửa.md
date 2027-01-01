@@ -78,6 +78,8 @@ Bình nóng lạnh có **chống giật**, bảo trì đều. **Tắt bình trư
 
 - **Chọn, lắp và dùng máy nước nóng** xem [[Bình nóng lạnh, máy nước nóng và tắm an toàn]]
 
+- **Ngâm bồn bao lâu, nước bao nhiêu độ:** xem [[Bồn tắm, ngâm mình và an toàn khi tắm]]
+
 ## Bài báo
 
 - [[Japanese Bathing Pros and Cons (Tochihara 2022)]]
