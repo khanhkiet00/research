@@ -91,6 +91,8 @@ Con như vậy **không phải do cha mẹ dạy dở**. Thay phiên nhau, mỗi
 - Ngủ và màn hình: [[Ngủ trưa của trẻ, giờ ngủ và nếp đi ngủ cho bé]], [[Trẻ nhỏ xem điện thoại, tivi và chậm nói]]
 - An toàn: [[Trẻ đi lạc và an toàn nơi đông người]]
 
+- Con tập trung được bao lâu là vừa: [[Trẻ tập trung khi học và chơi, bao lâu là vừa]]
+
 ## Bài báo
 
 - [[Parent Training for ADHD, Months Later (Doffer 2023)]]

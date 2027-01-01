@@ -245,4 +245,5 @@ tags: [chu-de]
 - [[Đưa con đi nha sĩ lần đầu và trẻ sợ khám răng]]: đi lúc răng chưa đau, đọc truyện nha sĩ trước
 - [[Trẻ hay hỏi vì sao, tò mò và cách trả lời con]]: trả lời thật, ngắn, rồi hỏi lại con; không biết thì cùng tìm
 - [[Trẻ học chào hỏi, cảm ơn và xin lỗi]]: làm mẫu, cho con chọn cách chào, sửa lỗi quan trọng hơn nói xin lỗi
+- [[Trẻ tập trung khi học và chơi, bao lâu là vừa]]: không có số phút chuẩn; dọn bớt xao lãng, chia khúc ngắn, để con chơi trọn.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
