@@ -81,6 +81,8 @@ Bù chỗ trống bằng sách, nhạc, đi bộ, gọi bạn. Không theo tin v
 - [[Thư giãn và tập thở]]
 - [[An toàn sức khỏe mùa mưa, ngập lụt và bão]]
 
+- Nói với con về phim sợ, tin xấu: [[Trẻ xem phim sợ, cảnh đánh nhau và tin xấu]]
+
 ## Bài báo
 
 - [[Minutes of Bad News (Buchanan 2021)]]
