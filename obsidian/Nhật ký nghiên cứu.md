@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Hội chứng Prader-Willi, ăn uống, vận động và giữ cân
 3. Hội chứng Klinefelter, vận động, giữ xương và học tập
 4. Liệt đám rối cánh tay ở bé sơ sinh, tập tay và chơi
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Ly thượng bì bọng nước, chăm da, ăn uống và vận động
+6. U máu và bớt mạch máu ở bé, theo dõi và sinh hoạt
+7. Liệt dây thanh, nuốt an toàn và tập giọng
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
