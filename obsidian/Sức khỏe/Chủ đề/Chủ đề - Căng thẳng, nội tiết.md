@@ -216,4 +216,5 @@ tags: [chu-de]
 - [[Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm]]: cho bú trước và trong lúc tiêm; không uống hạ sốt phòng sẵn; ở lại 30 phút.
 - [[Trẻ nhiễm trùng tiểu, uống nước và thói quen đi tiểu]]: sốt không rõ lý do thì thử nước tiểu; đi tiểu mỗi 2–3 giờ, uống đủ, chữa táo bón.
 - [[Trẻ học nhạc, vẽ và chơi nghệ thuật, lợi gì cho con]]: học vì vui và cảm xúc, đừng vì mong giỏi toán; tập ngắn 10–15 phút, đều.
+- [[Tuổi teen buồn lâu, trầm cảm và cách cha mẹ đỡ con]]: buồn hoặc cáu trên 2 tuần thì hỏi, nghe và đưa con đi khám; vận động giúp thêm.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

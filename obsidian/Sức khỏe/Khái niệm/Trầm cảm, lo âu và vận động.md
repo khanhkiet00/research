@@ -45,6 +45,8 @@ Thuộc [[Chủ đề - Vận động]] và [[Chủ đề - Căng thẳng, nội
 - **Trầm cảm, lo âu và vận động** kết hợp với [[Thư giãn và tập thở]] và [[Chánh niệm]]
 - **Trầm cảm, lo âu và vận động** bắt đầu từ [[Đi bộ và ngồi ít lại]]
 
+- Riêng cho tuổi teen: [[Tuổi teen buồn lâu, trầm cảm và cách cha mẹ đỡ con]]
+
 ## Bài báo
 
 - [[Exercise for Depression (Noetel 2024)]]

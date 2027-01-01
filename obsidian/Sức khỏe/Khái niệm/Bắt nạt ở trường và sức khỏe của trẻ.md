@@ -69,6 +69,8 @@ Chặn, báo cáo, lưu bằng chứng, không trả lời. Khóa trang cá nhâ
 - **Bắt nạt** hay gặp ở [[Trẻ thừa cân, béo phì, ăn uống và vận động]]
 - **Khi con kể** cần [[Nói chuyện, lắng nghe và giảm xung đột trong nhà]]
 
+- Khi con buồn lâu: [[Tuổi teen buồn lâu, trầm cảm và cách cha mẹ đỡ con]]
+
 ## Bài báo
 
 - [[Bullying in Hanoi Schools (Ngo 2021)]]

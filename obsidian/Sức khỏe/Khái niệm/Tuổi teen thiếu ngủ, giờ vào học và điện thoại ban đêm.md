@@ -8,7 +8,7 @@ tags: [khai-niem, giac-ngu]
 
 Thuộc [[Chủ đề - Giấc ngủ]].
 
-> **Gọi 115:** lả đi, khó thở, lơ mơ. **Đi khám khi:** mất ngủ trên 3 đêm mỗi tuần suốt 1 tháng; ngáy to, ngưng thở; ngủ gật khi đi xe; buồn, cáu, chán mọi thứ trên 2 tuần. Xem [[Trầm cảm, lo âu và vận động]].
+> **Gọi 115:** lả đi, khó thở, lơ mơ. **Đi khám khi:** mất ngủ trên 3 đêm mỗi tuần suốt 1 tháng; ngáy to, ngưng thở; ngủ gật khi đi xe; buồn, cáu, chán mọi thứ trên 2 tuần. Xem [[Tuổi teen buồn lâu, trầm cảm và cách cha mẹ đỡ con]].
 >
 > **Đang buồn ngủ thì không tự chạy xe.**
 
