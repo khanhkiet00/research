@@ -58,6 +58,8 @@ Trẻ mỗi em một khác, nên nhìn con bạn chứ đừng chỉ nhìn tuổ
 
 - Ở nhà một mình, tự lo bữa: [[Trẻ ở nhà một mình và tự lo bữa ăn]]
 
+- Vào bếp: [[Cho con vào bếp nấu ăn cùng cha mẹ]]
+
 ## Bài báo
 
 - [[Chores and Children Thinking Skills (Tepper 2022)]]

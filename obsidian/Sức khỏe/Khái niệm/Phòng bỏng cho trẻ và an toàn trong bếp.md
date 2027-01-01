@@ -83,6 +83,8 @@ Hỏi nhau: "Bỏng thì làm gì đầu tiên?" Câu trả lời: **vòi nướ
 
 - Con ở nhà một mình: [[Trẻ ở nhà một mình và tự lo bữa ăn]]
 
+- Việc bếp theo tuổi: [[Cho con vào bếp nấu ăn cùng cha mẹ]]
+
 ## Bài báo
 
 - [[Preventing Scalds at Home Review (Zou 2015)]]
