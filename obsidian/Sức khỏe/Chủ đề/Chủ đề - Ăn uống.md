@@ -499,6 +499,7 @@ tags: [chu-de]
 - [[Ung thư thực quản, ăn nuốt và hồi phục]]: nuốt nghẹn quá 2 tuần thì nội soi; sau mổ ăn 6 đến 8 bữa nhỏ
 - [[Ung thư gan, ăn uống, vận động và phòng ngừa]]: thử máu viêm gan B, siêu âm đều 6 tháng nếu có bệnh gan; ăn đủ đạm, có bữa nhẹ tối
 - [[Ung thư máu, ăn uống an toàn và vận động khi hóa trị]]: sốt từ 38 độ khi hóa trị là cấp cứu; ăn chín, hỏi khoa về đồ tươi
+- [[Ung thư vòm họng và đầu cổ, ăn nuốt và tập hàm cổ sau xạ trị]]: cân mỗi tuần, gặp dinh dưỡng sớm, tập hàm theo bài bệnh viện dạy
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

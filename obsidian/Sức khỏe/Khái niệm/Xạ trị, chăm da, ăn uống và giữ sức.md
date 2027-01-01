@@ -87,6 +87,8 @@ Bảng ăn, chăm da, lịch tập và các mốc là lời khuyên chung, lời
 - Khó nuốt → [[Ăn uống khi khó nuốt, dễ sặc]]
 - Tay chân sưng sau mổ hạch → [[Phù bạch huyết ở tay, chân, vận động và chăm da]]
 
+- **Xạ trị vùng đầu cổ, tập hàm và nuốt** xem [[Ung thư vòm họng và đầu cổ, ăn nuốt và tập hàm cổ sau xạ trị]]
+
 ## Bài báo
 
 - [[Skin Care Trials in Radiotherapy (Behroozian 2023)]]
