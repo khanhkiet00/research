@@ -79,6 +79,8 @@ Chuyện này dễ gây căng thẳng cho cả hai. **Không phải lỗi của 
 
 - **Vừa mất một thai kỳ** xem [[Sau sảy thai, nghỉ ngơi, ăn uống và vận động lại]]
 
+- **Khi vào chu kỳ IVF**: xem [[Làm IVF, ăn uống, vận động và những ngày chờ kết quả]]
+
 ## Bài báo
 
 - [[Weight Loss Before Conception (Caldwell 2024)]]

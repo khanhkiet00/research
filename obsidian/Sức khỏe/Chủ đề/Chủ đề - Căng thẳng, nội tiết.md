@@ -392,4 +392,5 @@ tags: [chu-de]
 - [[Ghép giác mạc, chăm mắt và sinh hoạt sau mổ]]: không tự ngưng thuốc nhỏ, đeo kính bảo vệ lâu dài, mắt đỏ hoặc mờ thì khám ngay trong ngày
 - [[Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài]]: sốt là cấp cứu suốt đời, tiêm ngừa đủ và mang thẻ "đã cắt lách"
 - [[Tránh thai, cân nặng và tập luyện, chọn cách hợp với mình]]: thuốc viên không làm mất cơ, thuốc tiêm tăng cân rõ nhất, que và vòng ít thất bại nhất
+- [[Làm IVF, ăn uống, vận động và những ngày chờ kết quả]]: chuyển phôi xong không cần nằm bất động, đi lại nhẹ vẫn được
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

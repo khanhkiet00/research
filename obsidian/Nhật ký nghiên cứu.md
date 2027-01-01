@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Làm IVF, ăn uống, vận động và những ngày chờ kết quả
-2. Triệt sản nam và nữ, hồi phục và tập lại
-3. Sốt tuyến bạch cầu, nghỉ ngơi và ngày chơi thể thao lại
-4. Mê sảng sau mổ ở người lớn tuổi, người nhà giúp gì
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Triệt sản nam và nữ, hồi phục và tập lại
+2. Sốt tuyến bạch cầu, nghỉ ngơi và ngày chơi thể thao lại
+3. Mê sảng sau mổ ở người lớn tuổi, người nhà giúp gì
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1455,3 +1454,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài]] (21 bài báo mới)
 - 01/01/2027: [[Tránh thai, cân nặng và tập luyện, chọn cách hợp với mình]] (24 bài báo mới)
 - 01/01/2027: [[Rối loạn cương, tim mạch, vận động và ăn uống]] (19 bài báo mới)
+- 01/01/2027: [[Làm IVF, ăn uống, vận động và những ngày chờ kết quả]] (23 bài báo mới)
