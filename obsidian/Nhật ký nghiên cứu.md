@@ -11,9 +11,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Ung thư phổi, tập thở, vận động và ăn uống
-2. Ung thư dạ dày, ăn uống sau cắt dạ dày và hồi phục
+2. Ung thư gan, ăn uống, vận động và phòng ngừa
 3. Ung thư tuyến tiền liệt, vận động khi trị nội tiết
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Ung thư đại trực tràng, đường ruột sau mổ và vận động
+5. Ung thư máu, ăn uống an toàn và vận động khi hóa trị
+6. Ung thư bàng quang và ung thư thận, hồi phục và sinh hoạt
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
