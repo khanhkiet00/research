@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Thang cuốn, thang máy và cửa tự động, đi sao cho an toàn
 2. Gối ôm, kê gối và nằm nghiêng khi ngủ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Mất điện, máy phát điện và đêm nóng không quạt
+4. Ngâm đậu, ngâm hạt qua đêm và chuyện kháng dinh dưỡng
+5. Gọi điện, gọi video cho người thân ở xa
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
