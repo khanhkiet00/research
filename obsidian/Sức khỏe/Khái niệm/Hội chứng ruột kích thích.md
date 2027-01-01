@@ -74,6 +74,8 @@ Phở, bún nước ngoài hàng hay có nhiều hành tỏi trong nước dùng
 - **Thở** xem [[Thư giãn và tập thở]]
 - **Đồ lên men** xem [[Sữa chua và đồ lên men]]
 
+- **Nghi SIBO:** xem [[Vi khuẩn phát triển quá mức ở ruột non, ăn uống và sinh hoạt]]
+
 ## Bài báo
 
 - [[Diets for IBS Compared (Haghbin 2024)]]
