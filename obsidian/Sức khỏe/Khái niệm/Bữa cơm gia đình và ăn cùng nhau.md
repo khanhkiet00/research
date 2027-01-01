@@ -61,6 +61,8 @@ Người già sống cùng con cháu **vẫn có thể ăn một mình**, thư�
 - **Ông bà ăn kém** xem [[Người cao tuổi ăn kém và sụt cân]]
 - **Buồn kéo dài** xem [[Trầm cảm, lo âu và vận động]]
 
+- Con vừa ăn vừa xem: [[Trẻ vừa ăn vừa xem tivi, điện thoại]]
+
 ## Bài báo
 
 - [[Family Meals Umbrella Review (Snuggs 2023)]]

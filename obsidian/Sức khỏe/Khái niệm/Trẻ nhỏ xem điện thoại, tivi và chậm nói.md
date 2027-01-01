@@ -66,6 +66,8 @@ Có ngày mệt, cho bé xem 20 phút để nấu cơm thì **không sao**. Nhì
 - **Trẻ xem màn hình** thay bằng [[Tập thể dục cùng con và trò chơi vận động trong nhà]]
 - **Người lớn** cũng nên xem [[Dùng điện thoại và mạng xã hội]] và [[Sống chung nhiều thế hệ, ông bà chăm cháu]]
 
+- Xem khi ăn: [[Trẻ vừa ăn vừa xem tivi, điện thoại]]
+
 ## Bài báo
 
 - [[Phone Time and Language in Danish Toddlers (Rayce 2024)]]
