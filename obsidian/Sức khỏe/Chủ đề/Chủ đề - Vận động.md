@@ -373,4 +373,5 @@ tags: [chu-de]
 - [[Trẻ khiếm thị hoặc khiếm thính, vận động và ăn uống]]: chỉ bằng lời và tay chạm, hoặc bằng mắt và thăng bằng
 - [[Trẻ chơi ngoài trời khi nắng nóng và uống nước]]: giờ mát, uống mỗi 15–20 phút, không để con trong xe
 - [[Trẻ tim bẩm sinh, ăn uống và vận động]]: đa số nên chơi, xin bác sĩ giấy ghi rõ môn được chơi
+- [[Tuổi teen muốn có cơ, tập gym, whey và creatine]]: 3 buổi mỗi tuần, ăn đủ, ngủ đủ, chưa cần creatine
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

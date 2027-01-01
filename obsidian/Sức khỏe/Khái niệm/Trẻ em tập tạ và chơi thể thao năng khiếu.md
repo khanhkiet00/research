@@ -74,6 +74,8 @@ Có một dấu hiệu thì giảm nửa lịch trong 1–2 tuần, còn đau th
 
 - Chọn môn, khi con muốn nghỉ: [[Chọn môn thể thao cho con và khi con muốn nghỉ]]
 
+- Tuổi teen muốn có cơ: [[Tuổi teen muốn có cơ, tập gym, whey và creatine]]
+
 ## Bài báo
 
 - [[Youth Strength Training Safety (Faigenbaum 2009)]]

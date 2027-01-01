@@ -41,6 +41,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Creatine và thực phẩm bổ sung khi tập gym** chỉ có ích khi đã có [[Kháng lực và tăng cơ]]
 - **Creatine và thực phẩm bổ sung khi tập gym** không thay được [[Ăn uống khi tập gym]]
 
+- Dưới 18 tuổi: [[Tuổi teen muốn có cơ, tập gym, whey và creatine]]
+
 ## Bài báo
 
 - [[Creatine Questions and Misconceptions (Antonio 2021)]]
