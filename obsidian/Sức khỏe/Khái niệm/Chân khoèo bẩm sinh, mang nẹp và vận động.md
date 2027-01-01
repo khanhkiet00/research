@@ -69,6 +69,8 @@ Phần vận động là lời khuyên chung. Mình chỉ đọc tóm tắt và 
 - Dáng chân khác hay gặp: [[Bàn chân bẹt và chân vòng kiềng]]
 - Bệnh bẩm sinh khác cần tập sớm: [[Vẹo cổ bẩm sinh ở bé, tập giãn và nằm sấp]]
 
+- **Chân khoèo kèm cứng khớp khác:** xem [[Cứng đa khớp bẩm sinh, tập khớp, đi lại và tự chăm sóc]]
+
 ## Bài báo
 
 - [[Clubfoot Relapse Meta-Analysis (Ogutu 2026)]]
