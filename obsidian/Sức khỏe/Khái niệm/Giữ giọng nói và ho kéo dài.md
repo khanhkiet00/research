@@ -66,6 +66,8 @@ Ho nhẹ, không sốt: đi bộ, tập nhẹ được. **Sốt, tức ngực, k
 - **Khói bụi** xem [[Bụi mịn và không khí trong nhà]]
 - **Thuốc lá** xem [[Bỏ thuốc lá]]
 
+- Trẻ hay hét, hay khàn: [[Trẻ nói quá to, la hét và tập nói vừa đủ nghe]]
+
 ## Bài báo
 
 - [[Cough Guideline for Adults (Kardos 2025)]]
