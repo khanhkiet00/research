@@ -55,6 +55,8 @@ Người bị thalassemia có thể thừa sắt, nên không tự uống sắt.
 
 - Riêng cho trẻ em: [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]]
 
+- **Khi nào mới cần truyền máu** xem [[Truyền máu, khi nào cần và chuẩn bị ra sao]]
+
 ## Bài báo
 
 - [[Iron Deficiency Expert Recommendations (Benson 2025)]]

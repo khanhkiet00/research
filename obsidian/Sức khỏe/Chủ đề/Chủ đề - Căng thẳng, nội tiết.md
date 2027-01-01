@@ -342,4 +342,5 @@ tags: [chu-de]
 - [[Thuốc kháng sinh, khi nào cần và uống sao cho đúng]]: cảm và hầu hết viêm họng không cần; khi cần thì uống đúng số ngày bác sĩ định, không để dành.
 - [[Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà]]: không ép ăn, chăm miệng kỹ, hỏi trước số gọi ngoài giờ, chia ca cho người chăm.
 - [[Dị ứng thuốc, nhận biết và ghi lại cho đúng]]: chụp vỏ thuốc và chỗ nổi ban, ghi tên hoạt chất, không tự uống thử lại.
+- [[Truyền máu, khi nào cần và chuẩn bị ra sao]]: không phải thuốc bổ; kiểm tên và nhóm máu cùng điều dưỡng; rét run, khó thở là bấm chuông.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
