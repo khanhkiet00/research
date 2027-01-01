@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Viêm âm đạo, viêm vùng chậu, vệ sinh và sinh hoạt
 2. Đau vú và cục ở vú, khi nào khám và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Mộng thịt ở mắt, nắng, gió bụi và sau khi mổ
+4. Sốt rét, ngủ mùng, đi rừng và hồi phục
+5. Viêm gan C, ăn uống, rượu bia và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
