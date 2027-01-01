@@ -420,4 +420,5 @@ tags: [chu-de]
 - [[Phù mạch di truyền, sinh hoạt, ăn uống và vận động]]: sưng cổ họng hay đổi giọng thì gọi 115 ngay; thuốc dị ứng không có tác dụng.
 - [[Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động]]: ghi sổ tìm tác nhân riêng, tránh gộp nóng, rượu và gắng sức cùng lúc.
 - [[Đau dây thần kinh số V, nhai, đánh răng và sinh hoạt]]: đau như điện giật một bên mặt, ăn mềm, đừng bỏ đánh răng, đừng vội nhổ răng.
+- [[Viêm thực quản do thuốc, uống thuốc đúng tư thế và ăn uống]]: ngồi thẳng, một ly nước đầy, đừng nằm trong 30 phút sau khi uống thuốc.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

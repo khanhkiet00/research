@@ -65,6 +65,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Khó chịu sau khi uống** xem [[Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ]]
 
+- **Nuốt đau, vướng sau khi uống thuốc:** xem [[Viêm thực quản do thuốc, uống thuốc đúng tư thế và ăn uống]]
+
 ## Bài báo
 
 - [[Antibiotic Self-medication in Vietnam (Doan 2025)]]

@@ -46,6 +46,8 @@ Ngồi thẳng, hít vào cho bụng phồng 4 giây, thở ra 6 giây. 10–15 
 - **Trào ngược dạ dày** làm xấu [[Ngủ đủ]]
 - **Trào ngược dạ dày** cải thiện một phần nhờ [[Thư giãn và tập thở]]
 
+- **Đau sau xương ức bắt đầu sau một viên thuốc:** xem [[Viêm thực quản do thuốc, uống thuốc đúng tư thế và ăn uống]]
+
 ## Bài báo
 
 - [[ACG Guideline for Reflux (Katz 2022)]]
