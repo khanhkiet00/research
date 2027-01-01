@@ -69,6 +69,8 @@ Nước tiểu sẫm màu, đau cơ nhiều sau đó: đi cấp cứu.
 - **Điện giật** đi cùng [[Phòng cháy trong nhà, rò gas và sạc xe điện]]
 - **Điện giật** liên quan [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]] và [[An toàn sức khỏe mùa mưa, ngập lụt và bão]]
 
+- **Bình nước nóng rò điện** xem [[Bình nóng lạnh, máy nước nóng và tắm an toàn]]
+
 ## Bài báo
 
 - [[Heart Rhythm After Electric Shock (Pilecky 2019)]]

@@ -76,6 +76,8 @@ Bình nóng lạnh có **chống giật**, bảo trì đều. **Tắt bình trư
 - **Tắm sau tập** xem [[Mồ hôi, mùi cơ thể và vệ sinh khi tập]]
 - **Cảm lạnh** xem [[Phòng cảm lạnh và viêm họng khi đổi mùa]]
 
+- **Chọn, lắp và dùng máy nước nóng** xem [[Bình nóng lạnh, máy nước nóng và tắm an toàn]]
+
 ## Bài báo
 
 - [[Japanese Bathing Pros and Cons (Tochihara 2022)]]
