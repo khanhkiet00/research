@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ nhạy cảm với tiếng ồn, nhãn áo và món ăn lạ miệng
 2. Trẻ hay mách và tập tự giải quyết chuyện nhỏ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ nói tục, nói trống không và cách chỉnh nhẹ
+4. Trẻ cắn móng tay, giật tóc và những tật nhỏ
+5. Đăng hình con lên mạng và giữ riêng tư cho con
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
