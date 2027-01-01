@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Bàn chân tiểu đường, chăm vết loét và đi lại an toàn
 2. Biến chứng mắt do tiểu đường, giữ đường huyết và khám mắt
 3. Bong võng mạc, ruồi bay trước mắt và sinh hoạt sau mổ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Xơ phổi, tập thở, vận động và ăn uống
+5. Điếc đột ngột, chữa sớm và giữ tai còn lại
+6. Chuẩn bị cơ thể trước khi mổ, tập thở, đi bộ và ăn đủ đạm
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
