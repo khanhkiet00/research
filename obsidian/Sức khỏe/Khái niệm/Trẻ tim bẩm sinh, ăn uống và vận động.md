@@ -94,6 +94,8 @@ Trẻ lớn: ăn như cả nhà, đủ đạm, bớt mặn. Con đã mổ tốt 
 
 - **Sốt từ 5 ngày, mắt đỏ, môi đỏ:** xem [[Bệnh Kawasaki ở trẻ, tim mạch và vận động về sau]]
 
+- **Trẻ có hội chứng Noonan:** xem [[Hội chứng Noonan, ăn uống, lớn lên và vận động]]
+
 ## Bài báo
 
 - [[Sport for Children With Heart Defects (Dold 2023)]]

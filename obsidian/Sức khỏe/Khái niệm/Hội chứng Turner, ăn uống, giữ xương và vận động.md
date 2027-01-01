@@ -84,6 +84,8 @@ Phần món ăn, bài tập cụ thể và câu nói sẵn là lời khuyên chu
 - Tai: [[Trẻ đau tai, viêm tai giữa và nghe kém]]
 - Toán: [[Trẻ sợ học toán và chơi với con số ở nhà]]
 
+- **Trẻ có hội chứng Noonan:** xem [[Hội chứng Noonan, ăn uống, lớn lên và vận động]]
+
 ## Bài báo
 
 - [[Turner Syndrome Care Guideline (Gravholt 2024)]]

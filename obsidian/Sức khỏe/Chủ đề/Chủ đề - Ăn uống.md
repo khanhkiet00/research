@@ -527,6 +527,7 @@ tags: [chu-de]
 - [[Teo thực quản bẩm sinh, tập ăn và lớn lên]]: miếng nhỏ, mềm, có nước; tự nhiên kẹt nhiều hơn thì đi kiểm tra chỗ nối có hẹp không.
 - [[Hội chứng ruột ngắn, ăn uống và sinh hoạt]]: bữa nhỏ, nhai kỹ, uống cách bữa; không còn đại tràng thì dung dịch bù nước hơn nước lọc; có ống truyền mà sốt 38 độ là cấp cứu.
 - [[Chỉ có một quả thận, uống nước, ăn uống và vận động]]: ăn nhạt vừa, đạm vừa, uống đều; vẫn chơi thể thao; mỗi năm đo huyết áp và thử nước tiểu.
+- [[Hội chứng Noonan, ăn uống, lớn lên và vận động]]: khó ăn nhất ở hai năm đầu rồi đỡ; kiểm tra tim và đông máu trước khi chơi mạnh hoặc mổ.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
