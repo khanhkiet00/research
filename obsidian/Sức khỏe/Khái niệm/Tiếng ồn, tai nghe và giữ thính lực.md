@@ -71,6 +71,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Nghe kém** liên quan [[Giữ trí nhớ khi lớn tuổi]] và [[Bạn bè, cô đơn và sức khỏe]]
 - **Mất nghe kèm chóng mặt** xem [[Chóng mặt và tụt huyết áp khi đứng dậy]]
 
+- **Tiếng pháo, tiếng nổ gần tai** xem [[Pháo hoa, tiếng nổ lớn và an toàn dịp lễ]]
+
 ## Bài báo
 
 - [[Unsafe Listening in Youth (Dillard 2022)]]
