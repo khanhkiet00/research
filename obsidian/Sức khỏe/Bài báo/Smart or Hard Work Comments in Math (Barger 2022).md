@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Barger và cộng sự
+tac_gia: Barger Michael M. và cộng sự
 nam: 2022
 pmc: PMC9796849
 da_doc: false

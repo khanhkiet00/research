@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ghẻ, chốc lở và da ngứa ở trẻ, chăm tại nhà
 2. Trẻ ăn đất, ăn giấy và món không phải thức ăn
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ buồn chán, chơi tự do và để con tự nghĩ trò
+4. Trẻ thua cuộc hay khóc và tập chơi công bằng
+5. Trẻ dọn đồ chơi, góc chơi gọn và bớt đồ chơi
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
