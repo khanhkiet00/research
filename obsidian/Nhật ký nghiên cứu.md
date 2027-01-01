@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động
-2. Loạn trương lực cơ cổ (vẹo cổ), tập và sinh hoạt
-3. Viêm đa cơ và viêm da cơ, yếu cơ, nuốt và tập lại
-4. Giả gút (lắng đọng canxi ở khớp), ăn uống và vận động
-5. Bệnh Huntington, ăn uống, thăng bằng và người chăm
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Loạn trương lực cơ cổ (vẹo cổ), tập và sinh hoạt
+2. Viêm đa cơ và viêm da cơ, yếu cơ, nuốt và tập lại
+3. Giả gút (lắng đọng canxi ở khớp), ăn uống và vận động
+4. Bệnh Huntington, ăn uống, thăng bằng và người chăm
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1499,3 +1498,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Ngủ rũ, giấc ngủ, ăn uống và sinh hoạt an toàn]] (20 bài báo mới)
 - 01/01/2027: [[Mở khí quản tại nhà, nói, ăn uống và vệ sinh]] (21 bài báo mới)
 - 01/01/2027: [[Bệnh to đầu chi, khớp, giấc ngủ và vận động]] (20 bài báo mới)
+- 01/01/2027: [[Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động]] (20 bài báo mới)

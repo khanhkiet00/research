@@ -73,6 +73,8 @@ Cân và huyết áp mỗi tuần. Đường huyết, kali, mỡ máu, mắt và
 
 - **Hội chứng Cushing** xem [[Hội chứng Cushing, cân nặng, cơ xương và tập lại]]
 
+- **Uống corticoid vì viêm mạch máu** xem [[Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Stopping Long-Term Steroids Guideline (Beuschlein 2024)]]

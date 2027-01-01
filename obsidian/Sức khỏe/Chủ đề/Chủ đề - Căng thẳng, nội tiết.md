@@ -404,4 +404,5 @@ tags: [chu-de]
 - [[Hội chứng Cushing, cân nặng, cơ xương và tập lại]]: cơ và xương hồi chậm sau khi khỏi, cẩn thận corticoid giấu trong thuốc "thảo dược".
 - [[Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt]]: ăn nhạt chưa được chứng minh ngăn cơn, an toàn khi lên cơn và ngủ đều quan trọng hơn.
 - [[Mở khí quản tại nhà, nói, ăn uống và vệ sinh]]: giữ ẩm, giữ sạch, hai người biết xử trí tắc ống; nói và ăn lại khi được phép.
+- [[Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động]]: mệt và yếu chân là thật; tập vừa sức, giữ xương, hỏi lịch tiêm vắc xin.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
