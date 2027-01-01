@@ -272,4 +272,5 @@ tags: [chu-de]
 - [[Trẻ xem phim sợ, cảnh đánh nhau và tin xấu]]: chọn phim trước, lỡ thấy thì làm gì, nói về tin xấu
 - [[Trẻ học lập trình, robot và trò lắp ráp]]: lợi tới đâu, trò không cần máy, chọn lớp, pin và nam châm
 - [[Động đất, sóng thần và dạy con biết cách núp]]: cúi, núp, giữ; dấu hiệu sóng thần; tập cùng con mà không dọa
+- [[Trẻ sáng tạo, vẽ bậy, tự bịa truyện và làm đồ từ đồ bỏ]]: tranh trên tường, truyện con bịa, hộp đồ bỏ và cách hỏi thay cho khen
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

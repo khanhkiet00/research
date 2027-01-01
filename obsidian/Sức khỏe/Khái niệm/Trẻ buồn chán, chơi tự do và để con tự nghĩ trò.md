@@ -65,6 +65,8 @@ Ngày mệt quá mà bật phim cho con 30 phút thì cũng không sao. Chọn p
 - [[Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày]], [[Chọn đồ chơi an toàn và hợp tuổi cho trẻ]]
 - Người lớn: [[Buồn chán, không biết làm gì và cách lấp thời gian rảnh]]
 
+- Vẽ, bịa truyện, đồ bỏ: [[Trẻ sáng tạo, vẽ bậy, tự bịa truyện và làm đồ từ đồ bỏ]]
+
 ## Bài báo
 
 [[Is Boredom Creative at School (Zeissig 2023)]], [[Does Play Need a Grown-Up (Veresov 2021)]], [[Loose Parts Play Review (Cankaya 2023)]], [[Bored Parents, Bored Children (Zhang 2025)]], [[Online Kids and Boredom in Japan (Uehara 2025)]], [[Why Parents Hand Over the Phone (Mallawaarachchi 2022)]], [[Begging for Screens (Domoff 2021)]], [[Phones to Calm Parents and Children (Suh 2024)]], [[Why Kids Play Outside (Brockman 2011)]], [[What Stops Free Play (Lee 2015)]], [[Streets Where Small Children Play (Gemmell 2022)]]
