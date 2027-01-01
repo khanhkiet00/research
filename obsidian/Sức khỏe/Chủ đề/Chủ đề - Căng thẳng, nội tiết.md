@@ -257,4 +257,5 @@ tags: [chu-de]
 - [[Trẻ ghen tị khi bạn có đồ mới và dạy con biết đủ]]: gọi tên cơn ghen, danh sách ước, cha mẹ bớt so sánh trước mặt con.
 - [[Trẻ nhạy cảm với tiếng ồn, nhãn áo và món ăn lạ miệng]]: cắt nhãn áo, báo trước tiếng ồn, không ép món nhớt.
 - [[Trẻ hay mách và tập tự giải quyết chuyện nhỏ]]: nguy hiểm thì báo ngay, chuyện nhỏ thì thử nói với bạn trước.
+- [[Trẻ nói tục, nói trống không và cách chỉnh nhẹ]]: mặt tỉnh, cho từ thay thế, người lớn sửa miệng trước.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

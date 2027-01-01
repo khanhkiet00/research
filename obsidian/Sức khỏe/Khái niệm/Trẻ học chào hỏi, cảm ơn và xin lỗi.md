@@ -62,6 +62,8 @@ Bạn chưa muốn tha thì cũng được. Xin lỗi không phải để bạn 
 - [[Sống chung nhiều thế hệ, ông bà chăm cháu]], [[Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết]]
 - Người lớn: [[Chào hỏi, nói chuyện với người lạ và những mối quen nhẹ mỗi ngày]], [[Tha thứ, xin lỗi và buông chuyện cũ]], [[Tiếng cười, lòng biết ơn và làm việc thiện]]
 
+- Con nói tục, nói trống không: [[Trẻ nói tục, nói trống không và cách chỉnh nhẹ]]
+
 ## Bài báo
 
 [[Making Amends Eases Guilt (Donohue 2019)]], [[Sorry Plus a Reason (Waddington 2023)]], [[Children Who Rarely Make Amends (Donohue 2020)]], [[Chinese Children Prefer Repair to Punishment (Zhou 2021)]], [[Copying Comfort but Not Repair (Donohue 2020 Toddlers)]], [[What the Wrongdoer Should Do (Dahl 2019)]], [[Parents Talking About Gratitude (Midgette 2022)]], [[Grateful Parents, Grateful Children (Rothenberg 2016)]], [[Gratitude Conversations Online (Hussong 2019)]], [[Thank You Is Rare Around the World (Floyd 2018)]], [[Fearful Toddlers and Shyness (Eggum 2009)]], [[A Shy Smile Is a Good Sign (Colonnesi 2016)]]
