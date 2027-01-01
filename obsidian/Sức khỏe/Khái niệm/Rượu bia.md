@@ -58,6 +58,8 @@ Do thiếu men ALDH2, hay gặp ở người châu Á. Chất độc acetaldehyd
 - **Rượu bia** làm xấu [[Ngủ đủ]]
 - **Rượu bia** ảnh hưởng [[Ăn uống và vận động khi huyết áp cao]]
 
+- Nói với con tuổi teen: [[Tuổi teen, rượu bia và thuốc lá điện tử, cha mẹ nói gì]]
+
 ## Bài báo
 
 - [[Alcohol and Mortality (Zhao 2023)]]

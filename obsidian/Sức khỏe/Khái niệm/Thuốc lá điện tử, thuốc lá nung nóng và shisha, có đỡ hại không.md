@@ -59,6 +59,8 @@ Mạch máu cứng hơn, tim đập nhanh hơn, CO chiếm chỗ của oxy trong
 - **Thuốc lào, trầu** xem [[Nhai trầu, thuốc lào và thuốc lá nhai, hại tới đâu]]
 - **Không khí trong nhà** xem [[Bụi mịn và không khí trong nhà]]
 
+- Nói với con tuổi teen: [[Tuổi teen, rượu bia và thuốc lá điện tử, cha mẹ nói gì]]
+
 ## Bài báo
 
 - [[Vaping and Quitting, Cohorts and Trials (Hedman 2021)]]

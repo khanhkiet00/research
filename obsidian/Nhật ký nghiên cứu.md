@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tuổi teen, rượu bia và thuốc lá điện tử, cha mẹ nói gì
-2. Máu khó đông ở trẻ, chơi thể thao và sinh hoạt an toàn
-3. Trẻ đang chữa ung thư, ăn uống và vận động nhẹ
-4. Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Máu khó đông ở trẻ, chơi thể thao và sinh hoạt an toàn
+2. Trẻ đang chữa ung thư, ăn uống và vận động nhẹ
+3. Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1135,3 +1134,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ sứt môi, hở hàm ếch, bú và ăn uống]] (11 bài báo mới)
 - 01/01/2027: [[Tuổi teen buồn lâu, trầm cảm và cách cha mẹ đỡ con]] (10 bài báo mới)
 - 01/01/2027: [[Trẻ bị hội chứng thận hư, ăn nhạt và vận động]] (7 bài báo mới)
+- 01/01/2027: [[Tuổi teen, rượu bia và thuốc lá điện tử, cha mẹ nói gì]] (10 bài báo mới)
