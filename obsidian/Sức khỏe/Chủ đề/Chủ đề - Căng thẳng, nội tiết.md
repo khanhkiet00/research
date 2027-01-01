@@ -388,4 +388,5 @@ tags: [chu-de]
 - [[Sợ ung thư tái phát, tái khám và sống sau điều trị]]: hơn một nửa người bệnh có; ghi sẵn dấu hiệu cần khám, hẹn giờ lo; nặng thì có cách chữa
 - [[U não, đi lại, trí nhớ và sinh hoạt tại nhà]]: nhức đầu đơn thuần hiếm khi là u não; co giật, yếu liệt thì gọi 115; người chăm cần nghỉ
 - [[Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà]]: băng vết trầy, mang ủng, rửa ngay; sốt sau khi lội bùn phải nói với bác sĩ
+- [[Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới]]: uống nhiều mỗi ngày thì đừng tự ngưng đột ngột, co giật và mê sảng hay tới trong 3 ngày đầu
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
