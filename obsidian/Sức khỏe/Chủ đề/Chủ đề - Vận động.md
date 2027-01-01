@@ -512,4 +512,5 @@ tags: [chu-de]
 - [[Viêm gân bánh chè, đau dưới gối khi nhảy, squat chậm và giảm tải]]: bớt nhảy chứ không nghỉ hẳn, tập chân nặng vừa và chậm ít nhất ba tháng
 - [[Tổn thương sụn tam giác cổ tay, đau cổ tay phía ngón út, nẹp và tập xoay tay]]: đau phía ngón út khi chống và xoay tay; nẹp, tránh xoay có tải, tập lại theo bậc
 - [[Viêm bao hoạt dịch khuỷu và gối, tì đè, chườm, băng ép và khi nào chọc hút]]: thôi tì và quỳ, chườm lạnh, băng ép nhẹ; nóng đỏ hoặc sốt thì khám ngay
+- [[Vôi hóa gân vai, cơn đau dữ ban đêm, tập vai và khi nào can thiệp]]: nhiều khi tự tiêu, chưa có lý do để kiêng canxi; qua cơn đau thì tập vai lại từ từ
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

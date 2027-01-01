@@ -84,6 +84,8 @@ Lịch tập 12 tuần, mốc sau mổ, cách ngủ, mặc áo và chỉnh bài 
 - Vai cứng → [[Đông cứng khớp vai]]
 - Sau mổ → [[Đau sau mổ, chăm vết mổ và những ngày đầu về nhà]]
 
+- **Phim thấy vôi ở gân vai:** xem [[Vôi hóa gân vai, cơn đau dữ ban đêm, tập vai và khi nào can thiệp]]
+
 ## Bài báo
 
 - [[Long-Term Care Without Surgery for Cuff Tears (Trygonis 2026)]]
