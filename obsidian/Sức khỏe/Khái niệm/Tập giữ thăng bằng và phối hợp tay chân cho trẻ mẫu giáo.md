@@ -74,6 +74,8 @@ Trẻ chậm hơn vài tháng ở một món là thường. **Chậm nhiều mó
 - [[Ăn uống cho trẻ em]]
 - [[Sơ cứu tại nhà]]
 
+- Con vụng nhiều món, đã lớn vẫn vụng: [[Trẻ vụng về, hay té và tập khéo tay chân]]
+
 ## Bài báo
 
 - [[Structured or Free Play for Motor Skills (Chen 2024)]]
