@@ -47,6 +47,8 @@ Mục tiêu của mỗi người khác nhau, tùy tuổi, huyết áp, tiểu đ
 
 - Riêng cho trẻ em và bệnh di truyền: [[Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động]]
 
+- **Cholesterol xấu rất cao, hoặc nhà có người nhồi máu sớm:** xem [[Tăng cholesterol gia đình, ăn uống và vận động từ nhỏ]]
+
 ## Bài báo
 
 - [[Soluble Fiber and Cholesterol (Ghavami 2023)]]

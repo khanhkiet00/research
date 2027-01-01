@@ -539,6 +539,7 @@ tags: [chu-de]
 - [[Porphyria, ăn uống, nắng và sinh hoạt]]: dạng cơn cấp không được nhịn ăn hay ăn keto; dạng đau nắng cần vải dày.
 - [[Homocystin niệu và cystinosis, ăn uống và sinh hoạt]]: hai bệnh tên giống nhau nhưng cách ăn khác hẳn.
 - [[Cường aldosterone, ăn nhạt, kali và vận động]]: huyết áp khó hạ thì hỏi xét nghiệm; đang uống thuốc giữ kali thì tránh muối thay thế chứa kali.
+- [[Tăng cholesterol gia đình, ăn uống và vận động từ nhỏ]]: ăn lành giúp thêm nhưng đa số vẫn cần thuốc; người thân ruột nên thử mỡ máu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
