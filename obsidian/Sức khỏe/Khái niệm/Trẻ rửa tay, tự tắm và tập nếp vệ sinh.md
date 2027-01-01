@@ -67,6 +67,8 @@ Cho chọn: "Tắm trước hay sau khi xếp đồ chơi?" Sợ gội đầu th
 - [[Trẻ hay ốm vặt khi mới đi nhà trẻ]], [[Nhiễm giun sán và ăn uống an toàn]]
 - [[Trẻ tự mặc quần áo, buộc dây giày và nếp buổi sáng]], [[Phòng bỏng cho trẻ và an toàn trong bếp]]
 
+- Con khóc mỗi lần gội: [[Trẻ sợ gội đầu, sợ nước và giờ tắm vui]]
+
 ## Bài báo
 
 [[Handwashing Campaign in Cairo Schools (Talaat 2011)]], [[School Hygiene Programs Review (Ismail 2024)]], [[Handwashing Stations in Addis Ababa Preschools (Bick 2026)]], [[Clean Toilets and Handwashing in Kenya (Caruso 2014)]], [[Handwashing in Northern Vietnam Schools (Xuan 2013)]], [[Germ Lessons and a Handwashing Song (Younie 2020)]], [[Singing the Handwashing Steps (Thampi 2025)]], [[Handwashing Lessons in Malaysian Preschools (Mohd Rani 2020)]], [[Hand Hygiene in Malawi Kindergarten (Mbakaya 2023)]], [[Cleaner Hands in Chinese Kindergartens (Wu 2022)]], [[Why People Skip Handwashing (Ezezika 2023)]]
