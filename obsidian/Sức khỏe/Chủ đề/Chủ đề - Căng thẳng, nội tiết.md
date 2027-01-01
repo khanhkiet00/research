@@ -235,4 +235,5 @@ tags: [chu-de]
 - [[Trẻ đeo kính, chịu đeo và chơi thể thao khi đeo kính]]: kính cấn, tuột thì sửa gọng trước khi nhắc con
 - [[Chấy rận, tóc và chăm da đầu cho trẻ]]: chải tóc ướt, bôi thuốc hai lần, con vẫn đi học
 - [[Trẻ tự mặc quần áo, buộc dây giày và nếp buổi sáng]]: soạn đồ từ tối, cho con chọn một trong hai, dạy từ bước cuối
+- [[Trẻ rửa tay, tự tắm và tập nếp vệ sinh]]: có xà phòng trong tầm tay, hát khi rửa, không để bé nhỏ một mình trong bồn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

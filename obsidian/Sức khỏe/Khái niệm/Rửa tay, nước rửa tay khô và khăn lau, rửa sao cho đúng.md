@@ -66,6 +66,8 @@ Nước sạch và nhà vệ sinh tốt cũng quan trọng không kém ([[Clean 
 - **Giun sán** xem [[Nhiễm giun sán và ăn uống an toàn]]
 - **Dọn nhà** xem [[Dọn nhà, ngăn nắp và chất tẩy rửa an toàn]]
 
+- Dạy trẻ rửa tay, tự tắm: [[Trẻ rửa tay, tự tắm và tập nếp vệ sinh]]
+
 ## Bài báo
 
 - [[Handwashing and Diarrhoea, Cochrane (Ejemot-Nwadiaro 2015)]]
