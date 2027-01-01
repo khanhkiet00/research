@@ -56,6 +56,8 @@ Trong một nhóm 122 trẻ, khoảng 3 trên 4 đỡ hoặc hết với cách n
 
 [[Sơ cứu tại nhà]] · [[Viêm xoang và nghẹt mũi kéo dài]] · [[Dị ứng và viêm mũi]] · [[Ăn uống khi uống thuốc chống đông máu]] · [[Ăn uống và vận động khi huyết áp cao]] · [[Sốt xuất huyết và cúm mùa]] · [[Thiếu máu và thiếu sắt]] · [[Bụi mịn và không khí trong nhà]] · [[Khô mắt và khô miệng]]
 
+- Chảy máu lâu cầm từ nhỏ: [[Máu khó đông ở trẻ, chơi thể thao và sinh hoạt an toàn]]
+
 ## Bài báo
 
 - [[Nasal Packing and Nosebleeds (Tran 2021)]]

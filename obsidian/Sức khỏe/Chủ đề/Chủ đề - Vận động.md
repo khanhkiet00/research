@@ -364,4 +364,5 @@ tags: [chu-de]
 - [[Trẻ đi nhón chân, chân vòng kiềng và khi nào cần khám]]: phần lớn tự hết; đau, lệch một bên hoặc nặng dần thì đi khám.
 - [[Trẻ có hội chứng Down, ăn uống và vận động]]: tập sớm giúp thăng bằng; khám tim, tuyến giáp, giấc ngủ đều; hỏi bác sĩ trước khi nhào lộn, bạt nhún.
 - [[Trẻ bại não, tập vận động và ăn uống]]: con tự tập đúng việc cần làm tốt hơn nắn bóp; ăn đủ; khám khớp háng định kỳ.
+- [[Máu khó đông ở trẻ, chơi thể thao và sinh hoạt an toàn]]: vẫn vận động mỗi ngày, chọn môn ít va chạm; nghi chảy máu thì tiêm yếu tố đông máu trước.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

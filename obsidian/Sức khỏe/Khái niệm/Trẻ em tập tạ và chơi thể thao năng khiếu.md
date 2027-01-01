@@ -70,6 +70,8 @@ Có một dấu hiệu thì giảm nửa lịch trong 1–2 tuần, còn đau th
 - **Tin đồn** xem [[Hiểu lầm hay gặp về tập gym]]
 - **Áp lực thắng thua** xem [[Ganh đua, thi thố vui và áp lực phải hơn người]]
 
+- Khi trẻ bị máu khó đông: [[Máu khó đông ở trẻ, chơi thể thao và sinh hoạt an toàn]]
+
 ## Bài báo
 
 - [[Youth Strength Training Safety (Faigenbaum 2009)]]
