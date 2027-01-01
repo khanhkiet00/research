@@ -228,4 +228,5 @@ tags: [chu-de]
 - [[Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ]]: chia ca đêm, mỗi bé một chỗ ngủ, nhận giúp đỡ
 - [[Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con]]: nói thật, chơi khám gấu, ở sát bên con
 - [[Con một, chơi với bạn và nếp sống trong nhà]]: không cô đơn hơn, nhưng để ý cân nặng và bạn chạy chơi
+- [[Người cha chăm con, chơi với con và sức khỏe của cha]]: chăm con đều và đỡ đần mẹ, cha cũng cần được nghỉ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

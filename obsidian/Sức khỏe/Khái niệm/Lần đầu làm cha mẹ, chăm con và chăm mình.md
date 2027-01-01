@@ -72,6 +72,8 @@ Bé khóc nhiều nhất khoảng **tuần thứ 5–6**, rồi giảm dần t�
 
 - Sinh đôi: [[Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ]]
 
+- Phần của người cha: [[Người cha chăm con, chơi với con và sức khỏe của cha]]
+
 ## Bài báo
 
 - [[Becoming a Parent, Weight and Activity (Corder 2020)]]
