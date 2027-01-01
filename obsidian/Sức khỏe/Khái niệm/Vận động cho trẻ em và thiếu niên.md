@@ -62,6 +62,8 @@ Nên thử nhiều môn thay vì tập một môn quanh năm quá sớm. Mỗi t
 
 - Chọn môn cho con: [[Chọn môn thể thao cho con và khi con muốn nghỉ]]
 
+- Sân chơi và leo trèo: [[Sân chơi, cầu trượt và cho trẻ leo trèo mạo hiểm vừa sức]]
+
 ## Bài báo
 
 - [[WHO Activity Guideline for Children (Chaput 2020)]]

@@ -75,6 +75,8 @@ Trẻ tập đi **té là bình thường**. Mục tiêu là chặn cú rơi n�
 
 - Lỡ gãy xương: [[Trẻ gãy xương, bó bột, ăn uống và vận động khi lành]]
 
+- Ngã ở sân chơi: [[Sân chơi, cầu trượt và cho trẻ leo trèo mạo hiểm vừa sức]]
+
 ## Bài báo
 
 - [[Toddler Falls and Head Injury in the US (Haarbauer-Krupa 2019)]]
