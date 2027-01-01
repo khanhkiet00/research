@@ -76,6 +76,8 @@ Thở ra lúc nhấc, giảm tạ, tạm đổi nhảy thành đạp xe. Giảm 
 
 - **Đau tức đáy chậu kéo dài ở nam:** xem [[Viêm tuyến tiền liệt và đau vùng chậu ở nam, ngồi lâu và vận động]]
 
+- **Tiểu rất nhiều, nước tiểu trong, khát cả đêm** xem [[Đái tháo nhạt, uống nước và sinh hoạt]]
+
 ## Bài báo
 
 - [[Nocturia Practical Approach (Oelke 2017)]]
