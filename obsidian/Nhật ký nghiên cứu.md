@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Phù bạch huyết ở tay, chân, vận động và chăm da
-2. Mổ cận bằng laser, có nên làm và chăm mắt sau mổ
-3. Bạch biến, che nắng, ăn uống và tự tin
-4. Tiêm insulin tại nhà, ngừa hạ đường huyết khi ăn và khi tập
-5. Xạ trị, chăm da, ăn uống và giữ sức
-6. Máy thở CPAP khi ngủ, tập quen và giữ sạch
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Mổ cận bằng laser, có nên làm và chăm mắt sau mổ
+2. Bạch biến, che nắng, ăn uống và tự tin
+3. Tiêm insulin tại nhà, ngừa hạ đường huyết khi ăn và khi tập
+4. Xạ trị, chăm da, ăn uống và giữ sức
+5. Máy thở CPAP khi ngủ, tập quen và giữ sạch
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1371,3 +1370,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Hậu môn nhân tạo, ăn uống, vận động và tự tin trở lại]] (15 bài báo mới)
 - 01/01/2027: [[Tăng nhãn áp (cườm nước), nhỏ thuốc đều và tập luyện sao cho an toàn]] (13 bài báo mới)
 - 01/01/2027: [[Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà]] (15 bài báo mới)
+- 01/01/2027: [[Phù bạch huyết ở tay, chân, vận động và chăm da]] (13 bài báo mới)

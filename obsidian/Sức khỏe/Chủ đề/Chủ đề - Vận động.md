@@ -403,4 +403,5 @@ tags: [chu-de]
 - [[Thay khớp gối, khớp háng, tập trước và sau mổ]]: tập chân trước mổ, đứng dậy sớm, canh dấu hiệu cục máu đông.
 - [[Máy tạo nhịp tim và máy khử rung, sinh hoạt và tập luyện]]: vẫn tập được, biết nhịp máy sốc, điện thoại cách máy 15 cm.
 - [[Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà]]: uống đủ thuốc chống tắc đúng số tháng, tập phục hồi đều.
+- [[Phù bạch huyết ở tay, chân, vận động và chăm da]]: tập nhẹ tăng dần được, giữ da lành và mang đồ ép đều.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

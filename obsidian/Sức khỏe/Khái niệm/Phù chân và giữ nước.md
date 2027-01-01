@@ -63,6 +63,8 @@ Khoảng **1 trên 10 người lớn tuổi** dùng amlodipine bị phù chân. 
 
 [[Suy giãn tĩnh mạch chân]] · [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi]] · [[Ăn uống và vận động khi suy tim]] · [[Ăn uống và vận động khi bệnh thận giai đoạn sớm]] · [[Ăn uống và vận động khi viêm gan B hoặc xơ gan]] · [[Ăn uống và vận động khi huyết áp cao]] · [[Đi bộ và ngồi ít lại]] · [[Chân khỏe để leo cầu thang và đứng lâu]] · [[Muối]] · [[Ăn uống khi mang thai]] · [[Hội chứng tiền kinh nguyệt, ăn uống và vận động]] · [[Đau bắp chân khi đi bộ]]
 
+- **Phù bạch huyết, nhất là sau mổ hạch** xem [[Phù bạch huyết ở tay, chân, vận động và chăm da]]
+
 ## Bài báo
 
 - [[Finding the Cause of Leg Swelling (Gasparis 2020)]]
