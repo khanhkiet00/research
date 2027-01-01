@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Vẹo cổ bẩm sinh ở bé, tập giãn và nằm sấp
 2. Suy giáp bẩm sinh ở trẻ, uống thuốc, ăn uống và lớn lên
 3. Bệnh Paget xương, vận động và giữ xương
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Chân khoèo bẩm sinh, mang nẹp và vận động
+5. Bạch tạng, che nắng, mắt và sinh hoạt
+6. Nứt đốt sống bẩm sinh, vận động, tiểu tiện và ăn uống
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
