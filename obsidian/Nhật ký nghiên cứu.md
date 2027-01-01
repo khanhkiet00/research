@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Nước giếng, nước mưa, bể chứa và dùng nước cho an toàn
 2. Bếp gas, bếp từ và khói bếp
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Máy hút bụi, lau nhà và bụi trong phòng
+4. Bàn ủi, máy sấy tóc và đồ làm nóng trong nhà
+5. Xe đẩy, kệ tủ cao và đồ đạc dễ đổ khi nhà có trẻ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
