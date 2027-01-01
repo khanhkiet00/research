@@ -72,6 +72,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]].
 - [[Đọc sách cho con nghe và chơi cùng con mỗi ngày]], [[Trẻ chơi một mình, bạn tưởng tượng và chơi giả vờ]], [[Trẻ nhỏ xem điện thoại, tivi và chậm nói]]
 - [[Tập thể dục cùng con và trò chơi vận động trong nhà]], [[Trẻ té ngã trong nhà, cửa sổ, cầu thang và ban công]], [[Tập xe đạp cho trẻ và đi xe đạp an toàn]]
 
+- Dọn và bớt đồ chơi: [[Trẻ dọn đồ chơi, góc chơi gọn và bớt đồ chơi]]
+
 ## Bài báo
 
 - [[Water Beads Swallowed in China (Lei 2026)]]
