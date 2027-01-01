@@ -47,6 +47,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Trái cây** là câu hỏi hay gặp trong [[Ăn uống và vận động khi tiểu đường]]
 - **Trái cây** đi cùng [[Rau giàu dinh dưỡng]] và [[Chất xơ]]
 
+- Cho trẻ em: [[Trẻ ăn trái cây, nước ép và sinh tố mỗi ngày]]
+
 ## Bài báo
 
 - [[Whole Fruit, Juice and Diabetes (Muraki 2013)]]

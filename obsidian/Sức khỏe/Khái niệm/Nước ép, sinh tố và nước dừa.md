@@ -60,6 +60,8 @@ Gọi ở quán: "**không đường, không sữa đặc, ít đá**".
 - **Nhịn ăn chỉ uống nước ép** xem [[Detox, thải độc và nhịn ăn thanh lọc]]
 - **Kali cao** cần để ý khi [[Ăn uống và vận động khi bệnh thận giai đoạn sớm|bệnh thận]]
 
+- Cho trẻ em: [[Trẻ ăn trái cây, nước ép và sinh tố mỗi ngày]]
+
 ## Bài báo
 
 - [[Juice With and Without Added Sugar (Xi 2014)]]

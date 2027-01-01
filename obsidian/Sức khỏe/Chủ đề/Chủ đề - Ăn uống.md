@@ -457,6 +457,7 @@ tags: [chu-de]
 - [[Trẻ vừa ăn vừa xem tivi, điện thoại]]: tắt dần trong hai tuần, người lớn cũng cất máy
 - [[Trẻ ăn cá, trứng và hải sản, bao nhiêu là vừa]]: cá 2–3 bữa mỗi tuần, trứng mỗi ngày một quả cũng được
 - [[Trẻ ăn thịt, đậu hũ và chất đạm, bao nhiêu là đủ]]: một miếng bằng lòng bàn tay con mỗi bữa, đậu hũ không gây dậy thì sớm
+- [[Trẻ ăn trái cây, nước ép và sinh tố mỗi ngày]]: nguyên miếng hơn nước ép, 2 nắm tay con mỗi ngày
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
