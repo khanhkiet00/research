@@ -79,6 +79,8 @@ Bệnh tim, từng nhồi máu, khó thở khi gắng sức, huyết áp chưa �
 - **Vết thương, rắn cắn** xem [[Vết thương nhỏ, côn trùng và rắn cắn]]
 - **Lợi ích của rừng, núi** xem [[Ánh sáng ban ngày và thiên nhiên]]
 
+- Đi cùng con: [[Trẻ đi bộ đường dài, leo núi và cắm trại cùng cha mẹ]]
+
 ## Bài báo
 
 - [[Hiking Falls in the Alps (Faulhaber 2017)]]
