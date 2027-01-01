@@ -56,6 +56,8 @@ Chia ca ngủ, uống đủ nước, ăn đúng bữa. **Trẻ hết sốt 24 gi
 
 [[Zona thần kinh và đau sau zona]] · [[Ăn uống khi bị cảm, sốt, tiêu chảy]] · [[Sốt xuất huyết và cúm mùa]] · [[Nhiệt miệng và loét miệng]] · [[Khám sức khỏe và tiêm ngừa cho người lớn]] · [[Ăn uống cho trẻ em]] · [[Uống thuốc an toàn]] · [[Mất nước và bù nước]] · [[Chuẩn bị có con và hiếm muộn, ăn uống và vận động]] · [[Đau mắt đỏ, chắp lẹo và kính áp tròng]] · [[Ngủ khi có con nhỏ và ngủ chung giường]]
 
+- **Sưng đau trước tai** xem [[Quai bị, ăn uống, nghỉ ngơi và khi nào đi viện]]
+
 ## Bài báo
 
 - [[Varicella Zoster Review (Bubak 2026)]]
