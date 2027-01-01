@@ -54,6 +54,8 @@ Giảm ham muốn, mất cương buổi sáng, mệt kéo dài, mất cơ, loãn
 
 - **Khó cương** kéo dài: xem [[Rối loạn cương, tim mạch, vận động và ăn uống]]
 
+- **Testosterone thấp từ tuổi dậy thì, tinh hoàn nhỏ, khó có con:** xem [[Hội chứng Klinefelter, vận động, giữ xương và học tập]]
+
 ## Bài báo
 
 - [[Testosterone Levels and Muscle Growth (House 2026)]]

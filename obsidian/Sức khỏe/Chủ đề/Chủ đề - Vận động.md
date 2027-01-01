@@ -466,4 +466,5 @@ tags: [chu-de]
 - [[Não úng thủy, ống dẫn lưu, học tập và vận động]]: Trẻ có ống dẫn lưu phần lớn vẫn học thể dục được. Đau đầu kèm nôn hoặc buồn ngủ lạ là đi cấp cứu vì có thể ống tắc.
 - [[U xơ thần kinh, vận động, da và học tập]]: Bệnh do gen, không lây. Vẫn nên vận động, trẻ vụng thì chia nhỏ động tác. U lớn nhanh, cứng hoặc đau mới là phải đi khám.
 - [[Lùn do loạn sản sụn, vận động, cân nặng và sinh hoạt]]: Bơi, đạp xe, đi bộ chia đoạn. Tránh đánh đầu, nhào lộn, bạt nhún, va chạm. Không chống bé ngồi trước khi bé tự ngồi được.
+- [[Hội chứng Klinefelter, vận động, giữ xương và học tập]]: Nam có thêm một nhiễm sắc thể X. Sức bền hay kém nên tập từ ít, thêm tập cơ 2 tới 3 buổi, đo xương và vitamin D.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

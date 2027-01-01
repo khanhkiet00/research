@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hội chứng Klinefelter, vận động, giữ xương và học tập
-2. Liệt đám rối cánh tay ở bé sơ sinh, tập tay và chơi
-3. Ly thượng bì bọng nước, chăm da, ăn uống và vận động
-4. U máu và bớt mạch máu ở bé, theo dõi và sinh hoạt
-5. Liệt dây thanh, nuốt an toàn và tập giọng
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Liệt đám rối cánh tay ở bé sơ sinh, tập tay và chơi
+2. Ly thượng bì bọng nước, chăm da, ăn uống và vận động
+3. U máu và bớt mạch máu ở bé, theo dõi và sinh hoạt
+4. Liệt dây thanh, nuốt an toàn và tập giọng
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1528,3 +1527,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Phình đại tràng bẩm sinh, ăn uống và đi vệ sinh sau mổ]] (18 bài báo mới)
 - 02/01/2027: [[Tinh hoàn ẩn và lỗ tiểu lệch, chăm trước và sau mổ]] (23 bài báo mới)
 - 02/01/2027: [[Hội chứng Prader-Willi, ăn uống, vận động và giữ cân]] (20 bài báo mới)
+- 02/01/2027: [[Hội chứng Klinefelter, vận động, giữ xương và học tập]] (26 bài báo mới)
