@@ -81,6 +81,8 @@ Xương lành thường cần **6–12 tuần**, sức cơ cần **3–12 tháng
 
 - **Gãy xương hông** xem [[Gãy xương hông ở người lớn tuổi, tập đi lại và ăn để hồi phục]]
 
+- **Men xương cao, xương to hoặc cong** xem [[Bệnh Paget xương, vận động và giữ xương]]
+
 ## Bài báo
 
 - [[UK Osteoporosis Exercise Consensus (Brooke-Wavell 2022)]]
