@@ -405,4 +405,5 @@ tags: [chu-de]
 - [[Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt]]: ăn nhạt chưa được chứng minh ngăn cơn, an toàn khi lên cơn và ngủ đều quan trọng hơn.
 - [[Mở khí quản tại nhà, nói, ăn uống và vệ sinh]]: giữ ẩm, giữ sạch, hai người biết xử trí tắc ống; nói và ăn lại khi được phép.
 - [[Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động]]: mệt và yếu chân là thật; tập vừa sức, giữ xương, hỏi lịch tiêm vắc xin.
+- [[Suy giáp bẩm sinh ở trẻ, uống thuốc, ăn uống và lớn lên]]: thử gót chân sớm, uống thuốc cùng giờ mỗi ngày, không trộn vào cả bình sữa.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -55,6 +55,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Bạch biến hay đi kèm bệnh tuyến giáp** xem [[Bạch biến, che nắng, ăn uống và tự tin]]
 
+- **Trẻ bị suy giáp từ lúc sinh** xem [[Suy giáp bẩm sinh ở trẻ, uống thuốc, ăn uống và lớn lên]]
+
 ## Bài báo
 
 - [[Nutrition and Thyroid Myths and Facts (Ruggeri 2026)]]
