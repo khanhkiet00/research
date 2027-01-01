@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Gãy xương cổ tay, tập lại bàn tay và ngừa cứng khớp
 2. Gãy xương sườn, thở sâu, ngủ và vận động cho đỡ đau
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Cắt dạ dày, ăn lại từng bước và ngừa sụt cân
+4. Gãy xương đòn, đeo đai và tập lại vai
+5. Loạn thị và nhược thị, đeo kính và tập mắt đúng cách
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
