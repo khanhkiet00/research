@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ
-2. Máy tạo nhịp tim và máy khử rung, sinh hoạt và tập luyện
-3. Hậu môn nhân tạo, ăn uống, vận động và tự tin trở lại
-4. Bệnh lao, ăn uống và giữ sức khi uống thuốc dài ngày
-5. Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Máy tạo nhịp tim và máy khử rung, sinh hoạt và tập luyện
+2. Hậu môn nhân tạo, ăn uống, vận động và tự tin trở lại
+3. Bệnh lao, ăn uống và giữ sức khi uống thuốc dài ngày
+4. Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1365,3 +1364,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Đục thủy tinh thể, khi nào mổ và chăm mắt sau mổ]] (10 bài báo mới)
 - 01/01/2027: [[Kính lão và mắt nhìn gần sau 40 tuổi]] (12 bài báo mới)
 - 01/01/2027: [[Xin ý kiến bác sĩ thứ hai, khi nào nên và hỏi ra sao]] (11 bài báo mới)
+- 01/01/2027: [[Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ]] (12 bài báo mới)

@@ -63,6 +63,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Nghi dị ứng thuốc, ghi lại thế nào** xem [[Dị ứng thuốc, nhận biết và ghi lại cho đúng]]
 
+- **Khó chịu sau khi uống** xem [[Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ]]
+
 ## Bài báo
 
 - [[Antibiotic Self-medication in Vietnam (Doan 2025)]]
