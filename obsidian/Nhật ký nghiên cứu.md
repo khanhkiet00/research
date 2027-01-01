@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đồ cũ, quần áo đã qua sử dụng và cách làm sạch
 2. Máy giặt, máy sấy và an toàn khi giặt đồ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Gián, chuột, kiến trong nhà và cách trị an toàn
+4. Nước giếng, nước mưa, bể chứa và dùng nước cho an toàn
+5. Bếp gas, bếp từ và khói bếp
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
