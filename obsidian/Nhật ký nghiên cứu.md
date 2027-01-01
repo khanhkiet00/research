@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bàn ủi, máy sấy tóc và đồ làm nóng trong nhà
 2. Xe đẩy, kệ tủ cao và đồ đạc dễ đổ khi nhà có trẻ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Nhà mái tôn, nhà nóng và cách làm mát ít tốn điện
+4. Bình nóng lạnh, máy nước nóng và tắm an toàn
+5. Nước xả vải, xà phòng giặt và da nhạy cảm
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
