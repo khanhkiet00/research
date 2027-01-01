@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Căng rách cơ bắp chân khi chạy, chườm, đi lại và tập nhón gót
 2. Rách sụn viền vai, ném bóng, tập tạ và tập vai sau chấn thương
 3. Viêm gân gốc ngón cái (De Quervain), bế con, bấm điện thoại và nẹp
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Viêm gân cơ tam đầu, đau sau khuỷu khi đẩy tạ và cách đổi bài
+5. Đau gân cơ gập hông, hông kêu lục cục khi đá chân, leo dốc và tập bụng
+6. Bật ngửa ngón chân cái (turf toe), đá bóng, đế giày và tập lại
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
