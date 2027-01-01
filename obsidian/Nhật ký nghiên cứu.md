@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Áo mưa, chạy xe máy trời mưa và đồ ướt
 2. Ngủ trên xe giường nằm, tàu đêm và chuyến đi xa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Đồ khô bị mốc, độc tố nấm và cất gia vị, hạt, gạo
+4. Thang cuốn, thang máy và cửa tự động, đi sao cho an toàn
+5. Gối ôm, kê gối và nằm nghiêng khi ngủ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
