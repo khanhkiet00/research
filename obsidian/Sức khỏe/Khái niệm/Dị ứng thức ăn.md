@@ -62,6 +62,8 @@ Có người ăn bánh mì hay tôm bình thường, nhưng **ăn rồi đi tậ
 
 - Trẻ ăn ở trường: [[Trẻ dị ứng thức ăn, ăn ở trường và đi chơi an toàn]]
 
+- **Đỏ bừng, ngất nhiều lần mà thử dị ứng không ra:** xem [[Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động]]
+
 ## Bài báo
 
 - [[Food Allergy in Vietnamese Adults (Le 2020)]]

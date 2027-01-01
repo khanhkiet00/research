@@ -67,6 +67,8 @@ Việc tháo nhẫn, không ở một mình, vào xe đóng kín và cách nhìn
 - [[Kiến ba khoang, sâu róm và phỏng rát da do côn trùng]]
 - [[Sữa ong chúa, phấn hoa và nấm linh chi, lợi tới đâu]]
 
+- **Ngất sau khi ong đốt:** nên hỏi bác sĩ về [[Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động]]
+
 ## Bài báo
 - [[German Sting Allergy Guideline (Rueff 2023)]]
 - [[Removing a Bee Stinger Review (Lee 2020)]]
