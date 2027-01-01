@@ -71,6 +71,8 @@ Bỏ một việc không còn hợp cũng là khôn ngoan.
 - [[Kẹt xe, chờ đợi và giữ bình tĩnh khi đi đường]]
 - [[Tập luyện theo mục tiêu và ghi nhật ký tập]]
 
+- Dạy trẻ tập chờ: [[Trẻ hay dỗi, nôn nóng và tập chờ đợi]]
+
 ## Bài báo
 
 - [[Exercise, Weight Loss and Discouragement (Thomas 2015)]]
