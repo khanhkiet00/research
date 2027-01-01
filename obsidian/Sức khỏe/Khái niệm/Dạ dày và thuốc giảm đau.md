@@ -66,6 +66,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Đau khớp gối** xem [[Đau khớp gối và thoái hóa khớp]]
 - **Đau cơ** xem [[Khởi động, đau cơ và hồi phục]]
 
+- **Paracetamol, liều an toàn** xem [[Paracetamol, uống bao nhiêu là an toàn và quá liều]]
+
 ## Bài báo
 
 - [[Painkiller Stomach Damage Consensus (Hunt 2018)]]
