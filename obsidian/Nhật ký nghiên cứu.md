@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bồn tắm, ngâm mình và an toàn khi tắm
 2. Chậu cây, đất trồng và làm vườn ban công
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Cà phê muối, bạc xỉu và cà phê nhiều sữa
+4. Đeo nhẫn, vòng, bông tai khi làm việc và tập luyện
+5. Vé số, cá cược và lúc nào là quá đà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
