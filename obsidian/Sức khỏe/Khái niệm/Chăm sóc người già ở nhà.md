@@ -94,6 +94,8 @@ Các mốc giờ là hướng dẫn chuyên gia. Bằng chứng về số giờ 
 
 - Lên xuống xe: [[Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi]]
 
+- **Người nuôi bệnh giữ sức** xem [[Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình]]
+
 ## Bài báo
 
 - [[Care of the Bedridden Patient (Lee 2025)]]

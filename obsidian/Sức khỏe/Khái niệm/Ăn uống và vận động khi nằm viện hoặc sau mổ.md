@@ -80,6 +80,8 @@ Mang dép chống trượt, dọn dây truyền dịch, bật đèn khi đi vệ
 - **Gầy lâu ngày** xem [[Người gầy muốn tăng cân khỏe mạnh]]
 - **Táo bón** xem [[Táo bón, đầy hơi và đường ruột]]
 
+- **Người nuôi bệnh giữ sức** xem [[Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình]]
+
 ## Bài báo
 
 - [[Nutrition Support for Hospital Patients (Gomes 2019)]]

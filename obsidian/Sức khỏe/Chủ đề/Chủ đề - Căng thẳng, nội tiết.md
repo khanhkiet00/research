@@ -314,4 +314,5 @@ tags: [chu-de]
 - [[Thông cống, nước thông bồn rửa và mùi hôi ống nước]]: thử cây thụt trước; hóa chất thông cống không trộn, không rót sang chai nước
 - [[Máy in, mực in và không khí trong phòng làm việc]]: in ít trong phòng thoáng thì không đáng lo; phòng bí làm mệt và chậm hơn, nên mở cửa vài phút mỗi 1 đến 2 giờ
 - [[Nuôi cá cảnh, hồ cá trong nhà và thư giãn]]: nhìn cá thấy dễ chịu nhưng không thay được chữa lo âu; tay trầy thì đừng thò vào hồ, rút điện trước
+- [[Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình]]: chia ca để ai cũng có đêm ngủ ở nhà, rửa tay ngay trước khi chạm người bệnh
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
