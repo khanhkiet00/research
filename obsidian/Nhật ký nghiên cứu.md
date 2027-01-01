@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ khiếm thị hoặc khiếm thính, vận động và ăn uống
-2. Trẻ dị ứng thức ăn, ăn ở trường và đi chơi an toàn
-3. Trẻ uống nước ngọt, trà sữa và nước tăng lực
-4. Trẻ chơi ngoài trời khi nắng nóng và uống nước
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ dị ứng thức ăn, ăn ở trường và đi chơi an toàn
+2. Trẻ uống nước ngọt, trà sữa và nước tăng lực
+3. Trẻ chơi ngoài trời khi nắng nóng và uống nước
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1159,3 +1158,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ]] (11 bài báo mới)
 - 01/01/2027: [[Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con]] (12 bài báo mới)
 - 01/01/2027: [[Con một, chơi với bạn và nếp sống trong nhà]] (10 bài báo mới)
+- 01/01/2027: [[Trẻ khiếm thị hoặc khiếm thính, vận động và ăn uống]] (12 bài báo mới)

@@ -77,6 +77,8 @@ Người mất thị lực hoặc thính lực dễ cô đơn hơn. Hẹn một 
 - **Tập tại nhà** xem [[Tập bằng dây kháng lực và trọng lượng cơ thể]]
 - **Cô đơn** xem [[Bạn bè, cô đơn và sức khỏe]]
 
+- Cho trẻ em: [[Trẻ khiếm thị hoặc khiếm thính, vận động và ăn uống]]
+
 ## Bài báo
 
 - [[Activity in Adults With Sight Loss (Lindsay 2021)]]

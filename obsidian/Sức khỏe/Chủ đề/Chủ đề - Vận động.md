@@ -370,4 +370,5 @@ tags: [chu-de]
 - [[Chọn môn thể thao cho con và khi con muốn nghỉ]]: chọn môn con thấy vui, cho thử vài môn, nghỉ một môn không phải là nghỉ vận động
 - [[Trẻ động kinh, ăn ngủ và vận động]]: thuốc đều, ngủ đủ, luôn có người kèm khi gần nước
 - [[Giờ thể dục ở trường và trẻ sợ môn thể dục]]: tìm đúng chỗ con sợ, tập riêng 10 phút, đừng xin miễn hẳn
+- [[Trẻ khiếm thị hoặc khiếm thính, vận động và ăn uống]]: chỉ bằng lời và tay chạm, hoặc bằng mắt và thăng bằng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
