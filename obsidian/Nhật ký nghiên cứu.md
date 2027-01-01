@@ -12,7 +12,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bệnh ty thể, ăn uống, nghỉ ngơi và tập vừa sức
 2. Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà
-3. Lõm ngực và ức gà, tập thở, tư thế và thể thao
+3. Kali máu cao hoặc thấp, ăn uống và vận động
 4. Hồng cầu hình liềm, uống nước, vận động và ngừa cơn đau
 5. Bệnh Fabry và mucopolysaccharidosis, sinh hoạt và vận động
 6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
