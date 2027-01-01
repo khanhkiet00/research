@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ bị hội chứng thận hư, ăn nhạt và vận động
 2. Tuổi teen, rượu bia và thuốc lá điện tử, cha mẹ nói gì
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Máu khó đông ở trẻ, chơi thể thao và sinh hoạt an toàn
+4. Trẻ đang chữa ung thư, ăn uống và vận động nhẹ
+5. Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
