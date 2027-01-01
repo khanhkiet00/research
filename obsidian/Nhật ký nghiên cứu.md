@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chậu cây, đất trồng và làm vườn ban công
-2. Cà phê muối, bạc xỉu và cà phê nhiều sữa
-3. Đeo nhẫn, vòng, bông tai khi làm việc và tập luyện
-4. Vé số, cá cược và lúc nào là quá đà
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Cà phê muối, bạc xỉu và cà phê nhiều sữa
+2. Đeo nhẫn, vòng, bông tai khi làm việc và tập luyện
+3. Vé số, cá cược và lúc nào là quá đà
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1325,3 +1324,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Kẹt tay vào cửa, cửa kính và góc nhọn trong nhà]] (9 bài báo mới)
 - 01/01/2027: [[Nhà vệ sinh công cộng, dùng sao cho yên tâm]] (16 bài báo mới)
 - 01/01/2027: [[Bồn tắm, ngâm mình và an toàn khi tắm]] (12 bài báo mới)
+- 01/01/2027: [[Chậu cây, đất trồng và làm vườn ban công]] (12 bài báo mới)

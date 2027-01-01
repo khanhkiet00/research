@@ -75,6 +75,8 @@ Ra công viên 20–30 phút, mở cửa sổ nhìn cây, làm vườn chung v�
 - [[Đọc sách, sở thích và nghỉ ngơi]]
 - [[Chánh niệm]]
 
+- **Đất trồng, nước đọng và ban công:** xem [[Chậu cây, đất trồng và làm vườn ban công]]
+
 ## Bài báo
 
 - [[Indoor Plants Pooled (Han 2022)]]

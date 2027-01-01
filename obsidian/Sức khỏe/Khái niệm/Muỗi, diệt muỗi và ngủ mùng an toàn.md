@@ -82,6 +82,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Đậy lu, bể chứa nước** xem [[Nước giếng, nước mưa, bể chứa và dùng nước cho an toàn]]
 
+- **Đĩa lót chậu cây và bình hoa:** xem [[Chậu cây, đất trồng và làm vườn ban công]]
+
 ## Bài báo
 
 - [[Picaridin and DEET in Cambodia (Van Roey 2014)]]
