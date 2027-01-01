@@ -8,7 +8,7 @@ da_doc: false
 
 # An easily overlooked disease in the early stages: acute intermittent porphyria
 
-**Phát hiện chính:** Một người 26 tuổi đau bụng và tiểu màu trà, bị cho là nhiễm trùng tiểu; năm tháng sau co giật và yếu tay mới ra bệnh.
+**Phát hiện chính:** Một người 26 tuổi đau bụng và tiểu màu trà, bị cho là nhiễm trùng tiểu; vài tháng sau co giật và yếu tay mới ra bệnh.
 
 **Loại bằng chứng và giới hạn:** Một ca.
 

@@ -20,7 +20,7 @@ Thuộc [[Chủ đề - Vận động]]. Hệ miễn dịch nhầm và phá hồ
 
 | Câu hỏi | Kết quả | Mức tin |
 |---|---|---|
-| Mệt có thật không? | Cả 20 người thể ấm đều kể mệt là nặng hoặc khó chịu nhất ([[Fatigue in Warm Type Hemolytic Anemia (Pease 2025)]]) | Vừa |
+| Mệt có thật không? | Cả 20 người thể ấm đều kể mệt là nổi bật hoặc khó chịu nhất ([[Fatigue in Warm Type Hemolytic Anemia (Pease 2025)]]) | Vừa |
 | Máy lạnh có ảnh hưởng? | 55% người thể lạnh nói có ([[Daily Life With Cold Agglutinin Disease (Joly 2022)]]) | Thấp đến vừa |
 | Có dễ bị cục máu đông? | Nhập viện vì cục máu đông gấp 1,9 lần ([[Severe Autoimmune Hemolytic Anemia (Mulder 2023)]]) | Khá |
 | Có món nào chữa được? | **Chưa tìm thấy** | |

@@ -8,7 +8,7 @@ da_doc: false
 
 # Content validity and meaningful change for the FACIT-Fatigue scale in warm autoimmune hemolytic anemia: results from qualitative interview studies with patients
 
-**Phát hiện chính:** Cả 20 người đều nói mệt là triệu chứng nặng hoặc khó chịu nhất; có người không tự tắm hay nấu ăn nổi.
+**Phát hiện chính:** Cả 20 người đều nói mệt là triệu chứng nổi bật hoặc khó chịu nhất; có người không tự tắm hay nấu ăn nổi.
 
 **Loại bằng chứng và giới hạn:** Phỏng vấn nhỏ ở Mỹ.
 
