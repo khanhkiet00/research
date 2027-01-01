@@ -65,6 +65,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - Việc theo tuổi cho con: [[Trẻ nuôi thú cưng và tập chăm con vật]]
 
+- **Nuôi cá cảnh, hồ cá** xem [[Nuôi cá cảnh, hồ cá trong nhà và thư giãn]]
+
 ## Bài báo
 
 - [[Pets, Activity and Mood (Martins 2023)]]

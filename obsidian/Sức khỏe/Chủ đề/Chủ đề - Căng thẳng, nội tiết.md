@@ -313,4 +313,5 @@ tags: [chu-de]
 - [[Kính vỡ, cửa kính và mảnh thủy tinh trong nhà]]: vết cắt do kính hay sâu hơn vẻ ngoài, còn đau hay tê thì đi khám; cửa kính nên dán nhãn
 - [[Thông cống, nước thông bồn rửa và mùi hôi ống nước]]: thử cây thụt trước; hóa chất thông cống không trộn, không rót sang chai nước
 - [[Máy in, mực in và không khí trong phòng làm việc]]: in ít trong phòng thoáng thì không đáng lo; phòng bí làm mệt và chậm hơn, nên mở cửa vài phút mỗi 1 đến 2 giờ
+- [[Nuôi cá cảnh, hồ cá trong nhà và thư giãn]]: nhìn cá thấy dễ chịu nhưng không thay được chữa lo âu; tay trầy thì đừng thò vào hồ, rút điện trước
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
