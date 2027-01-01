@@ -62,6 +62,8 @@ Chiều cao không quyết định giá trị hay sức khỏe của một ngư�
 - **Máy kéo giãn** xem [[Ghế massage, bàn treo ngược và thảm gai, có ích gì cho cơ thể]]
 - **Bóng rổ và bật nhảy** xem [[Bóng rổ, bóng chuyền và tập bật nhảy]]
 
+- Sữa ở trường: [[Sữa học đường và bữa phụ ở trường]]
+
 ## Bài báo
 
 - [[Dairy and Bone in Children (Hidayat 2023)]]

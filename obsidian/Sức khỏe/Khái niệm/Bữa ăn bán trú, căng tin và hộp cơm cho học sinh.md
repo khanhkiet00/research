@@ -66,6 +66,8 @@ Cách gói bốn ngăn, giữ lạnh và giờ bảo quản xem [[Ăn uống cho
 - **Quà cổng trường** xem [[Cá viên, khoai tây chiên, bánh rán và món chiên cổng trường]]
 - **Dị ứng** xem [[Dị ứng thức ăn]]. **Thiếu máu** xem [[Thiếu máu và thiếu sắt]]
 
+- Hộp sữa và món phụ giữa buổi: [[Sữa học đường và bữa phụ ở trường]]
+
 ## Bài báo
 
 - [[School Meals and Growth in Poorer Countries (Wang 2021)]]
