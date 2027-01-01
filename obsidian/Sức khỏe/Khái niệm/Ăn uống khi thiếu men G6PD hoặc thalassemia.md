@@ -76,6 +76,8 @@ Tập gym, chạy, chơi thể thao **như người bình thường**. Nghỉ kh
 - **Thuốc** xem [[Uống thuốc an toàn]]
 - **Đồ sống** xem [[Nội tạng, hải sản và đồ sống]]
 
+- **Bệnh máu di truyền gây cơn đau:** xem [[Hồng cầu hình liềm, uống nước, vận động và ngừa cơn đau]]
+
 ## Bài báo
 
 - [[G6PD Medication Guideline (Gammal 2023)]]

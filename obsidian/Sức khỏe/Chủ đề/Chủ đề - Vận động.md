@@ -477,4 +477,5 @@ tags: [chu-de]
 - [[Cứng đa khớp bẩm sinh, tập khớp, đi lại và tự chăm sóc]]: kéo giãn nhẹ, nẹp đúng giờ, lấy việc tự làm được làm mục tiêu.
 - [[Sống với trái tim một thất sau mổ Fontan, tập và ăn uống]]: tập chân nhẹ, thở ra khi gắng sức, khám đều dù thấy khỏe.
 - [[Bệnh ty thể, ăn uống, nghỉ ngơi và tập vừa sức]]: tập nhẹ tăng dần, không nhịn đói, ốm không ăn được thì đi viện sớm.
+- [[Hồng cầu hình liềm, uống nước, vận động và ngừa cơn đau]]: tập mức vừa có nghỉ, uống đều, giữ ấm; sốt hoặc đau ngực là đi viện.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
