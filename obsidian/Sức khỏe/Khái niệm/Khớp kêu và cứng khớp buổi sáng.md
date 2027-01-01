@@ -59,6 +59,8 @@ Cứng **vai và hông cả hai bên** ở người trên 50 tuổi: khám sớm
 - **Collagen** xem [[Collagen và dinh dưỡng cho gân, khớp]]
 - **Khớp hàm kêu** xem [[Đau khớp hàm và nghiến răng]]
 
+- **Gối bật, nhói cạnh bánh chè khi ngồi lâu** xem [[Nếp màng trong gối (plica), gối lục cục, nhói khi ngồi lâu và cách tập]]
+
 ## Bài báo
 
 - [[Knee Noise and Future Arthritis (Lo 2017)]]

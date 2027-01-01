@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nếp màng trong gối (plica), gối lục cục, nhói khi ngồi lâu và cách tập
-2. Chạy sớm, chạy tối ngoài phố, đèn, áo phản quang và chạy an toàn một mình
-3. Đau gân khoeo, đau sau ngoài gối khi chạy xuống dốc và cách tập
-4. Ngón tay búa, đứt gân gấp ngón khi chơi bóng, nẹp đúng và tập lại
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Chạy sớm, chạy tối ngoài phố, đèn, áo phản quang và chạy an toàn một mình
+2. Đau gân khoeo, đau sau ngoài gối khi chạy xuống dốc và cách tập
+3. Ngón tay búa, đứt gân gấp ngón khi chơi bóng, nẹp đúng và tập lại
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1644,3 +1643,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Tập nhiều mà ăn thiếu (RED-S), mất kinh, mệt mỏi, gãy mệt và cách ăn đủ]] (14 bài báo mới)
 - 02/01/2027: [[Đệm mỡ gót mỏng, đau giữa gót khi đi sàn cứng, chọn dép và miếng lót]] (13 bài báo mới)
 - 02/01/2027: [[Giày chạy đế dày, đế carbon, khi nào nên thay và có đáng tiền không]] (15 bài báo mới)
+- 02/01/2027: [[Nếp màng trong gối (plica), gối lục cục, nhói khi ngồi lâu và cách tập]] (11 bài báo mới)
