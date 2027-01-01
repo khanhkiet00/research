@@ -61,6 +61,8 @@ Các chương trình tốt chỉ làm chỉ số cân nặng giảm **một chú
 
 - Ngại giờ thể dục: [[Giờ thể dục ở trường và trẻ sợ môn thể dục]]
 
+- Con tự ăn kiêng: [[Tuổi teen ăn kiêng giảm cân và bỏ bữa]]
+
 ## Bài báo
 
 - [[Childhood Overweight in Vietnam Landscape (Van Minh Hoang 2023)]]

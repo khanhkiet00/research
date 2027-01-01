@@ -450,6 +450,7 @@ tags: [chu-de]
 - [[Trẻ tập tự xúc, dùng đũa và nhai kỹ]]: bốc, muỗng, rồi đũa từ 3–4 tuổi, không giục con ăn nhanh
 - [[Cho con vào bếp nấu ăn cùng cha mẹ]]: một việc nhỏ hợp tuổi, con tự tin hơn, chưa chắc ăn thêm rau
 - [[Trẻ và tuổi teen bỏ bữa sáng]]: thường vì dậy trễ, làm sẵn từ tối và cho cầm đi
+- [[Tuổi teen ăn kiêng giảm cân và bỏ bữa]]: nhịn ăn không giúp gầy lâu, đừng chê cân nặng của con
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

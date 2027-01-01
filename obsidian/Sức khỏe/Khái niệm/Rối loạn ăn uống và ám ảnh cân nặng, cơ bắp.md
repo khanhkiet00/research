@@ -65,6 +65,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - Cho cha mẹ có con tuổi teen: [[Tuổi teen, ngoại hình và so sánh cơ thể trên mạng]]
 
+- Tuổi teen nhịn ăn: [[Tuổi teen ăn kiêng giảm cân và bỏ bữa]]
+
 ## Bài báo
 
 - [[CBT for Eating Disorders (Bruns 2025)]]
