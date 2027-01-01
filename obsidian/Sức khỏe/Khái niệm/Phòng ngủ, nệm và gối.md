@@ -60,6 +60,8 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 
 - Gối ôm và gối kẹp chân: [[Gối ôm, kê gối và nằm nghiêng khi ngủ]]
 
+- **Ngủ chiếu, nằm sàn** xem [[Đệm sàn, ngủ chiếu, nằm sàn nhà]]
+
 ## Bài báo
 
 - [[Bedroom Air, Heat, Noise and Sleep (Basner 2023)]]
