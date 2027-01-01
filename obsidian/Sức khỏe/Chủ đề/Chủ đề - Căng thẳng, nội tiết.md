@@ -352,4 +352,5 @@ tags: [chu-de]
 - [[Hồ sơ sức khỏe gia đình, ghi gì và cất ở đâu]]: mỗi người một trang, một tấm giấy trong ví, ghi cả thuốc nam và vitamin.
 - [[Đục thủy tinh thể, khi nào mổ và chăm mắt sau mổ]]: mổ khi mờ làm khó đời sống, sau mổ đau tăng hoặc mờ đi thì quay lại ngay.
 - [[Kính lão và mắt nhìn gần sau 40 tuổi]]: chọn độ thấp nhất mà đọc rõ, khám mắt ở tuổi 40 dù mua kính sẵn.
+- [[Xin ý kiến bác sĩ thứ hai, khi nào nên và hỏi ra sao]]: việc lớn mà không gấp thì hỏi thêm một nơi, mang đủ hồ sơ.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

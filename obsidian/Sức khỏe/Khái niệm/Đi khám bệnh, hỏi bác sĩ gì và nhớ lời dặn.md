@@ -70,6 +70,8 @@ Có thứ lúc có lúc không, như phát ban, chỗ sưng, dáng đi: **chụp
 
 - **Giấy tờ mang theo, hồ sơ cả nhà** xem [[Hồ sơ sức khỏe gia đình, ghi gì và cất ở đâu]]
 
+- **Còn phân vân trước việc lớn** xem [[Xin ý kiến bác sĩ thứ hai, khi nào nên và hỏi ra sao]]
+
 ## Bài báo
 
 - [[Question Lists in Cancer Care Pooled (Han 2025)]]
