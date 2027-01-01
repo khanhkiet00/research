@@ -56,6 +56,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Sơ cứu** xem [[Sơ cứu tại nhà]]
 - **Trời nóng** xem [[Tập khi trời nóng]]
 
+- Thả diều an toàn: [[Thả diều, chơi ngoài đồng và vận động cùng con theo mùa]]
+
 ## Bài báo
 
 - [[Traditional Games at School (Cinar 2026)]]
