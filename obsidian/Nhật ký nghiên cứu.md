@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chất béo cho trẻ, dầu ăn, bơ và mỡ
 2. Trẻ được nhận nuôi, ăn ngủ và gắn bó với gia đình mới
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Góc học tập, ánh sáng và nghỉ mắt cho trẻ
+4. Trẻ trượt patin, xe scooter và ván trượt
+5. Trẻ uống sữa, ăn sữa chua và phô mai mỗi ngày
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
