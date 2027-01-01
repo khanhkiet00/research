@@ -79,6 +79,8 @@ Thử **1–2 ngày mỗi tuần** với một tuyến. Tải ứng dụng xem g
 - [[Đi bộ và ngồi ít lại]]
 - [[Nghe podcast, sách nói khi đi bộ và làm việc nhà]]
 
+- Cho người lớn tuổi: [[Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi]]
+
 ## Bài báo
 
 - [[Walking From Public Transport (Rissel 2012)]]

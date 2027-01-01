@@ -92,6 +92,8 @@ Các mốc giờ là hướng dẫn chuyên gia. Bằng chứng về số giờ 
 
 - Leo trèo, sửa đồ trong nhà: [[Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà]]
 
+- Lên xuống xe: [[Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi]]
+
 ## Bài báo
 
 - [[Care of the Bedridden Patient (Lee 2025)]]

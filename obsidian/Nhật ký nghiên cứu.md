@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi
-2. Sơn nhà, mùi sơn và dọn vào nhà mới
-3. Đệm sàn, ngủ chiếu, nằm sàn nhà
-4. Ngồi sofa mềm, nằm dài xem điện thoại
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Sơn nhà, mùi sơn và dọn vào nhà mới
+2. Đệm sàn, ngủ chiếu, nằm sàn nhà
+3. Ngồi sofa mềm, nằm dài xem điện thoại
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1280,3 +1279,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Gọi điện, gọi video cho người thân ở xa]] (19 bài báo mới)
 - 01/01/2027: [[Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà]] (13 bài báo mới)
 - 01/01/2027: [[Kéo vali, xách hành lý nặng khi đi xa]] (10 bài báo mới)
+- 01/01/2027: [[Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi]] (11 bài báo mới)
