@@ -80,6 +80,8 @@ Hay đau khi **xuống cầu thang, ngồi lâu, squat sâu**. Hay do tăng tạ
 - **Đau cổ tay phía ngón út:** xem [[Tổn thương sụn tam giác cổ tay, đau cổ tay phía ngón út, nẹp và tập xoay tay]]
 - **Đau ngay dưới xương bánh chè:** xem [[Viêm gân bánh chè, đau dưới gối khi nhảy, squat chậm và giảm tải]]
 
+- **Đau gân cổ tay khi gõ phím, cầm tạ** xem [[Viêm gân gấp và gân duỗi cổ tay, gõ phím, tập tạ và nẹp]]
+
 ## Bài báo
 
 - [[Physical Therapy for Kneecap Pain (Capin 2018)]]

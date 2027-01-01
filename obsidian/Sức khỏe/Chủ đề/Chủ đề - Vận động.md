@@ -523,4 +523,5 @@ tags: [chu-de]
 - [[Bật ngửa ngón chân cái (turf toe), đá bóng, đế giày và tập lại]]: ngón cái bị bẻ ngửa rồi sưng đau thì dừng trận, mang giày đế cứng; không đè được ngón xuống sàn thì đi khám.
 - [[Căng cơ, đau gân cơ tứ đầu khi sút bóng, squat và cách tập lại]]: đau nhói đùi trước khi sút thì dừng, cú sút mạnh để cuối cùng; không duỗi nổi gối thì khám ngay.
 - [[Đau căng tức cẳng chân khi chạy, hội chứng khoang mạn và cách đổi kiểu chạy]]: chạy một lúc thì cẳng chân căng cứng, tê, nghỉ thì hết; thử bước ngắn và nhanh hơn ít nhất 6 tuần.
+- [[Viêm gân gấp và gân duỗi cổ tay, gõ phím, tập tạ và nẹp]]: giữ cổ tay thẳng, nghỉ và nẹp 2–3 tuần rồi tập gân mạnh lại; chỉ đổi bàn ghế thì không đủ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
