@@ -388,4 +388,5 @@ tags: [chu-de]
 - [[Trẻ tập chạy, chơi rượt đuổi và chạy bộ cùng cha mẹ]]: rượt bắt là bài chạy tốt nhất cho trẻ nhỏ, đừng loại ai ra ngoài
 - [[Trẻ trồng cây, làm vườn và chơi với đất]]: cho con lấm đất, đất sạch và rửa tay xà phòng ngay sau đó
 - [[Trẻ chơi cát, tắm biển và ngày đi biển cùng con]]: một người lớn chỉ trông nước, hố cát nông, che nắng nhiều cách.
+- [[Trẻ về quê, chơi ở vườn ao và an toàn cho con]]: vòng 15 phút xem ao, lu, chó; luôn một người được gọi tên trông con.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

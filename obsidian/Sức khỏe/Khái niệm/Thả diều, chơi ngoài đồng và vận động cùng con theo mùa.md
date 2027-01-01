@@ -64,6 +64,8 @@ Xong thì **cuốn hết dây mang về**. Dây bỏ lại có thể cắt vào 
 - Dông: [[Sấm sét, mưa dông khi ở ngoài trời]]
 - Leo trèo: [[Sân chơi, cầu trượt và cho trẻ leo trèo mạo hiểm vừa sức]]
 
+- Đưa con về quê: [[Trẻ về quê, chơi ở vườn ao và an toàn cho con]]
+
 ## Bài báo
 
 [[Glass-Coated Kites and Neck Injuries (Ventura 2011)]], [[Kite String Cuts in Nagpur (Patil 2024)]], [[Kite String Injuries in Northern India (Singh 2025)]], [[High-Voltage Hand Burns in Children (Fahud 2016)]], [[Rain and School Break Rules (Harrison 2011)]], [[Rain and Activity as Children Grow (Harrison 2015)]], [[Day Length and Play (Goodman 2011)]], [[Activity Drops in Hot Summers (Ridgers 2015)]], [[Weather and Norwegian Children (Kharlova 2020)]], [[Seasons and Activity Trackers Review (Rich 2012)]], [[Family Activity Counselling Trial (Laukkanen 2015)]], [[Parents and Children Moving Together (Dunton 2012)]], [[Mothers and Preschoolers Active Together (Hnatiuk 2017)]], [[Nature Play Review (Dankiw 2020)]], [[Nature Kindergartens and Movement (Johnstone 2022)]]
