@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Rũ bàn chân do liệt thần kinh mác, ngồi vắt chân, nẹp và tập đi
 2. U thần kinh Morton, đau mũi bàn chân, chọn giày và đi lại
 3. Bàn chân vòm cao, chọn giày, lót giày và tập cổ chân
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Hội chứng nôn chu kỳ, giấc ngủ, căng thẳng và ăn uống
+5. Lưỡi trắng và lưỡi đen có lông, cạo lưỡi, ăn uống và hút thuốc
+6. Hội chứng lối thoát ngực, tê tay khi giơ cao, tư thế và tập vai
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
