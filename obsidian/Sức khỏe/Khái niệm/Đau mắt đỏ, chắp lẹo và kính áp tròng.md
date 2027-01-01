@@ -62,6 +62,8 @@ Nhìn bằng mắt thường **hay đoán sai**, kể cả bác sĩ.
 
 [[Cận thị, thời gian ngoài trời và màn hình]] · [[Khô mắt và khô miệng]] · [[Mỏi mắt khi dùng máy tính]] · [[Giữ mắt khỏe khi lớn tuổi]] · [[Dị ứng và viêm mũi]] · [[Bơi, tắm biển và an toàn dưới nước]] · [[Uống thuốc an toàn]] · [[Zona thần kinh và đau sau zona]] · [[Viêm họng, amidan và ăn uống]]
 
+- **Đỏ mắt kèm đau, chói, mờ** xem [[Viêm màng bồ đào, giữ thị lực và sinh hoạt]]
+
 ## Bài báo
 
 - [[Conjunctivitis Diagnosis and Treatment (Azari 2013)]]
