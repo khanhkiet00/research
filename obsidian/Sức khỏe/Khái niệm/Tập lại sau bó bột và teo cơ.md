@@ -73,6 +73,8 @@ Sau 2 tuần tháo bột mà khớp không nhúc nhích thêm, đau tăng, sưng
 
 - **Chống nạng, gậy sao cho đúng** xem [[Nạng, gậy, xe lăn và đi lại khi bị thương ở chân]]
 
+- **Giữ nếp tập bài được giao** xem [[Vật lý trị liệu và tập đúng bài được giao ở nhà]]
+
 ## Bài báo
 
 - [[Protein While a Limb Is Immobilized (Hughes 2024)]]
