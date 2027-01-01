@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Bệnh moyamoya, sinh hoạt, uống nước và vận động
-2. Giảm tiểu cầu miễn dịch, vận động an toàn và ăn uống
-3. Viêm thực quản tăng bạch cầu ái toan, ăn uống và nuốt dễ hơn
-4. Suy tuyến yên, sinh hoạt, ăn uống và vận động
-5. Đa hồng cầu, uống nước, vận động và ngừa cục máu đông
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Giảm tiểu cầu miễn dịch, vận động an toàn và ăn uống
+2. Viêm thực quản tăng bạch cầu ái toan, ăn uống và nuốt dễ hơn
+3. Suy tuyến yên, sinh hoạt, ăn uống và vận động
+4. Đa hồng cầu, uống nước, vận động và ngừa cục máu đông
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1563,3 +1562,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Bệnh Fabry và mucopolysaccharidosis, sinh hoạt và vận động]] (18 bài báo mới)
 - 02/01/2027: [[Cường cận giáp và canxi máu cao, uống nước, ăn uống và vận động]] (24 bài báo mới)
 - 02/01/2027: [[Ruột xoay bất thường và xoắn ruột ở trẻ, dấu hiệu và ăn lại]] (17 bài báo mới)
+- 02/01/2027: [[Bệnh moyamoya, sinh hoạt, uống nước và vận động]] (16 bài báo mới)

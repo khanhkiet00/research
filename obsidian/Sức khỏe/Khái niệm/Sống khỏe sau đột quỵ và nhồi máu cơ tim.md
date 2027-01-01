@@ -77,6 +77,8 @@ Buồn, lo, mệt sau bệnh rất hay gặp. Nói với bác sĩ nếu kéo dà
 
 - **Mới đặt stent hoặc mổ bắc cầu** xem [[Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà]]
 
+- **Đột quỵ ở người trẻ do mạch não hẹp dần:** xem [[Bệnh moyamoya, sinh hoạt, uống nước và vận động]]
+
 ## Bài báo
 
 - [[Cardiac Rehab Meta-analysis (Dibben 2023)]]

@@ -479,4 +479,5 @@ tags: [chu-de]
 - [[Bệnh ty thể, ăn uống, nghỉ ngơi và tập vừa sức]]: tập nhẹ tăng dần, không nhịn đói, ốm không ăn được thì đi viện sớm.
 - [[Hồng cầu hình liềm, uống nước, vận động và ngừa cơn đau]]: tập mức vừa có nghỉ, uống đều, giữ ấm; sốt hoặc đau ngực là đi viện.
 - [[Bệnh Fabry và mucopolysaccharidosis, sinh hoạt và vận động]]: Fabry tránh nóng, MPS giữ cổ an toàn và báo bệnh trước khi gây mê.
+- [[Bệnh moyamoya, sinh hoạt, uống nước và vận động]]: uống đều, tập không thở dốc; yếu tay thoáng qua cũng gọi 115.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
