@@ -65,6 +65,8 @@ Danh sách món và mẹo nấu là lời khuyên chung. Phần lớn bài chỉ
 - [[Cường giáp và nhân tuyến giáp, ăn uống và vận động]]
 - [[Cam thảo, trà và kẹo, vì sao làm tăng huyết áp]]
 
+- **Liệt từng đợt do kali:** xem [[Liệt chu kỳ do kali, ăn tinh bột, muối và vận động]]
+
 ## Bài báo
 
 - [[Rethinking Diet for High Potassium in Kidney Disease (MacLaughlin 2023)]]

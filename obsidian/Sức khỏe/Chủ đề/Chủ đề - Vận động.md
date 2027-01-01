@@ -485,4 +485,5 @@ tags: [chu-de]
 - [[Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động]]: tập theo sức từng ngày; vàng mắt, tiểu sậm thì thử máu trong ngày.
 - [[Viêm gan tự miễn và xơ gan mật nguyên phát, ăn uống và vận động]]: tập tại nhà 12 tuần có thể bớt mệt; tránh viên nghệ và thảo dược mát gan.
 - [[Suy tủy xương, ăn uống an toàn và vận động nhẹ]]: sốt từ 38 độ là đi viện ngay; tập nhẹ theo kết quả máu mới nhất.
+- [[Liệt chu kỳ do kali, ăn tinh bột, muối và vận động]]: tập đều và hạ nhịp từ từ; bỗng liệt chân thì đi cấp cứu thử kali.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

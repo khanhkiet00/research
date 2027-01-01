@@ -60,6 +60,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]] · [[Chủ đề - Ăn u�
 
 - **Nếu phải mổ** xem [[Mổ tuyến giáp và bướu cổ, ăn uống, giọng nói và sinh hoạt]]
 
+- **Bỗng yếu hoặc liệt chân khi đang cường giáp:** xem [[Liệt chu kỳ do kali, ăn tinh bột, muối và vận động]]
+
 ## Bài báo
 
 - [[Hyperthyroidism Review (Lee 2023)]]
