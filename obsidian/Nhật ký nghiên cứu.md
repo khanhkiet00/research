@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Hội chứng đau vùng phức hợp sau chấn thương, tập lại và sinh hoạt
 2. Tăng tiểu cầu nguyên phát, ăn uống, vận động và phòng cục máu đông
 3. Sốt Địa Trung Hải gia đình, ăn uống, căng thẳng và vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Cảm giác vướng họng kéo dài, ăn uống, căng thẳng và trào ngược
+5. Tê rát mặt ngoài đùi, quần chật, cân nặng và vận động
+6. Chèn ép thần kinh trụ ở khuỷu, tê ngón út, tư thế ngủ và tập tay
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
