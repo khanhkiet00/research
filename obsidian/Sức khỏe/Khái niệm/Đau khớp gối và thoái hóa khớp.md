@@ -61,6 +61,8 @@ Không có một môn tốt nhất cho mọi người. Chọn môn làm được
 
 - **Khi phải thay khớp** xem [[Thay khớp gối, khớp háng, tập trước và sau mổ]]
 
+- **Đau mặt trong, thấp hơn khe gối** xem [[Đau mặt trong gối, viêm gân chân ngỗng, leo cầu thang và cách tập]]
+
 ## Bài báo
 
 - [[Exercise Types for Knee Osteoarthritis (Diao 2026)]]

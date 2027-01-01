@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau mặt trong gối, viêm gân chân ngỗng, leo cầu thang và cách tập
-2. Phồng rộp, tím móng chân khi chạy và đi bộ đường dài, chọn vớ và giày
-3. Buồn nôn, đau bụng, đi ngoài khi chạy dài và cách tập ruột quen ăn uống
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Phồng rộp, tím móng chân khi chạy và đi bộ đường dài, chọn vớ và giày
+2. Buồn nôn, đau bụng, đi ngoài khi chạy dài và cách tập ruột quen ăn uống
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1637,3 +1636,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Căng cơ, đau gân cơ tứ đầu khi sút bóng, squat và cách tập lại]] (18 bài báo mới)
 - 02/01/2027: [[Đau căng tức cẳng chân khi chạy, hội chứng khoang mạn và cách đổi kiểu chạy]] (12 bài báo mới)
 - 02/01/2027: [[Viêm gân gấp và gân duỗi cổ tay, gõ phím, tập tạ và nẹp]] (15 bài báo mới)
+- 02/01/2027: [[Đau mặt trong gối, viêm gân chân ngỗng, leo cầu thang và cách tập]] (13 bài báo mới)
