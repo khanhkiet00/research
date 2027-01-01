@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Chuyển trường, chuyển nhà và giữ nếp ăn ngủ cho trẻ
 2. Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con
+4. Con một, chơi với bạn và nếp sống trong nhà
+5. Trẻ khiếm thị hoặc khiếm thính, vận động và ăn uống
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
