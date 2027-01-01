@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Ghẻ, chốc lở và da ngứa ở trẻ, chăm tại nhà
-2. Trẻ ăn đất, ăn giấy và món không phải thức ăn
-3. Trẻ buồn chán, chơi tự do và để con tự nghĩ trò
-4. Trẻ thua cuộc hay khóc và tập chơi công bằng
-5. Trẻ dọn đồ chơi, góc chơi gọn và bớt đồ chơi
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ ăn đất, ăn giấy và món không phải thức ăn
+2. Trẻ buồn chán, chơi tự do và để con tự nghĩ trò
+3. Trẻ thua cuộc hay khóc và tập chơi công bằng
+4. Trẻ dọn đồ chơi, góc chơi gọn và bớt đồ chơi
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1211,3 +1210,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Trẻ rửa tay, tự tắm và tập nếp vệ sinh]] (11 bài báo mới)
 - 01/01/2027: [[Bữa phụ và món ăn vặt ở nhà cho trẻ, chọn gì]] (8 bài báo mới)
 - 01/01/2027: [[Khen con, phần thưởng và bảng dán sao]] (11 bài báo mới)
+- 01/01/2027: [[Ghẻ, chốc lở và da ngứa ở trẻ, chăm tại nhà]] (12 bài báo mới)

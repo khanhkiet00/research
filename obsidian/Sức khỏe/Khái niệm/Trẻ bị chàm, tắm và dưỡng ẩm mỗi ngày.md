@@ -68,6 +68,8 @@ Không tự cắt sữa, trứng, hải sản. Khi nghi dị ứng thật, xem [
 - [[Trẻ hen, khò khè và chơi thể thao]], [[Dị ứng và viêm mũi]], [[Kem trộn, corticoid]]
 - [[Chăn, ga, giặt đồ và phơi quần áo]], [[Bơi, tắm biển và an toàn dưới nước]]
 
+- Ngứa không phải chàm: [[Ghẻ, chốc lở và da ngứa ở trẻ, chăm tại nhà]]
+
 ## Bài báo
 
 - [[Daily Summer Baths in Eczema (Kim 2012)]]
