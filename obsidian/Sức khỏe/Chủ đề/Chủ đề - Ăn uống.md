@@ -533,6 +533,7 @@ tags: [chu-de]
 - [[Hẹp môn vị và lồng ruột ở bé, dấu hiệu và cho ăn lại]]: nôn vọt vẫn đói, khóc thét từng cơn là phải đi viện; cách cho bú lại sau đó.
 - [[Hội chứng 22q11 và galactosemia, ăn uống và lớn lên]]: 22q11 canh canxi; galactosemia bỏ mọi loại sữa động vật, kể cả loại không lactose, và bù canxi.
 - [[Kali máu cao hoặc thấp, ăn uống và vận động]]: xem thuốc và thận trước, tránh muối có kali khi bệnh thận, không tự uống viên kali.
+- [[Cường cận giáp và canxi máu cao, uống nước, ăn uống và vận động]]: uống đủ nước, không tự cắt canxi trong món ăn, soát viên bổ và thuốc ợ nóng.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

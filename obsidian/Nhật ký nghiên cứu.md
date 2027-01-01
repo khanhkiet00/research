@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cường cận giáp và canxi máu cao, uống nước, ăn uống và vận động
-2. Ruột xoay bất thường và xoắn ruột ở trẻ, dấu hiệu và ăn lại
-3. Bệnh moyamoya, sinh hoạt, uống nước và vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Ruột xoay bất thường và xoắn ruột ở trẻ, dấu hiệu và ăn lại
+2. Bệnh moyamoya, sinh hoạt, uống nước và vận động
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1559,3 +1558,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Kali máu cao hoặc thấp, ăn uống và vận động]] (23 bài báo mới)
 - 02/01/2027: [[Hồng cầu hình liềm, uống nước, vận động và ngừa cơn đau]] (14 bài báo mới)
 - 02/01/2027: [[Bệnh Fabry và mucopolysaccharidosis, sinh hoạt và vận động]] (18 bài báo mới)
+- 02/01/2027: [[Cường cận giáp và canxi máu cao, uống nước, ăn uống và vận động]] (24 bài báo mới)

@@ -51,6 +51,8 @@ Phụ nữ từ 65 tuổi, nam từ 70 tuổi, hoặc sớm hơn nếu từng g�
 
 - **Người bệnh sarcoid không tự uống vitamin D** xem [[Bệnh sarcoid, mệt mỏi, ăn uống và vận động]]
 
+- **Thử máu thấy canxi cao:** xem [[Cường cận giáp và canxi máu cao, uống nước, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Calcium Plus Vitamin D and Fractures (Weaver 2015)]]
