@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Thai ngoài tử cung, hồi phục sau điều trị và vận động lại
 2. Gãy xương thuyền ở cổ tay, bó bột và tập tay lại
 3. U nang buồng trứng, khi nào cấp cứu và tập luyện
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Quai bị, ăn uống, nghỉ ngơi và khi nào đi viện
+5. Áp xe và rò hậu môn, vệ sinh, ăn uống và ngồi
+6. Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
