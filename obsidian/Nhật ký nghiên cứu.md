@@ -12,7 +12,9 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình
 2. Bật lửa, diêm, đèn cầy và trẻ nghịch lửa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Máy tạo ẩm, máy hút ẩm và độ ẩm trong nhà
+4. Túi chườm nóng, chăn điện và miếng dán giữ nhiệt
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
