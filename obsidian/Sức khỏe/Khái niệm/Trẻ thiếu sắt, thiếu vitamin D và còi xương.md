@@ -65,6 +65,8 @@ Chạy nhảy ngoài trời mỗi ngày giúp xương chắc và ngủ ngon. Tr�
 - [[Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp]], [[Trẻ ăn chay và cách ăn cho đủ chất]], [[Bé sinh non, bú, tăng cân và vận động]]
 - [[Bàn chân bẹt và chân vòng kiềng]], [[Trẻ đau chân ban đêm và đau tuổi lớn]]
 
+- Thèm ăn đất, đá lạnh: [[Trẻ ăn đất, ăn giấy và món không phải thức ăn]]
+
 ## Bài báo
 
 - [[Screening Toddlers for Iron Deficiency in Asia (Jalaludin 2025)]]
