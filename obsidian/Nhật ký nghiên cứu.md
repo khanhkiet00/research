@@ -12,7 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Xin ý kiến bác sĩ thứ hai, khi nào nên và hỏi ra sao
 2. Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Máy tạo nhịp tim và máy khử rung, sinh hoạt và tập luyện
+4. Hậu môn nhân tạo, ăn uống, vận động và tự tin trở lại
+5. Bệnh lao, ăn uống và giữ sức khi uống thuốc dài ngày
+6. Đặt stent và mổ bắc cầu, tập luyện và ăn uống sau khi về nhà
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
