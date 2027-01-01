@@ -66,6 +66,8 @@ Né tránh nhiều tháng, tim đập, run, đỏ mặt mỗi lần gặp ngư�
 
 - Trẻ tập chào hỏi: [[Trẻ học chào hỏi, cảm ơn và xin lỗi]]
 
+- Với trẻ em: [[Trẻ kết bạn, giữ bạn và khi con không có bạn chơi]]
+
 ## Bài báo
 
 - [[Social Anxiety in Seven Countries (Jefferies 2020)]]
