@@ -69,6 +69,8 @@ Thuộc [[Chủ đề - Vận động]]
 - [[Bước lên bục, leo cầu thang tại chỗ và step]]
 - [[Đứt dây chằng chéo và rách sụn chêm gối]]
 
+- **Đau nhói đùi trước, căng cơ khi sút** xem [[Căng cơ, đau gân cơ tứ đầu khi sút bóng, squat và cách tập lại]]
+
 ## Bài báo
 
 - [[Leg Press or Knee Extension (Kinoshita 2026)]]
