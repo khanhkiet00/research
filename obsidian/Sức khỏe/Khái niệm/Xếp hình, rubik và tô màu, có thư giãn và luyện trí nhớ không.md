@@ -46,6 +46,8 @@ Vậy không cần sách tô màu đắt tiền. **Chưa tìm thấy** thử ngh
 - **Căng thẳng** xem [[Căng thẳng]]
 - **Thức giấc giữa đêm** xem [[Dậy giữa đêm, nhìn đồng hồ và cách ngủ lại]]
 
+- Cho trẻ: [[Trẻ học lập trình, robot và trò lắp ráp]]
+
 ## Bài báo
 
 - [[Jigsaw Puzzles and Aging Minds (Fissler 2018)]]
