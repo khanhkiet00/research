@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thủy ngân trong nhà, nhiệt kế vỡ, kem trộn và cá
-2. Cá nóc, cóc và hải sản có độc, nhận ra và cấp cứu
-3. Thấp tim sau viêm họng, phòng và vận động
-4. Bệnh Wilson, ăn uống ít đồng và sống khỏe
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Cá nóc, cóc và hải sản có độc, nhận ra và cấp cứu
+2. Thấp tim sau viêm họng, phòng và vận động
+3. Bệnh Wilson, ăn uống ít đồng và sống khỏe
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1478,3 +1477,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn]] (20 bài báo mới)
 - 01/01/2027: [[Sứa đốt khi tắm biển, sơ cứu và phòng]] (12 bài báo mới)
 - 01/01/2027: [[Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi]] (13 bài báo mới)
+- 01/01/2027: [[Thủy ngân trong nhà, nhiệt kế vỡ, kem trộn và cá]] (15 bài báo mới)

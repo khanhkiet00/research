@@ -68,6 +68,8 @@ Các nghiên cứu này hay chọn **nơi đã nghi ô nhiễm**, nên không c�
 
 - **Nghi nhiễm chì, tìm nguồn trong nhà:** xem [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]
 
+- **Thủy ngân, nhiệt kế vỡ:** xem [[Thủy ngân trong nhà, nhiệt kế vỡ, kem trộn và cá]]
+
 ## Bài báo
 
 - [[Metals in Vietnamese Rice (Chu Dinh Binh 2021)]]

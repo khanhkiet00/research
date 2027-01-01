@@ -14,6 +14,8 @@ Thuộc [[Chủ đề - Mụn, tuổi và rủi ro]]
 - **Kem trộn, corticoid** có thể gây [[Mụn]]
 - [[Thâm và nám]] khiến nhiều người tìm tới **Kem trộn, corticoid**
 
+- **Thủy ngân, nhiệt kế vỡ:** xem [[Thủy ngân trong nhà, nhiệt kế vỡ, kem trộn và cá]]
+
 ## Bài báo
 
 - [[Mercury in Skin-lightening Products (Bastiansz 2022)]]: Phân tích 787 mẫu kem làm trắng. Mức trung vị ở Đông Nam Á và Đông Địa Trung Hải cao khoảng 10 lần nơi khác. Giới hạn quốc tế là 1 phần triệu.

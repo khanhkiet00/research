@@ -74,6 +74,8 @@ Mốc hay dùng: **từ 38 độ khi đo hậu môn, từ khoảng 37,5 độ kh
 - **Đo nhiệt độ** cần có trong [[Tủ thuốc gia đình, hạn dùng và bỏ thuốc cũ]]
 - **Đo nhiệt độ** liên quan [[Uống thuốc an toàn]] và [[Sơ cứu tại nhà]]
 
+- **Thủy ngân, nhiệt kế vỡ:** xem [[Thủy ngân trong nhà, nhiệt kế vỡ, kem trộn và cá]]
+
 ## Bài báo
 
 - [[Which Thermometer Is Accurate (Pecoraro 2020)]]
