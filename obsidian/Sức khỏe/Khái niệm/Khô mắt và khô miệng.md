@@ -57,6 +57,8 @@ Nguyên nhân khác: thở miệng, ngáy, uống ít nước, rượu, thuốc 
 - **Khô miệng** liên quan [[Răng miệng và ăn uống]] và [[Uống thuốc an toàn]]
 - **Khô miệng khi ngủ** liên quan [[Ngáy và ngưng thở khi ngủ]]
 
+- **Bệnh Sjögren** xem [[Hội chứng Sjögren, khô mắt khô miệng, ăn uống và mệt mỏi]]
+
 ## Bài báo
 
 - [[Omega-3 for Dry Eye Trial (DREAM 2018)]]

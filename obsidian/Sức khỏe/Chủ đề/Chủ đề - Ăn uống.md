@@ -514,6 +514,7 @@ tags: [chu-de]
 - [[Bệnh Wilson, ăn uống ít đồng và sống khỏe]]: uống thuốc đều hơn là kiêng gắt, bỏ gan và hải sản có vỏ
 - [[Thừa sắt di truyền, ăn uống và sinh hoạt]]: rút máu đúng lịch, bỏ viên sắt và rượu, không cần kiêng hết thịt
 - [[Thận đa nang di truyền, uống nước, ăn uống và vận động]]: ăn nhạt, giữ huyết áp và vòng eo, uống đủ nước chứ không cần thật nhiều
+- [[Hội chứng Sjögren, khô mắt khô miệng, ăn uống và mệt mỏi]]: giữ răng và độ ẩm quan trọng hơn viên bổ, gom đồ ngọt vào bữa chính.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

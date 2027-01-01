@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hội chứng Sjögren, khô mắt khô miệng, ăn uống và mệt mỏi
-2. Ngủ rũ, giấc ngủ, ăn uống và sinh hoạt an toàn
-3. Mở khí quản tại nhà, nói, ăn uống và vệ sinh
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Ngủ rũ, giấc ngủ, ăn uống và sinh hoạt an toàn
+2. Mở khí quản tại nhà, nói, ăn uống và vệ sinh
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1493,3 +1492,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Hội chứng Cushing, cân nặng, cơ xương và tập lại]] (21 bài báo mới)
 - 01/01/2027: [[Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt]] (21 bài báo mới)
 - 01/01/2027: [[Bệnh sarcoid, mệt mỏi, ăn uống và vận động]] (24 bài báo mới)
+- 01/01/2027: [[Hội chứng Sjögren, khô mắt khô miệng, ăn uống và mệt mỏi]] (25 bài báo mới)
