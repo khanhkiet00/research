@@ -56,6 +56,8 @@ Cách thử bẻ giày, các động tác thay thế và số lần tập là l�
 
 - **Đau dưới gốc ngón cái khi nhón:** xem [[Đau xương vừng dưới ngón chân cái, chạy nhảy, đệm lót và nghỉ tập]]
 
+- **Đau đột ngột sau khi ngón bị bẻ ngửa** xem [[Bật ngửa ngón chân cái (turf toe), đá bóng, đế giày và tập lại]]
+
 ## Bài báo
 
 - [[Flexible Carbon Insoles for a Stiff Big Toe (Bhimani 2022)]]
