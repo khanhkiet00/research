@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Chạy sớm, chạy tối ngoài phố, đèn, áo phản quang và chạy an toàn một mình
 2. Đau gân khoeo, đau sau ngoài gối khi chạy xuống dốc và cách tập
 3. Ngón tay búa, đứt gân gấp ngón khi chơi bóng, nẹp đúng và tập lại
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Gai xương gót trên phim chụp, có phải cạo không và tập sao cho đỡ
+5. Đi chữ bát, mũi chân hướng ra hoặc hướng vào, có cần sửa không
+6. Giày bảo hộ lao động, đau chân và chọn sao cho đỡ mỏi
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
