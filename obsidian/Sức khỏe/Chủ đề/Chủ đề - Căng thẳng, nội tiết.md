@@ -372,4 +372,5 @@ tags: [chu-de]
 - [[Sau sảy thai, nghỉ ngơi, ăn uống và vận động lại]]: không phải lỗi của mẹ, ba tháng đầu cần người bên cạnh, cả người chồng
 - [[Đau tinh hoàn, khi nào cấp cứu, đồ lót và vận động]]: đau đột ngột một bên thì đi cấp cứu trong 6 giờ đầu, đừng chờ sáng
 - [[Thai ngoài tử cung, hồi phục sau điều trị và vận động lại]]: trễ kinh mà đau bụng, đau đầu vai hay choáng thì gọi 115
+- [[U nang buồng trứng, khi nào cấp cứu và tập luyện]]: nang nhỏ thường tự hết; đau một bên đột ngột kèm nôn thì đi cấp cứu
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

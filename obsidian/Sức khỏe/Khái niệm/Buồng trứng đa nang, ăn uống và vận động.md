@@ -73,6 +73,8 @@ Nên kiểm tra **tuyến giáp, prolactin**, cùng **đường huyết, mỡ m�
 - **Có thai** xem [[Ăn uống khi mang thai]]
 - **Tuyến giáp** xem [[Tuyến giáp, i-ốt và ăn uống]]
 
+- **Một nang đơn lẻ, đau bụng đột ngột** xem [[U nang buồng trứng, khi nào cấp cứu và tập luyện]]
+
 ## Bài báo
 
 - [[PCOS Guideline Nordic View (Forslund 2023)]]
