@@ -421,4 +421,5 @@ tags: [chu-de]
 - [[Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động]]: ghi sổ tìm tác nhân riêng, tránh gộp nóng, rượu và gắng sức cùng lúc.
 - [[Đau dây thần kinh số V, nhai, đánh răng và sinh hoạt]]: đau như điện giật một bên mặt, ăn mềm, đừng bỏ đánh răng, đừng vội nhổ răng.
 - [[Viêm thực quản do thuốc, uống thuốc đúng tư thế và ăn uống]]: ngồi thẳng, một ly nước đầy, đừng nằm trong 30 phút sau khi uống thuốc.
+- [[Đau đầu cụm, rượu, giấc ngủ và vận động]]: đau dữ quanh một mắt theo giờ, không rượu bia trong đợt, hỏi về thở oxy.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

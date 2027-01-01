@@ -57,6 +57,8 @@ Vitamin B2, magie, coenzyme Q10 có thể giảm cơn chút ít, bằng chứng 
 - **Đau đầu và đau nửa đầu** nặng thêm khi [[Căng thẳng]]
 - **Đau đầu và đau nửa đầu** có thể đỡ nhờ [[Thư giãn và tập thở]]
 
+- **Đau quanh một mắt, chảy nước mắt, đứng ngồi không yên:** xem [[Đau đầu cụm, rượu, giấc ngủ và vận động]]
+
 ## Bài báo
 
 - [[Lifestyle and Migraine Attacks (Quartetti 2025)]]
