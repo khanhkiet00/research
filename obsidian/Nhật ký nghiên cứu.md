@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Hội chứng dải chậu chày, đau ngoài gối khi chạy và tập hông
 2. Thoái hóa khớp gốc ngón tay cái, nẹp, mở nắp hũ và tập tay
 3. Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Viêm gân cơ nhị đầu ở vai, đau trước vai, cách kéo tạ và tập lại
+5. Sỏi và viêm tuyến nước bọt, uống nước, món chua và xoa má
+6. Đau xương vừng dưới ngón chân cái, chạy nhảy, đệm lót và nghỉ tập
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
