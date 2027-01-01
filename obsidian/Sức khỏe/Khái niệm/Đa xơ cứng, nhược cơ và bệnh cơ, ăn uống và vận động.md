@@ -85,6 +85,8 @@ Hỏi bác sĩ về vắc xin cúm và phế cầu, và loại vắc xin sống 
 
 - **Xơ cứng teo cơ (ALS)** xem [[Xơ cứng teo cơ (ALS), ăn uống, thở và tập nhẹ]]
 
+- **Trẻ bị loạn dưỡng cơ, teo cơ tủy** xem [[Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống]]
+
 ## Bài báo
 
 - [[Exercise Safety in Multiple Sclerosis (Learmonth 2023)]]

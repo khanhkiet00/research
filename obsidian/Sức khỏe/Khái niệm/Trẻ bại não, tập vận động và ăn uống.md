@@ -71,6 +71,8 @@ Oxy cao áp, nắn sọ, bấm huyệt mạnh, thuốc bổ não. **Tế bào g�
 - [[Vận động và ăn uống khi ngồi xe lăn]], [[Bé sinh non, bú, tăng cân và vận động]], [[Động kinh và hay ngất, ăn uống và vận động]]
 - [[Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp]], [[Trẻ có hội chứng Down, ăn uống và vận động]], [[Trẻ đi nhón chân, chân vòng kiềng và khi nào cần khám]]
 
+- **Loạn dưỡng cơ, teo cơ tủy** xem [[Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống]]
+
 ## Bài báo
 
 - [[What Works in Cerebral Palsy (Novak 2020)]]

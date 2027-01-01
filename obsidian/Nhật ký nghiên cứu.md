@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống
-2. Sau nằm hồi sức (ICU), yếu cơ, ăn uống và tập lại
-3. Xơ cứng bì, giữ ấm, ăn uống và tập tay
-4. Khớp lỏng lẻo toàn thân (Ehlers-Danlos), tập và sinh hoạt
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Sau nằm hồi sức (ICU), yếu cơ, ăn uống và tập lại
+2. Xơ cứng bì, giữ ấm, ăn uống và tập tay
+3. Khớp lỏng lẻo toàn thân (Ehlers-Danlos), tập và sinh hoạt
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1487,3 +1486,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Thừa sắt di truyền, ăn uống và sinh hoạt]] (12 bài báo mới)
 - 01/01/2027: [[Thận đa nang di truyền, uống nước, ăn uống và vận động]] (23 bài báo mới)
 - 01/01/2027: [[Xơ cứng teo cơ (ALS), ăn uống, thở và tập nhẹ]] (20 bài báo mới)
+- 01/01/2027: [[Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống]] (19 bài báo mới)
