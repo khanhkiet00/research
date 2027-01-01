@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Ung thư buồng trứng và nội mạc tử cung, hồi phục và vận động
 2. U não, đi lại, trí nhớ và sinh hoạt tại nhà
 3. Ghép tủy xương, về nhà ăn uống, phòng bệnh và tập lại
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Chấn thương tủy sống, tập tay, da và sinh hoạt trên xe lăn
+5. Thuốc giả và thực phẩm chức năng giả, cách nhận ra và mua an toàn
+6. Bệnh từ đất, bùn và nước lụt, phòng khi làm ruộng và dọn nhà
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
