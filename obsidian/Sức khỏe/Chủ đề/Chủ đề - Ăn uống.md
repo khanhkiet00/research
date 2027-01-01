@@ -493,6 +493,7 @@ tags: [chu-de]
 - [[Nuôi ăn qua ống tại nhà, chuẩn bị món và ngừa sặc]]: xem vạch ống, đầu cao 30–45 độ, tráng nước, ngồi thêm 30–60 phút.
 - [[Biến chứng mắt do tiểu đường, giữ đường huyết và khám mắt]]: soi đáy mắt mỗi năm dù nhìn rõ, giữ đường huyết, ăn cá và rau.
 - [[Cắt dạ dày, ăn lại từng bước và ngừa sụt cân]]: 6–8 bữa nhỏ, đạm trước, nước tách bữa, bù B12 khi cắt toàn bộ.
+- [[Ốm nghén, ăn uống và nghỉ ngơi trong ba tháng đầu]]: ăn được gì thì ăn nấy từng chút, không giữ được nước thì đi viện
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

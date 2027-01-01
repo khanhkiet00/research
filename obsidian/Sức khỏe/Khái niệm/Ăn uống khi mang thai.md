@@ -102,6 +102,8 @@ Uống **một loại viên bầu** là đủ, đừng cộng nhiều loại. S�
 
 - Axit folic và khe hở môi, vòm: [[Trẻ sứt môi, hở hàm ếch, bú và ăn uống]]
 
+- **Nghén trong ba tháng đầu** xem [[Ốm nghén, ăn uống và nghỉ ngơi trong ba tháng đầu]]
+
 ## Bài báo
 
 - [[Diet in Pregnancy Briefing (Hart 2025)]]
