@@ -60,6 +60,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Máy in, mực in** xem [[Máy in, mực in và không khí trong phòng làm việc]]
 
+- **Mua và dùng máy lọc không khí** xem [[Máy lọc không khí, có đáng mua và dùng sao cho đúng]]
+
 ## Bài báo
 
 - [[Exercise and Air Pollution (Ku 2025)]]

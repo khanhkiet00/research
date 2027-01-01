@@ -52,6 +52,8 @@ Triệu chứng trên 4 ngày mỗi tuần, mất ngủ, nghẹt một bên kéo
 - **Dị ứng và viêm mũi** ảnh hưởng [[Ngủ đủ]]
 - **Dị ứng và viêm mũi** nặng hơn vì khói thuốc, xem [[Bỏ thuốc lá]]
 
+- **Mua và dùng máy lọc không khí** xem [[Máy lọc không khí, có đáng mua và dùng sao cho đúng]]
+
 ## Bài báo
 
 - [[Allergic Rhinitis Consensus (Wise 2018)]]
