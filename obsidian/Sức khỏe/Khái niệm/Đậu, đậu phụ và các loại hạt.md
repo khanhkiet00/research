@@ -44,6 +44,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Đậu, đậu phụ và các loại hạt** là nguồn [[Chất xơ]] và đạm rẻ
 - **Đậu, đậu phụ và các loại hạt** có trong [[Thực đơn một tuần kiểu Việt]] và [[Ăn uống khi tập gym]]
 
+- Cho trẻ em: [[Trẻ ăn thịt, đậu hũ và chất đạm, bao nhiêu là đủ]]
+
 ## Bài báo
 
 - [[Nuts and Mortality Dose-Response (Aune 2016)]]

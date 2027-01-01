@@ -75,6 +75,8 @@ Dưới 5 tuổi: không cho đậu phộng nguyên hạt, kẹo cứng, thạch
 - **Ăn uống cho trẻ em** cần [[Canxi, vitamin D và xương|canxi, vitamin D]] và phòng [[Thiếu máu và thiếu sắt|thiếu sắt]]
 - **Ăn uống cho trẻ em** liên quan [[Răng miệng và ăn uống]]
 
+- Chất đạm: [[Trẻ ăn thịt, đậu hũ và chất đạm, bao nhiêu là đủ]]
+
 ## Bài báo
 
 - [[Picky Eating Causes and Consequences (Taylor 2018)]]
