@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Viêm màng ngoài tim, nghỉ tập và tập lại
 2. Tăng cholesterol gia đình, ăn uống và vận động từ nhỏ
 3. Viêm đường mật xơ cứng, ăn uống, mệt và vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Tăng áp phổi, vận động an toàn và ăn nhạt
+5. Bệnh thận IgA, ăn nhạt, đạm và vận động
+6. Liệt dạ dày, bữa nhỏ, món mềm và vận động nhẹ
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
