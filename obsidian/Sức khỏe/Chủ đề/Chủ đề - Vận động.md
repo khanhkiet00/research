@@ -448,4 +448,5 @@ tags: [chu-de]
 - [[Sau nằm hồi sức (ICU), yếu cơ, ăn uống và tập lại]]: mau no nên ăn 5-6 bữa nhỏ nhiều đạm, tập tăng từng chút.
 - [[Xơ cứng bì, giữ ấm, ăn uống và tập tay]]: tập tay chỉ có ích khi làm đều, giữ ấm cả người, ăn bữa nhỏ.
 - [[Khớp lỏng lẻo toàn thân (Ehlers-Danlos), tập và sinh hoạt]]: tập cho khớp vững, tăng rất từ từ, không ép dẻo thêm.
+- [[Bệnh sarcoid, mệt mỏi, ăn uống và vận động]]: tập tăng dần giúp bớt mệt, đừng tự uống vitamin D và canxi.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

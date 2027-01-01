@@ -66,6 +66,8 @@ Công thức máu, đường huyết hoặc HbA1c, tuyến giáp, thận, gan. T
 - **Mệt mỏi kéo dài** liên quan [[Trầm cảm, lo âu và vận động]] và [[Căng thẳng]]
 - **Mệt vì tập quá nhiều** xem [[Tập nâng cao và tập quá sức]]
 
+- **Mệt do bệnh sarcoid** xem [[Bệnh sarcoid, mệt mỏi, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Causes of Tiredness in Primary Care (Stadje 2016)]]

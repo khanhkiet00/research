@@ -49,6 +49,8 @@ Phụ nữ từ 65 tuổi, nam từ 70 tuổi, hoặc sớm hơn nếu từng g�
 
 - Riêng cho trẻ em: [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]]
 
+- **Người bệnh sarcoid không tự uống vitamin D** xem [[Bệnh sarcoid, mệt mỏi, ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Calcium Plus Vitamin D and Fractures (Weaver 2015)]]
