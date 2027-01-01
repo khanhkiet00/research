@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Cứng đa khớp bẩm sinh, tập khớp, đi lại và tự chăm sóc
 2. Hội chứng 22q11 và galactosemia, ăn uống và lớn lên
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Sống với trái tim một thất sau mổ Fontan, tập và ăn uống
+4. Bệnh ty thể, ăn uống, nghỉ ngơi và tập vừa sức
+5. Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
