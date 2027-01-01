@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ đang chữa ung thư, ăn uống và vận động nhẹ
 2. Trẻ bị huyết áp cao, mỡ máu cao, ăn uống và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Viêm khớp thiếu niên, tập luyện và ăn uống
+4. Tuổi teen, ngoại hình và so sánh cơ thể trên mạng
+5. Sữa học đường và bữa phụ ở trường
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
