@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Bệnh lây qua đường tình dục, xét nghiệm và phòng ngừa
 2. Ung thư thực quản, ăn nuốt và hồi phục
 3. Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Ung thư phổi, tập thở, vận động và ăn uống
+5. Ung thư dạ dày, ăn uống sau cắt dạ dày và hồi phục
+6. Ung thư tuyến tiền liệt, vận động khi trị nội tiết
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
