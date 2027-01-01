@@ -49,6 +49,8 @@ Quy tắc 20-20-20 chưa được chứng minh rõ, nhưng nghỉ thường xuy�
 - **Mỏi mắt khi dùng máy tính** cải thiện khi [[Đi bộ và ngồi ít lại]]
 - **Mỏi mắt khi dùng máy tính** khác với tác động của [[Ánh sáng màn hình]] lên giấc ngủ
 
+- **Trên 40 tuổi, khó đọc gần** xem [[Kính lão và mắt nhìn gần sau 40 tuổi]]
+
 ## Bài báo
 
 - [[Computer Vision Syndrome Review (Kahal 2025)]]
