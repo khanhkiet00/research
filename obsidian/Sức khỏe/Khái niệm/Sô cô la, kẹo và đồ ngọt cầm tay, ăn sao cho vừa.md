@@ -85,6 +85,8 @@ Vài khảo sát nói người ăn kẹo không nặng hơn. Nhưng hai nghiên 
 
 - Cho trẻ em: [[Trẻ ăn nhiều bánh kẹo và đồ ngọt]]
 
+- Cốm, kẹo lạc, kẹo mạch nha: [[Cốm, kẹo lạc, kẹo mạch nha và quà quê]]
+
 ## Bài báo
 
 - [[Dark or Milk Chocolate and Diabetes (Liu 2024)]]

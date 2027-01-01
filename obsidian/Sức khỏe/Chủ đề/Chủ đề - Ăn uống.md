@@ -475,6 +475,7 @@ tags: [chu-de]
 - [[Lá chuối, lá dong gói thức ăn so với hộp xốp và túi nilon]]: món nào gói gì, rửa và trụng lá, hộp bã mía có sạch hẳn không
 - [[Giò thủ, thịt đông và món nấu từ da, gân, sụn]]: mỡ và đạm trong giò, collagen có lên cơ không, hớt mỡ và cất lạnh
 - [[Nước vo gạo, nước cơm và lời đồn cho bé uống thay sữa]]: vì sao không thay sữa, theo tuổi của bé, nước vo dùng vào việc gì
+- [[Cốm, kẹo lạc, kẹo mạch nha và quà quê]]: cốm tính như cơm, kẹo lạc 1–2 thanh, lạc mốc thì bỏ cả gói
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
