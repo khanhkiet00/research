@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hội chứng Turner, ăn uống, giữ xương và vận động
-2. Trẻ thiếu hormone tăng trưởng, ăn ngủ và vận động
-3. Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt
-4. Não úng thủy, ống dẫn lưu, học tập và vận động
-5. Teo đường mật ở bé, ăn uống và chăm sau mổ
-6. U xơ thần kinh, vận động, da và học tập
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ thiếu hormone tăng trưởng, ăn ngủ và vận động
+2. Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt
+3. Não úng thủy, ống dẫn lưu, học tập và vận động
+4. Teo đường mật ở bé, ăn uống và chăm sau mổ
+5. U xơ thần kinh, vận động, da và học tập
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1519,3 +1518,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Bạch tạng, che nắng, mắt và sinh hoạt]] (22 bài báo mới)
 - 02/01/2027: [[Nứt đốt sống bẩm sinh, vận động, tiểu tiện và ăn uống]] (22 bài báo mới)
 - 02/01/2027: [[Loạn sản khớp háng ở bé, đai nẹp, địu và quấn khăn]] (24 bài báo mới)
+- 02/01/2027: [[Hội chứng Turner, ăn uống, giữ xương và vận động]] (20 bài báo mới)

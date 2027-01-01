@@ -55,6 +55,8 @@ Tạ vẫn tập được, bớt đứng gồng yên lâu, nghỉ giữa hiệp 
 - **Suy tĩnh mạch sâu** hay theo sau [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi|cục máu đông ở chân]]
 - **Suy tĩnh mạch sâu** gần với [[Suy giãn tĩnh mạch chân]] và gây [[Phù chân và giữ nước|phù chân]]
 
+- **Bé gái và phụ nữ có hội chứng Turner** xem [[Hội chứng Turner, ăn uống, giữ xương và vận động]]
+
 ## Bài báo
 
 - [[Structured Exercise With Aortic Aneurysm (Oliveira 2020)]]
