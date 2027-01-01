@@ -53,6 +53,8 @@ Nhà chỉ có một phòng thì một góc hay một tấm nệm riêng cũng l
 - Xa cha mẹ ban ngày: [[Ngày đầu đi học và trẻ khóc khi xa cha mẹ]]
 - Nỗi sợ khác: [[Sợ gián, sợ nhện, sợ chó và cách bớt sợ]]
 
+- Món ôm quen: [[Thú nhồi bông, chăn quen và giấc ngủ của bé]]
+
 ## Bài báo
 
 - [[Book and Games for Fear of the Dark (Orgilés 2026)]]

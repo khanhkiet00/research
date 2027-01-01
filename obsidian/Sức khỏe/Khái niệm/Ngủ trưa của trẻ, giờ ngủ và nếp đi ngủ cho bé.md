@@ -78,6 +78,8 @@ Nhìn bé hơn nhìn số: dậy vui, chơi khỏe, ít gắt chiều là đủ.
 - [[Ngáy và ngưng thở khi ngủ]]
 - [[Thói quen buổi tối trước khi ngủ]]
 
+- Thú bông, chăn quen: [[Thú nhồi bông, chăn quen và giấc ngủ của bé]]
+
 ## Bài báo
 
 - [[When Children Stop Napping (Staton 2020)]]
