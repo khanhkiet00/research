@@ -61,6 +61,8 @@ Kết nối tốt là khi được tôn trọng. Người hay hạ thấp, kiể
 - **Bạn bè, cô đơn và sức khỏe** liên quan [[Giữ trí nhớ khi lớn tuổi]]
 - **Bạn bè, cô đơn và sức khỏe** đi cùng [[Bạn tập, lớp nhóm và đồng hồ đếm bước]] và [[Dùng điện thoại và mạng xã hội]]
 
+- Giữ liên lạc khi ở xa: [[Gọi điện, gọi video cho người thân ở xa]]
+
 ## Bài báo
 
 - [[Social Isolation and Mortality (Naito 2023)]]

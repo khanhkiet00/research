@@ -79,6 +79,8 @@ Khoảng **40%** sinh viên năm nhất trong một khảo sát ở Hà Nội ng
 - **Cô đơn** xem [[Bạn bè, cô đơn và sức khỏe]]
 - **Tâm trạng** xem [[Trầm cảm, lo âu và vận động]]
 
+- Gọi về nhà: [[Gọi điện, gọi video cho người thân ở xa]]
+
 ## Bài báo
 
 - [[First-Year Student Weight Gain (Vadeboncoeur 2015)]]
