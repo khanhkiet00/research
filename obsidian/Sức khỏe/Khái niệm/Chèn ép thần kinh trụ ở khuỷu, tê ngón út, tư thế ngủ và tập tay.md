@@ -63,6 +63,8 @@ Tư thế, số lần tập và số tuần phần lớn là lời khuyên chung
 - [[Ngón tay cò súng và viêm gân gốc ngón cái]]
 - [[Bỏ thuốc lá]]
 
+- **Rũ cổ tay, không duỗi được ngón:** xem [[Liệt thần kinh quay, rũ cổ tay, tư thế ngủ và tập tay lại]]
+
 ## Bài báo
 
 - [[Cubital Tunnel Treatment Debates (Graf 2023)]]
