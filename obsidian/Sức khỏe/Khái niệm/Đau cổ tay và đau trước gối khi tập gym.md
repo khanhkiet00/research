@@ -77,6 +77,9 @@ Hay đau khi **xuống cầu thang, ngồi lâu, squat sâu**. Hay do tăng tạ
 - **Sửa bài** xem [[Kỹ thuật các động tác gym]] và [[Tập mông, đùi và bắp chân]]
 - **Tập lại** xem [[Tập lại khi đang đau hoặc nghỉ lâu]]
 
+- **Đau cổ tay phía ngón út:** xem [[Tổn thương sụn tam giác cổ tay, đau cổ tay phía ngón út, nẹp và tập xoay tay]]
+- **Đau ngay dưới xương bánh chè:** xem [[Viêm gân bánh chè, đau dưới gối khi nhảy, squat chậm và giảm tải]]
+
 ## Bài báo
 
 - [[Physical Therapy for Kneecap Pain (Capin 2018)]]
