@@ -73,6 +73,8 @@ Cách vệ sinh, giờ thay băng, lịch nghỉ và các câu nói là lời kh
 - Men vi sinh: [[Men vi sinh và men tiêu hóa, khi nào nên uống]]
 - Ngại đi khám: [[Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe]]
 
+- **Giang mai, lậu, chlamydia** xem [[Bệnh lây qua đường tình dục, xét nghiệm và phòng ngừa]]
+
 ## Bài báo
 
 - [[Feminine Hygiene Habits Reviewed (Lohova-Matisa 2025)]]
