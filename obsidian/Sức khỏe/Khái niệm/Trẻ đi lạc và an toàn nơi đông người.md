@@ -76,6 +76,8 @@ Cho mang thẻ có số điện thoại trong túi, chụp ảnh sẵn, báo hà
 - Tự lập: [[Trẻ làm việc nhà và tập tự lập]], [[Ngày đầu đi học và trẻ khóc khi xa cha mẹ]]
 - Trẻ tự kỷ: [[Ăn uống và vận động cho trẻ tự kỷ và ADHD]]
 
+- Dắt trẻ đi thang cuốn, thang máy: [[Thang cuốn, thang máy và cửa tự động, đi sao cho an toàn]]
+
 ## Bài báo
 
 - [[How Children Get Lost in Korea (Choi 2023)]]

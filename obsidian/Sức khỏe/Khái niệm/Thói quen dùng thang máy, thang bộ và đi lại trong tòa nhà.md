@@ -74,6 +74,8 @@ Bệnh tim, đau ngực khi gắng sức, mới mổ, huyết áp trên 180/110,
 - [[Xây thói quen tốt]]
 - [[Ăn uống và vận động khi huyết áp cao]]
 
+- Đi thang cuốn, thang máy cho an toàn: [[Thang cuốn, thang máy và cửa tự động, đi sao cho an toàn]]
+
 ## Bài báo
 
 - [[Stair Climbing and Mortality in the UK (Sanchez-Lastra 2021)]]
