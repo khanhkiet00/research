@@ -294,4 +294,5 @@ tags: [chu-de]
 - [[Bồn cầu, nắp bồn cầu và phòng vệ sinh sạch]]: đậy nắp rồi xả, rửa tay, giữ sàn khô, không trộn nước tẩy
 - [[Thùng rác, đổ rác và phân loại rác trong nhà]]: ba thùng, gói kỹ đồ nhọn, không đốt nhựa
 - [[Đồ cũ, quần áo đã qua sử dụng và cách làm sạch]]: đồ cũ dính ký sinh đều là đồ chưa giặt; giặt trước khi mặc, tránh nệm và sofa cũ
+- [[Máy giặt, máy sấy và an toàn khi giặt đồ]]: lồng chưa dừng hẳn thì tay chưa vào; đừng tắt khóa nắp, dọn xơ vải sau mỗi mẻ sấy
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

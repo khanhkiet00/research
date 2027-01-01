@@ -83,6 +83,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Đồ cũ mới mua về** xem [[Đồ cũ, quần áo đã qua sử dụng và cách làm sạch]]
 
+- **An toàn với máy giặt, máy sấy** xem [[Máy giặt, máy sấy và an toàn khi giặt đồ]]
+
 ## Bài báo
 
 - [[Dust Mite Control Guideline (Portnoy 2013)]]
