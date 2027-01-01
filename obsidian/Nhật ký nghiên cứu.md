@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ ăn đậu phộng và các loại hạt, khi nào và cách nào
 2. Trẻ uống nước lọc, uống bao nhiêu và tập thói quen
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Trẻ ăn cay, ớt và gia vị mạnh, từ mấy tuổi
+4. Trẻ tập chạy, chơi rượt đuổi và chạy bộ cùng cha mẹ
+5. Trẻ đeo kính, chịu đeo và chơi thể thao khi đeo kính
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
