@@ -397,4 +397,5 @@ tags: [chu-de]
 - [[Mê sảng sau mổ ở người lớn tuổi, người nhà giúp gì]]: lú lẫn đột ngột sau mổ là phải báo ngay; kính, máy nghe, nước, ngủ đêm và người quen giúp phòng
 - [[Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm]]: đau là dừng; gel phù hợp, tập thả lỏng sàn chậu và đi khám đều giúp được
 - [[Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý]]: tập dừng rồi tiếp, tập sàn chậu và nói với nhau; đừng mua thuốc kéo dài trên mạng
+- [[Hẹp bao quy đầu, cắt bao quy đầu và chăm sóc ở nhà]]: đừng nong mạnh cho bé; thử kem theo đơn trước khi mổ; bị kẹt phía sau là cấp cứu
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

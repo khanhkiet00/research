@@ -62,6 +62,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]].
 
 - **Đau tinh hoàn đột ngột** xem [[Đau tinh hoàn, khi nào cấp cứu, đồ lót và vận động]]
 
+- **Hẹp, cắt bao quy đầu**: xem [[Hẹp bao quy đầu, cắt bao quy đầu và chăm sóc ở nhà]]
+
 ## Bài báo
 
 - [[Timing of Puberty in Danish Children (Brix 2018)]]
