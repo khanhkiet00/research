@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ động kinh, ăn ngủ và vận động
-2. Trại hè, con xa nhà lần đầu và nhớ nhà
-3. Giờ thể dục ở trường và trẻ sợ môn thể dục
-4. Trẻ đói bụng trước giờ ngủ và ăn khuya
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trại hè, con xa nhà lần đầu và nhớ nhà
+2. Giờ thể dục ở trường và trẻ sợ môn thể dục
+3. Trẻ đói bụng trước giờ ngủ và ăn khuya
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1150,3 +1149,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Giật mình khi sắp ngủ và cảm giác hụt chân]] (9 bài báo mới)
 - 01/01/2027: [[Trẻ ở nhà một mình và tự lo bữa ăn]] (12 bài báo mới)
 - 01/01/2027: [[Thú nhồi bông, chăn quen và giấc ngủ của bé]] (7 bài báo mới)
+- 01/01/2027: [[Trẻ động kinh, ăn ngủ và vận động]] (11 bài báo mới)

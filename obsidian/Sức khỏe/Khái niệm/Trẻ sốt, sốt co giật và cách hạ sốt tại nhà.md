@@ -83,6 +83,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]. Cách đo và chọn nhi�
 - Thuốc: [[Uống thuốc an toàn]], [[Tủ thuốc gia đình, hạn dùng và bỏ thuốc cũ]]
 - Co giật khác: [[Động kinh và hay ngất, ăn uống và vận động]]
 
+- Động kinh ở trẻ: [[Trẻ động kinh, ăn ngủ và vận động]]
+
 ## Bài báo
 
 - [[Febrile Seizures Overview (Leung 2018)]]

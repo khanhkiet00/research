@@ -78,6 +78,8 @@ Khó phân biệt bằng mắt. **Quay video** giúp bác sĩ rất nhiều.
 - **Rượu** xem [[Rượu bia]]
 - **Tim** xem [[Kiểm tra trước khi tập khi có bệnh nền]]
 
+- Ở trẻ em: [[Trẻ động kinh, ăn ngủ và vận động]]
+
 ## Bài báo
 
 - [[Sport Guidance for People with Epilepsy (Williams 2026)]]
