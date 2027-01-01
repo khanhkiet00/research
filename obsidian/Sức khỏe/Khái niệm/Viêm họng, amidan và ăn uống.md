@@ -71,6 +71,8 @@ Nghĩ tới **trào ngược, chảy mũi sau, không khí khô, khói thuốc, 
 
 [[Ăn uống khi bị cảm, sốt, tiêu chảy]] · [[Giữ giọng nói và ho kéo dài]] · [[Sốt xuất huyết và cúm mùa]] · [[Tập hay nghỉ khi ốm, mất ngủ, say rượu]] · [[Trào ngược dạ dày]] · [[Viêm xoang và nghẹt mũi kéo dài]] · [[Ngáy và ngưng thở khi ngủ]] · [[Uống thuốc an toàn]] · [[Nhiệt miệng và loét miệng]] · [[Ăn uống khi khó nuốt, dễ sặc]]
 
+- Viên ngậm và xịt họng: [[Viên ngậm, kẹo the và xịt họng khi rát cổ]]
+
 ## Bài báo
 
 - [[Sore Throat Consensus in Malaysia (Abdullah 2024)]]
