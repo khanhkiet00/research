@@ -11,7 +11,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Pháo hoa, tiếng nổ lớn và an toàn dịp lễ
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Giẫm đinh, dằm đâm và vết thương sâu, khi nào cần tiêm uốn ván
+3. Gây mê, gây tê và chuẩn bị trước ngày mổ
+4. Tin đồn sức khỏe trong nhóm chat gia đình và cách kiểm lại
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
