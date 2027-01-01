@@ -59,6 +59,8 @@ Thuốc làm mềm phân thường phải dùng vài tháng rồi giảm dần. 
 - Kén ăn: [[Trẻ biếng ăn, kén ăn và cách cho ăn không ép]]
 - Men vi sinh: [[Men vi sinh và men tiêu hóa, khi nào nên uống]]
 
+- **Táo bón nặng từ lúc mới sinh, bụng chướng, chậm đi phân su:** xem [[Phình đại tràng bẩm sinh, ăn uống và đi vệ sinh sau mổ]]
+
 ## Bài báo
 
 - [[Treating Childhood Constipation (Koppen 2015)]]
