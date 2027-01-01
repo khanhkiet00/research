@@ -63,6 +63,8 @@ Dùng **một loại mỗi lần**, xả nước sạch rồi mới dùng loại
 
 - Nước rửa chén tự làm từ bồ hòn: [[Bồ hòn, bồ kết và nước rửa chén tự làm]]
 
+- Với đồ trên cao, leo thang: [[Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà]]
+
 ## Bài báo
 
 - [[Heavy Cleaning Product Use and Lungs (Dai 2026)]]

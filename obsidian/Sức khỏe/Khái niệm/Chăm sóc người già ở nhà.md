@@ -90,6 +90,8 @@ Các mốc giờ là hướng dẫn chuyên gia. Bằng chứng về số giờ 
 - **Thuốc** xem [[Uống thuốc an toàn]]
 - **Người chăm** xem [[Căng thẳng]]
 
+- Leo trèo, sửa đồ trong nhà: [[Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà]]
+
 ## Bài báo
 
 - [[Care of the Bedridden Patient (Lee 2025)]]

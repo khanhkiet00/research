@@ -286,4 +286,5 @@ tags: [chu-de]
 - [[Thang cuốn, thang máy và cửa tự động, đi sao cho an toàn]]: đứng yên, vịn tay, cất điện thoại; vali to và xe đẩy thì đi thang máy
 - [[Mất điện, máy phát điện và đêm nóng không quạt]]: máy phát để ngoài trời, xa nhà; nóng thì làm ướt da; tủ lạnh quá 4 giờ bỏ thịt cá
 - [[Gọi điện, gọi video cho người thân ở xa]]: gọi đều và lắng nghe hơn gọi lâu; hẹn một việc vui cho cuộc sau
+- [[Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà]]: không đứng ghế xoay, ghế nhựa; rốn nằm giữa hai thành thang; khoan đục thì đeo kính
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
