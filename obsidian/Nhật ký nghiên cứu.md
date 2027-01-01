@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Kéo vali, xách hành lý nặng khi đi xa
 2. Lên xuống xe hơi, xe buýt và ngồi sau xe máy cho người lớn tuổi
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Sơn nhà, mùi sơn và dọn vào nhà mới
+4. Đệm sàn, ngủ chiếu, nằm sàn nhà
+5. Ngồi sofa mềm, nằm dài xem điện thoại
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
