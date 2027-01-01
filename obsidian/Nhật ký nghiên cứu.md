@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Trẻ và tuổi teen bỏ bữa sáng
 2. Tuổi teen ăn kiêng giảm cân và bỏ bữa
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Sân chơi, cầu trượt và cho trẻ leo trèo mạo hiểm vừa sức
+4. Người cha chăm con, chơi với con và sức khỏe của cha
+5. Tuổi teen tập chạy bộ, sức bền và phòng chấn thương
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
