@@ -11,7 +11,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
 1. Xấu hổ, ngượng và ngại hỏi chuyện sức khỏe
-2. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Paracetamol, uống bao nhiêu là an toàn và quá liều
+3. Thuốc ngủ, dùng ngắn ngày và cách giảm dần
+4. Bảo hiểm y tế, chi phí khám và cách đỡ tốn
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
