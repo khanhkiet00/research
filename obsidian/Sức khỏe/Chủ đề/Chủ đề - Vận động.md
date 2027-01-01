@@ -414,4 +414,5 @@ tags: [chu-de]
 - [[Gãy xương sườn, thở sâu, ngủ và vận động cho đỡ đau]]: giảm đau đủ để hít sâu mỗi giờ, ho ôm gối, không quấn chặt ngực.
 - [[Gãy xương đòn, đeo đai và tập lại vai]]: đa số đeo đai vài tuần, tập ngón và khuỷu từ ngày đầu, không hút thuốc.
 - [[Gãy mắt cá chân, chống nạng, tập lại và đi đứng]]: hỏi rõ được dồn bao nhiêu sức, cử động sớm khi được phép, để ý cục máu đông.
+- [[Gãy xương cánh tay gần vai, đeo đai và tập lại]]: nhiều ca không cần mổ, tập theo từng mốc để vai khỏi cứng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

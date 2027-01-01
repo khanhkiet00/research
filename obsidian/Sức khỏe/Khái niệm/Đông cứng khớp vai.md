@@ -76,6 +76,8 @@ Không có món nào làm vai hết cứng. Nên kiểm soát **đường huyế
 - **Tuyến giáp** xem [[Tuyến giáp, i-ốt và ăn uống]]
 - **Dây tập** xem [[Tập bằng dây kháng lực và trọng lượng cơ thể]]
 
+- **Vai cứng sau gãy xương gần vai** xem [[Gãy xương cánh tay gần vai, đeo đai và tập lại]]
+
 ## Bài báo
 
 - [[Frozen Shoulder Guideline (Lee 2025)]]

@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Gãy xương cánh tay gần vai, đeo đai và tập lại
-2. Mổ tuyến giáp và bướu cổ, ăn uống, giọng nói và sinh hoạt
-3. Mắt lác ở trẻ và người lớn, đeo kính, tập mắt hay mổ
-4. Gãy ngón tay, ngón chân và xương bàn chân, nẹp và tập lại
-5. Gãy xương chậu, ngồi, đi lại và tập an toàn
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Mổ tuyến giáp và bướu cổ, ăn uống, giọng nói và sinh hoạt
+2. Mắt lác ở trẻ và người lớn, đeo kính, tập mắt hay mổ
+3. Gãy ngón tay, ngón chân và xương bàn chân, nẹp và tập lại
+4. Gãy xương chậu, ngồi, đi lại và tập an toàn
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1397,3 +1396,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Gãy xương đòn, đeo đai và tập lại vai]] (16 bài báo mới)
 - 01/01/2027: [[Loạn thị và nhược thị, đeo kính và tập mắt đúng cách]] (16 bài báo mới)
 - 01/01/2027: [[Gãy mắt cá chân, chống nạng, tập lại và đi đứng]] (14 bài báo mới)
+- 01/01/2027: [[Gãy xương cánh tay gần vai, đeo đai và tập lại]] (11 bài báo mới)
