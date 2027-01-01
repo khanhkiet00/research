@@ -104,6 +104,8 @@ Bảng ăn, số kg, mốc tập và cách chăm túi là lời khuyên chung th
 
 - **Ruột non bị cắt ngắn:** xem [[Hội chứng ruột ngắn, ăn uống và sinh hoạt]]
 
+- **Trẻ sinh ra không có hậu môn:** xem [[Không có hậu môn bẩm sinh, đi cầu và lớn lên sau mổ]]
+
 ## Bài báo
 
 - [[Eating With a High-Output Ileostomy (Wang 2025)]]

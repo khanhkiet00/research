@@ -64,6 +64,8 @@ Mốc 24 đến 48 giờ, nhật ký ăn, cách chăm da, thời gian ngồi bô
 - Khi bé có hậu môn tạm: [[Hậu môn nhân tạo, ăn uống, vận động và tự tin trở lại]]
 - Bé chậm lớn: [[Trẻ suy dinh dưỡng, nhẹ cân và cách cho ăn bắt kịp]]
 
+- **Trẻ sinh ra không có hậu môn:** xem [[Không có hậu môn bẩm sinh, đi cầu và lớn lên sau mổ]]
+
 ## Bài báo
 
 - [[Bowel Management in Hirschsprung Disease (Lindert 2024)]]

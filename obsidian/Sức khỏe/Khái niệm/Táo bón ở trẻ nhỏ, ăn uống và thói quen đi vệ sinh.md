@@ -63,6 +63,8 @@ Thuốc làm mềm phân thường phải dùng vài tháng rồi giảm dần. 
 
 - **Trẻ bị trào ngược bàng quang niệu quản:** xem [[Trào ngược bàng quang niệu quản ở trẻ, uống nước và đi tiểu]]
 
+- **Trẻ sinh ra không có hậu môn:** xem [[Không có hậu môn bẩm sinh, đi cầu và lớn lên sau mổ]]
+
 ## Bài báo
 
 - [[Treating Childhood Constipation (Koppen 2015)]]
