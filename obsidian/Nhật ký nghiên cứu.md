@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Liệt dạ dày, bữa nhỏ, món mềm và vận động nhẹ
-2. Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động
-3. Viêm tủy xương, ăn đủ đạm, nghỉ và tập lại
-4. Toan hóa ống thận, ăn uống, xương và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động
+2. Viêm tủy xương, ăn đủ đạm, nghỉ và tập lại
+3. Toan hóa ống thận, ăn uống, xương và vận động
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1581,3 +1580,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Viêm đường mật xơ cứng, ăn uống, mệt và vận động]] (17 bài báo mới)
 - 02/01/2027: [[Tăng áp phổi, vận động an toàn và ăn nhạt]] (17 bài báo mới)
 - 02/01/2027: [[Bệnh thận IgA, ăn nhạt, đạm và vận động]] (16 bài báo mới)
+- 02/01/2027: [[Liệt dạ dày, bữa nhỏ, món mềm và vận động nhẹ]] (14 bài báo mới)

@@ -55,6 +55,8 @@ Hai, ba kiểu có thể đi cùng nhau.
 
 [[Loét dạ dày, vi khuẩn HP và ăn uống]] · [[Trào ngược dạ dày]] · [[Hội chứng ruột kích thích]] · [[Dạ dày và thuốc giảm đau]] · [[Táo bón, đầy hơi và đường ruột]] · [[Ăn chậm và ăn theo cảm xúc]] · [[Không dung nạp lactose và gluten]] · [[Sỏi mật và ăn uống sau cắt túi mật]] · [[Thư giãn và tập thở]] · [[Ăn uống khi stress, mùa thi và làm việc trí óc]]
 
+- **Ăn vài miếng đã no, ói đồ ăn từ nhiều giờ trước:** xem [[Liệt dạ dày, bữa nhỏ, món mềm và vận động nhẹ]]
+
 ## Bài báo
 
 - [[British Functional Dyspepsia Guideline (Black 2022)]]

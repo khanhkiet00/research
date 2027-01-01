@@ -57,6 +57,8 @@ Khát nhiều, tiểu nhiều, nôn, thở nhanh: đi cấp cứu.
 
 - **Mắt và tiểu đường** xem [[Biến chứng mắt do tiểu đường, giữ đường huyết và khám mắt]]
 
+- **No rất mau, buồn nôn, đường huyết lên xuống khó đoán:** xem [[Liệt dạ dày, bữa nhỏ, món mềm và vận động nhẹ]]
+
 ## Bài báo
 
 - [[Lifestyle Changes Prevent Diabetes (Uusitupa 2019)]]
