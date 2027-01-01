@@ -67,6 +67,8 @@ Trà sữa, bánh tráng trộn, khoai tây chiên, xúc xích chiên, cá viên
 
 - Trẻ đói trước giờ ngủ: [[Trẻ đói bụng trước giờ ngủ và ăn khuya]]
 
+- Bữa phụ cho trẻ: [[Bữa phụ và món ăn vặt ở nhà cho trẻ, chọn gì]]
+
 ## Bài báo
 
 - [[Yogurt Versus Crackers and Chocolate Snacks (Ortinau 2014)]]
