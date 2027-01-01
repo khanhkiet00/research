@@ -10,9 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Trẻ ở nhà một mình lần đầu và chuẩn bị cho con
-2. Trẻ sợ cắt tóc, sợ khám răng và cách chuẩn bị
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trẻ khó đọc, đọc chậm và cách đỡ con học chữ
+2. Trẻ sợ học toán và chơi với con số ở nhà
+3. Trẻ ngồi chữ W, ngồi học sai dáng và khi nào cần lo
+4. Trẻ học ngoại ngữ sớm và nhà nói hai thứ tiếng
+5. Ngày mưa ở nhà, trò vận động và giữ nếp cho con
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
