@@ -10,10 +10,9 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Đau đa cơ dạng thấp (polymyalgia), vận động và giữ xương
-2. Xơ nang, ăn đủ năng lượng, tập thở và vận động
-3. Xương thủy tinh, vận động an toàn và giữ xương
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Xơ nang, ăn đủ năng lượng, tập thở và vận động
+2. Xương thủy tinh, vận động an toàn và giữ xương
+3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1502,3 +1501,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Viêm đa cơ và viêm da cơ, yếu cơ, nuốt và tập lại]] (23 bài báo mới)
 - 01/01/2027: [[Giả gút (lắng đọng canxi ở khớp), ăn uống và vận động]] (19 bài báo mới)
 - 01/01/2027: [[Bệnh Huntington, ăn uống, thăng bằng và người chăm]] (24 bài báo mới)
+- 01/01/2027: [[Đau đa cơ dạng thấp (polymyalgia), vận động và giữ xương]] (19 bài báo mới)

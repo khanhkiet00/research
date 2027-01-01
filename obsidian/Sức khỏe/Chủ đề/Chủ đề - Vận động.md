@@ -454,4 +454,5 @@ tags: [chu-de]
 - [[Viêm đa cơ và viêm da cơ, yếu cơ, nuốt và tập lại]]: yếu đùi vai tăng dần thì đi khám; tập có người kèm an toàn, tăng theo bậc.
 - [[Giả gút (lắng đọng canxi ở khớp), ăn uống và vận động]]: khớp sưng nóng kèm sốt thì đi cấp cứu; kiêng kiểu gút không chữa được giả gút.
 - [[Bệnh Huntington, ăn uống, thăng bằng và người chăm]]: giữ cân, ăn từng miếng nhỏ, tập đều có người đi cùng; xấu đi đột ngột thì tìm nguyên nhân khác.
+- [[Đau đa cơ dạng thấp (polymyalgia), vận động và giữ xương]]: trên 50 tuổi bỗng cứng hai vai hai hông thì đi khám; giữ xương và cơ ngay khi bắt đầu thuốc.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

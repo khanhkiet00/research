@@ -78,6 +78,8 @@ Không có món nào làm vai hết cứng. Nên kiểm soát **đường huyế
 
 - **Vai cứng sau gãy xương gần vai** xem [[Gãy xương cánh tay gần vai, đeo đai và tập lại]]
 
+- **Trên 50 tuổi, cứng cả hai vai và hai hông** xem [[Đau đa cơ dạng thấp (polymyalgia), vận động và giữ xương]]
+
 ## Bài báo
 
 - [[Frozen Shoulder Guideline (Lee 2025)]]
