@@ -70,6 +70,8 @@ Hai câu trả lời xấu thì thử nghỉ một tháng rồi xem lại. Nhóm
 
 - Khi con sợ điểm kém: [[Trẻ sợ sai, sợ điểm kém và cầu toàn]]
 
+- Khi con sợ toán: [[Trẻ sợ học toán và chơi với con số ở nhà]]
+
 ## Bài báo
 
 - [[Study Stress Over Three Years in Hue (Tran Thao Vi 2024)]]
