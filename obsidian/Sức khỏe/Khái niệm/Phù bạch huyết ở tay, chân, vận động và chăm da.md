@@ -87,6 +87,8 @@ Chăm da, bảng tập, cách mang đồ ép và phần sinh hoạt là lời kh
 - Phù do chuyện khác → [[Phù chân và giữ nước]]
 - Sau ung thư → [[Vận động khi trị ung thư và sau mổ]]
 
+- **Ngừa sưng chân sau mổ phụ khoa** xem [[Ung thư buồng trứng và nội mạc tử cung, hồi phục và vận động]]
+
 ## Bài báo
 
 - [[Home Band Exercise for Arm Lymphedema (Aydin 2026)]]

@@ -429,4 +429,5 @@ tags: [chu-de]
 - [[Ung thư phổi, tập thở, vận động và ăn uống]]: tập thở và đi bộ ít nhất 2 tuần trước mổ; bỏ thuốc lúc nào cũng còn kịp
 - [[Ung thư tuyến tiền liệt, vận động khi trị nội tiết]]: tập cơ 2 đến 3 buổi mỗi tuần để giữ cơ khi trị nội tiết; sàn chậu cho són tiểu
 - [[Ung thư đại trực tràng, đường ruột sau mổ và vận động]]: vận động đều sau điều trị; đi cầu gấp sau mổ thì chỉnh món và tập sàn chậu
+- [[Ung thư buồng trứng và nội mạc tử cung, hồi phục và vận động]]: ra máu sau mãn kinh phải khám; tập chân tăng dần ngừa sưng chân sau nạo hạch
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
