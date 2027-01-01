@@ -324,4 +324,5 @@ tags: [chu-de]
 - [[Nhà vệ sinh công cộng, dùng sao cho yên tâm]]: cứ đi, ngồi hẳn, rửa tay kỹ; đừng nhịn hay bớt uống nước vì sợ dơ.
 - [[Bồn tắm, ngâm mình và an toàn khi tắm]]: nước dưới 41°C, khoảng 10 phút, đứng dậy từ từ, không ngâm khi có rượu
 - [[Chậu cây, đất trồng và làm vườn ban công]]: đổ nước đĩa lót chậu mỗi tuần, rửa tay sau khi trộn đất, không để chậu trên lan can
+- [[Đeo nhẫn, vòng, bông tai khi làm việc và tập luyện]]: tháo nhẫn trước khi trèo, vác, đụng máy hay bình điện; ngón lạnh, nhợt sau khi nhẫn bị giật là đi cấp cứu.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

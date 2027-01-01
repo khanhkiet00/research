@@ -65,6 +65,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Tiêm ngừa** xem [[Khám sức khỏe và tiêm ngừa cho người lớn]]
 - **Võ thuật** xem [[Võ thuật, boxing và ép cân, tập an toàn]]
 
+- **Tháo nhẫn, vòng khi làm việc nặng** xem [[Đeo nhẫn, vòng, bông tai khi làm việc và tập luyện]]
+
 ## Bài báo
 
 - [[Tattoo Risks and Reactions (Chalarca 2024)]]
