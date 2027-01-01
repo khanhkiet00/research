@@ -347,4 +347,5 @@ tags: [chu-de]
 - [[Paracetamol, uống bao nhiêu là an toàn và quá liều]]: mỗi lúc chỉ một loại có paracetamol; lỡ quá liều thì đi viện ngay dù thấy khỏe.
 - [[Bảo hiểm y tế, chi phí khám và cách đỡ tốn]]: giữ thẻ liên tục, khám gần nhà trước, hỏi cái nào cần làm hôm nay và có thuốc generic không.
 - [[Khám từ xa, khi nào đủ và khi nào phải gặp bác sĩ]]: hợp tái khám, hỏi thuốc, chuyện tinh thần; đau tai, đau bụng, cần sờ nắn thì tới nơi.
+- [[Máy trợ thính và lãng tai ở người lớn tuổi]]: đo thính lực, lấy ráy tai, tập quen máy vài tuần; một tai điếc đột ngột thì đi khám ngay trong ngày.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

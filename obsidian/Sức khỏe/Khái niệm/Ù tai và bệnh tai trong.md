@@ -69,6 +69,8 @@ Hơi chóng mặt lúc tập là bình thường, nên dịu lại trong khoản
 - **Mất ngủ** xem [[Chữa mất ngủ]]
 - **Bớt mặn** xem [[Tập lại vị giác để ăn bớt mặn, bớt ngọt]]
 
+- **Lãng tai, máy trợ thính** xem [[Máy trợ thính và lãng tai ở người lớn tuổi]]
+
 ## Bài báo
 
 - [[Chronic Tinnitus Guideline (Mazurek 2022)]]

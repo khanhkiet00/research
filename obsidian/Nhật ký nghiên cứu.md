@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Máy trợ thính và lãng tai ở người lớn tuổi
-2. Sinh thiết, vì sao làm và chuẩn bị ra sao
-3. Hồ sơ sức khỏe gia đình, ghi gì và cất ở đâu
-4. Bạt nhún, tập vui và tránh chấn thương
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Sinh thiết, vì sao làm và chuẩn bị ra sao
+2. Hồ sơ sức khỏe gia đình, ghi gì và cất ở đâu
+3. Bạt nhún, tập vui và tránh chấn thương
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1356,3 +1355,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Răng giả, giữ sạch và ăn uống]] (15 bài báo mới)
 - 01/01/2027: [[Uống viên sắt sao cho đỡ khó chịu bụng]] (12 bài báo mới)
 - 01/01/2027: [[Cụt chân và chân giả, tập luyện và chăm mỏm cụt]] (14 bài báo mới)
+- 01/01/2027: [[Máy trợ thính và lãng tai ở người lớn tuổi]] (12 bài báo mới)
