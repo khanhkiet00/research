@@ -70,6 +70,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Đã bị tăng nhãn áp** xem [[Tăng nhãn áp (cườm nước), nhỏ thuốc đều và tập luyện sao cho an toàn]]
 
+- **Thoái hóa điểm vàng** xem [[Thoái hóa điểm vàng, ăn uống và sống khi mắt mờ giữa]]
+
 ## Bài báo
 
 - [[Diet and Cataracts (Falkowska 2023)]]
