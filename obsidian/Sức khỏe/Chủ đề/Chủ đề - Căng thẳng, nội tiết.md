@@ -326,4 +326,5 @@ tags: [chu-de]
 - [[Chậu cây, đất trồng và làm vườn ban công]]: đổ nước đĩa lót chậu mỗi tuần, rửa tay sau khi trộn đất, không để chậu trên lan can
 - [[Đeo nhẫn, vòng, bông tai khi làm việc và tập luyện]]: tháo nhẫn trước khi trèo, vác, đụng máy hay bình điện; ngón lạnh, nhợt sau khi nhẫn bị giật là đi cấp cứu.
 - [[Vé số, cá cược và lúc nào là quá đà]]: chơi để gỡ, vay để chơi, giấu người nhà là dấu hiệu quá đà; suýt trúng không có nghĩa là sắp trúng.
+- [[Đi sông nước, áo phao và phòng đuối nước]]: mặc áo phao từ lúc bước xuống ghe, đò quá đông hay trời giông thì đợi; cứu người bằng sào, dây, phao, đừng nhảy theo.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -89,6 +89,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - Ngày đi biển có con nhỏ: [[Trẻ chơi cát, tắm biển và ngày đi biển cùng con]]
 
+- **Đò, ghe, áo phao, xe rơi xuống nước** xem [[Đi sông nước, áo phao và phòng đuối nước]]
+
 ## Bài báo
 
 - [[Drowning a Leading Killer (Meddings 2021)]]
