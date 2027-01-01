@@ -79,6 +79,8 @@ Các số về xe điện **chỉ đếm người đã bỏng**. Chúng cho bi�
 
 - **Trẻ nghịch bật lửa, đèn cầy** xem [[Bật lửa, diêm, đèn cầy và trẻ nghịch lửa]]
 
+- **Pin dự phòng, pin cũ và sạc điện thoại** xem [[Pin sạc dự phòng, pin cũ và sạc điện thoại ban đêm]]
+
 ## Bài báo
 
 - [[Night Fires From E-bike Chargers (Wang Xiqiao 2024)]]

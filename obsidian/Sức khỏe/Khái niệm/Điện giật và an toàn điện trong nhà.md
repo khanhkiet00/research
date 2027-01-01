@@ -71,6 +71,8 @@ Nước tiểu sẫm màu, đau cơ nhiều sau đó: đi cấp cứu.
 
 - **Bình nước nóng rò điện** xem [[Bình nóng lạnh, máy nước nóng và tắm an toàn]]
 
+- **Pin dự phòng, pin cũ và sạc điện thoại** xem [[Pin sạc dự phòng, pin cũ và sạc điện thoại ban đêm]]
+
 ## Bài báo
 
 - [[Heart Rhythm After Electric Shock (Pilecky 2019)]]

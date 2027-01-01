@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Pin sạc dự phòng, pin cũ và sạc điện thoại ban đêm
-2. Kẹt tay vào cửa, cửa kính và góc nhọn trong nhà
-3. Nhà vệ sinh công cộng, dùng sao cho yên tâm
-4. Bồn tắm, ngâm mình và an toàn khi tắm
-5. Chậu cây, đất trồng và làm vườn ban công
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Kẹt tay vào cửa, cửa kính và góc nhọn trong nhà
+2. Nhà vệ sinh công cộng, dùng sao cho yên tâm
+3. Bồn tắm, ngâm mình và an toàn khi tắm
+4. Chậu cây, đất trồng và làm vườn ban công
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1322,3 +1321,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Túi chườm nóng, chăn điện và miếng dán giữ nhiệt]] (8 bài báo mới)
 - 01/01/2027: [[Máy lọc không khí, có đáng mua và dùng sao cho đúng]] (12 bài báo mới)
 - 01/01/2027: [[Rửa mũi, xịt mũi nước muối và nghẹt mũi khi ngủ]] (12 bài báo mới)
+- 01/01/2027: [[Pin sạc dự phòng, pin cũ và sạc điện thoại ban đêm]] (10 bài báo mới)

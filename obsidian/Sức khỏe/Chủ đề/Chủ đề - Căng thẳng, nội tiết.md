@@ -319,4 +319,5 @@ tags: [chu-de]
 - [[Máy tạo ẩm, máy hút ẩm và độ ẩm trong nhà]]: đo bằng ẩm kế trước khi mua; không bao giờ pha thuốc diệt khuẩn hay tinh dầu vào máy tạo ẩm
 - [[Túi chườm nóng, chăn điện và miếng dán giữ nhiệt]]: ấm vừa, lót vải, 15–20 phút, không ngủ cùng; bỏng nhiệt độ thấp thường sâu.
 - [[Máy lọc không khí, có đáng mua và dùng sao cho đúng]]: HEPA giảm bụi rõ, lợi ích sức khỏe nhỏ; tránh máy ion, ozone.
+- [[Pin sạc dự phòng, pin cũ và sạc điện thoại ban đêm]]: sạc trên mặt cứng, xa gối mền; pin phồng thì bỏ ngay.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
