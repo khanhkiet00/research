@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động
 2. Loạn trương lực cơ cổ (vẹo cổ), tập và sinh hoạt
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Viêm đa cơ và viêm da cơ, yếu cơ, nuốt và tập lại
+4. Giả gút (lắng đọng canxi ở khớp), ăn uống và vận động
+5. Bệnh Huntington, ăn uống, thăng bằng và người chăm
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
