@@ -76,6 +76,8 @@ Cách đo, món ăn, giờ ngủ, mẹo tiêm là lời khuyên chung. Mình ch�
 - Bé gái thấp: [[Hội chứng Turner, ăn uống, giữ xương và vận động]]
 - Nhảy dây: [[Nhảy dây đúng cách và lịch tập nhảy dây 6 tuần]]
 
+- **Trẻ thấp với tay chân ngắn từ lúc sinh:** xem [[Lùn do loạn sản sụn, vận động, cân nặng và sinh hoạt]]
+
 ## Bài báo
 
 - [[When Growth Hormone Is Used in Children (Danowitz 2022)]]
