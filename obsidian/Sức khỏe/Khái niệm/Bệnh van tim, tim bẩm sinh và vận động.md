@@ -66,6 +66,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Hội chứng Williams:** xem [[Hội chứng Williams, ăn uống, học tập và vận động]]
 
+- **Kèm tăng áp phổi:** xem [[Tăng áp phổi, vận động an toàn và ăn nhạt]]
+
 ## Bài báo
 
 - [[Valve Disease in Athletes (Petek 2021)]]
