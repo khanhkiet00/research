@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Đau gân cơ gập hông, hông kêu lục cục khi đá chân, leo dốc và tập bụng
 2. Bật ngửa ngón chân cái (turf toe), đá bóng, đế giày và tập lại
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Căng cơ, đau gân cơ tứ đầu khi sút bóng, squat và cách tập lại
+4. Đau căng tức cẳng chân khi chạy, hội chứng khoang mạn và cách đổi kiểu chạy
+5. Viêm gân gấp và gân duỗi cổ tay, gõ phím, tập tạ và nẹp
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
