@@ -13,7 +13,9 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Quai bị, ăn uống, nghỉ ngơi và khi nào đi viện
 2. Áp xe và rò hậu môn, vệ sinh, ăn uống và ngồi
 3. Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Viêm âm đạo, viêm vùng chậu, vệ sinh và sinh hoạt
+5. Đau vú và cục ở vú, khi nào khám và vận động
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
