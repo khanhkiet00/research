@@ -78,6 +78,8 @@ Kính áp tròng cho tuổi teen: chỉ khi tự rửa tay, tự tháo mỗi t�
 - [[Trẻ chơi bóng rổ, cầu lông và các môn dùng vợt]], [[Trẻ đá bóng, đá cầu và phòng chấn thương]]
 - [[Nhút nhát, ngại giao tiếp và tập tự tin]], [[Trẻ khiếm thị hoặc khiếm thính, vận động và ăn uống]]
 
+- **Loạn thị, nhược thị** xem [[Loạn thị và nhược thị, đeo kính và tập mắt đúng cách]]
+
 ## Bài báo
 
 [[Helping Children Wear Glasses Review (Wu 2023)]], [[Refractive Errors and Learning Review (Elbasheer 2026)]], [[Glasses Help Poorer Provinces More (Du 2022)]], [[Glasses at School in Islamabad (Trotignon 2025)]], [[Why Children in Lahore Skip Glasses (Irtza 2024)]], [[Jakarta Teens on Wearing Glasses (Rahayu 2026)]], [[Glasses and Worry in Migrant Children (Wang 2026)]], [[Contact Lenses and Self-Esteem in Teens (Dias 2013)]], [[Eye Staff on Getting Children to Wear Glasses (Cassetti 2019)]], [[Glasses or Waiting at Three to Five (Holmes 2019)]], [[Glasses After Infant Cataract Surgery (Lambert 2019)]], [[Eye Injuries in Soccer Review (Mergoum 2026)]], [[Eye Injuries in Ball Games in the US (Shah 2026)]]
