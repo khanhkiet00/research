@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Đau đầu cụm, rượu, giấc ngủ và vận động
 2. Viêm dạ dày tự miễn, thiếu B12, ăn uống và mệt mỏi
 3. Hội chứng ống cổ chân, tê lòng bàn chân và vận động
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Vi khuẩn phát triển quá mức ở ruột non, ăn uống và sinh hoạt
+5. Giật mí mắt và co thắt nửa mặt, ngủ, cà phê và căng thẳng
+6. Viêm túi mật, trước và sau khi cắt túi mật, ăn uống và vận động
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
