@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động
 2. Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Sứa đốt khi tắm biển, sơ cứu và phòng
+4. Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi
+5. Thủy ngân trong nhà, nhiệt kế vỡ, kem trộn và cá
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
