@@ -56,6 +56,8 @@ Có thể cho trẻ mang một món quen, như khăn nhỏ, nếu trường cho 
 - Trẻ nhút nhát: [[Nhút nhát, ngại giao tiếp và tập tự tin]]
 - Bị bạn bắt nạt: [[Bắt nạt ở trường và sức khỏe của trẻ]]
 
+- Con sắp vào lớp 1: [[Chuẩn bị cho con vào lớp 1, ăn ngủ và vận động]]
+
 ## Bài báo
 
 - [[Toddlers Settling Into Day Care (Datler 2012)]]

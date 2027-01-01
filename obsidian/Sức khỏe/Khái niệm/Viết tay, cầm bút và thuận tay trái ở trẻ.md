@@ -59,6 +59,8 @@ Trẻ đã học một thời gian mà viết rất chậm, đau tay, chữ khô
 - Mắt và màn hình: [[Cận thị, thời gian ngoài trời và màn hình]]
 - Bài vở nhiều: [[Trẻ học thêm nhiều, bài tập về nhà và thời gian chơi]]
 
+- Chuẩn bị trước lớp 1: [[Chuẩn bị cho con vào lớp 1, ăn ngủ và vận động]]
+
 ## Bài báo
 
 - [[Pencil or Keyboard in Kindergarten (Kiefer 2015)]]

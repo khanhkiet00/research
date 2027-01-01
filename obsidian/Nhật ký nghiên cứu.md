@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Chuẩn bị cho con vào lớp 1, ăn ngủ và vận động
-2. Đồ ăn nhanh và quán ăn sau giờ học của tuổi teen
-3. Trẻ gãy xương, bó bột, ăn uống và vận động khi lành
-4. Chọn môn thể thao cho con và khi con muốn nghỉ
-5. Giật mình khi sắp ngủ và cảm giác hụt chân
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Đồ ăn nhanh và quán ăn sau giờ học của tuổi teen
+2. Trẻ gãy xương, bó bột, ăn uống và vận động khi lành
+3. Chọn môn thể thao cho con và khi con muốn nghỉ
+4. Giật mình khi sắp ngủ và cảm giác hụt chân
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1144,3 +1143,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Tuổi teen, ngoại hình và so sánh cơ thể trên mạng]] (13 bài báo mới)
 - 01/01/2027: [[Sữa học đường và bữa phụ ở trường]] (4 bài báo mới)
 - 01/01/2027: [[Phòng bỏng cho trẻ và an toàn trong bếp]] (9 bài báo mới)
+- 01/01/2027: [[Chuẩn bị cho con vào lớp 1, ăn ngủ và vận động]] (12 bài báo mới)
