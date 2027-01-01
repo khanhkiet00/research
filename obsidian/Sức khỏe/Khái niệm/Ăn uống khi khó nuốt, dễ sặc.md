@@ -83,6 +83,8 @@ Sa sút trí tuệ giai đoạn cuối: **đút tay từ từ, ăn vì thích** 
 
 - **Xơ cứng teo cơ** xem [[Xơ cứng teo cơ (ALS), ăn uống, thở và tập nhẹ]]
 
+- **Múa giật, hay nhét đầy miệng khi ăn** xem [[Bệnh Huntington, ăn uống, thăng bằng và người chăm]]
+
 ## Bài báo
 
 - [[Thickened Drinks and Hydration (Vinas 2022)]]
