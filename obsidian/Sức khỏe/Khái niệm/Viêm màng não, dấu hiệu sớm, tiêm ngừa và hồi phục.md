@@ -66,6 +66,8 @@ Lịch hồi phục, cách thử bằng ly và các câu nói là lời khuyên 
 
 - **Viêm não do muỗi truyền:** xem [[Viêm não Nhật Bản, tiêm ngừa và phục hồi sau bệnh]]
 
+- **Tiết canh và liên cầu lợn:** xem [[Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi]]
+
 ## Bài báo
 
 - [[One Year After Meningococcal Meningitis (Duval 2022)]]

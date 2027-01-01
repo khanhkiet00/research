@@ -61,6 +61,8 @@ Màu đỏ hồng, khô mặt, ấn đàn hồi, có dấu kiểm dịch. Trời
 - **Đạm rẻ** xem [[Nguồn đạm hợp túi tiền]]
 - **Ung thư ruột** xem [[Polyp và phòng ung thư đại tràng]]
 
+- **Tiết canh và liên cầu lợn:** xem [[Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi]]
+
 ## Bài báo
 
 - [[Pork Composition Review (Vicente 2024)]]

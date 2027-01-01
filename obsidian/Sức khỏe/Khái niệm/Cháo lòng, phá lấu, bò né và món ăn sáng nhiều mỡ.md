@@ -83,6 +83,8 @@ Sáng đã nặng thì trưa **cơm, cá, nhiều rau**, tối canh và đậu h
 - [[Dầu ăn, mỡ và chất béo]]
 - [[Cà ri, món cay có nước cốt dừa và cách nấu nhẹ]]
 
+- **Tiết canh và liên cầu lợn:** xem [[Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi]]
+
 ## Bài báo
 
 - [[Strep suis Meningitis in Hanoi (Wertheim 2009)]]

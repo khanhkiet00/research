@@ -71,6 +71,8 @@ Cua đá, ốc, ếch và thịt rừng cũng phải nấu chín kỹ.
 - **Nội tạng, hải sản và đồ sống** liên quan [[Cá và omega-3]] và [[Thiếu máu và thiếu sắt]]
 - **Nội tạng, hải sản và đồ sống** cần hạn chế khi bị [[Gút và acid uric|gút]] hoặc [[Mỡ máu cao]]
 
+- **Tiết canh và liên cầu lợn:** xem [[Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi]]
+
 ## Bài báo
 
 - [[Liver Fluke in Northern Vietnam (Nguyen 2020)]]
