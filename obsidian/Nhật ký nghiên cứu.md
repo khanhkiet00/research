@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động
-2. Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn
-3. Sứa đốt khi tắm biển, sơ cứu và phòng
-4. Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi
-5. Thủy ngân trong nhà, nhiệt kế vỡ, kem trộn và cá
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn
+2. Sứa đốt khi tắm biển, sơ cứu và phòng
+3. Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi
+4. Thủy ngân trong nhà, nhiệt kế vỡ, kem trộn và cá
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1475,3 +1474,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 01/01/2027: [[Ong đốt, sơ cứu và khi nào là cấp cứu]] (15 bài báo mới)
 - 01/01/2027: [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]] (18 bài báo mới)
 - 01/01/2027: [[Ngộ độc nấm rừng, nhận ra và hồi phục]] (19 bài báo mới)
+- 01/01/2027: [[Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động]] (15 bài báo mới)

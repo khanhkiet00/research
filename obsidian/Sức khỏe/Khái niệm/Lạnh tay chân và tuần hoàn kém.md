@@ -76,6 +76,8 @@ Trong năm đầu, tập ở nhà giúp đi thêm trung bình khoảng **89 mét
 - **Tiểu đường** xem [[Ăn uống và vận động khi tiểu đường]]
 - **Thuốc lá** xem [[Bỏ thuốc lá]]
 
+- **Ngón tay trắng bệch khi lạnh:** xem [[Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động]]
+
 ## Bài báo
 
 - [[Raynaud Practical Guide (Ramahi 2022)]]

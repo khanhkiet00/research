@@ -69,6 +69,8 @@ Người già sống một mình là người dễ gặp nguy nhất. Rét đậ
 
 - **Túi chườm, chăn điện, miếng dán giữ nhiệt** xem [[Túi chườm nóng, chăn điện và miếng dán giữ nhiệt]]
 
+- **Ngón tay trắng bệch khi lạnh:** xem [[Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động]]
+
 ## Bài báo
 
 - [[Cold Homes in England (Shiue 2016)]]

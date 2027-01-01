@@ -53,6 +53,8 @@ Dầm mưa, gió, quần áo ướt, ngâm nước lâu khi trời 10 đến 20�
 - **Trời lạnh** ảnh hưởng tới [[Hen suyễn và vận động|hen]] và [[Ăn uống và vận động khi huyết áp cao|huyết áp]]
 - **Lạnh có chủ đích** xem [[Xông hơi và tắm nước lạnh]]
 
+- **Ngón tay trắng bệch khi lạnh:** xem [[Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động]]
+
 ## Bài báo
 
 - [[Exercise in the Cold (Fudge 2016)]]

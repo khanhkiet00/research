@@ -75,6 +75,8 @@ Tập có thể **giúp bớt mệt một chút**, chưa thấy làm bệnh nặ
 - **Thận** xem [[Ăn uống và vận động khi bệnh thận giai đoạn sớm]]
 - **Mệt** xem [[Mệt mỏi kéo dài]]
 
+- **Ngón tay trắng bệch khi lạnh:** xem [[Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động]]
+
 ## Bài báo
 
 - [[British Lupus Guideline (Md Yusof 2026)]]

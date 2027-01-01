@@ -438,4 +438,5 @@ tags: [chu-de]
 - [[Sốt mò khi đi rừng, làm vườn, nhận ra và phòng]]: sốt trong hai tuần sau khi đi rừng hay ngồi bãi cỏ thì kể ngay với bác sĩ; gần một nửa người bệnh không có vết loét đen.
 - [[Viêm tuyến tiền liệt và đau vùng chậu ở nam, ngồi lâu và vận động]]: đa số ca kéo dài không thấy vi khuẩn; vận động đều và thả lỏng cơ sàn chậu đáng thử hơn là lặp lại kháng sinh.
 - [[Ong đốt, sơ cứu và khi nào là cấp cứu]]: lấy ngòi ra ngay, chườm mát, nhiều vết hoặc khó thở thì gọi 115
+- [[Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động]]: phần lớn lành, giữ ấm cả người, bỏ thuốc lá, tập có vung tay
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
