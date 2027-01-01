@@ -71,6 +71,8 @@ Thưởng bằng **sticker, lời khen**. Đừng thưởng bằng kẹo, vì co
 - Bé mới ăn dặm: [[Ăn dặm cho bé 6 đến 12 tháng]]
 - Viên rau: [[Bột rau xanh và nước ép xanh có thay được rau không]]
 
+- Cho con tự trồng: [[Trẻ trồng cây, làm vườn và chơi với đất]]
+
 ## Bài báo
 
 - [[Fourteen Tiny Tastes at Home (Fildes 2014)]]

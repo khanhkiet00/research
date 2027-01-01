@@ -386,4 +386,5 @@ tags: [chu-de]
 - [[Trẻ trượt patin, xe scooter và ván trượt]]: mũ trước, bánh xe sau; chưa cho chạy scooter điện
 - [[Trẻ học thể dục dụng cụ và nhào lộn]]: 1 đến 2 buổi mỗi tuần, canh cổ tay và số giờ tập
 - [[Trẻ tập chạy, chơi rượt đuổi và chạy bộ cùng cha mẹ]]: rượt bắt là bài chạy tốt nhất cho trẻ nhỏ, đừng loại ai ra ngoài
+- [[Trẻ trồng cây, làm vườn và chơi với đất]]: cho con lấm đất, đất sạch và rửa tay xà phòng ngay sau đó
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
