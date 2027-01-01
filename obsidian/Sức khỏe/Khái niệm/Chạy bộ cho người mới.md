@@ -54,6 +54,8 @@ Thấy mệt thì **lặp lại tuần đó**. Nhiều người bỏ giữa ch�
 
 - Cho tuổi teen: [[Tuổi teen tập chạy bộ, sức bền và phòng chấn thương]]
 
+- **Đau mặt ngoài gối sau vài cây số:** xem [[Hội chứng dải chậu chày, đau ngoài gối khi chạy và tập hông]]
+
 ## Bài báo
 
 - [[Running and Longevity (Lee 2014)]]
