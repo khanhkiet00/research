@@ -231,4 +231,5 @@ tags: [chu-de]
 - [[Người cha chăm con, chơi với con và sức khỏe của cha]]: chăm con đều và đỡ đần mẹ, cha cũng cần được nghỉ
 - [[Trẻ tập yoga, hít thở và giãn cơ cho bớt căng thẳng]]: cách nhẹ để dịu lại, chạy nhảy có bằng chứng mạnh hơn
 - [[Trẻ được nhận nuôi, ăn ngủ và gắn bó với gia đình mới]]: ăn đúng giờ, ngủ giống nhau, có người đáp lại; nói thật với con từ sớm
+- [[Trẻ nói hai thứ tiếng và học ngoại ngữ sớm]]: không gây chậm nói, cần người đáp lại chứ không chỉ video
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

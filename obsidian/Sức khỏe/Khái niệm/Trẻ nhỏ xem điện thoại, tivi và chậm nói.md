@@ -68,6 +68,8 @@ Có ngày mệt, cho bé xem 20 phút để nấu cơm thì **không sao**. Nhì
 
 - Xem khi ăn: [[Trẻ vừa ăn vừa xem tivi, điện thoại]]
 
+- Hai thứ tiếng: [[Trẻ nói hai thứ tiếng và học ngoại ngữ sớm]]
+
 ## Bài báo
 
 - [[Phone Time and Language in Danish Toddlers (Rayce 2024)]]
