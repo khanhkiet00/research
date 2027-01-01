@@ -452,4 +452,5 @@ tags: [chu-de]
 - [[Bệnh to đầu chi, khớp, giấc ngủ và vận động]]: khớp vẫn đau sau khi hormone ổn; tập nhẹ đều và đo giấc ngủ.
 - [[Loạn trương lực cơ cổ (vẹo cổ), tập và sinh hoạt]]: đầu tự kéo lệch nhiều tuần thì khám thần kinh; tập kèm thuốc tiêm, không bẻ cổ.
 - [[Viêm đa cơ và viêm da cơ, yếu cơ, nuốt và tập lại]]: yếu đùi vai tăng dần thì đi khám; tập có người kèm an toàn, tăng theo bậc.
+- [[Giả gút (lắng đọng canxi ở khớp), ăn uống và vận động]]: khớp sưng nóng kèm sốt thì đi cấp cứu; kiêng kiểu gút không chữa được giả gút.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

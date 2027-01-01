@@ -46,6 +46,8 @@ Tránh thuốc "gia truyền trị gút" không rõ thành phần, vì có loạ
 - **Gút và acid uric** cải thiện nhờ [[Giảm cân bền và giữ cân]]
 - **Gút và acid uric** hay đi cùng [[Ăn uống và vận động khi huyết áp cao]]
 
+- **Sưng nóng giống gút nhưng acid uric bình thường** xem [[Giả gút (lắng đọng canxi ở khớp), ăn uống và vận động]]
+
 ## Bài báo
 
 - [[Role of Diet in Gout (Danve 2021)]]
