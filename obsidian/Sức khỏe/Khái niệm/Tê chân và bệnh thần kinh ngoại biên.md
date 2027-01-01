@@ -66,6 +66,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Chăm chân và vết loét** xem [[Bàn chân tiểu đường, chăm vết loét và đi lại an toàn]]
 
+- **Mảng da tê, mất cảm giác tay chân:** xem [[Bệnh phong, nhận ra sớm, chăm tay chân và sống bình thường]]
+
 ## Bài báo
 
 - [[Diagnosis of Peripheral Neuropathy (Lehmann 2020)]]

@@ -79,6 +79,8 @@ Các bước mỗi tối, cách chọn giày, thay băng và lịch tập là h�
 - Giày → [[Chọn giày và chăm sóc bàn chân]]
 - Đường huyết → [[Ăn uống và vận động khi tiểu đường]]
 
+- **Mảng da tê, mất cảm giác tay chân:** xem [[Bệnh phong, nhận ra sớm, chăm tay chân và sống bình thường]]
+
 ## Bài báo
 
 - [[Full Cast or Removable Boot for Foot Ulcers (Li Bin 2023)]]
