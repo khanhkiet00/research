@@ -77,6 +77,8 @@ Trẻ tập đi **té là bình thường**. Mục tiêu là chặn cú rơi n�
 
 - Ngã ở sân chơi: [[Sân chơi, cầu trượt và cho trẻ leo trèo mạo hiểm vừa sức]]
 
+- **Tủ, tivi đổ và xe đẩy** xem [[Xe đẩy, kệ tủ cao và đồ đạc dễ đổ khi nhà có trẻ]]
+
 ## Bài báo
 
 - [[Toddler Falls and Head Injury in the US (Haarbauer-Krupa 2019)]]
