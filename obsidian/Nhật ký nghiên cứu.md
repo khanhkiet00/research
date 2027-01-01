@@ -12,7 +12,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Bồ hòn, bồ kết và nước rửa chén tự làm
 2. Trẻ đi sở thú, bảo tàng và buổi cuối tuần đi chơi có học
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Cốm, kẹo lạc, kẹo mạch nha và quà quê
+4. Khăn ướt, khăn giấy, giấy vệ sinh và da nhạy cảm
+5. Tăm xỉa răng, chỉ nha khoa và kẽ răng hay giắt đồ ăn
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 

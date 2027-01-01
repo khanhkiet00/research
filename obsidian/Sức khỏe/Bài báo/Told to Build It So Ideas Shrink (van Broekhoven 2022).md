@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: van Broekhoven và cộng sự
+tac_gia: van Broekhoven Kim và cộng sự
 nam: 2022
 pmc: PMC9352014
 da_doc: false

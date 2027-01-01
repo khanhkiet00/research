@@ -1,6 +1,6 @@
 ---
 tags: [bai-bao]
-tac_gia: Signes-Pastor và cộng sự
+tac_gia: Signes-Pastor Antonio và cộng sự
 nam: 2017
 pmc: PMC5417520
 da_doc: false
