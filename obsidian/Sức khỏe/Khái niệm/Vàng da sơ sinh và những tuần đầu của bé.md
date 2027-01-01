@@ -62,6 +62,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]].
 - Ngủ an toàn: [[Ngủ khi có con nhỏ và ngủ chung giường]]
 - Cha mẹ: [[Lần đầu làm cha mẹ, chăm con và chăm mình]]
 
+- **Phân bạc màu hoặc vàng da quá 2 tuần:** xem [[Teo đường mật ở bé, ăn uống và chăm sau mổ]]
+
 ## Bài báo
 
 - [[Newborn Jaundice Beliefs in Northern Vietnam (Le 2014)]]

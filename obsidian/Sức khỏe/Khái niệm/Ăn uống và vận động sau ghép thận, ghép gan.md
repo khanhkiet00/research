@@ -65,6 +65,8 @@ Nghiên cứu nói về bưởi chùm (grapefruit). Bưởi Việt Nam ít dữ 
 
 - **Gan ứ đồng (bệnh Wilson):** xem [[Bệnh Wilson, ăn uống ít đồng và sống khỏe]]
 
+- **Bé bị teo đường mật trước ghép gan:** xem [[Teo đường mật ở bé, ăn uống và chăm sau mổ]]
+
 ## Bài báo
 
 - [[Diets After Kidney Transplant (Cyrino 2021)]]

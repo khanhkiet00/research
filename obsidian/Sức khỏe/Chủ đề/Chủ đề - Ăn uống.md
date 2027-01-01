@@ -520,6 +520,7 @@ tags: [chu-de]
 - [[Phenylketon niệu, ăn ít phenylalanin và sinh hoạt]]: chữa từ tuần đầu, ăn ít đạm suốt đời, tránh aspartam; muốn có thai phải chuẩn bị trước.
 - [[Đái tháo nhạt, uống nước và sinh hoạt]]: khác tiểu đường; luôn có nước, uống theo khát, không bỏ thuốc và không uống quá nhiều khi đang dùng thuốc.
 - [[Trẻ thiếu hormone tăng trưởng, ăn ngủ và vận động]]: phần lớn trẻ thấp là khỏe; nhìn đường tăng trưởng chứ đừng nhìn một con số.
+- [[Teo đường mật ở bé, ăn uống và chăm sau mổ]]: Phân bạc màu hoặc vàng da quá 2 tuần là đi khám ngay. Sau mổ Kasai, cho ăn đủ năng lượng, giữ sữa mẹ nếu được, sốt là vào viện.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
