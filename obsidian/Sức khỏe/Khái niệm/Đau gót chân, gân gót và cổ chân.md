@@ -67,6 +67,8 @@ Chưa đỡ sau khoảng 3 tháng tập đều thì hỏi bác sĩ về sóng xu
 
 - **Tê rát lòng bàn chân chứ không chỉ đau gót:** xem [[Hội chứng ống cổ chân, tê lòng bàn chân và vận động]]
 
+- **Đau ngay giữa gót, đi sàn cứng đau hơn** xem [[Đệm mỡ gót mỏng, đau giữa gót khi đi sàn cứng, chọn dép và miếng lót]]
+
 ## Bài báo
 
 - [[Heel Pain Best Practice (Morrissey 2021)]]
