@@ -72,6 +72,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Tê một bên lòng bàn chân:** xem [[Hội chứng ống cổ chân, tê lòng bàn chân và vận động]]
 
+- **Chỉ tê một mảng ngoài đùi:** xem [[Tê rát mặt ngoài đùi, quần chật, cân nặng và vận động]]
+
 ## Bài báo
 
 - [[Diagnosis of Peripheral Neuropathy (Lehmann 2020)]]

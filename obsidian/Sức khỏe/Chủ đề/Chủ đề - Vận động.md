@@ -492,4 +492,5 @@ tags: [chu-de]
 - [[Hội chứng ống cổ chân, tê lòng bàn chân và vận động]]: tê rát lòng bàn chân khi đứng lâu, đổi giày, bớt đứng, tập nhẹ.
 - [[Hội chứng đau vùng phức hợp sau chấn thương, tập lại và sinh hoạt]]: đau rát, sưng, đổi màu sau chấn thương thì khám sớm và tập nhẹ đều.
 - [[Tăng tiểu cầu nguyên phát, ăn uống, vận động và phòng cục máu đông]]: không món nào hạ tiểu cầu; giữ huyết áp, bỏ thuốc lá, đi lại đều.
+- [[Tê rát mặt ngoài đùi, quần chật, cân nặng và vận động]]: tê ngoài đùi mà chân không yếu thì nới dây lưng, quần cạp trước.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
