@@ -87,6 +87,8 @@ Thống nhất ba câu: không rượt đút, không màn hình, không bánh tr
 
 - Ngậm cơm, ăn lâu: [[Trẻ ngậm cơm, ăn lâu và bữa ăn kéo dài]]
 
+- Con sợ độ nhớt, tiếng ồn, nhãn áo: [[Trẻ nhạy cảm với tiếng ồn, nhãn áo và món ăn lạ miệng]]
+
 ## Bài báo
 
 - [[Picky Eating Causes and Consequences (Taylor 2018)]]
