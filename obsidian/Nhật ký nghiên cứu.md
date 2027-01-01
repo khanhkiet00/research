@@ -12,7 +12,11 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 
 1. Ruột xoay bất thường và xoắn ruột ở trẻ, dấu hiệu và ăn lại
 2. Bệnh moyamoya, sinh hoạt, uống nước và vận động
-3. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Giảm tiểu cầu miễn dịch, vận động an toàn và ăn uống
+4. Viêm thực quản tăng bạch cầu ái toan, ăn uống và nuốt dễ hơn
+5. Suy tuyến yên, sinh hoạt, ăn uống và vận động
+6. Đa hồng cầu, uống nước, vận động và ngừa cục máu đông
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
