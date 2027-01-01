@@ -80,6 +80,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]].
 - Dị ứng: [[Dị ứng và viêm mũi]]
 - Ăn cho mắt: [[Viên bổ mắt lutein và ăn gì cho mắt khỏe]]
 
+- **Nhỏ nhầm keo vào mắt** xem [[Keo siêu dính, keo dán và dính keo vào da, mắt]]
+
 ## Bài báo
 
 - [[Watching How People Use Eye Drops (Usgaonkar 2021)]]

@@ -69,6 +69,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - Phòng bỏng cho trẻ: [[Phòng bỏng cho trẻ và an toàn trong bếp]]
 
+- **Bỏng do keo siêu dính đổ lên áo** xem [[Keo siêu dính, keo dán và dính keo vào da, mắt]]
+
 ## Bài báo
 
 - [[Burn First Aid Guidelines (McLure 2021)]]
