@@ -82,6 +82,8 @@ Chọn một kiểu, cả nhà cùng theo:
 
 - Tiệc và ngày Tết: [[Trẻ đi tiệc, sinh nhật và ăn uống ngày Tết]]
 
+- Con giấu kẹo, ăn lén: [[Trẻ giấu đồ ăn, ăn lén và nhà có nhiều bánh kẹo]]
+
 ## Bài báo
 
 - [[Sugar and Early Tooth Decay (Echeverria 2025)]]
