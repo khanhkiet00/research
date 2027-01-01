@@ -67,6 +67,8 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 - [[Đi ngủ sớm hơn 30 phút, cách dời giờ ngủ từ từ]]
 - [[Ánh sáng ban ngày và thiên nhiên]]
 
+- **Ngủ đủ mà ngày nào cũng gục** xem [[Ngủ rũ, giấc ngủ, ăn uống và sinh hoạt an toàn]]
+
 ## Bài báo
 
 - [[Risk Factors for Daytime Sleepiness (Theorell-Haglow 2025)]]
