@@ -348,4 +348,5 @@ tags: [chu-de]
 - [[Bảo hiểm y tế, chi phí khám và cách đỡ tốn]]: giữ thẻ liên tục, khám gần nhà trước, hỏi cái nào cần làm hôm nay và có thuốc generic không.
 - [[Khám từ xa, khi nào đủ và khi nào phải gặp bác sĩ]]: hợp tái khám, hỏi thuốc, chuyện tinh thần; đau tai, đau bụng, cần sờ nắn thì tới nơi.
 - [[Máy trợ thính và lãng tai ở người lớn tuổi]]: đo thính lực, lấy ráy tai, tập quen máy vài tuần; một tai điếc đột ngột thì đi khám ngay trong ngày.
+- [[Sinh thiết, vì sao làm và chuẩn bị ra sao]]: lấy mẩu nhỏ để soi cho rõ, không tự ngưng thuốc loãng máu, hỏi ngày có kết quả.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

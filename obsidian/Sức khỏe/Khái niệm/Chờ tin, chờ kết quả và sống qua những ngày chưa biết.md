@@ -71,6 +71,8 @@ Lo gần như mỗi ngày kéo dài, dù đã có tin rồi vẫn lo chuyện kh
 - [[Đọc kết quả xét nghiệm máu]]
 - [[Ngại nhờ vả, xin giúp đỡ và giúp nhau cho đúng cách]]
 
+- **Sắp làm sinh thiết** xem [[Sinh thiết, vì sao làm và chuẩn bị ra sao]]
+
 ## Bài báo
 
 - [[Waiting for Lab Results Online (Suresh 2026)]]
