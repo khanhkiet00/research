@@ -68,6 +68,8 @@ Tốt nhất nhờ chuyên viên vật lý trị liệu chỉ bài. **Kích đi�
 
 [[Đột quỵ và nhồi máu cơ tim]] · [[Sống khỏe sau đột quỵ và nhồi máu cơ tim]] · [[Zona thần kinh và đau sau zona]] · [[Khô mắt và khô miệng]] · [[Ăn uống và vận động khi tiểu đường]] · [[Ăn uống khi khó nuốt, dễ sặc]] · [[Vận động khi mang thai và sau sinh]]
 
+- **Mặt co giật chứ không liệt:** xem [[Giật mí mắt và co thắt nửa mặt, ngủ, cà phê và căng thẳng]]
+
 ## Bài báo
 
 - [[Facial Nerve Palsy Guideline (Lee 2026)]]
