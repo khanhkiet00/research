@@ -58,6 +58,8 @@ Tập bình thường được. Khi đau không ăn đủ thì giảm nhẹ bu�
 
 - **Loét miệng tái lại kèm loét vùng kín hoặc mắt đỏ đau** xem [[Bệnh Behçet, loét miệng, ăn uống và mệt mỏi]]
 
+- **Rát mà không thấy vết loét:** xem [[Nóng rát miệng lưỡi kéo dài, ăn uống và sinh hoạt]]
+
 ## Bài báo
 
 - [[Mouth Ulcers and Systemic Disease (Elias 2022)]]

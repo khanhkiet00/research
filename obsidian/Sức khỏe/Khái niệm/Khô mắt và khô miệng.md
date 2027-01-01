@@ -59,6 +59,8 @@ Nguyên nhân khác: thở miệng, ngáy, uống ít nước, rượu, thuốc 
 
 - **Bệnh Sjögren** xem [[Hội chứng Sjögren, khô mắt khô miệng, ăn uống và mệt mỏi]]
 
+- **Khô kèm rát lưỡi:** xem [[Nóng rát miệng lưỡi kéo dài, ăn uống và sinh hoạt]]
+
 ## Bài báo
 
 - [[Omega-3 for Dry Eye Trial (DREAM 2018)]]
