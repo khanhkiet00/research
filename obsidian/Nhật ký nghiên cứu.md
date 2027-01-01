@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Hội chứng lối thoát ngực, tê tay khi giơ cao, tư thế và tập vai
-2. Cứng khớp ngón chân cái, đế giày cong, tập và đi bộ
-3. Viêm gân chày sau, sụp vòm ở người lớn, lót giày và tập nhón gót
-4. Co cứng gan bàn tay Dupuytren, rượu, thuốc lá và tập tay
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Cứng khớp ngón chân cái, đế giày cong, tập và đi bộ
+2. Viêm gân chày sau, sụp vòm ở người lớn, lót giày và tập nhón gót
+3. Co cứng gan bàn tay Dupuytren, rượu, thuốc lá và tập tay
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1608,3 +1607,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Bàn chân vòm cao, chọn giày, lót giày và tập cổ chân]] (18 bài báo mới)
 - 02/01/2027: [[Hội chứng nôn chu kỳ, giấc ngủ, căng thẳng và ăn uống]] (15 bài báo mới)
 - 02/01/2027: [[Lưỡi trắng và lưỡi đen có lông, cạo lưỡi, ăn uống và hút thuốc]] (14 bài báo mới)
+- 02/01/2027: [[Hội chứng lối thoát ngực, tê tay khi giơ cao, tư thế và tập vai]] (14 bài báo mới)

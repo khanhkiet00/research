@@ -69,6 +69,8 @@ Giữ cổ tay thẳng khi đẩy tạ, thanh tạ nằm ở gốc bàn tay. Hí
 
 - **Tê ngón út và nửa ngón áp út:** xem [[Chèn ép thần kinh trụ ở khuỷu, tê ngón út, tư thế ngủ và tập tay]]
 
+- **Tê khi giơ tay cao:** xem [[Hội chứng lối thoát ngực, tê tay khi giơ cao, tư thế và tập vai]]
+
 ## Bài báo
 
 - [[Work Factors and Carpal Tunnel (Kozak 2015)]]
