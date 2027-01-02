@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
 2. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
 3. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+5. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+6. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
