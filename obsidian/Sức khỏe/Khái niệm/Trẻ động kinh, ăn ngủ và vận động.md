@@ -89,6 +89,8 @@ Nhờ cô nói với lớp một câu: "Bạn không lây cho ai, và các con c
 
 - **Co giật kèm mất kỹ năng hoặc chậm nói nhiều:** xem [[Hội chứng Rett và Angelman, ăn uống, ngủ và vận động]]
 
+- **Vitamin D, B6, dầu cá cho con:** xem [[Viên bổ cho trẻ động kinh, vitamin D, B6, carnitine và dầu cá]]
+
 ## Bài báo
 
 - [[Sleep Trouble in Children With Seizures (Mazi 2026)]]

@@ -705,6 +705,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị viêm gan tự miễn hoặc xơ gan mật, vitamin tan trong dầu và thảo dược hại gan]]: lo vitamin D và canxi, tránh viên nghệ và thuốc mát gan
 - [[Viên bổ sau ung thư đại trực tràng, canxi, vitamin D, omega-3 và chất xơ]]: chưa viên nào ngăn được tái phát, không tự đi truyền vitamin C
 - [[Viên bổ khi bị tan máu tự miễn hoặc suy tủy xương, axit folic, sắt và thảo dược nên tránh]]: axit folic theo đơn, không tự uống sắt, tránh bột tập và thuốc nam
+- [[Viên bổ cho trẻ động kinh, vitamin D, B6, carnitine và dầu cá]]: kiểm vitamin D, B6 và carnitine chỉ theo đơn, tránh bạch quả
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
