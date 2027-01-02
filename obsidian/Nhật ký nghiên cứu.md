@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Công nhân làm đường, trải nhựa nóng, bụi và xe chạy sát
 3. Người trồng chè, hái chè, đồi dốc, cúi lâu và nắng
 4. Thợ khoan giếng, đào giếng, khí ngạt và tiếng ồn
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Họa sĩ, vẽ tranh, màu vẽ, dung môi và ngồi lâu
+6. Người cắt cỏ thuê, máy cắt cỏ, tiếng ồn và đá văng
+7. Người giữ xe, đứng bãi, khói xe, nắng mưa và ca khuya
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
