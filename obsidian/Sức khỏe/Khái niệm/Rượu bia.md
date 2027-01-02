@@ -64,6 +64,8 @@ Do thiếu men ALDH2, hay gặp ở người châu Á. Chất độc acetaldehyd
 
 - **Nghề hay tiếp khách, áp lực cao:** xem [[Luật sư, người làm văn phòng luật, giờ dài, căng thẳng và rượu bia]]
 
+- **Người nấu rượu tại nhà** xem [[Nấu rượu thủ công, hơi cồn, lửa bếp và nếm thử mỗi ngày]]
+
 ## Bài báo
 
 - [[Alcohol and Mortality (Zhao 2023)]]
