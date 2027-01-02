@@ -80,6 +80,8 @@ Bế bé đi tiểu lúc nửa đêm giúp nệm khô, nhưng không dạy bé t
 
 - **Hội chứng X dễ gãy:** xem [[Hội chứng X dễ gãy, học tập, sinh hoạt và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi trẻ đái dầm, vitamin D, B12, magie và omega-3]]
+
 ## Bài báo
 
 - [[Alarm or Desmopressin for Bedwetting (Peng 2018)]]
