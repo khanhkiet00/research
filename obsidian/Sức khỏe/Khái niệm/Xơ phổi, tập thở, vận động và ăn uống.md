@@ -89,6 +89,8 @@ Lịch tập, cách thở, bữa ăn, cách giữ thuốc và giảm bụi là h
 
 - **Phổi viêm dị ứng ở người trồng nấm:** xem [[Trồng nấm, trồng rau nhà lưới, hơi ẩm, bụi bào tử và cúi lâu]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị xơ phổi, NAC, vitamin D và omega-3]]
+
 ## Bài báo
 
 - [[Which Exercise Helps Scarred Lungs (Li Yaozong 2026)]]
