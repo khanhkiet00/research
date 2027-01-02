@@ -52,6 +52,8 @@ Món ăn, cách đổi đơn vị và cột "Nên làm" là kiến thức chung.
 - Thuốc giảm đau: [[Dạ dày và thuốc giảm đau]]
 - Cộng nhãn: [[Uống nhiều viên bổ cùng lúc, tương tác và giờ uống trong ngày]]
 
+- **Viên bổ khi gan nhiễm mỡ:** xem [[Viên bổ khi gan nhiễm mỡ, vitamin E, omega-3 và các loại giải độc gan]]
+
 ## Bài báo
 
 - [[Vitamins E and C in Male Doctors (Sesso 2008)]]

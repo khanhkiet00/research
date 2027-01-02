@@ -49,6 +49,8 @@ Giảm từ từ, khoảng 0,5 kg mỗi tuần. Giảm quá nhanh có thể gây
 
 - **Vitamin E khi đã viêm gan do mỡ:** xem [[Viên vitamin E, tim mạch và nguy cơ chảy máu]]
 
+- **Viên bổ khi gan nhiễm mỡ:** xem [[Viên bổ khi gan nhiễm mỡ, vitamin E, omega-3 và các loại giải độc gan]]
+
 ## Bài báo
 
 - [[European Fatty Liver Guideline (EASL 2024)]]

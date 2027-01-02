@@ -596,6 +596,7 @@ tags: [chu-de]
 - [[Viên bổ cho người đau nửa đầu, magie, B2 và CoQ10]]: giúp chút ít, thử 3 tháng, tránh butterbur.
 - [[Viên bổ cho nam giới khó có con, kẽm, CoQ10 và axit folic, có giúp không]]: chỉ số có thể đẹp hơn, chưa thấy thêm ca sinh con.
 - [[Viên bổ khi đang uống thuốc trầm cảm, động kinh, loại nào đụng thuốc]]: không uống chung cỏ St. John, 5-HTP, bạch quả, nước nhàu.
+- [[Viên bổ khi gan nhiễm mỡ, vitamin E, omega-3 và các loại giải độc gan]]: giảm cân và tập là chính, vitamin E phải do bác sĩ kê, bỏ trà thải độc.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
