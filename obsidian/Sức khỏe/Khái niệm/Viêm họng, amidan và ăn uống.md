@@ -77,6 +77,8 @@ Nghĩ tới **trào ngược, chảy mũi sau, không khí khô, khói thuốc, 
 
 - **Thấp tim sau viêm họng:** xem [[Thấp tim sau viêm họng, phòng và vận động]]
 
+- **Viên bổ khi hay tái phát:** xem [[Viên bổ khi hay viêm họng, viêm amidan, men vi sinh miệng và kẽm]]
+
 ## Bài báo
 
 - [[Sore Throat Consensus in Malaysia (Abdullah 2024)]]
