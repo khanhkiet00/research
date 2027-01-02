@@ -61,6 +61,8 @@ Không hút trong nhà và trên xe, kể cả khi mở cửa. Khói bám lại 
 
 - **Đang hút thì tránh viên beta-caroten:** xem [[Viên vitamin A, beta-caroten và dầu gan cá, ai không nên uống]]
 
+- **Viên bổ nào người hút thuốc phải tránh** xem [[Viên bổ cho người hút thuốc hoặc uống nhiều rượu, B1, vitamin C và beta-caroten]]
+
 ## Bài báo
 
 - [[Quit Smoking Medicines (Lindson 2023)]]

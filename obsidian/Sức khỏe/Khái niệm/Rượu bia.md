@@ -66,6 +66,8 @@ Do thiếu men ALDH2, hay gặp ở người châu Á. Chất độc acetaldehyd
 
 - **Người nấu rượu tại nhà** xem [[Nấu rượu thủ công, hơi cồn, lửa bếp và nếm thử mỗi ngày]]
 
+- **B1 và viên bổ cho người uống nhiều rượu** xem [[Viên bổ cho người hút thuốc hoặc uống nhiều rượu, B1, vitamin C và beta-caroten]]
+
 ## Bài báo
 
 - [[Alcohol and Mortality (Zhao 2023)]]
