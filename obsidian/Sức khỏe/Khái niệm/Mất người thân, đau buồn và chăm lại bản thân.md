@@ -73,6 +73,8 @@ Khám ở khoa tâm thần, phòng tâm lý lâm sàng của bệnh viện.
 
 - **Những ngày trước đó, chăm tại nhà** xem [[Chăm sóc giảm nhẹ và những ngày cuối đời tại nhà]]
 
+- **Người làm nghề mai táng** xem [[Người làm nghề mai táng, giữ tinh thần, vệ sinh và khiêng nặng]]
+
 ## Bài báo
 
 - [[Widowhood and Mortality Hazard (Roelfs 2012)]]
