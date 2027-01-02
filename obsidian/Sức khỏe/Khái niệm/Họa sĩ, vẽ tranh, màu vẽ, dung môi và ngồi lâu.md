@@ -56,6 +56,8 @@ Bảng việc nên làm phần lớn là lời khuyên chung. Các bài chủ y�
 
 - **Sơn mài, khảm trai** xem [[Thợ sơn mài, khảm trai, dị ứng sơn ta và bụi vỏ]]
 
+- **Vẽ tranh tường** xem [[Thợ vẽ tranh tường, đứng giàn, sơn và ngửa cổ]]
+
 ## Bài báo
 
 - [[What Art Students Know About Toxic Paint (Ibenegbu 2021)]]
