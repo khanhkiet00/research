@@ -47,6 +47,8 @@ Viên sỏi rơi ra được thì giữ lại để xét nghiệm. Mỗi loại 
 
 - **Viên vitamin C liều cao:** xem [[Viên vitamin C liều cao, cảm lạnh và sỏi thận]]
 
+- **Viên bổ khi từng bị sỏi** xem [[Viên bổ khi từng bị sỏi thận, vitamin C, canxi, magie và citrat]]
+
 ## Bài báo
 
 - [[High Fluid Intake and Kidney Stones (Cheungpasitporn 2016)]]

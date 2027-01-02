@@ -49,6 +49,8 @@ Bảng "Nên làm", danh sách người cần tránh và câu về máy đo đư
 - Truyền tĩnh mạch: [[Truyền vitamin và truyền nước biển cho khỏe, có nên không]]
 - Nguồn từ vườn nhà: [[Sơ ri, chùm ruột, trứng cá và trái vườn nhà nhiều vitamin C]]
 
+- **Các viên khác khi từng bị sỏi** xem [[Viên bổ khi từng bị sỏi thận, vitamin C, canxi, magie và citrat]]
+
 ## Bài báo
 
 - [[Vitamin C Pills on the Market (Decke 2025)]]

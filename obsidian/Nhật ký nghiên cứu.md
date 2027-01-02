@@ -10,21 +10,20 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi từng bị sỏi thận, vitamin C, canxi, magie và citrat
-2. Viên bổ khi loãng xương, ngoài canxi và vitamin D còn gì
-3. Viên bổ khi buồng trứng đa nang, inositol, vitamin D, omega-3
-4. Viên bổ khi mất ngủ, ngoài melatonin còn gì, magie, valerian, lạc tiên
-5. Viên bổ cho người thiếu men G6PD hoặc thalassemia, loại nào phải tránh
-6. Viên bổ khi khô mắt, omega-3, vitamin A và lutein
-7. Viên bổ sau đột quỵ, omega-3, vitamin B và viên hoạt huyết
-8. Viên bổ cho tuổi teen, loại nào cần, loại nào nên tránh
-9. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-10. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-11. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-12. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-13. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-14. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-15. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi loãng xương, ngoài canxi và vitamin D còn gì
+2. Viên bổ khi buồng trứng đa nang, inositol, vitamin D, omega-3
+3. Viên bổ khi mất ngủ, ngoài melatonin còn gì, magie, valerian, lạc tiên
+4. Viên bổ cho người thiếu men G6PD hoặc thalassemia, loại nào phải tránh
+5. Viên bổ khi khô mắt, omega-3, vitamin A và lutein
+6. Viên bổ sau đột quỵ, omega-3, vitamin B và viên hoạt huyết
+7. Viên bổ cho tuổi teen, loại nào cần, loại nào nên tránh
+8. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+9. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+10. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+11. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+12. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+13. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+14. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1940,3 +1939,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi viêm loét đại tràng hoặc Crohn, sắt, vitamin D, nghệ và men vi sinh]] (13 bài báo mới)
 - 02/01/2027: [[Viên bổ khi vảy nến, vitamin D, omega-3 và nghệ, có đỡ không]] (8 bài báo mới)
 - 02/01/2027: [[Viên bổ cho người suy giáp, viêm giáp Hashimoto, selen, sắt và i-ốt]] (10 bài báo mới)
+- 02/01/2027: [[Viên bổ khi từng bị sỏi thận, vitamin C, canxi, magie và citrat]] (9 bài báo mới)
