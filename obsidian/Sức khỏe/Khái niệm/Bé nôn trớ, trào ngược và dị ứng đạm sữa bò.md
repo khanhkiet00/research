@@ -77,6 +77,8 @@ Chỉ khóc nhiều hoặc chỉ trớ thì **thường không phải** dị ứ
 
 - **Nôn vọt mà vẫn đói, hoặc khóc thét từng cơn:** xem [[Hẹp môn vị và lồng ruột ở bé, dấu hiệu và cho ăn lại]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ dị ứng đạm sữa bò, canxi, vitamin D và men vi sinh]]
+
 ## Bài báo
 
 - [[Italian Reflux Guideline for Children (Salvatore 2026)]]
