@@ -57,6 +57,8 @@ Người lớn bị ho gà thường chỉ ho dai vài tuần, nên dễ lây ch
 
 - **Viêm màng não** xem [[Viêm màng não, dấu hiệu sớm, tiêm ngừa và hồi phục]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ bị viêm phổi, kẽm, vitamin D và vitamin C]]
+
 ## Bài báo
 
 - [[Whooping Cough Vaccine in Pregnancy (Skoff 2017)]]
