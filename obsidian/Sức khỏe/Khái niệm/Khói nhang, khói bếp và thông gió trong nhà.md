@@ -84,6 +84,8 @@ Ho trên 3 tuần, ho ra máu, khó thở khi làm việc nhẹ, khò khè mỗi
 
 - **Chọn bếp gas hay bếp từ** xem [[Bếp gas hay bếp từ, chọn và dùng cho an toàn]]
 
+- **Người làm nhang** xem [[Làm nhang, phơi nhang, bụi bột và ngồi lâu]]
+
 ## Bài báo
 
 - [[Incense and Heart Deaths in Singapore (Pan 2014)]]
