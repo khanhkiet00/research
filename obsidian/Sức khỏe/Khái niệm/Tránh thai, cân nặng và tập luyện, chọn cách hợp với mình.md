@@ -93,6 +93,8 @@ Bảng chọn cách, phần tập luyện và bao cao su là lời khuyên chung
 
 - **Chắc chắn không sinh thêm** thì xem [[Triệt sản nam và nữ, hồi phục và tập lại]]
 
+- **Viên bổ khi uống thuốc tránh thai:** xem [[Đang uống thuốc tránh thai, viên bổ nào cần và viên nào làm thuốc kém tác dụng]]
+
 ## Bài báo
 
 - [[Contraceptive Failure in 43 Countries (Polis 2016)]]
