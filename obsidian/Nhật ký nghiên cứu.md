@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi bị viêm gan tự miễn hoặc xơ gan mật, vitamin tan trong dầu và thảo dược hại gan
-2. Viên bổ sau ung thư đại trực tràng, canxi, vitamin D, omega-3 và chất xơ
-3. Viên bổ khi bị tan máu tự miễn hoặc suy tủy xương, axit folic, sắt và thảo dược nên tránh
-4. Viên bổ cho trẻ động kinh, vitamin D, B6, carnitine và dầu cá
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ sau ung thư đại trực tràng, canxi, vitamin D, omega-3 và chất xơ
+2. Viên bổ khi bị tan máu tự miễn hoặc suy tủy xương, axit folic, sắt và thảo dược nên tránh
+3. Viên bổ cho trẻ động kinh, vitamin D, B6, carnitine và dầu cá
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2037,3 +2036,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ cho người ung thư phổi, omega-3, vitamin D và vì sao tránh beta-caroten]] (12 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị bệnh thận IgA, omega-3, vitamin D và men vi sinh]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ khi tăng tiểu cầu nguyên phát, dầu cá, sắt và thảo dược loãng máu]] (7 bài báo mới)
+- 02/01/2027: [[Viên bổ khi bị viêm gan tự miễn hoặc xơ gan mật, vitamin tan trong dầu và thảo dược hại gan]] (9 bài báo mới)

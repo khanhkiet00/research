@@ -72,6 +72,8 @@ Lịch tập và mẹo bớt ngứa là lời khuyên chung. Phần lớn bài c
 - [[Tập luyện khi loãng xương và sau gãy xương]]
 - [[Mệt mỏi kéo dài]]
 
+- **Viên bổ, vitamin tan trong dầu:** xem [[Viên bổ khi bị viêm gan tự miễn hoặc xơ gan mật, vitamin tan trong dầu và thảo dược hại gan]]
+
 ## Bài báo
 
 - [[Patient Priorities in Autoimmune Hepatitis (Lloyd 2022)]]
