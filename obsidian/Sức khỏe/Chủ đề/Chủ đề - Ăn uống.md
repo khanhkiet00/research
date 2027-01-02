@@ -567,6 +567,7 @@ tags: [chu-de]
 - [[Chiết xuất trà xanh dạng viên, giảm cân và lá gan]]: giảm cân rất ít, hiếm khi hại gan nặng, uống trà pha lành hơn
 - [[Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6]]: chỉ giúp người thiếu thật, thừa B6 lâu ngày gây tê
 - [[Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận]]: món ăn trước, viên chỉ bù phần thiếu
+- [[Viên axit folic, sắt và DHA cho phụ nữ chuẩn bị mang thai]]: axit folic 400 µg từ trước khi có thai là quan trọng nhất
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

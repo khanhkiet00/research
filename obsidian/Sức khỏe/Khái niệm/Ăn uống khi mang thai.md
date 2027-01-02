@@ -104,6 +104,8 @@ Uống **một loại viên bầu** là đủ, đừng cộng nhiều loại. S�
 
 - **Nghén trong ba tháng đầu** xem [[Ốm nghén, ăn uống và nghỉ ngơi trong ba tháng đầu]]
 
+- **Chọn viên bổ từ trước khi có thai:** xem [[Viên axit folic, sắt và DHA cho phụ nữ chuẩn bị mang thai]]
+
 ## Bài báo
 
 - [[Diet in Pregnancy Briefing (Hart 2025)]]
