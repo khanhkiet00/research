@@ -81,6 +81,8 @@ Mỗi ngày **10–20 phút**, chia hai lần. Dễ rồi thì nhanh hơn chút.
 
 - **Chóng mặt từng cơn kèm ù tai** xem [[Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt]]
 
+- **Ginkgo, vitamin D và viên hoạt huyết** xem [[Viên bổ khi chóng mặt, rối loạn tiền đình, ginkgo và vitamin D]]
+
 ## Bài báo
 
 - [[Two Home Exercises for Positional Vertigo (Hanapi 2026)]]
