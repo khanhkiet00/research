@@ -93,6 +93,8 @@ Con như vậy **không phải do cha mẹ dạy dở**. Thay phiên nhau, mỗi
 
 - Con tập trung được bao lâu là vừa: [[Trẻ tập trung khi học và chơi, bao lâu là vừa]]
 
+- **Viên DHA, omega-3 cho trẻ:** xem [[Viên DHA và omega-3 cho trẻ, có giúp học giỏi và tập trung không]]
+
 ## Bài báo
 
 - [[Parent Training for ADHD, Months Later (Doffer 2023)]]

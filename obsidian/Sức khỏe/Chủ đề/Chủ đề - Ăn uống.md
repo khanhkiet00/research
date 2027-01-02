@@ -585,6 +585,7 @@ tags: [chu-de]
 - [[Sữa bột và sữa dinh dưỡng pha sẵn cho người lớn, khi nào đáng mua]]: đáng mua khi ăn kém, sụt cân; người ăn đủ thì chưa cần.
 - [[Viên bổ khi cho con bú, loại nào qua sữa và loại nào nên tránh]]: DHA và i-ốt sang sữa rõ, vitamin D thì cho bé uống trực tiếp.
 - [[Viên i-ốt và viên tảo bẹ (kelp), vì sao dễ làm rối tuyến giáp]]: muối i-ốt là đủ, viên tảo bẹ liều rất thất thường.
+- [[Viên DHA và omega-3 cho trẻ, có giúp học giỏi và tập trung không]]: chưa thấy giúp trẻ khỏe học giỏi hơn, ăn cá 2 bữa mỗi tuần trước.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

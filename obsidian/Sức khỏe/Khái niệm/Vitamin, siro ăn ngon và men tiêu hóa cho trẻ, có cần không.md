@@ -68,6 +68,8 @@ Hỏi ba câu:
 - Muốn cao: [[Sữa tăng chiều cao và cách cao thêm, điều gì có thật]]
 - Kẹo vitamin: [[Kẹo dẻo vitamin và viên sủi, có nên dùng hằng ngày không]]
 
+- **Viên DHA, omega-3 cho trẻ:** xem [[Viên DHA và omega-3 cho trẻ, có giúp học giỏi và tập trung không]]
+
 ## Bài báo
 
 - [[Cyproheptadine Trial in Jakarta (Sari 2026)]]
