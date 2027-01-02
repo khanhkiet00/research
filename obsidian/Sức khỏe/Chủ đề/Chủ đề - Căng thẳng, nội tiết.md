@@ -483,4 +483,5 @@ tags: [chu-de]
 - [[Thợ in, nhà in, mùi mực, tiếng ồn và đứng máy]]: lúc rửa máy hít nhiều nhất, bật hút gió và đeo bảo vệ tai
 - [[Thợ nhôm kính, khoan cắt, mảnh kính và leo cao]]: vết kính nhỏ vẫn có thể đứt gân, thử gập duỗi từng ngón
 - [[Người làm nghề mai táng, giữ tinh thần, vệ sinh và khiêng nặng]]: đủ người khiêng, hút gió khi dùng hóa chất, ngồi lại 10 phút sau ca nặng
+- [[Thợ sửa điện thoại, hàn mạch, khói hàn và mỏi mắt]]: hút khói ngay đầu mỏ hàn, kê đồ lên gần mắt
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

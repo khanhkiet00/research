@@ -46,6 +46,8 @@ Phần "Làm gì" là lời khuyên chung về an toàn nghề nghiệp. Các b�
 - Ngồi cúi tỉ mỉ: [[May vá, đan móc và ngồi máy may lâu]]
 - Cổ tay: [[Tê tay và hội chứng ống cổ tay]]
 
+- **Thợ sửa điện thoại, hàn mạch** xem [[Thợ sửa điện thoại, hàn mạch, khói hàn và mỏi mắt]]
+
 ## Bài báo
 
 - [[Goldsmith Neck and Back Pain in India (Ghosh 2010)]]
