@@ -543,4 +543,5 @@ tags: [chu-de]
 - [[Cơ chày trước, tập nâng mũi chân cho đỡ vấp và đỡ đau cẳng chân]]: dựa tường nhấc mũi chân, đi bằng gót, tập kèm thăng bằng
 - [[Đau ngón chân thứ hai, sưng gốc ngón, băng ngón và chọn giày]]: đế cứng mũi rộng, băng giữ ngón, ngón chĩa lên thì khám
 - [[Tê bàn chân khi chạy hoặc đạp xe, chỉnh giày và cách đạp]]: nới dây, giày dư một ngón tay, đặt bàn đạp lùi về giữa bàn chân
+- [[Chạy lên dốc, tập dốc cho khỏe chân và chạy bền]]: lên dốc ngắn mỗi tuần một buổi, đi bộ xuống, chạy theo sức
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

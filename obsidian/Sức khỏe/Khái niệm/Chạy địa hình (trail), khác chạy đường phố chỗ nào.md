@@ -71,6 +71,8 @@ Cần chạy được **30 phút liên tục** trên đường bằng trước.
 - **Ăn khi chạy dài** xem [[Gel năng lượng và tinh bột khi chạy, đạp xe dài, ăn bao nhiêu]]
 - **Khớp gối** xem [[Chạy bộ có làm mòn khớp gối không]]
 
+- **Tập lên dốc trước khi chạy địa hình** xem [[Chạy lên dốc, tập dốc cho khỏe chân và chạy bền]]
+
 ## Bài báo
 
 - [[Injuries in South African Trail Runners (Viljoen 2021)]]

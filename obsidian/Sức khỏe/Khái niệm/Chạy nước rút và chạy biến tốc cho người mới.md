@@ -81,6 +81,8 @@ Xem [[Kiểm tra trước khi tập khi có bệnh nền]].
 - [[Khởi động, đau cơ và hồi phục]]
 - [[Đau cẳng chân và gãy xương do quá sức]]
 
+- **Chạy biến tốc trên dốc** xem [[Chạy lên dốc, tập dốc cho khỏe chân và chạy bền]]
+
 ## Bài báo
 
 - [[Sprint Intervals vs Steady Cardio (Li 2026)]]
