@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Người làm nón lá, lồng đèn, khâu tay, ngồi sàn và mắt
 3. Người gói bánh chưng, nấu cỗ thuê, nồi lớn, thức đêm và bỏng
 4. Người quét vôi, trét tường, bụi vôi, mắt và giơ tay cao
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Thợ in lụa, in áo, hơi mực, đứng lâu và cổ tay
+6. Nhân viên photocopy, đóng sách, bụi mực, đứng máy và nóng
+7. Người làm ảo thuật, xiếc, tập tay, ngã và đi diễn xa
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
