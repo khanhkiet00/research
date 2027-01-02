@@ -63,6 +63,8 @@ Cách phun ẩm, thay ủng, lùa heo và lịch tập là **kiến thức chung
 - [[Rửa tay, nước rửa tay khô và khăn lau, rửa sao cho đúng]]
 - [[Sức khỏe cho nông dân và người làm ruộng]]
 
+- **Nuôi bò, vắt sữa** xem [[Nuôi bò, vắt sữa bò, cổ tay, bị bò đá và dậy sớm]]
+
 ## Bài báo
 
 - [[Livestock Farming and Lungs European Paper (Sigsgaard 2020)]]
