@@ -10,16 +10,15 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên curcumin từ nghệ, đau khớp, lá gan và chất tiêu đen
-2. Viên kẽm, ai cần, cảm lạnh và chuyện uống thừa
-3. Biotin và viên mọc tóc, cứng móng, có đáng uống không
-4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên kẽm, ai cần, cảm lạnh và chuyện uống thừa
+2. Biotin và viên mọc tóc, cứng móng, có đáng uống không
+3. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+4. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+5. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+6. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+7. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+8. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1874,3 +1873,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Bản đồ thực phẩm chức năng, loại nào đáng mua, loại nào nên bỏ qua]] (7 bài báo mới)
 - 02/01/2027: [[Uống nhiều viên bổ cùng lúc, tương tác và giờ uống trong ngày]] (8 bài báo mới)
 - 02/01/2027: [[Viên vitamin D, liều nào, khi nào xét nghiệm và dấu hiệu thừa]] (10 bài báo mới)
+- 02/01/2027: [[Viên curcumin từ nghệ, đau khớp, lá gan và chất tiêu đen]] (7 bài báo mới)

@@ -42,6 +42,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Nghệ, gừng, tỏi** liên quan [[Đau khớp gối và thoái hóa khớp]]
 - **Nghệ, gừng, tỏi** cần cẩn thận nếu [[Trào ngược dạ dày]]
 
+- **Riêng về viên curcumin:** xem [[Viên curcumin từ nghệ, đau khớp, lá gan và chất tiêu đen]]
+
 ## Bài báo
 
 - [[Curcumin Umbrella Review (Xu 2025)]]

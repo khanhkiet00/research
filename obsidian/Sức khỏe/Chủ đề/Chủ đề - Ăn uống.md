@@ -560,6 +560,7 @@ tags: [chu-de]
 - [[Bản đồ thực phẩm chức năng, loại nào đáng mua, loại nào nên bỏ qua]]: trang gom mọi loại viên bổ, xếp theo mức đáng tiền
 - [[Uống nhiều viên bổ cùng lúc, tương tác và giờ uống trong ngày]]: cộng nhãn để khỏi trùng chất, tách canxi với sắt
 - [[Viên vitamin D, liều nào, khi nào xét nghiệm và dấu hiệu thừa]]: người khỏe chưa cần, đừng tự uống trên 4.000 IU
+- [[Viên curcumin từ nghệ, đau khớp, lá gan và chất tiêu đen]]: nghệ nấu ăn thì cứ dùng, viên liều cao hiếm khi hại gan
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
