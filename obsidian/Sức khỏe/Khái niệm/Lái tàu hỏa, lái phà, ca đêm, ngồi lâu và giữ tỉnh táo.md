@@ -54,6 +54,8 @@ Bảng việc nên làm là lời khuyên chung dựa trên kiến thức về c
 - Cơ thể: [[Đi bộ và ngồi ít lại]], [[Nhịn tiểu, nhịn đi cầu và thói quen nhà vệ sinh]], [[Tiếng ồn, tai nghe và giữ thính lực]]
 - Tinh thần: [[Trầm cảm, lo âu và vận động]], [[Kiệt sức vì công việc và cách hồi phục]]
 
+- **Tuần đường, sửa đường ray** xem [[Công nhân đường sắt, tuần đường ray, tiếng ồn và làm đêm]]
+
 ## Bài báo
 
 - [[Train Driver Rosters and Sleep (Dorrian 2022)]]

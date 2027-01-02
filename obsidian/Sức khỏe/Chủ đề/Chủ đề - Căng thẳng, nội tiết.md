@@ -569,4 +569,5 @@ tags: [chu-de]
 - [[Công nhân nhà máy gạch men, sứ vệ sinh, bụi, lò nung và bê nặng]]: mài ướt, hút bụi, khẩu trang N95, không mang áo bụi về nhà, chụp phổi định kỳ
 - [[Công nhân kéo sợi, dệt vải, bụi bông, tiếng ồn và ca đêm]]: tức ngực đầu tuần là dấu hiệu bụi bông, khẩu trang N95, nút tai, đo phổi mỗi năm
 - [[Công nhân đóng tàu, hàn trong khoang kín, nóng và leo trèo]]: đo khí trước khi vào khoang, người canh ngoài, hút khói hàn, đổi người khi nóng
+- [[Công nhân đường sắt, tuần đường ray, tiếng ồn và làm đêm]]: luôn có người canh tàu, áo phản quang, thay phiên cầm máy rung, chợp mắt trước ca đêm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
