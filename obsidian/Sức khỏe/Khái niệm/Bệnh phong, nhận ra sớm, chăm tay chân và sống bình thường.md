@@ -72,6 +72,8 @@ Các con số phút, số lần tập, cách đổi dụng cụ, phần ăn uố
 - Nếu phải cắt cụt: [[Cụt chân và chân giả, tập luyện và chăm mỏm cụt]]
 - Vết da khác: [[Chàm, viêm da cơ địa và da khô, sinh hoạt và ăn uống]]
 
+- **Viên bổ:** xem [[Viên bổ khi chữa bệnh phong, sắt, kẽm, vitamin D và vitamin E]]
+
 ## Bài báo
 
 - [[Misdiagnosed Leprosy Cases in Vietnam (Tran 2026)]]
