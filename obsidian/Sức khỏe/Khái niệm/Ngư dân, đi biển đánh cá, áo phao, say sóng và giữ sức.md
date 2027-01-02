@@ -69,6 +69,8 @@ Phần cứu người, thời tiết, chia ca và ăn uống là **kiến thức
 
 - **Nuôi tôm, nuôi cá trên bờ** xem [[Nuôi tôm, nuôi cá, thức đêm canh ao và tay ngâm nước]]
 
+- **Người đan lưới, vá lưới** xem [[Người đan lưới, vá lưới, ngồi sàn, ngón tay và mắt]]
+
 ## Bài báo
 
 - [[How US Fishers Die at Sea (Lucas 2017)]]

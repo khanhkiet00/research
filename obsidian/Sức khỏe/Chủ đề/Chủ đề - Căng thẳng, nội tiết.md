@@ -526,4 +526,5 @@ tags: [chu-de]
 - [[Người điều khiển máy bay không người lái phun thuốc, mắt, cổ và hóa chất]]: mang găng từ lúc mở nắp chai, đứng đầu gió, gió mạnh thì nghỉ
 - [[Người nuôi tằm, ươm tơ, tay ướt, bụi tơ và hơi nóng]]: thông gió bụi tơ, dùng vợt thay tay trong nồi kén, bôi kem cuối ca
 - [[Người làm nước mắm, thùng chượp, khí ngạt và nâng nặng]]: không chui thùng chượp một mình, thấy người ngất thì không nhảy xuống, gọi 114
+- [[Người đan lưới, vá lưới, ngồi sàn, ngón tay và mắt]]: treo lưới ngang ngực, làm 25 phút nghỉ 5 phút, ghim cán to
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
