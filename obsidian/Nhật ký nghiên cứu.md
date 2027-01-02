@@ -14,13 +14,15 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 2. Viên bổ cho người hen và viêm mũi dị ứng, vitamin D, quercetin, men vi sinh
 3. Viên bổ và trí nhớ tuổi già, vitamin B, omega-3 và viên tổng hợp, có ngừa lẫn không
 4. Viên bổ cho người Parkinson, đậu mèo, CoQ10, vitamin B6 và giờ uống đạm
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Viên bổ khi viêm khớp dạng thấp, omega-3, nghệ và vitamin D, có bớt sưng không
+6. Viên bổ khi thiếu cân, bột tăng cân và viên ăn ngon, có an toàn không
+7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
