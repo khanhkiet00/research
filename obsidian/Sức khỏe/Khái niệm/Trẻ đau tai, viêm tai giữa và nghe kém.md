@@ -75,6 +75,8 @@ Bác sĩ có thể khuyên theo dõi, hoặc **đặt ống thông khí**. Thu�
 - [[Trẻ hay ốm vặt khi mới đi nhà trẻ]], [[Mút tay, ngậm núm vú giả và bú bình ban đêm]]
 - [[Trẻ nhỏ xem điện thoại, tivi và chậm nói]], [[Trẻ nuốt pin cúc áo, nam châm và ngộ độc tại nhà]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ hay viêm tai giữa, xylitol, vitamin D, kẽm và men vi sinh]]
+
 ## Bài báo
 
 - [[Ear Infection Treatment Review (El Feghaly 2023)]]
