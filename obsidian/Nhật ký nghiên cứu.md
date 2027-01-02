@@ -13,16 +13,15 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 1. Viên bổ khi móng giòn, móng dễ gãy, biotin, sắt và collagen
 2. Viên bổ khi hay bị sâu răng, vitamin D, men vi sinh và xylitol
 3. Viên bổ khi hay bị lẹo, chắp mắt, omega-3, vitamin A và vệ sinh mi
-4. Viên bổ khi tóc bạc sớm, B12, đồng, sắt và hà thủ ô
-5. Viên bổ khi nhiều gàu, da đầu dầu ngứa, kẽm, men vi sinh và vitamin B
-6. Viên bổ khi có quầng thâm, bọng mắt, sắt, vitamin K và collagen
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Viên bổ khi nhiều gàu, da đầu dầu ngứa, kẽm, men vi sinh và vitamin B
+5. Viên bổ khi có quầng thâm, bọng mắt, sắt, vitamin K và collagen
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
