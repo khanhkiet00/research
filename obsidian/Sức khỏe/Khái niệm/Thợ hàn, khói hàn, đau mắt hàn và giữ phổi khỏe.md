@@ -67,6 +67,8 @@ Phần đồ bảo hộ, xử trí mắt, mốc giờ và tư thế nghỉ là *
 
 - **Thợ rèn** xem [[Thợ rèn, lò nóng, búa nặng và tiếng ồn]]
 
+- **Đóng tàu** xem [[Công nhân đóng tàu, hàn trong khoang kín, nóng và leo trèo]]
+
 ## Bài báo
 
 - [[Welding Fumes and Lung Disease Review (Riccelli 2020)]]

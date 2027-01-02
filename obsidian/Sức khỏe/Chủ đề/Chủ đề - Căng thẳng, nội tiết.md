@@ -568,4 +568,5 @@ tags: [chu-de]
 - [[Thợ phụ hồ, trộn vữa, xách nặng, da tay và nắng]]: xô vơi, xe rùa, rửa vữa ngay, việc nặng làm sớm, uống nước đều
 - [[Công nhân nhà máy gạch men, sứ vệ sinh, bụi, lò nung và bê nặng]]: mài ướt, hút bụi, khẩu trang N95, không mang áo bụi về nhà, chụp phổi định kỳ
 - [[Công nhân kéo sợi, dệt vải, bụi bông, tiếng ồn và ca đêm]]: tức ngực đầu tuần là dấu hiệu bụi bông, khẩu trang N95, nút tai, đo phổi mỗi năm
+- [[Công nhân đóng tàu, hàn trong khoang kín, nóng và leo trèo]]: đo khí trước khi vào khoang, người canh ngoài, hút khói hàn, đổi người khi nóng
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
