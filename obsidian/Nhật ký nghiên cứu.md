@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi đang điều trị bệnh bạch cầu cấp, vitamin D, men vi sinh và thảo dược
-2. Viên bổ khi bị bệnh ty thể, CoQ10, creatine và vitamin B2
-3. Viên bổ khi bị hồng cầu hình liềm, axit folic, omega-3 và glutamin
-4. Viên bổ khi bị u não, omega-3, nhũ hương và vitamin D
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi bị bệnh ty thể, CoQ10, creatine và vitamin B2
+2. Viên bổ khi bị hồng cầu hình liềm, axit folic, omega-3 và glutamin
+3. Viên bổ khi bị u não, omega-3, nhũ hương và vitamin D
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2070,3 +2069,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi có hội chứng Turner hoặc Klinefelter, canxi, vitamin D giữ xương]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị hội chứng Cushing hoặc suy tuyến yên, vitamin D, canxi và cam thảo]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ cho trẻ tăng sản thượng thận bẩm sinh, muối, vitamin D và loại nên tránh]] (8 bài báo mới)
+- 02/01/2027: [[Viên bổ khi đang điều trị bệnh bạch cầu cấp, vitamin D, men vi sinh và thảo dược]] (12 bài báo mới)

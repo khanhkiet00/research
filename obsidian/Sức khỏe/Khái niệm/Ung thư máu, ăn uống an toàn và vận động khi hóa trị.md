@@ -77,6 +77,8 @@ Danh sách món ăn, cách chăm miệng, mức tập và mốc sốt là lời 
 
 - **Viên bổ:** xem [[Viên bổ khi bị đa u tủy hoặc u lympho, vitamin D, trà xanh và vitamin C]]
 
+- **Viên bổ:** xem [[Viên bổ khi đang điều trị bệnh bạch cầu cấp, vitamin D, men vi sinh và thảo dược]]
+
 ## Bài báo
 
 - [[Supervised Exercise During Leukemia Chemo (Alibhai 2012)]]
