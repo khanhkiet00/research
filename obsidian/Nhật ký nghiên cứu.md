@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Pha chế cà phê, đứng quầy, cổ tay, tiếng ồn và uống nhiều cà phê
-2. Trọng tài thể thao, chạy nhiều, bị la mắng và giữ thể lực
-3. Nhà báo, phóng viên, giờ giấc thất thường, tin buồn và ăn uống
-4. Kiến trúc sư, người vẽ thiết kế, chạy hạn, thức trắng và ngồi nhiều
-5. Thủ thư, người làm thư viện, bê sách, bụi giấy và ngồi quầy
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trọng tài thể thao, chạy nhiều, bị la mắng và giữ thể lực
+2. Nhà báo, phóng viên, giờ giấc thất thường, tin buồn và ăn uống
+3. Kiến trúc sư, người vẽ thiết kế, chạy hạn, thức trắng và ngồi nhiều
+4. Thủ thư, người làm thư viện, bê sách, bụi giấy và ngồi quầy
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1696,3 +1695,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Bán hàng online, livestream khuya, giọng, mắt và giấc ngủ]] (10 bài báo mới)
 - 02/01/2027: [[Luật sư, người làm văn phòng luật, giờ dài, căng thẳng và rượu bia]] (7 bài báo mới)
 - 02/01/2027: [[Bưu tá, nhân viên giao thư, đi bộ nhiều, chó cắn và mang túi]] (12 bài báo mới)
+- 02/01/2027: [[Pha chế cà phê, đứng quầy, cổ tay, tiếng ồn và uống nhiều cà phê]] (8 bài báo mới)

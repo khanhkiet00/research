@@ -95,6 +95,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Thợ làm bánh** xem [[Thợ làm bánh, bụi bột mì, lò nóng và dậy sớm]]
 
+- **Pha chế cà phê:** xem [[Pha chế cà phê, đứng quầy, cổ tay, tiếng ồn và uống nhiều cà phê]]
+
 ## Bài báo
 
 - [[Aches in Restaurant Workers (Makki 2026)]]

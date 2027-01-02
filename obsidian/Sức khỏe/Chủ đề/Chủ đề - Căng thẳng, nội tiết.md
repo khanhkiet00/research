@@ -453,4 +453,5 @@ tags: [chu-de]
 - [[Nha sĩ, phụ tá nha khoa, cúi cổ lâu, tay và mắt]]: gần tám trong mười người từng đau cơ xương; chỉnh bệnh nhân vừa tầm, kính lúp hoặc gương, tập khỏe thân mình.
 - [[Bán hàng online, livestream khuya, giọng, mắt và giấc ngủ]]: chốt giờ live cố định, cho giọng nghỉ giữa buổi, tắt đèn lớn ngay khi xong và để tin nhắn tới sáng.
 - [[Luật sư, người làm văn phòng luật, giờ dài, căng thẳng và rượu bia]]: ôm việc và nơi làm dễ dãi với rượu gắn nhất với căng thẳng; đổi nhậu tối thành ăn trưa, chốt giờ ngừng tin nhắn.
+- [[Pha chế cà phê, đứng quầy, cổ tay, tiếng ồn và uống nhiều cà phê]]: giữ cổ tay thẳng, đổi vị trí mỗi giờ, nhấp rồi nhổ khi nếm, bật hút gió lúc xay nhiều.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
