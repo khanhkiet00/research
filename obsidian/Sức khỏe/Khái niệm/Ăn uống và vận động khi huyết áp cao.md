@@ -50,6 +50,8 @@ Ngồi nghỉ 5 phút, tay ngang tim, không uống cà phê và không tập tr
 
 - **Uống ba thuốc vẫn cao, hoặc cao từ trẻ:** xem [[Cường aldosterone, ăn nhạt, kali và vận động]]
 
+- **Viên bổ và thảo dược nên tránh:** xem [[Người cao huyết áp, viên bổ và thảo dược nào nên tránh]]
+
 ## Bài báo
 
 - [[Exercise Training and Blood Pressure (Cornelissen 2013)]]

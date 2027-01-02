@@ -577,6 +577,7 @@ tags: [chu-de]
 - [[Người ăn chay cần uống viên bổ nào, B12, sắt, omega-3 từ tảo]]: B12 là bắt buộc khi thuần chay, sắt phải thử máu trước
 - [[Uống thực phẩm chức năng theo lứa tuổi 20, 30, 40, 50, có cần không]]: uống theo chỗ thiếu, không uống theo tuổi
 - [[Viên dầu cá bị ôi và lẫn kim loại nặng, kiểm nghiệm nói gì]]: cắt viên ra ngửi, hôi khét thì bỏ, thủy ngân ít đáng lo hơn PCB
+- [[Người cao huyết áp, viên bổ và thảo dược nào nên tránh]]: tránh cam thảo, ma hoàng, yohimbine, cam đắng, viên sủi mỗi ngày
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

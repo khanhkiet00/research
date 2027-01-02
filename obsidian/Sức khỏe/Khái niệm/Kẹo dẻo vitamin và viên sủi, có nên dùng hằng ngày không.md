@@ -57,6 +57,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Răng** xem [[Răng miệng và ăn uống]]
 - **Quảng cáo** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Khi huyết áp cao:** xem [[Người cao huyết áp, viên bổ và thảo dược nào nên tránh]]
+
 ## Bài báo
 
 - [[Hidden Sodium in Effervescent Tablets (Kunz 2023)]]
