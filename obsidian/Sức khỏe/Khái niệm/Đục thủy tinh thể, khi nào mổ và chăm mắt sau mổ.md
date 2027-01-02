@@ -91,6 +91,8 @@ Bảng chọn thủy tinh thể, bảng sau mổ và phần trước mổ là l�
 - Che nắng → [[Kính râm, tia UV và giữ mắt khi ra nắng, chọn sao]]
 - Té ngã → [[Thăng bằng và ngừa té ngã]]
 
+- **Có viên nào làm chậm cườm không** xem [[Viên bổ khi đục thủy tinh thể và tăng nhãn áp, lutein, ginkgo, vitamin C]]
+
 ## Bài báo
 
 - [[Advice After Cataract Surgery Differs in Tanzania (Dhalla 2026)]]

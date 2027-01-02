@@ -89,6 +89,8 @@ Cách nhỏ, bảng tập và phần hằng ngày là lời khuyên chung, lời
 - Nín thở khi tập → [[Thở khi nâng tạ, đai lưng và phụ kiện gym]]
 - Nhớ thuốc → [[Uống thuốc đúng giờ, quên liều và cách nhớ]]
 
+- **B3, citicoline, ginkgo khi tăng nhãn áp** xem [[Viên bổ khi đục thủy tinh thể và tăng nhãn áp, lutein, ginkgo, vitamin C]]
+
 ## Bài báo
 
 - [[Caffeine and Eye Pressure (Simanjuntak 2026)]]
