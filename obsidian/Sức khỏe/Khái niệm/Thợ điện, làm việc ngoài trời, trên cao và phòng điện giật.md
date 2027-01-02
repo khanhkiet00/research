@@ -68,6 +68,8 @@ Các bước cắt khóa thử, khoảng cách, cách đặt thang, giờ nghỉ
 
 - **Thợ bảo trì thang máy** xem [[Bảo trì thang máy, làm trong giếng thang, điện và leo cao]]
 
+- **Thợ lắp pin mặt trời** xem [[Thợ lắp pin mặt trời, mái nóng, điện và đi lại trên cao]]
+
 ## Bài báo
 
 - [[Severe Accidents of US Electrical Contractors (Gholizadeh 2021)]]
