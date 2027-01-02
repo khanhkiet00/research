@@ -588,6 +588,7 @@ tags: [chu-de]
 - [[Viên DHA và omega-3 cho trẻ, có giúp học giỏi và tập trung không]]: chưa thấy giúp trẻ khỏe học giỏi hơn, ăn cá 2 bữa mỗi tuần trước.
 - [[Uống than hoạt tính, có đỡ đầy hơi không và vì sao làm thuốc mất tác dụng]]: không phải món thải độc, hút cả thuốc đang uống.
 - [[Viên bổ khi đang hóa trị, xạ trị ung thư, loại nào phải hỏi bác sĩ trước]]: không tự thêm viên nào, nhất là chống oxy hóa liều cao và thảo dược.
+- [[Người uống thuốc mỡ máu hoặc thuốc chống đông, viên bổ nào nên tránh]]: statin tránh men gạo đỏ, chống đông tránh cỏ St. John và ginkgo.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

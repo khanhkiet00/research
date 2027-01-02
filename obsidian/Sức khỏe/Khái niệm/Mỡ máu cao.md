@@ -49,6 +49,8 @@ Mục tiêu của mỗi người khác nhau, tùy tuổi, huyết áp, tiểu đ
 
 - **Cholesterol xấu rất cao, hoặc nhà có người nhồi máu sớm:** xem [[Tăng cholesterol gia đình, ăn uống và vận động từ nhỏ]]
 
+- **Viên bổ nào nên tránh:** xem [[Người uống thuốc mỡ máu hoặc thuốc chống đông, viên bổ nào nên tránh]]
+
 ## Bài báo
 
 - [[Soluble Fiber and Cholesterol (Ghavami 2023)]]

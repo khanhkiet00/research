@@ -72,6 +72,8 @@ Bầm nhiều, chảy máu cam hoặc nướu lặp lại, ăn uống kém trên
 - **Dùng thuốc** xem [[Uống thuốc an toàn]]
 - **Men gan** xem [[Đọc kết quả xét nghiệm máu]]
 
+- **Viên bổ nào nên tránh:** xem [[Người uống thuốc mỡ máu hoặc thuốc chống đông, viên bổ nào nên tránh]]
+
 ## Bài báo
 
 - [[Vitamin K Food and Warfarin (Violi 2016)]]
