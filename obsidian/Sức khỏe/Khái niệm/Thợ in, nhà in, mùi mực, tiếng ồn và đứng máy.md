@@ -54,6 +54,8 @@ Bảng việc nên làm là kiến thức an toàn chung. Các bài chủ yếu 
 - Da tay: [[Chàm, viêm da cơ địa và da khô, sinh hoạt và ăn uống]]
 - Ca đêm: [[Ngủ trưa và làm ca đêm]]
 
+- **In lụa, in áo** xem [[Thợ in lụa, in áo, hơi mực, đứng lâu và cổ tay]]
+
 ## Bài báo
 
 - [[Symptoms in Thai Print Shops (Decharat 2014)]]
