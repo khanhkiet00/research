@@ -62,6 +62,8 @@ Do thiếu men ALDH2, hay gặp ở người châu Á. Chất độc acetaldehyd
 
 - **Rượu bia** khi muốn bỏ hẳn: xem [[Cai rượu an toàn, dấu hiệu nguy hiểm và nếp sống mới]]
 
+- **Nghề hay tiếp khách, áp lực cao:** xem [[Luật sư, người làm văn phòng luật, giờ dài, căng thẳng và rượu bia]]
+
 ## Bài báo
 
 - [[Alcohol and Mortality (Zhao 2023)]]
