@@ -53,6 +53,8 @@ Thường gọi là thấp khi **dưới 90/60**. Có định nghĩa khác: số
 
 [[Chóng mặt và tụt huyết áp khi đứng dậy]] · [[Tim đập nhanh khi đứng dậy (POTS)]] · [[Ăn uống và vận động khi huyết áp cao]] · [[Mất nước và bù nước]] · [[Thiếu máu và thiếu sắt]] · [[Người gầy muốn tăng cân khỏe mạnh]] · [[Mệt mỏi kéo dài]] · [[Hạ đường huyết và run tay khi đói]] · [[Động kinh và hay ngất, ăn uống và vận động]] · [[Thăng bằng và ngừa té ngã]] · [[Lạnh tay chân và tuần hoàn kém]] · [[Muối]]
 
+- **Sắt, B12, sâm và viên bổ khác** xem [[Viên bổ khi huyết áp thấp, hay hoa mắt, sắt, B12 và sâm]]
+
 ## Bài báo
 
 - [[Chronic Low Blood Pressure and Thinking (Duschek 2006)]]
