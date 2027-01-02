@@ -85,6 +85,8 @@ Hỏi bác sĩ trước buổi đầu. Có thuốc xịt cắt cơn thì mang th
 
 - **Giãn phế quản, thở oxy ở nhà** xem [[Oxy tại nhà và giãn phế quản, tập thở, vận động và ăn uống]]
 
+- **Viên NAC có giúp phổi không:** xem [[Viên NAC (N-acetylcysteine), lá phổi, lá gan và lời đồn]]
+
 ## Bài báo
 
 - [[Pulmonary Rehab for COPD Overview (Arnold 2020)]]

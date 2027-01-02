@@ -46,6 +46,8 @@ Thứ có bằng chứng tốt hơn là chống nắng mỗi ngày và thuốc b
 - [[Kem chống nắng]] có ích cho da thâm hơn **Glutathione**
 - Giống [[Kem trộn, corticoid]], tiêm **Glutathione** là một cách làm trắng nhiều rủi ro
 
+- **Viên NAC:** xem [[Viên NAC (N-acetylcysteine), lá phổi, lá gan và lời đồn]]
+
 ## Bài báo
 
 - [[Glutathione for Skin Lightening Critical Review (Aloraini 2026)]]
