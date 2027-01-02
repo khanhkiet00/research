@@ -64,6 +64,8 @@ Nhìn bằng mắt thường **hay đoán sai**, kể cả bác sĩ.
 
 - **Đỏ mắt kèm đau, chói, mờ** xem [[Viêm màng bồ đào, giữ thị lực và sinh hoạt]]
 
+- **Hay bị lẹo, chắp và viên bổ:** xem [[Viên bổ khi hay bị lẹo, chắp mắt, omega-3, vitamin A và vệ sinh mi]]
+
 ## Bài báo
 
 - [[Conjunctivitis Diagnosis and Treatment (Azari 2013)]]

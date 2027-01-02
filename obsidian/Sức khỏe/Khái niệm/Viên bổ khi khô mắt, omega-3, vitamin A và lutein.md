@@ -54,6 +54,8 @@ Các bước ở phần "Làm gì cụ thể" là hướng dẫn chung. Các bà
 - Vitamin A: [[Viên vitamin A, beta-caroten và dầu gan cá, ai không nên uống]]
 - Khô mắt do bệnh tự miễn: [[Hội chứng Sjögren, khô mắt khô miệng, ăn uống và mệt mỏi]]
 
+- **Lẹo, chắp:** xem [[Viên bổ khi hay bị lẹo, chắp mắt, omega-3, vitamin A và vệ sinh mi]]
+
 ## Bài báo
 
 - [[Oral Vitamins for Dry Eye Review (Heidari 2026)]]

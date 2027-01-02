@@ -783,6 +783,7 @@ tags: [chu-de]
 - [[Viên bổ khi hay bị ngứa da không rõ nguyên nhân, omega-3, vitamin D và sắt]]: quá 6 tuần thì tìm nguyên nhân; dưỡng ẩm trước, sắt chỉ khi thiếu
 - [[Viên bổ khi móng giòn, móng dễ gãy, biotin, sắt và collagen]]: đeo găng và dưỡng móng trước; sắt chỉ khi thiếu; biotin chưa chứng minh
 - [[Viên bổ khi hay bị sâu răng, vitamin D, men vi sinh và xylitol]]: kem có fluor và bớt số lần ăn ngọt là chính; xylitol và men vi sinh chỉ là thêm
+- [[Viên bổ khi hay bị lẹo, chắp mắt, omega-3, vitamin A và vệ sinh mi]]: chườm ấm và lau bờ mi là chính; cục mọc lại đúng chỗ cũ thì khám
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
