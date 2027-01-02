@@ -54,6 +54,8 @@ Lịch uống lấy từ một bài tổng hợp; phần còn lại là lời kh
 
 - **Thợ thổi thủy tinh** xem [[Thợ thổi thủy tinh, lò nóng, mắt và phổi]]
 
+- **Luyện thép, cán thép** xem [[Công nhân luyện thép, cán thép, lò nóng, ồn và bỏng]]
+
 ## Bài báo
 
 - [[Brick Kiln Tasks and Body Pain (Sain 2018)]]
