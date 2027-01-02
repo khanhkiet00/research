@@ -62,6 +62,8 @@ Bảng món ăn là lời khuyên chung để hình dung, **không thay được
 
 - **Bệnh khác cũng phải ăn ít đạm tự nhiên:** xem [[Homocystin niệu và cystinosis, ăn uống và sinh hoạt]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị phenylketon niệu, tyrosine, vitamin B12 và omega-3]]
+
 ## Bài báo
 
 - [[Adults With PKU Nutrition and Activity (Kalkan 2026)]]
