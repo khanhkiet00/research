@@ -55,6 +55,8 @@ Phụ nữ từ 65 tuổi, nam từ 70 tuổi, hoặc sớm hơn nếu từng g�
 
 - **Liều viên và dấu hiệu thừa:** xem [[Viên vitamin D, liều nào, khi nào xét nghiệm và dấu hiệu thừa]]
 
+- **Chọn viên canxi:** xem [[Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận]]
+
 ## Bài báo
 
 - [[Calcium Plus Vitamin D and Fractures (Weaver 2015)]]
