@@ -83,6 +83,8 @@ Xương lành thường cần **6–12 tuần**, sức cơ cần **3–12 tháng
 
 - **Men xương cao, xương to hoặc cong** xem [[Bệnh Paget xương, vận động và giữ xương]]
 
+- **Viên bổ khi loãng xương** xem [[Viên bổ khi loãng xương, ngoài canxi và vitamin D còn gì]]
+
 ## Bài báo
 
 - [[UK Osteoporosis Exercise Consensus (Brooke-Wavell 2022)]]

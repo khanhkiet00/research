@@ -57,6 +57,8 @@ Phụ nữ từ 65 tuổi, nam từ 70 tuổi, hoặc sớm hơn nếu từng g�
 
 - **Chọn viên canxi:** xem [[Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận]]
 
+- **Collagen, đậu nành, stronti khi loãng xương** xem [[Viên bổ khi loãng xương, ngoài canxi và vitamin D còn gì]]
+
 ## Bài báo
 
 - [[Calcium Plus Vitamin D and Fractures (Weaver 2015)]]
