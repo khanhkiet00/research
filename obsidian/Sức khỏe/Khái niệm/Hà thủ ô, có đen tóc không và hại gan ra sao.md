@@ -52,6 +52,8 @@ Bạc sớm khá thường gặp: gần 1 phần 4 người trẻ tại một b�
 - **Thuốc nam trôi nổi** xem [[Rượu thuốc, cao động vật và thuốc nam không rõ nguồn gốc]]
 - **Quảng cáo sai** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Tóc bạc sớm:** xem [[Tóc bạc sớm, thiếu chất gì và viên bổ có làm đen lại không]]
+
 ## Bài báo
 
 - [[Genes and He Shou Wu Liver Injury (Yang 2020)]]

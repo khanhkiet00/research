@@ -76,6 +76,8 @@ Tóc dài khoảng 1 cm mỗi tháng, nên **cần 3–6 tháng mới thấy k�
 
 - **Riêng về viên biotin:** xem [[Biotin và viên mọc tóc, cứng móng, có đáng uống không]]
 
+- **Tóc bạc sớm:** xem [[Tóc bạc sớm, thiếu chất gì và viên bổ có làm đen lại không]]
+
 ## Bài báo
 
 - [[Vitamins and Minerals in Hair Loss (Almohanna 2018)]]
