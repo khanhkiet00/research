@@ -77,6 +77,8 @@ Cách vệ sinh, giờ thay băng, lịch nghỉ và các câu nói là lời kh
 
 - **Viên bổ khi hay bị nấm:** xem [[Viên bổ khi hay bị nấm candida, men vi sinh, tỏi và chuyện kiêng đường]]
 
+- **Viên bổ:** xem [[Viên bổ khi hay bị viêm âm đạo do vi khuẩn, men vi sinh và vitamin D]]
+
 ## Bài báo
 
 - [[Feminine Hygiene Habits Reviewed (Lohova-Matisa 2025)]]

@@ -55,6 +55,8 @@ Lời khuyên về đồ lót, răng giả, mốc 3 đợt và dấu hiệu đi 
 - Tỏi: [[Nghệ, gừng, tỏi]]
 - Khô miệng, hôi miệng: [[Viên bổ khi hay hôi miệng, khô miệng, kẽm, men vi sinh và viên bạc hà]]
 
+- **Nếu do vi khuẩn:** xem [[Viên bổ khi hay bị viêm âm đạo do vi khuẩn, men vi sinh và vitamin D]]
+
 ## Bài báo
 
 - [[Probiotics for Vaginal Yeast, Six Trials (Zahedifard 2023)]]
