@@ -91,6 +91,8 @@ Sau cắt polyp: ăn nhẹ 1–2 ngày, không nâng nặng, không uống rư�
 
 - **Sau khi đã mắc bệnh** xem [[Ung thư đại trực tràng, đường ruột sau mổ và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi có polyp đại tràng, canxi, vitamin D, chất xơ và omega-3]]
+
 ## Bài báo
 
 - [[Diet and Colorectal Cancer Umbrella Review (Veettil 2021)]]

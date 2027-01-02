@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ và polyp đại tràng, canxi, vitamin D và chất xơ
-2. Viên bổ cho người ngáy và ngưng thở khi ngủ, vitamin D và omega-3
-3. Viên bổ khi tiền tiểu đường và mỡ bụng, vitamin D, quế và berberin
-4. Viên bổ sau điều trị ung thư vú, vitamin D, omega-3 và đậu nành
-5. Viên bổ khi nghiến răng, đau khớp hàm, magie và vitamin D
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ cho người ngáy và ngưng thở khi ngủ, vitamin D và omega-3
+2. Viên bổ khi tiền tiểu đường và mỡ bụng, vitamin D, quế và berberin
+3. Viên bổ sau điều trị ung thư vú, vitamin D, omega-3 và đậu nành
+4. Viên bổ khi nghiến răng, đau khớp hàm, magie và vitamin D
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2003,3 +2002,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ cho người không ăn cá hoặc dị ứng hải sản, omega-3 từ tảo và i-ốt]] (11 bài báo mới)
 - 02/01/2027: [[Viên bổ khi có nhân tuyến giáp hoặc sau mổ tuyến giáp, canxi, vitamin D và i-ốt]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ sau ghép thận, ghép gan, loại nào phải tránh]] (13 bài báo mới)
+- 02/01/2027: [[Viên bổ khi có polyp đại tràng, canxi, vitamin D, chất xơ và omega-3]] (16 bài báo mới)
