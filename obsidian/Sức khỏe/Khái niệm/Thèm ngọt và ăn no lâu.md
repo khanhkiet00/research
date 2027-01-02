@@ -69,6 +69,8 @@ Chất xơ và đạm làm thấy no hơn, nhưng tác dụng giảm cân chỉ 
 - **Ăn no lâu** nhờ [[Chất xơ]] và [[Nguồn đạm hợp túi tiền]]
 - **Giảm nước ngọt** xem [[Đường ăn kiêng và chất tạo ngọt]]
 
+- **Viên bổ:** xem [[Viên bổ khi hay thèm ngọt, crom, dây thìa canh, saffron và chất xơ]]
+
 ## Bài báo
 
 - [[Six Days of Less or More Sweetness (Bielat 2025)]]
