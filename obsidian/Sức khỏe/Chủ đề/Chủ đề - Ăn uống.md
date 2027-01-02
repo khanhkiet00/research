@@ -750,6 +750,7 @@ tags: [chu-de]
 - [[Viên bổ sau viêm màng não, kẽm, vitamin D và omega-3]]: chưa viên nào giúp não hay tai hồi phục. Đo thính lực sớm, ăn đủ, ngủ đủ.
 - [[Viên bổ cho trẻ dị ứng đạm sữa bò, canxi, vitamin D và men vi sinh]]: đúng sữa đặc trị trước, canxi và vitamin D bù phần thiếu, coi chừng men vi sinh có đạm sữa.
 - [[Viên bổ sau sinh, sắt, DHA, vitamin D và canxi]]: sắt khi thiếu máu, vitamin D cho bé uống trực tiếp, không cần nhau thai khô.
+- [[Viên bổ khi bị tiểu đường thai kỳ hoặc lo tiền sản giật, inositol, canxi và vitamin D]]: canxi có bằng chứng tốt khi ăn ít canxi, inositol còn chưa chắc, men vi sinh nên hỏi trước.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

@@ -54,6 +54,8 @@ Thường nhắm: **đói dưới 5,3 mmol/L; 1 giờ sau ăn dưới 7,8; 2 gi�
 
 [[Ăn uống khi mang thai]] · [[Vận động khi mang thai và sau sinh]] · [[Ăn uống và vận động khi tiểu đường]] · [[Tiền tiểu đường, ăn uống và vận động]] · [[Ăn uống và vận động khi huyết áp cao]] · [[Buồng trứng đa nang, ăn uống và vận động]] · [[Cơm, bún, phở và khoai]] · [[Ăn uống và vận động khi cho con bú]] · [[Chuẩn bị có con và hiếm muộn, ăn uống và vận động]] · [[Phù chân và giữ nước]] · [[Lupus, ăn uống, vận động và che nắng]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị tiểu đường thai kỳ hoặc lo tiền sản giật, inositol, canxi và vitamin D]]
+
 ## Bài báo
 
 - [[Diet and Exercise for Diabetes in Pregnancy (Dingena 2023)]]
