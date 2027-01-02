@@ -765,6 +765,7 @@ tags: [chu-de]
 - [[Viên bổ khi chữa bệnh phong, sắt, kẽm, vitamin D và vitamin E]]: thử men G6PD và đo máu trước, bù đúng chất đang thiếu.
 - [[Viên bổ khi bị bỏng, vitamin C, kẽm và glutamin]]: bỏng nhỏ cần nước mát và đủ đạm, không cần viên.
 - [[Viên bổ cho trẻ bị viêm phổi, kẽm, vitamin D và vitamin C]]: thêm kẽm hay vitamin D lúc đang bệnh không giúp mau khỏi rõ.
+- [[Viên bổ sau cắt amidan, mật ong, kẽm và ăn gì cho đỡ đau]]: giảm đau đúng giờ và uống đủ nước, không cần viên.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

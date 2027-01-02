@@ -79,6 +79,8 @@ Nghĩ tới **trào ngược, chảy mũi sau, không khí khô, khói thuốc, 
 
 - **Viên bổ khi hay tái phát:** xem [[Viên bổ khi hay viêm họng, viêm amidan, men vi sinh miệng và kẽm]]
 
+- **Sau cắt amidan:** xem [[Viên bổ sau cắt amidan, mật ong, kẽm và ăn gì cho đỡ đau]]
+
 ## Bài báo
 
 - [[Sore Throat Consensus in Malaysia (Abdullah 2024)]]
