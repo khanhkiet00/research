@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Nghệ nhân múa rối nước, ngâm nước, vai và giữ ấm
 3. Người làm hoa giấy, hàng mã, keo, phẩm màu và ngồi lâu
 4. Nhân viên rạp chiếu phim, ca tối, tiếng ồn và đứng quầy
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Người đánh giày, sửa giày dạo, cúi lâu và hơi xi, keo
+6. Người trồng lan, cây cảnh, bê chậu, tưới nước và cắt tỉa
+7. Nhân viên trông bảo tàng, đứng lâu, đi chậm và buồn chán
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
