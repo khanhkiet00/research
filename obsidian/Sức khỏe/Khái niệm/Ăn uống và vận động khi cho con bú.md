@@ -79,6 +79,8 @@ Không cho bú được hoặc phải dùng sữa công thức **không có ngh�
 
 - Cho hai bé bú: [[Chăm trẻ sinh đôi, bú, ngủ và sức của cha mẹ]]
 
+- **Viên bổ nào sang sữa, viên nào nên tránh:** xem [[Viên bổ khi cho con bú, loại nào qua sữa và loại nào nên tránh]]
+
 ## Bài báo
 
 - [[Food Restrictions While Breastfeeding (Jeong 2017)]]

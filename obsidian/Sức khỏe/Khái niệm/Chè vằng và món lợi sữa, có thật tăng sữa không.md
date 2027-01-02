@@ -61,6 +61,8 @@ Vú mềm, bé bú cữ dồn buổi tối, hút ra ít **không** có nghĩa l�
 - **Sau sinh** xem [[Vận động khi mang thai và sau sinh]]
 - **Rau ngót** xem [[Rau dền, mồng tơi, rau ngót và canh rau mỗi ngày]]
 
+- **Viên bổ nào sang sữa, viên nào nên tránh:** xem [[Viên bổ khi cho con bú, loại nào qua sữa và loại nào nên tránh]]
+
 ## Bài báo
 
 - [[Herbal Milk Boosters for Preterm Mothers (Cragg 2025)]]
