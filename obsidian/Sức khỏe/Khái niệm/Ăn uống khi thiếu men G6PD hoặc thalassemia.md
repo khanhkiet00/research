@@ -78,6 +78,8 @@ Tập gym, chạy, chơi thể thao **như người bình thường**. Nghỉ kh
 
 - **Bệnh máu di truyền gây cơn đau:** xem [[Hồng cầu hình liềm, uống nước, vận động và ngừa cơn đau]]
 
+- **Viên bổ nào phải tránh** xem [[Viên bổ cho người thiếu men G6PD hoặc thalassemia, loại nào phải tránh]]
+
 ## Bài báo
 
 - [[G6PD Medication Guideline (Gammal 2023)]]

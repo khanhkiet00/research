@@ -51,6 +51,8 @@ Bảng "Nên làm", danh sách người cần tránh và câu về máy đo đư
 
 - **Các viên khác khi từng bị sỏi** xem [[Viên bổ khi từng bị sỏi thận, vitamin C, canxi, magie và citrat]]
 
+- **Người thiếu men G6PD** xem [[Viên bổ cho người thiếu men G6PD hoặc thalassemia, loại nào phải tránh]]
+
 ## Bài báo
 
 - [[Vitamin C Pills on the Market (Decke 2025)]]

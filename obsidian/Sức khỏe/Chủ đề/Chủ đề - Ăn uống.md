@@ -620,6 +620,7 @@ tags: [chu-de]
 - [[Viên bổ khi từng bị sỏi thận, vitamin C, canxi, magie và citrat]]: nước là chính, bỏ vitamin C liều cao, citrat là thuốc kê đơn
 - [[Viên bổ khi loãng xương, ngoài canxi và vitamin D còn gì]]: không viên nào thay thuốc, tránh stronti vì làm sai số đo xương
 - [[Viên bổ khi buồng trứng đa nang, inositol, vitamin D, omega-3]]: chưa viên nào chắc, uống metformin thì hỏi B12
+- [[Viên bổ cho người thiếu men G6PD hoặc thalassemia, loại nào phải tránh]]: G6PD tránh vitamin C liều cao, thalassemia không tự uống sắt
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
