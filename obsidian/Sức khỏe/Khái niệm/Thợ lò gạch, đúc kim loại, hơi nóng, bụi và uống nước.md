@@ -52,6 +52,8 @@ Lịch uống lấy từ một bài tổng hợp; phần còn lại là lời kh
 - [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]] · [[Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe]]
 - [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]] · [[Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà]]
 
+- **Thợ thổi thủy tinh** xem [[Thợ thổi thủy tinh, lò nóng, mắt và phổi]]
+
 ## Bài báo
 
 - [[Brick Kiln Tasks and Body Pain (Sain 2018)]]

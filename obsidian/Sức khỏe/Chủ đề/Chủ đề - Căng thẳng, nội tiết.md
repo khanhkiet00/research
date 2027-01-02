@@ -519,4 +519,5 @@ tags: [chu-de]
 - [[Người trèo dừa, hái trái cây trên cao và ngã cây]]: hái được bằng sào thì đừng trèo, ngã cây thì đừng đỡ ngồi dậy
 - [[Người lau kính nhà cao tầng, đu dây, nắng gió và vai]]: hai dây, hai điểm neo, hai người; bị treo yên thì đưa xuống ngay
 - [[Người nuôi chim yến, nhà yến, bụi phân chim và phổi]]: không quét khô phân chim, đeo khẩu trang lọc bụi, thay đồ trước khi vào nhà
+- [[Thợ thổi thủy tinh, lò nóng, mắt và phổi]]: uống trước khi khát, kính lọc hồng ngoại khi nhìn lò, không mài khô
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
