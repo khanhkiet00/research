@@ -55,6 +55,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Lưỡi trắng, lưỡi đen, cách cạo lưỡi:** xem [[Lưỡi trắng và lưỡi đen có lông, cạo lưỡi, ăn uống và hút thuốc]]
 
+- **Viên uống và nước súc miệng cho hôi miệng:** xem [[Viên bổ khi hay hôi miệng, khô miệng, kẽm, men vi sinh và viên bạc hà]]
+
 ## Bài báo
 
 - [[Halitosis Causes and Care (Khounganian 2023)]]
