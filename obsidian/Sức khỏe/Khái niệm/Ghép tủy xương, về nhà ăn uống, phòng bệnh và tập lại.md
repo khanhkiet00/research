@@ -75,6 +75,8 @@ Danh sách ăn, cách phòng bệnh, mốc tập và các câu nói là lời kh
 - Thuốc corticoid: [[Ăn uống và vận động khi uống corticoid lâu ngày]]
 - Nỗi lo: [[Sợ ung thư tái phát, tái khám và sống sau điều trị]]
 
+- **Viên bổ, men vi sinh:** xem [[Viên bổ sau ghép tủy xương, vitamin D, kẽm và vì sao coi chừng men vi sinh]]
+
 ## Bài báo
 
 - [[Work After a Donor Transplant (Filgueira 2023)]]

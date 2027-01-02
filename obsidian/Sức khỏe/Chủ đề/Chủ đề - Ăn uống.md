@@ -692,6 +692,7 @@ tags: [chu-de]
 - [[Viên bổ khi có ruồi bay trước mắt hoặc sau mổ võng mạc, lutein và omega-3]]: chưa viên nào chắc chắn làm tan ruồi bay, chớp sáng thì khám ngay
 - [[Viên bổ sau ung thư tuyến tiền liệt, selen, vitamin E, lycopene và vitamin D]]: tránh selen và vitamin E liều cao, hỏi vitamin D khi trị nội tiết
 - [[Viên bổ cho trẻ bại não, vitamin D, canxi, omega-3 và chất xơ]]: lo xương và táo bón trước, chưa viên nào chắc giúp con đi được
+- [[Viên bổ sau ghép tủy xương, vitamin D, kẽm và vì sao coi chừng men vi sinh]]: không tự uống men vi sinh, sắt hay lá cây, thử vitamin D
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
