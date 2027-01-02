@@ -56,6 +56,8 @@ Thuộc [[Chủ đề - Ăn uống]] · [[Chủ đề - Vận động]]
 
 - **Thiếu cortisol do tuyến yên:** xem [[Suy tuyến yên, sinh hoạt, ăn uống và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi suy tuyến thượng thận, DHEA, cam thảo và vitamin D]]
+
 ## Bài báo
 
 - [[Adrenal Crisis Prevention (Dineen 2019)]]

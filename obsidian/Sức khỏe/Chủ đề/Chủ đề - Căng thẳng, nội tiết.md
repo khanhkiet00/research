@@ -615,4 +615,5 @@ tags: [chu-de]
 - [[Viên bổ khi có nhân tuyến giáp hoặc sau mổ tuyến giáp, canxi, vitamin D và i-ốt]]: sau mổ uống canxi đúng toa, không tự uống i-ốt
 - [[Viên bổ khi nghiến răng, đau khớp hàm, magie, vitamin D và glucosamine]]: chưa có thử nghiệm magie chữa nghiến răng, vitamin D chỉ bù khi thiếu
 - [[Viên bổ khi đau bàng quang kéo dài, quercetin, L-arginine, PEA và canxi glycerophosphat]]: chưa viên nào chắc, viên vitamin C có thể làm buốt hơn
+- [[Viên bổ khi suy tuyến thượng thận, DHEA, cam thảo và vitamin D]]: Cam thảo và viên "bổ thượng thận" cần tránh, DHEA chỉ thử khi bác sĩ nội tiết đề nghị.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
