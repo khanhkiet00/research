@@ -700,6 +700,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị hội chứng Sjögren, omega-3, vitamin D và viên trị khô]]: thử máu B12, sắt, vitamin D trước khi mua viên trị khô
 - [[Viên bổ khi bị bệnh Wilson hoặc thừa sắt, kẽm, vitamin C và nhãn có đồng]]: tìm chữ copper, iron trên nhãn, kẽm là thuốc không phải viên bổ
 - [[Viên bổ cho người ung thư phổi, omega-3, vitamin D và vì sao tránh beta-caroten]]: không uống beta-caroten nếu từng hút thuốc, tránh St. John’s wort khi uống thuốc đích
+- [[Viên bổ khi bị bệnh thận IgA, omega-3, vitamin D và men vi sinh]]: dầu cá không còn được khuyên thường quy, tránh lôi công đằng và thuốc nam lạ
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

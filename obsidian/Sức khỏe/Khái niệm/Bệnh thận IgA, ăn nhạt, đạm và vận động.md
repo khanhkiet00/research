@@ -59,6 +59,8 @@ Phần món ăn và lịch tập phần lớn là lời khuyên chung. Phần l�
 - [[Viêm họng, amidan và ăn uống]]
 - [[Ăn uống và vận động khi huyết áp cao]]
 
+- **Viên bổ, dầu cá có cần không:** xem [[Viên bổ khi bị bệnh thận IgA, omega-3, vitamin D và men vi sinh]]
+
 ## Bài báo
 
 - [[Gut, Diet and IgA Nephropathy (Dong 2025)]]
