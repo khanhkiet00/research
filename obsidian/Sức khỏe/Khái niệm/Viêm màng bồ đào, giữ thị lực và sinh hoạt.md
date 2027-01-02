@@ -71,6 +71,8 @@ Bảng phân biệt, cách nhỏ thuốc, mức tập và các câu nói là l�
 - Bệnh khớp cột sống: [[Viêm cột sống dính khớp, vận động và ăn uống]]
 - Uống corticoid: [[Ăn uống và vận động khi uống corticoid lâu ngày]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị viêm màng bồ đào, omega-3, vitamin D và nghệ]]
+
 ## Bài báo
 
 - [[Lifestyle and Uveitis Reviewed (Samalia 2026)]]
