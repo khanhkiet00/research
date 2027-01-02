@@ -551,4 +551,5 @@ tags: [chu-de]
 - [[Hướng dẫn viên du lịch, đi nhiều, nói nhiều và ăn uống thất thường]]: dùng loa đeo, ăn trước khách, ba lô nhẹ dưới 10% cân nặng
 - [[Lập trình viên, làm máy tính nhiều giờ, mắt, cổ và ngủ trễ]]: chờ build thì đứng dậy, 10 phút tập cạnh bàn, đừng quá 50 giờ mỗi tuần
 - [[Huấn luyện viên thể hình, dạy nhiều ca, giữ sức và chấn thương]]: chấn thương hay xảy ra ngay lúc dạy; làm mẫu ít và nhẹ, tách buổi tập riêng, ăn đủ giữa các ca.
+- [[Bưu tá, nhân viên giao thư, đi bộ nhiều, chó cắn và mang túi]]: đi bộ là phần tốt; đeo ba lô hai dây, chia chuyến, đứng ngoài cổng nhà có chó, che nắng.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

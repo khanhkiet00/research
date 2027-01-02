@@ -84,6 +84,8 @@ Trẻ nhỏ học lý thuyết rồi cũng quên khi thấy chó. Vì vậy **ng
 
 - **Bị cắn khi làm nghề** xem [[Nhân viên thú y, chăm chó mèo, vết cắn, dị ứng và tinh thần]]
 
+- **Người đưa thư, giao hàng** gặp chó: xem [[Bưu tá, nhân viên giao thư, đi bộ nhiều, chó cắn và mang túi]]
+
 ## Bài báo
 
 - [[Dog Bite Video for Rural Children (Shen 2015)]]
