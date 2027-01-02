@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Người làm hoa giấy, hàng mã, keo, phẩm màu và ngồi lâu
-2. Nhân viên rạp chiếu phim, ca tối, tiếng ồn và đứng quầy
-3. Người đánh giày, sửa giày dạo, cúi lâu và hơi xi, keo
-4. Người trồng lan, cây cảnh, bê chậu, tưới nước và cắt tỉa
-5. Nhân viên trông bảo tàng, đứng lâu, đi chậm và buồn chán
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Nhân viên rạp chiếu phim, ca tối, tiếng ồn và đứng quầy
+2. Người đánh giày, sửa giày dạo, cúi lâu và hơi xi, keo
+3. Người trồng lan, cây cảnh, bê chậu, tưới nước và cắt tỉa
+4. Nhân viên trông bảo tàng, đứng lâu, đi chậm và buồn chán
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1783,3 +1782,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Người chăn vịt chạy đồng, chăn trâu, nắng, nước ruộng và ngủ chòi]] (8 bài báo mới)
 - 02/01/2027: [[Thợ làm đàn, sửa nhạc cụ, bụi gỗ, keo và tai nghe]] (8 bài báo mới)
 - 02/01/2027: [[Nghệ nhân múa rối nước, ngâm nước, vai và giữ ấm]] (6 bài báo mới)
+- 02/01/2027: [[Người làm hoa giấy, hàng mã, keo, phẩm màu và ngồi lâu]] (4 bài báo mới)

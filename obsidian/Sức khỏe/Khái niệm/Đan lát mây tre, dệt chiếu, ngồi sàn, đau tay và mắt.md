@@ -55,6 +55,8 @@ Cách kê, ngâm nan, lịch nghỉ và bài tập tay là lời khuyên chung. 
 - [[Ngồi xổm, ngồi bệt và độ linh hoạt của khớp]] · [[Tê tay và hội chứng ống cổ tay]]
 - [[Kính lão và mắt nhìn gần sau 40 tuổi]] · [[Giẫm đinh, dằm đâm và vết thương sâu, khi nào cần tiêm uốn ván]]
 
+- **Làm hoa giấy, hàng mã** xem [[Người làm hoa giấy, hàng mã, keo, phẩm màu và ngồi lâu]]
+
 ## Bài báo
 
 - [[Weavers Aches Pooled Across Countries (Geto 2025)]]

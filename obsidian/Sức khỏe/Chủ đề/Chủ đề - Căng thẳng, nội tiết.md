@@ -531,4 +531,5 @@ tags: [chu-de]
 - [[Người chăn vịt chạy đồng, chăn trâu, nắng, nước ruộng và ngủ chòi]]: mang ủng, băng kín vết xước, nghe sấm là rời đồng, rửa tay trước khi ăn
 - [[Thợ làm đàn, sửa nhạc cụ, bụi gỗ, keo và tai nghe]]: hút bụi tại chỗ chà, lau ướt, mở cửa khi lên véc ni, nút tai nhạc công
 - [[Nghệ nhân múa rối nước, ngâm nước, vai và giữ ấm]]: đồ lội kín, áo ấm bên trong, thay đồ khô ngay, tập vai hai buổi mỗi tuần
+- [[Người làm hoa giấy, hàng mã, keo, phẩm màu và ngồi lâu]]: mở cửa khi dùng keo, kho giấy xa lửa, đổi khâu để tay được nghỉ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
