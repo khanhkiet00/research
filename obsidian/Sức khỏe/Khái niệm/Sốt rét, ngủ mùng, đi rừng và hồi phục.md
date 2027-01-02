@@ -71,6 +71,8 @@ Cách mặc, treo mùng, lịch ăn và tập là lời khuyên y khoa chung. Ph
 
 - **Sốt sau khi ở bụi cỏ:** xem [[Sốt mò khi đi rừng, làm vườn, nhận ra và phòng]]
 
+- **Kiểm lâm, đi tuần dài ngày:** xem [[Kiểm lâm, đi rừng dài ngày, muỗi vắt và giữ sức]]
+
 ## Bài báo
 
 - [[Malaria Risk in Ninh Thuan (Thang 2008)]]
