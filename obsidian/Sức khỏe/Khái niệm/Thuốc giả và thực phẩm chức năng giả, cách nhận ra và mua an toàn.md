@@ -70,6 +70,8 @@ Các bước mua, cách so hộp và câu nói là lời khuyên chung. Phần l
 - Kháng sinh: [[Thuốc kháng sinh, khi nào cần và uống sao cho đúng]]
 - Thuốc nam: [[Rượu thuốc, cao động vật và thuốc nam không rõ nguồn gốc]]
 
+- **Tem GMP, ISO, USP nói gì:** xem [[Kiểm nghiệm, GMP và tem trên hộp thực phẩm chức năng, tin tới đâu]]
+
 ## Bài báo
 
 - [[Poor Quality Medicines in Poorer Countries (Ozawa 2018)]]

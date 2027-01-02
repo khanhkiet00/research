@@ -80,6 +80,8 @@ Ngưng uống, **giữ lại hộp và hóa đơn**, chụp ảnh quảng cáo. 
 
 - Xem toàn cảnh: [[Bản đồ thực phẩm chức năng, loại nào đáng mua, loại nào nên bỏ qua]]
 
+- **Đọc tem và phiếu kiểm nghiệm:** xem [[Kiểm nghiệm, GMP và tem trên hộp thực phẩm chức năng, tin tới đâu]]
+
 ## Bài báo
 
 - [[Hidden Drugs in Supplements, FDA Warnings (Tucker 2018)]]
