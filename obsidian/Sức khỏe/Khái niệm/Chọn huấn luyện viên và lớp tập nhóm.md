@@ -83,6 +83,8 @@ Thuộc [[Chủ đề - Vận động]]
 - [[Lịch tập gym 12 tuần]]
 - [[Tập gym cho người mới]]
 
+- **Phía người dạy** giữ sức ra sao: xem [[Huấn luyện viên thể hình, dạy nhiều ca, giữ sức và chấn thương]]
+
 ## Bài báo
 
 - [[Supervised or Alone in Older Adults (Gomez-Redondo 2024)]]
