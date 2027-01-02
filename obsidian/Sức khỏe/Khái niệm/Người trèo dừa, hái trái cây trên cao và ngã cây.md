@@ -57,6 +57,8 @@ Bảng việc nên làm là lời khuyên an toàn chung. Các bài chủ yếu 
 
 - **Trèo thốt nốt, nấu đường** xem [[Người nấu mật mía, đường thốt nốt, bếp nóng và trèo cây]]
 
+- **Lột dừa, làm xơ dừa** xem [[Người lột dừa, làm xơ dừa, dao sắc, bụi và cúi lâu]]
+
 ## Bài báo
 
 - [[Head Injuries From Tree Falls in Ziguinchor (Cisse 2025)]]
