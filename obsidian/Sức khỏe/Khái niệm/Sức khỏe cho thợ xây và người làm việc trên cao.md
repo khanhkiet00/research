@@ -87,6 +87,8 @@ Khám sức khỏe nghề nghiệp, đo thính lực, chụp phổi nếu tiếp
 
 - **Phụ hồ** xem [[Thợ phụ hồ, trộn vữa, xách nặng, da tay và nắng]]
 
+- **Thợ giàn giáo, cốt pha** xem [[Thợ giàn giáo, cốt pha, leo cao, vác ống và dây an toàn]]
+
 ## Bài báo
 
 - [[Exercise for Manual Workers (Bullo 2024)]]
