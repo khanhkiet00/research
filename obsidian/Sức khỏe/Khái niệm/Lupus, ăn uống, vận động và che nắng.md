@@ -81,6 +81,8 @@ Tập có thể **giúp bớt mệt một chút**, chưa thấy làm bệnh nặ
 
 - **Yếu đùi, vai hai bên tăng dần** xem [[Viêm đa cơ và viêm da cơ, yếu cơ, nuốt và tập lại]]
 
+- **Viên bổ khi lupus, đa xơ cứng:** xem [[Viên bổ khi lupus hoặc đa xơ cứng, vitamin D, omega-3 và viên tăng đề kháng]]
+
 ## Bài báo
 
 - [[British Lupus Guideline (Md Yusof 2026)]]

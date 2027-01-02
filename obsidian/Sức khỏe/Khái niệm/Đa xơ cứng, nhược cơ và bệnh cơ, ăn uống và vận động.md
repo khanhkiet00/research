@@ -89,6 +89,8 @@ Hỏi bác sĩ về vắc xin cúm và phế cầu, và loại vắc xin sống 
 
 - **Mệt khi gắng sức do bệnh ty thể:** xem [[Bệnh ty thể, ăn uống, nghỉ ngơi và tập vừa sức]]
 
+- **Viên bổ khi lupus, đa xơ cứng:** xem [[Viên bổ khi lupus hoặc đa xơ cứng, vitamin D, omega-3 và viên tăng đề kháng]]
+
 ## Bài báo
 
 - [[Exercise Safety in Multiple Sclerosis (Learmonth 2023)]]

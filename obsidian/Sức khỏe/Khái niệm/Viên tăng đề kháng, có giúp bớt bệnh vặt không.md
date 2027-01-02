@@ -59,6 +59,8 @@ Thường là **không**. Trẻ mới đi nhà trẻ có thể cảm **6 tới 1
 - **Truyền vitamin** xem [[Truyền vitamin và truyền nước biển cho khỏe, có nên không]]
 - **Quảng cáo** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Viên bổ khi lupus, đa xơ cứng:** xem [[Viên bổ khi lupus hoặc đa xơ cứng, vitamin D, omega-3 và viên tăng đề kháng]]
+
 ## Bài báo
 
 - [[Vitamins and Respiratory Infections (Abioye 2021)]]

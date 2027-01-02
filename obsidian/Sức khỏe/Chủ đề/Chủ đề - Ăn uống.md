@@ -609,6 +609,7 @@ tags: [chu-de]
 - [[Viên bổ khi mệt mỏi kéo dài, sắt, B12, CoQ10 và viên tăng lực]]: tìm nguyên nhân trước, sắt và B12 chỉ giúp khi thiếu.
 - [[Viên bổ khi suy tim và rung nhĩ, CoQ10, magie, omega-3, ai nên tránh]]: CoQ10 có tín hiệu tốt, omega-3 liều cao dễ gây rung nhĩ, tránh cam thảo.
 - [[Viên bổ khi viêm gan B hoặc xơ gan, kẽm, đạm và những loại phải tránh]]: bớt viên lạ, không kiêng đạm, thêm bữa nhẹ buổi tối khi xơ gan.
+- [[Viên bổ khi lupus hoặc đa xơ cứng, vitamin D, omega-3 và viên tăng đề kháng]]: tránh viên kích miễn dịch, vitamin D chỉ bù khi thiếu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
