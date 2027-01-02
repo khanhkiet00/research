@@ -59,6 +59,8 @@ Chọn bài mình thích, có thầy hoặc bạn chơi chung, để đàn ở c
 
 - **Tay tự co khi viết hoặc chơi đàn:** xem [[Co cứng tay khi viết, cách cầm bút, nghỉ tay và tập lại]]
 
+- **Chơi đàn nhiều giờ mỗi ngày** xem [[Nhạc công, đau tay vai, giữ tai và lịch tập đàn]]
+
 ## Bài báo
 
 - [[Piano Versus Music Listening (Lister 2023)]]

@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nhạc công, đau tay vai, giữ tai và lịch tập đàn
-2. Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ
-3. Tài xế xe tải đường dài, ngủ, ăn và vận động trên đường
-4. Người giúp việc nhà, giờ nghỉ, tay, lưng và tinh thần
-5. Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ
+2. Tài xế xe tải đường dài, ngủ, ăn và vận động trên đường
+3. Người giúp việc nhà, giờ nghỉ, tay, lưng và tinh thần
+4. Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1677,3 +1676,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng]] (11 bài báo mới)
 - 02/01/2027: [[Tiệm giặt ủi, hơi nóng, hóa chất và đứng lâu]] (9 bài báo mới)
 - 02/01/2027: [[Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ]] (12 bài báo mới)
+- 02/01/2027: [[Nhạc công, đau tay vai, giữ tai và lịch tập đàn]] (12 bài báo mới)

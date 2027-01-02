@@ -53,6 +53,8 @@ Người chơi nhạc cụ ít sa sút trí tuệ hơn, nhưng họ cũng thư�
 
 - Cho con học nhạc, vẽ: [[Trẻ học nhạc, vẽ và chơi nghệ thuật, lợi gì cho con]]
 
+- **Đau tay, ù tai khi chơi nhạc** xem [[Nhạc công, đau tay vai, giữ tai và lịch tập đàn]]
+
 ## Bài báo
 
 - [[Music Habits, Mood and Thinking (Liu 2026)]]

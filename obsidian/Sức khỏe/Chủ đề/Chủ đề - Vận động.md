@@ -546,4 +546,5 @@ tags: [chu-de]
 - [[Chạy lên dốc, tập dốc cho khỏe chân và chạy bền]]: lên dốc ngắn mỗi tuần một buổi, đi bộ xuống, chạy theo sức
 - [[Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng]]: đổi chỗ để hàng trước, trên 25 kg thì hai người hoặc dùng máy
 - [[Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ]]: tập sức bền và sức mạnh, ngủ bù, tắm ngay sau khi dính khói
+- [[Nhạc công, đau tay vai, giữ tai và lịch tập đàn]]: tăng giờ tập từ từ, 25–30 phút nghỉ 5 phút, đeo nút tai
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
