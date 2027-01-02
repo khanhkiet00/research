@@ -98,6 +98,8 @@ Các mốc giờ là hướng dẫn chuyên gia. Bằng chứng về số giờ 
 
 - **Người nằm một chỗ** xem [[Chăm người nằm một chỗ, ngừa loét do tì đè và cho ăn an toàn]]
 
+- **Thuê người chăm, chia giờ nghỉ** xem [[Người giúp việc nhà, giờ nghỉ, tay, lưng và tinh thần]]
+
 ## Bài báo
 
 - [[Care of the Bedridden Patient (Lee 2025)]]

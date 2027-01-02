@@ -66,6 +66,8 @@ Phần cấp cứu, tư thế, lịch tập và cách pha là **kiến thức ch
 - [[Làm việc quỳ gối, thợ lát gạch, đau gối, miếng lót và cách tập]]
 - [[Sức khỏe cho người làm bếp, bán hàng và phục vụ]]
 
+- **Giúp việc tại nhà, ở chung với chủ** xem [[Người giúp việc nhà, giờ nghỉ, tay, lưng và tinh thần]]
+
 ## Bài báo
 
 - [[Hotel Housekeepers and Work Pain Pooled (Sanchez-Gonzalez 2026)]]
