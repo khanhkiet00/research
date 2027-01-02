@@ -71,6 +71,8 @@ Bảng chỗ ngồi, nhịp nghỉ và cách giữ kim là lời khuyên chung. 
 
 - **Chằm nón, làm lồng đèn** xem [[Người làm nón lá, lồng đèn, khâu tay, ngồi sàn và mắt]]
 
+- **Thợ thêu** xem [[Thợ thêu tay, thêu máy, mắt, cổ và ngồi lâu]]
+
 ## Bài báo
 
 - [[Pain in Garment Workers Worldwide (Gebrye 2025)]]

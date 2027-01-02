@@ -547,4 +547,5 @@ tags: [chu-de]
 - [[Người xay xát lúa gạo, bụi trấu, tiếng ồn và máy cuốn]]: áo gọn, lưới che dây cu-roa, tắt máy mới gỡ kẹt, nút tai và khẩu trang lọc bụi
 - [[Người rang cà phê, khói rang, hơi nóng và vác bao]]: kho thông gió và máy báo CO, không ngủ trong kho, che máy xay
 - [[Người làm dưa muối, cà muối thuê, tay ướt, mặn và cúi lâu]]: găng có lót, nghỉ tay khô mỗi giờ, không chui vào bồn chưa thông gió
+- [[Thợ thêu tay, thêu máy, mắt, cổ và ngồi lâu]]: làm 25 nghỉ 5, khung có giá ngang ngực, đèn rọi bên, kính nhìn gần
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
