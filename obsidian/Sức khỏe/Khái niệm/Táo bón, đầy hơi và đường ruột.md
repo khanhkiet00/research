@@ -45,6 +45,8 @@ Hỏi bác sĩ về tầm soát ung thư đại tràng từ 45–50 tuổi.
 
 - **Chướng, ói, không xì hơi được sau khi từng mổ bụng:** xem [[Dính ruột sau mổ, ăn uống và đi lại]]
 
+- **Uống than hoạt tính:** xem [[Uống than hoạt tính, có đỡ đầy hơi không và vì sao làm thuốc mất tác dụng]]
+
 ## Bài báo
 
 - [[Dietetic Guideline for Constipation (Dimidi 2025)]]

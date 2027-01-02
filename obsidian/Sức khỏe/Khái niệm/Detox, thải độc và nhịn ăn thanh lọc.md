@@ -61,6 +61,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Người tuyệt đối không nên nhịn ăn:** xem [[Porphyria, ăn uống, nắng và sinh hoạt]]
 
+- **Uống than hoạt tính:** xem [[Uống than hoạt tính, có đỡ đầy hơi không và vì sao làm thuốc mất tác dụng]]
+
 ## Bài báo
 
 - [[Detox Teas for Weight Loss (Noor 2026)]]
