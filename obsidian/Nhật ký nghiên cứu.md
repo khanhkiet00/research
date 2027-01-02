@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Nhà báo, phóng viên, giờ giấc thất thường, tin buồn và ăn uống
 3. Kiến trúc sư, người vẽ thiết kế, chạy hạn, thức trắng và ngồi nhiều
 4. Thủ thư, người làm thư viện, bê sách, bụi giấy và ngồi quầy
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Phiên dịch, biên dịch, nói nhiều, tập trung cao và mệt đầu óc
+6. Người tổ chức sự kiện, đứng lâu, khuân đồ và ngủ thiếu
+7. Nhân viên công tác xã hội, nghe chuyện buồn và giữ sức
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
