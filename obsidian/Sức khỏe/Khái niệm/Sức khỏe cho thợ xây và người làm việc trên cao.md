@@ -79,6 +79,8 @@ Khám sức khỏe nghề nghiệp, đo thính lực, chụp phổi nếu tiếp
 
 - **Việc phải quỳ nhiều** xem [[Làm việc quỳ gối, thợ lát gạch, đau gối, miếng lót và cách tập]]
 
+- **Thợ điện, điện giật trên cao** xem [[Thợ điện, làm việc ngoài trời, trên cao và phòng điện giật]]
+
 ## Bài báo
 
 - [[Exercise for Manual Workers (Bullo 2024)]]
