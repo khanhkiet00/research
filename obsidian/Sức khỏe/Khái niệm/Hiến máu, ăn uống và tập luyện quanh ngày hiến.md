@@ -69,6 +69,8 @@ Một lần hiến có thể làm **dự trữ sắt giảm tới một nửa**.
 
 - **Ferritin cao, thừa sắt:** xem [[Thừa sắt di truyền, ăn uống và sinh hoạt]]
 
+- **Viên bổ quanh ngày hiến:** xem [[Viên bổ quanh ngày hiến máu, sắt, vitamin C và B12]]
+
 ## Bài báo
 
 - [[Blood Donation and Exercise Review (Johnson 2019)]]
