@@ -79,6 +79,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Ung thư máu, bạch cầu thấp** xem [[Ung thư máu, ăn uống an toàn và vận động khi hóa trị]]
 
+- **Viên bổ nào phải hỏi trước:** xem [[Viên bổ khi đang hóa trị, xạ trị ung thư, loại nào phải hỏi bác sĩ trước]]
+
 ## Bài báo
 
 - [[Nutrition Support in Cancer (Caccialanza 2022)]]

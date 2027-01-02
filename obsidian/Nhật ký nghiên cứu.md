@@ -10,15 +10,14 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi đang hóa trị, xạ trị ung thư, loại nào phải hỏi bác sĩ trước
-2. Nước điện giải, viên điện giải và gói bù muối, khi nào cần
-3. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-4. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-5. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-6. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-7. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-8. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Nước điện giải, viên điện giải và gói bù muối, khi nào cần
+2. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+3. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+4. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+5. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+6. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+7. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1903,3 +1902,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên i-ốt và viên tảo bẹ (kelp), vì sao dễ làm rối tuyến giáp]] (8 bài báo mới)
 - 02/01/2027: [[Viên DHA và omega-3 cho trẻ, có giúp học giỏi và tập trung không]] (6 bài báo mới)
 - 02/01/2027: [[Uống than hoạt tính, có đỡ đầy hơi không và vì sao làm thuốc mất tác dụng]] (4 bài báo mới)
+- 02/01/2027: [[Viên bổ khi đang hóa trị, xạ trị ung thư, loại nào phải hỏi bác sĩ trước]] (8 bài báo mới)
