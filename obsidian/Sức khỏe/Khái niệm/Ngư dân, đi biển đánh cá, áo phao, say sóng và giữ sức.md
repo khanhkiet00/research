@@ -67,6 +67,8 @@ Phần cứu người, thời tiết, chia ca và ăn uống là **kiến thức
 
 - **Lặn bắt hải sản:** xem [[Thợ lặn, lặn bắt hải sản, tai, khớp và lên mặt nước chậm]]
 
+- **Nuôi tôm, nuôi cá trên bờ** xem [[Nuôi tôm, nuôi cá, thức đêm canh ao và tay ngâm nước]]
+
 ## Bài báo
 
 - [[How US Fishers Die at Sea (Lucas 2017)]]
