@@ -46,6 +46,8 @@ Khoảng 150–300 phút vận động mức vừa, hoặc 75–150 phút mức 
 - **Đạp xe, bơi lội và nhảy dây** hợp với [[Đau khớp gối và thoái hóa khớp]], trừ nhảy dây
 - **Đạp xe, bơi lội và nhảy dây** thay được cho [[Chạy bộ cho người mới]]
 
+- **Viên bổ khi bơi, trời nóng:** xem [[Viên bổ cho người bơi lội và chơi thể thao trời nóng ẩm]]
+
 ## Bài báo
 
 - [[Health Benefits of Different Sports (Oja 2024)]]

@@ -564,4 +564,5 @@ tags: [chu-de]
 - [[Nước điện giải, viên điện giải và gói bù muối, khi nào cần]]: tập dưới 1 giờ thì nước lọc là đủ.
 - [[Viên bổ cho người chạy bộ đường dài, sắt, vitamin D và nitrat]]: thử ferritin trước, bù sắt khi thiếu mới giúp chạy khỏe
 - [[Viên bổ khi viêm gân, collagen, vitamin C và nghệ]]: tập tải dần mới chữa gân, collagen chỉ giúp thêm chút
+- [[Viên bổ cho người bơi lội và chơi thể thao trời nóng ẩm]]: nước và bữa ăn là đủ, tránh nắng gắt quan trọng hơn viên
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
