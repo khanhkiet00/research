@@ -65,6 +65,8 @@ Lịch tập, mức tăng và bài tập là **kiến thức chung**. Phần l�
 - [[Tiếng ồn, tai nghe và giữ thính lực]]
 - [[Tê tay và hội chứng ống cổ tay]]
 
+- **Thợ làm đàn, sửa nhạc cụ** xem [[Thợ làm đàn, sửa nhạc cụ, bụi gỗ, keo và tai nghe]]
+
 ## Bài báo
 
 - [[Aches in Professional Musicians Review (Rotter 2019)]]
