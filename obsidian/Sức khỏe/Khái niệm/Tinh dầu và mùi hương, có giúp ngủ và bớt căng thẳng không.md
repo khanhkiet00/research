@@ -62,6 +62,8 @@ Nến và nhang là **đốt**, nên sinh ra khói và bụi mịn. Muốn có m
 - **Tinh dầu ở spa** xem [[Gội đầu dưỡng sinh, spa và thư giãn an toàn]]
 - **Người bị hen** xem [[Hen suyễn và vận động]]
 
+- **Làm nến, xà phòng thủ công** xem [[Người làm nến, xà phòng thủ công, sáp nóng, kiềm và hương liệu]]
+
 ## Bài báo
 
 - [[Lavender and Adult Sleep (Shen 2026)]]

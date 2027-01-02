@@ -551,4 +551,5 @@ tags: [chu-de]
 - [[Dân phòng, tuần tra đêm, ngủ thiếu và đi bộ nhiều]]: đi hai người, áo phản quang, ngược chiều xe, chia tốp 2 tới 3 giờ, ngủ bù
 - [[Công nhân lắp ráp điện tử, soi kính, ngồi chuyền và ca xoay]]: kéo mâm lại gần, kê kính lên tầm mắt, nghỉ mắt 20 phút một lần, đổi trạm
 - [[Người làm chổi đót, bụi bông đót, ngồi sàn và buộc tay]]: đập bông ngoài trời, khẩu trang N95, bàn kẹp giữ cán, ghế thấp có tựa
+- [[Người làm nến, xà phòng thủ công, sáp nóng, kiềm và hương liệu]]: rắc xút vào nước, kính kín, sáp đun cách thủy, bỏng hóa chất thì xối nước 20 phút
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
