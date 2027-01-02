@@ -48,6 +48,8 @@ Phần "Làm gì" và bài tập là lời khuyên chung. Các bài chủ yếu 
 - Hen: [[Hen suyễn và vận động]]
 - Chì: [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]
 
+- **Sơn tĩnh điện** xem [[Công nhân sơn tĩnh điện, bụi sơn, lò sấy và mặc đồ kín]]
+
 ## Bài báo
 
 - [[Breathing in Paint Workers Review (Sekhar 2024)]]
