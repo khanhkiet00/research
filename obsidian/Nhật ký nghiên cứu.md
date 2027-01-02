@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Công nhân trạm biến áp, điện cao thế, trực đêm và nắng
 2. Người làm đồ chơi, lắp ráp nhựa, sơn nhỏ và ngồi lâu
 3. Người lái ca nô, xuồng du lịch, sóng dằn, nắng và áo phao
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Công nhân nhà máy mỹ phẩm, nước hoa, mùi hương và da tay
+5. Thợ làm răng giả, labo nha khoa, bụi, hóa chất và ngồi cúi
+6. Thợ đốt than củi, hầm than, khói, nóng và khí CO
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
