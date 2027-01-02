@@ -57,6 +57,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Trẻ bị suy giáp từ lúc sinh** xem [[Suy giáp bẩm sinh ở trẻ, uống thuốc, ăn uống và lớn lên]]
 
+- **Cách thuốc bao nhiêu giờ:** xem [[Uống viên bổ khi đang dùng kháng sinh, thuốc tuyến giáp và thuốc dạ dày, cách bao lâu]]
+
 ## Bài báo
 
 - [[Nutrition and Thyroid Myths and Facts (Ruggeri 2026)]]

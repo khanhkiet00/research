@@ -581,6 +581,7 @@ tags: [chu-de]
 - [[Người tiểu đường uống viên bổ, loại nào giúp, loại nào coi chừng hạ đường huyết]]: uống metformin lâu thì thử B12, đừng tự thêm thảo dược hạ đường
 - [[Đang uống thuốc tránh thai, viên bổ nào cần và viên nào làm thuốc kém tác dụng]]: ăn đủ thì không cần viên bổ riêng, tránh cỏ St. John.
 - [[Viên vitamin A, beta-caroten và dầu gan cá, ai không nên uống]]: người hút thuốc, mang thai, bệnh gan nên tránh.
+- [[Uống viên bổ khi đang dùng kháng sinh, thuốc tuyến giáp và thuốc dạ dày, cách bao lâu]]: tách canxi, sắt, kẽm, magie khỏi thuốc vài giờ.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

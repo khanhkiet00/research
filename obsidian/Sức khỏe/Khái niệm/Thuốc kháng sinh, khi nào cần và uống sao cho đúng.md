@@ -70,6 +70,8 @@ Bảng cần hay không và cách uống là kiến thức, lời khuyên chung,
 - Đau họng → [[Viêm họng, amidan và ăn uống]]
 - Nhớ giờ uống → [[Uống thuốc đúng giờ, quên liều và cách nhớ]]
 
+- **Cách thuốc bao nhiêu giờ:** xem [[Uống viên bổ khi đang dùng kháng sinh, thuốc tuyến giáp và thuốc dạ dày, cách bao lâu]]
+
 ## Bài báo
 
 - [[Shorter Antibiotic Courses, Canada (Ivankovic 2024)]]
