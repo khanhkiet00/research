@@ -12,5 +12,6 @@ tags: [chu-de]
 - [[Thợ sơn mài, khảm trai, dị ứng sơn ta và bụi vỏ]]: sơn ta còn ướt dễ gây dị ứng, găng nitrile, rửa ngay, mài ướt
 - [[Công nhân làm sợi thủy tinh, tấm cách nhiệt, ngứa da và bụi]]: ngứa do sợi châm thì xả nước mát, đừng gãi; mẩn dai dẳng thì nghĩ tới dị ứng keo
 - [[Viên bổ khi da khô, chàm, vitamin D, men vi sinh và dầu hoa anh thảo]]: kem dưỡng ẩm là chính, dầu hoa anh thảo không hơn giả dược
+- [[Viên bổ khi nổi mề đay kéo dài, vitamin D, quercetin và men vi sinh]]: vitamin D đáng thử khi thiếu, không thay thuốc
 - [[Dưỡng ẩm]]: Kem dưỡng bổ sung nước và chất béo cho lớp sừng. Chỉ một quy trình nền đơn giản cũng đã giúp da khá hơn trong nhiều thử nghiệm.
 - [[Loại da]]: “Da dầu”, “da khô”, “da nhạy cảm” phần lớn là tự cảm nhận, và chỉ khớp yếu tới vừa với số đo bằng máy. Nên dựa vào phản ứng thật của da hơn là nhãn.

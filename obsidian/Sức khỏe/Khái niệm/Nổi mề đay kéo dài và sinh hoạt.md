@@ -58,6 +58,8 @@ Rất khác nhau. Ước tính khoảng **1 trên 6 người hết sau 1 năm, g
 
 - **Sưng mà không ngứa, không nổi mẩn, thuốc dị ứng không đỡ:** xem [[Phù mạch di truyền, sinh hoạt, ăn uống và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi nổi mề đay kéo dài, vitamin D, quercetin và men vi sinh]]
+
 ## Bài báo
 
 - [[Urticaria Practical Guide (Ben-Shoshan 2024)]]
