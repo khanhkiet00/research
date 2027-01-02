@@ -86,6 +86,7 @@ tags: [chu-de]
 - [[Viên bổ khi mất ngủ, ngoài melatonin còn gì, magie, valerian, lạc tiên]]: lợi nhỏ nếu có, trộn nhiều loại không hơn viên giả
 - [[Viên bổ khi chân không yên và chuột rút đêm, sắt và magie]]: chân bứt rứt thì thử ferritin, chuột rút thì giãn bắp chân
 - [[Viên bổ cho người làm ca đêm, vitamin D, melatonin và caffeine]]: melatonin khi về nhà, caffeine đầu ca
+- [[Viên bổ cho người ngáy và ngưng thở khi ngủ, vitamin D, omega-3 và melatonin]]: không viên nào hết ngáy, bỏ rượu buổi tối có bằng chứng rõ hơn
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.

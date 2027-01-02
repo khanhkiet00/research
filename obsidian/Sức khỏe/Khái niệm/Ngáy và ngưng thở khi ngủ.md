@@ -65,6 +65,8 @@ CPAP cần làm quen vài tuần. Chỉnh mặt nạ cho vừa quan trọng hơn
 
 - **Người lái tàu, lái phà** xem [[Lái tàu hỏa, lái phà, ca đêm, ngồi lâu và giữ tỉnh táo]]
 
+- **Viên bổ:** xem [[Viên bổ cho người ngáy và ngưng thở khi ngủ, vitamin D, omega-3 và melatonin]]
+
 ## Bài báo
 
 - [[Sleep Apnea Treatments Umbrella Review (Figard 2025)]]
