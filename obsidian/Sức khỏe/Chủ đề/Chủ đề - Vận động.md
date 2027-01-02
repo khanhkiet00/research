@@ -554,4 +554,5 @@ tags: [chu-de]
 - [[Bưu tá, nhân viên giao thư, đi bộ nhiều, chó cắn và mang túi]]: đi bộ là phần tốt; đeo ba lô hai dây, chia chuyến, đứng ngoài cổng nhà có chó, che nắng.
 - [[Trọng tài thể thao, chạy nhiều, bị la mắng và giữ thể lực]]: một trận chạy 9 tới 12 km; tập biến tốc, đùi sau, khởi động đủ bài; đau ngực thì dừng ngay.
 - [[Người tổ chức sự kiện, đứng lâu, khuân đồ và ngủ thiếu]]: hai kíp dựng và diễn, ngồi 10 phút mỗi 1 tới 2 giờ, nút tai gần loa, không lái xe sau đêm trắng.
+- [[Cứu hộ hồ bơi, nắng, tỉnh táo và thể lực bơi]]: đổi vị trí mỗi 20 tới 30 phút, che nắng kỹ, tập bơi kéo rồi ép tim khi đang mệt.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

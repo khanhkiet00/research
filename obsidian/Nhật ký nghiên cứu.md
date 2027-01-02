@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Cứu hộ hồ bơi, nắng, tỉnh táo và thể lực bơi
-2. Thợ kim hoàn, làm việc tỉ mỉ, mắt, cổ và hóa chất
-3. Môi giới, nhân viên bảo hiểm, gặp khách nhiều, ăn ngoài và áp lực doanh số
-4. Diêm dân, người làm muối, nắng gắt, da tay và mắt
-5. Trồng nấm, trồng rau nhà lưới, hơi ẩm, bụi bào tử và cúi lâu
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thợ kim hoàn, làm việc tỉ mỉ, mắt, cổ và hóa chất
+2. Môi giới, nhân viên bảo hiểm, gặp khách nhiều, ăn ngoài và áp lực doanh số
+3. Diêm dân, người làm muối, nắng gắt, da tay và mắt
+4. Trồng nấm, trồng rau nhà lưới, hơi ẩm, bụi bào tử và cúi lâu
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1705,3 +1704,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Người tổ chức sự kiện, đứng lâu, khuân đồ và ngủ thiếu]] (8 bài báo mới)
 - 02/01/2027: [[Nhân viên công tác xã hội, nghe chuyện buồn và giữ sức]] (9 bài báo mới)
 - 02/01/2027: [[Ca sĩ, diễn viên, người mẫu, giọng, cân nặng và giờ diễn khuya]] (11 bài báo mới)
+- 02/01/2027: [[Cứu hộ hồ bơi, nắng, tỉnh táo và thể lực bơi]] (10 bài báo mới)

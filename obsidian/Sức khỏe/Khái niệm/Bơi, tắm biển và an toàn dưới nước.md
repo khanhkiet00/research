@@ -93,6 +93,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Bị sứa đốt:** xem [[Sứa đốt khi tắm biển, sơ cứu và phòng]]
 
+- **Người ngồi canh hồ:** xem [[Cứu hộ hồ bơi, nắng, tỉnh táo và thể lực bơi]]
+
 ## Bài báo
 
 - [[Drowning a Leading Killer (Meddings 2021)]]
