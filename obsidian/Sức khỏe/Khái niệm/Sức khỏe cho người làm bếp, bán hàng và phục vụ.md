@@ -91,6 +91,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Bê đồ** xem [[Bê đồ nặng và đau lưng cấp]]
 - **Tay** xem [[Tê tay và hội chứng ống cổ tay]]
 
+- **Bán hàng rong ngoài đường** xem [[Người bán hàng rong, đứng ngoài đường, khói bụi và ăn uống]]
+
 ## Bài báo
 
 - [[Aches in Restaurant Workers (Makki 2026)]]

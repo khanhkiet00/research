@@ -55,6 +55,8 @@ Không giúp phổi khỏe hơn. Xem [[Mặt nạ tập thở và phòng tập t
 - [[Đeo khẩu trang khi tập và khi đi đường]] khi kẹt đường xem [[Kẹt xe, chờ đợi và giữ bình tĩnh khi đi đường]]
 - [[Đeo khẩu trang khi tập và khi đi đường]] khi có người ốm xem [[Phòng cảm lạnh và viêm họng khi đổi mùa]]
 
+- **Đứng bán ven đường cả ngày** xem [[Người bán hàng rong, đứng ngoài đường, khói bụi và ăn uống]]
+
 ## Bài báo
 
 - [[Masks During Exercise Pooled (Zheng 2022)]]
