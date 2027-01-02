@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tê bàn chân khi chạy hoặc đạp xe, chỉnh giày và cách đạp
-2. Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe
-3. Thợ mộc, bụi gỗ, mũi, da và cách giữ tay khi làm
-4. Thợ sửa xe, dầu nhớt, xăng, da tay và tư thế làm việc
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe
+2. Thợ mộc, bụi gỗ, mũi, da và cách giữ tay khi làm
+3. Thợ sửa xe, dầu nhớt, xăng, da tay và tư thế làm việc
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1659,3 +1658,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng]] (15 bài báo mới)
 - 02/01/2027: [[Cơ chày trước, tập nâng mũi chân cho đỡ vấp và đỡ đau cẳng chân]] (11 bài báo mới)
 - 02/01/2027: [[Đau ngón chân thứ hai, sưng gốc ngón, băng ngón và chọn giày]] (11 bài báo mới)
+- 02/01/2027: [[Tê bàn chân khi chạy hoặc đạp xe, chỉnh giày và cách đạp]] (11 bài báo mới)

@@ -74,6 +74,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Chỉ tê một mảng ngoài đùi:** xem [[Tê rát mặt ngoài đùi, quần chật, cân nặng và vận động]]
 
+- **Chỉ tê khi chạy hoặc đạp xe** xem [[Tê bàn chân khi chạy hoặc đạp xe, chỉnh giày và cách đạp]]
+
 ## Bài báo
 
 - [[Diagnosis of Peripheral Neuropathy (Lehmann 2020)]]

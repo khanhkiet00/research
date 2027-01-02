@@ -77,6 +77,8 @@ Hông lắc qua lại là yên quá cao. Đau trước gối thường là yên 
 - [[Tập bụng và cơ lõi]]
 - [[Đau xương cụt khi ngồi lâu]]
 
+- **Tê bàn chân khi đạp** xem [[Tê bàn chân khi chạy hoặc đạp xe, chỉnh giày và cách đạp]]
+
 ## Bài báo
 
 - [[Bike Fitting and Low Back Pain (Barrajon 2026)]]
