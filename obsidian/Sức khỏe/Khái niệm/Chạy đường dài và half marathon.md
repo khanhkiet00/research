@@ -88,6 +88,8 @@ Chạy trước 6 giờ hoặc sau tối. Hai tuần đầu trời nóng thì ch
 
 - **Buồn nôn, đau bụng, mót đi ngoài khi chạy** xem [[Buồn nôn, đau bụng, đi ngoài khi chạy dài và cách tập ruột quen ăn uống]]
 
+- **Viên bổ cho người chạy dài:** xem [[Viên bổ cho người chạy bộ đường dài, sắt, vitamin D và nitrat]]
+
 ## Bài báo
 
 - [[Training for a Half Marathon (Fokkema 2020)]]
