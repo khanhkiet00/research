@@ -459,4 +459,5 @@ tags: [chu-de]
 - [[Phiên dịch, biên dịch, nói nhiều, tập trung cao và mệt đầu óc]]: dịch song song đổi người mỗi 20 phút, xin tài liệu trước, 20 phút im lặng sau buổi.
 - [[Nhân viên công tác xã hội, nghe chuyện buồn và giữ sức]]: quá nhiều hồ sơ và vai trò mờ làm cạn sức nhất; 10 phút trống sau mỗi cuộc gặp, gặp người giám sát mỗi tuần.
 - [[Ca sĩ, diễn viên, người mẫu, giọng, cân nặng và giờ diễn khuya]]: khởi động giọng, im lặng giữa các bài, ăn đủ bữa; cân nặng bình thường vẫn có thể đang ăn uống không ổn.
+- [[Thợ kim hoàn, làm việc tỉ mỉ, mắt, cổ và hóa chất]]: kê việc ngang ngực, que hàn không cadimi, quạt hút sát điểm hàn, không làm trong phòng ngủ.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
