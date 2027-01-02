@@ -59,6 +59,8 @@ Không hút trong nhà và trên xe, kể cả khi mở cửa. Khói bám lại 
 - **Bỏ thuốc lá** dễ hơn khi bớt [[Căng thẳng]]
 - **Bỏ thuốc lá** giúp bớt [[Trào ngược dạ dày]]
 
+- **Đang hút thì tránh viên beta-caroten:** xem [[Viên vitamin A, beta-caroten và dầu gan cá, ai không nên uống]]
+
 ## Bài báo
 
 - [[Quit Smoking Medicines (Lindson 2023)]]

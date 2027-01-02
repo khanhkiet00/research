@@ -62,6 +62,8 @@ Bệnh gan mật, viêm ruột, viêm tụy mạn, đã cắt dạ dày hoặc r
 
 - **Viên vitamin E:** xem [[Viên vitamin E, tim mạch và nguy cơ chảy máu]]
 
+- **Ai không nên uống viên vitamin A:** xem [[Viên vitamin A, beta-caroten và dầu gan cá, ai không nên uống]]
+
 ## Bài báo
 
 - [[Vitamin A Upper Limit (EFSA 2024)]]
