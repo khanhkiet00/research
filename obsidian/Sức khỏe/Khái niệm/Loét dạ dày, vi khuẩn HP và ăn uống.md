@@ -73,6 +73,8 @@ Trẻ em không có triệu chứng: **thường không cần xét nghiệm**. H
 - **Đồ muối** xem [[Muối]]
 - **Đồ lên men** xem [[Sữa chua và đồ lên men]]
 
+- **Viên bổ khi loét hoặc nhiễm HP** xem [[Viên bổ khi loét dạ dày, nhiễm HP, men vi sinh, nghệ và kẽm]]
+
 ## Bài báo
 
 - [[H. pylori in Vietnam (Nguyen 2026)]]

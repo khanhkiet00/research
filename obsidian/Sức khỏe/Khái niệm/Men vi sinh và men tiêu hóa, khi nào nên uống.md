@@ -66,6 +66,8 @@ Rau, đậu, trái cây, ngũ cốc nguyên hạt mỗi ngày. Một hũ sữa c
 
 - **Viên bổ cho ruột kích thích:** xem [[Viên bổ cho hội chứng ruột kích thích, dầu bạc hà, chất xơ và men vi sinh]]
 
+- **Men vi sinh khi trị HP** xem [[Viên bổ khi loét dạ dày, nhiễm HP, men vi sinh, nghệ và kẽm]]
+
 ## Bài báo
 
 - [[Probiotics With Antibiotics in Children Overview (Yang 2023)]]
