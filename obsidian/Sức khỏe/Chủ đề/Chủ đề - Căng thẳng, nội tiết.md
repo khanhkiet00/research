@@ -475,4 +475,5 @@ tags: [chu-de]
 - [[Tạc tượng, đá mỹ nghệ, bụi đá, rung tay và tiếng ồn]]: đá ướt, máy có hút, mặt nạ ôm kín, không quét khô, thay áo trước khi bế con.
 - [[Thợ lò gạch, đúc kim loại, hơi nóng, bụi và uống nước]]: uống đều từ đầu ca, nghỉ chỗ mát trước khi choáng, khẩu trang lọc bụi mịn.
 - [[Làm trong kho lạnh, hàng đông lạnh, tay lạnh và áo ấm]]: găng khô, nghỉ đủ lâu cho tay ấm lại, không làm một mình trong kho đông.
+- [[Đan lát mây tre, dệt chiếu, ngồi sàn, đau tay và mắt]]: kê món đồ lên ngang khuỷu, đủ sáng, nửa giờ đứng dậy một lần.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

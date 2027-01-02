@@ -63,6 +63,8 @@ Cách kê ghế, pha màu và lịch tập là **kiến thức chung**. Phần l
 - [[Nấu ăn, làm bánh, làm đồ thủ công để thư giãn]]
 - [[Nhuộm tóc, uốn duỗi tóc và hóa chất ở tiệm tóc, an toàn tới đâu]]
 
+- **Đan mây tre, dệt chiếu** xem [[Đan lát mây tre, dệt chiếu, ngồi sàn, đau tay và mắt]]
+
 ## Bài báo
 
 - [[Potters Learn to Fear Clay Dust (Vicku 2026)]]
