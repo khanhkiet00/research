@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Thợ in lụa, in áo, hơi mực, đứng lâu và cổ tay
 3. Nhân viên photocopy, đóng sách, bụi mực, đứng máy và nóng
 4. Người làm ảo thuật, xiếc, tập tay, ngã và đi diễn xa
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Người xay xát lúa gạo, bụi trấu, tiếng ồn và máy cuốn
+6. Người rang cà phê, khói rang, hơi nóng và vác bao
+7. Người làm dưa muối, cà muối thuê, tay ướt, mặn và cúi lâu
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
