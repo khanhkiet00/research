@@ -73,6 +73,8 @@ Giữ cổ tay thẳng khi đẩy tạ, thanh tạ nằm ở gốc bàn tay. Hí
 
 - **Nha sĩ, phụ tá nha khoa:** xem [[Nha sĩ, phụ tá nha khoa, cúi cổ lâu, tay và mắt]]
 
+- **Nhỏ mẫu trong phòng xét nghiệm:** xem [[Kỹ thuật viên xét nghiệm, đứng nhỏ mẫu, hóa chất, cổ tay và ca trực]]
+
 ## Bài báo
 
 - [[Work Factors and Carpal Tunnel (Kozak 2015)]]

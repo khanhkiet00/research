@@ -469,4 +469,5 @@ tags: [chu-de]
 - [[Nhân viên cây xăng, hơi xăng, đứng ngoài đường và ca đêm]]: đứng đầu gió, cò ngắt thì thôi, không ăn cạnh trụ bơm, để áo làm lại chỗ làm, thử máu mỗi năm.
 - [[Thợ lặn, lặn bắt hải sản, tai, khớp và lên mặt nước chậm]]: lên chậm, không nín thở khi lên, nghỉ dài giữa chuyến; đau khớp hay tê sau lặn là đi viện có buồng áp.
 - [[Nghiên cứu sinh, nhà khoa học, áp lực đăng bài, thức khuya và ngồi nhiều]]: viết chung hai buổi mỗi tuần, gặp thầy đều, khóa máy đúng giờ, một ngày trọn không mở bài.
+- [[Kỹ thuật viên xét nghiệm, đứng nhỏ mẫu, hóa chất, cổ tay và ca trực]]: khay mẫu thấp và gần, đổi việc mỗi 20 tới 30 phút, tập tạ cổ vai ba buổi mỗi tuần, kim đâm là báo ngay.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
