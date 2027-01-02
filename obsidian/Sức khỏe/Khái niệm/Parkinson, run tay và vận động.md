@@ -78,6 +78,8 @@ Bỏ thảm trượt, đèn đêm, tay vịn nhà tắm, giày đế bám. Đứ
 
 - **Viên bổ, đậu mèo và giờ ăn đạm:** xem [[Viên bổ cho người Parkinson, đậu mèo, CoQ10, vitamin B6 và giờ uống đạm]]
 
+- **Run tay và viên bổ, viên nào gây run:** xem [[Viên bổ khi run tay, ra mồ hôi tay chân, B1, magie và viên an thần thảo dược]]
+
 ## Bài báo
 
 - [[Exercise and Falls in Parkinson (Camicioli 2023)]]

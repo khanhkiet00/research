@@ -56,6 +56,8 @@ Bổ sung nước bình thường theo khát. **Đừng nhịn uống** cho bớ
 - [[Mồ hôi tay, ra nhiều mồ hôi và cách sống chung]] cùng nhóm [[Hôi chân, mồ hôi chân và chọn vớ, giữ chân khô]] và [[Mồ hôi, mùi cơ thể và vệ sinh khi tập]]
 - [[Mồ hôi tay, ra nhiều mồ hôi và cách sống chung]] cần loại trừ [[Cường giáp và nhân tuyến giáp, ăn uống và vận động]]
 
+- **Viên bổ cho mồ hôi tay:** xem [[Viên bổ khi run tay, ra mồ hôi tay chân, B1, magie và viên an thần thảo dược]]
+
 ## Bài báo
 
 - [[Sweaty Palms Treatments Reviewed (Moniati 2025)]]
