@@ -64,6 +64,8 @@ Các nghiên cứu về thuốc dân gian ở đây làm ở Trung Quốc. Nhắ
 
 - **Nhà làm trang sức, hàn bạc:** xem [[Thợ kim hoàn, làm việc tỉ mỉ, mắt, cổ và hóa chất]]
 
+- **Làm ắc quy, pin** xem [[Công nhân làm pin, ắc quy, bụi chì, rửa tay và thay áo]]
+
 ## Bài báo
 - [[Lead in a Battery Recycling Village (Daniell 2015)]]
 - [[Metals in a Smelting Village (Sanders 2014)]]
