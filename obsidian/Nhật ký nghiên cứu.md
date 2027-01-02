@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi bị giãn phế quản, vitamin D, omega-3 và HMB
-2. Viên bổ cho trẻ viêm khớp thiếu niên, vitamin D, omega-3 và axit folic
-3. Viên bổ khi bị phenylketon niệu, tyrosine, vitamin B12 và omega-3
-4. Viên bổ khi bị tâm thần phân liệt hoặc lưỡng cực, omega-3, vitamin D và NAC
-5. Viên bổ khi bị viêm màng ngoài tim hoặc Guillain-Barré, vitamin D và B12
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ cho trẻ viêm khớp thiếu niên, vitamin D, omega-3 và axit folic
+2. Viên bổ khi bị phenylketon niệu, tyrosine, vitamin B12 và omega-3
+3. Viên bổ khi bị tâm thần phân liệt hoặc lưỡng cực, omega-3, vitamin D và NAC
+4. Viên bổ khi bị viêm màng ngoài tim hoặc Guillain-Barré, vitamin D và B12
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2076,3 +2075,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi bị hồng cầu hình liềm, axit folic, omega-3 và glutamin]] (11 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị u não, omega-3, nhũ hương và vitamin D]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ cho vết loét chân tiểu đường và loét do nằm lâu, arginin, kẽm và vitamin C]] (6 bài báo mới)
+- 02/01/2027: [[Viên bổ khi bị giãn phế quản, vitamin D, omega-3 và HMB]] (8 bài báo mới)

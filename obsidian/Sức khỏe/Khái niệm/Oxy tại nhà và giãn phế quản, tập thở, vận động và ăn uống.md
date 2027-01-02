@@ -95,6 +95,8 @@ Các bước tống đàm, lịch tập, khoảng cách an toàn và cách giữ
 
 - **Giãn phế quản từ nhỏ, chậm lớn, da mặn** xem [[Xơ nang, ăn đủ năng lượng, tập thở và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị giãn phế quản, vitamin D, omega-3 và HMB]]
+
 ## Bài báo
 
 - [[Breathing Muscle Training in Bronchiectasis (Martin-Valero 2020)]]
