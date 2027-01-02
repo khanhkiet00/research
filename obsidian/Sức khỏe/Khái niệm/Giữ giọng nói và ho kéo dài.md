@@ -78,6 +78,8 @@ Ho nhẹ, không sốt: đi bộ, tập nhẹ được. **Sốt, tức ngực, k
 
 - **Phụ xe buýt, soát vé** xem [[Phụ xe buýt, soát vé, đứng trên xe lắc và giữ giọng]]
 
+- **Mật ong, siro thảo dược:** xem [[Viên bổ và siro khi ho kéo dài, khàn tiếng, mật ong, lá thường xuân và gừng]]
+
 ## Bài báo
 
 - [[Cough Guideline for Adults (Kardos 2025)]]

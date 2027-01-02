@@ -58,6 +58,8 @@ Mẹo chọn, tuổi dùng và số ngày là lời khuyên thông thường; nh
 - Kẹo cam thảo: [[Cam thảo, trà và kẹo, vì sao làm tăng huyết áp]]
 - Hóc: [[Hóc dị vật, hóc xương và ăn cho khỏi nghẹn]]
 
+- **Ho kéo dài và siro:** xem [[Viên bổ và siro khi ho kéo dài, khàn tiếng, mật ong, lá thường xuân và gừng]]
+
 ## Bài báo
 
 - [[Ambroxol Lozenges Pooled (Chenot 2014)]]

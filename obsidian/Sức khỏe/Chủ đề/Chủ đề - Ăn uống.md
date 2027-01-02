@@ -786,6 +786,7 @@ tags: [chu-de]
 - [[Viên bổ khi hay bị lẹo, chắp mắt, omega-3, vitamin A và vệ sinh mi]]: chườm ấm và lau bờ mi là chính; cục mọc lại đúng chỗ cũ thì khám
 - [[Viên bổ khi nhiều gàu, da đầu dầu ngứa, kẽm, men vi sinh và vitamin B]]: dầu gội trị gàu để 5 phút là chính; kẽm và vitamin D chỉ bù khi thiếu
 - [[Viên bổ khi có quầng thâm, bọng mắt, sắt, vitamin K và collagen]]: phần lớn do di truyền và hốc mắt; chưa viên uống nào chứng minh làm mờ
+- [[Viên bổ và siro khi ho kéo dài, khàn tiếng, mật ong, lá thường xuân và gừng]]: mật ong trước khi ngủ, từ 1 tuổi; ho quá 8 tuần hay khàn quá 3 tuần thì khám
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
