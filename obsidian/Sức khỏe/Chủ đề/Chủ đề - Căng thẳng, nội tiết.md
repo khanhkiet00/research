@@ -574,4 +574,5 @@ tags: [chu-de]
 - [[Công nhân chẻ hạt điều, nhựa vỏ điều, da tay và ngồi lâu]]: găng dày, kính, rửa dầu điều ngay, ghế có tựa, không ăn hạt sống
 - [[Công nhân vận hành lò hơi, nhà máy điện, nóng, ồn và trực đêm]]: ghi mực nước và áp mỗi giờ, nút tai, làm ẩm tro, ngủ trước ca đêm, đo huyết áp
 - [[Công nhân nhà máy phân bón, thức ăn chăn nuôi, bụi và bao nặng]]: không vào silo một mình, hút bụi tại chỗ, bao kê ngang hông, mùi khai thì chạy ngược gió
+- [[Công nhân làm ván ép, gỗ dán, keo, bụi gỗ và máy ép nóng]]: hút hơi keo tại máy ép, khẩu trang đúng loại, hai nút bấm, nút tai
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
