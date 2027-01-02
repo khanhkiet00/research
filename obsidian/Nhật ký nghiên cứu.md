@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Người lái xe nâng, rung, ngoái cổ và an toàn trong kho
 3. Thợ xi mạ kim loại, axit, da tay, hơi độc và sàn ướt
 4. Công nhân nhà máy giấy, hơi nóng, ồn, ca xoay và cuộn lớn
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Công nhân giết mổ, chế biến thịt, dao sắc, lạnh và lặp tay
+6. Công nhân nhà máy mì gói, bánh kẹo, nóng, bụi bột và chuyền nhanh
+7. Công nhân xử lý nước thải, khí độc, mùi hôi và rửa tay
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
