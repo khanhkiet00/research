@@ -71,6 +71,8 @@ Giữ cổ tay thẳng khi đẩy tạ, thanh tạ nằm ở gốc bàn tay. Hí
 
 - **Tê khi giơ tay cao:** xem [[Hội chứng lối thoát ngực, tê tay khi giơ cao, tư thế và tập vai]]
 
+- **Nha sĩ, phụ tá nha khoa:** xem [[Nha sĩ, phụ tá nha khoa, cúi cổ lâu, tay và mắt]]
+
 ## Bài báo
 
 - [[Work Factors and Carpal Tunnel (Kozak 2015)]]
