@@ -768,6 +768,7 @@ tags: [chu-de]
 - [[Viên bổ sau cắt amidan, mật ong, kẽm và ăn gì cho đỡ đau]]: giảm đau đúng giờ và uống đủ nước, không cần viên.
 - [[Viên bổ khi nhiễm HPV, folat, kẽm và chiết xuất nấm]]: đa số tự hết, chưa viên nào thay được tái khám.
 - [[Viên bổ khi bị hội chứng ống cổ tay, vitamin B6, B12 và axit alpha-lipoic]]: viên không gỡ được chỗ ép, B6 liều cao còn gây tê.
+- [[Viên bổ cho trẻ bị nhiễm chì, sắt, canxi và vitamin C]]: cắt nguồn chì trước, bù sắt nếu thiếu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
