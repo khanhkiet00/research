@@ -60,6 +60,8 @@ Cách mặc đồ, chia ca và xử trí là **kiến thức chung**; luôn theo
 - [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]]
 - [[Rửa rau, thuốc trừ sâu và đồ hữu cơ]]
 
+- **Trồng lan, cây cảnh** xem [[Người trồng lan, cây cảnh, bê chậu, tưới nước và cắt tỉa]]
+
 ## Bài báo
 
 - [[Pesticides on Florist Gloves (Toumi 2017)]]
