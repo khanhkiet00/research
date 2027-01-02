@@ -61,6 +61,8 @@ Bảng vận động, phần ăn và ngừa nhiễm trùng là lời khuyên chu
 - [[Mệt mỏi kéo dài]]: cách chia sức và tìm nguyên nhân khác.
 - [[Lupus, ăn uống, vận động và che nắng]]: bệnh tự miễn khác, nhiều cách chăm giống nhau.
 
+- **Viên bổ nào cần, viên nào tránh:** xem [[Viên bổ khi bị viêm mạch máu tự miễn, vitamin D, canxi, axit folic và thảo dược nên tránh]]
+
 ## Bài báo
 
 - [[Physical Activity for Fatigue in Vasculitis Protocol (Harper 2018)]]

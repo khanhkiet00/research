@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi bị viêm mạch máu tự miễn, vitamin D, canxi, axit folic và thảo dược nên tránh
-2. Viên bổ khi xạ trị vùng đầu cổ, kẽm, glutamin, mật ong và viên trị khô miệng
-3. Viên bổ khi bị đa u tủy hoặc u lympho, vitamin D, trà xanh và vitamin C
-4. Viên bổ cho trẻ sinh non, vitamin D, sắt, DHA và men vi sinh
-5. Viên bổ khi bị ung thư gan hoặc sau cắt gan, BCAA, vitamin D và thảo dược nên tránh
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi xạ trị vùng đầu cổ, kẽm, glutamin, mật ong và viên trị khô miệng
+2. Viên bổ khi bị đa u tủy hoặc u lympho, vitamin D, trà xanh và vitamin C
+3. Viên bổ cho trẻ sinh non, vitamin D, sắt, DHA và men vi sinh
+4. Viên bổ khi bị ung thư gan hoặc sau cắt gan, BCAA, vitamin D và thảo dược nên tránh
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2043,3 +2042,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi bị tan máu tự miễn hoặc suy tủy xương, axit folic, sắt và thảo dược nên tránh]] (7 bài báo mới)
 - 02/01/2027: [[Viên bổ cho trẻ động kinh, vitamin D, B6, carnitine và dầu cá]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị ung thư tụy hoặc sau cắt tụy, men tụy, omega-3 và vitamin tan trong dầu]] (6 bài báo mới)
+- 02/01/2027: [[Viên bổ khi bị viêm mạch máu tự miễn, vitamin D, canxi, axit folic và thảo dược nên tránh]] (9 bài báo mới)
