@@ -62,6 +62,8 @@ Phần sơ cứu, mốc ba tuần và mẹo dùng máy là **kiến thức chung
 - [[Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng]]
 - [[Chàm, viêm da cơ địa và da khô, sinh hoạt và ăn uống]]
 
+- **Thợ đốn cây, xẻ gỗ** xem [[Thợ đốn cây, xẻ gỗ, cưa máy và giữ tay chân]]
+
 ## Bài báo
 
 - [[Wood Dust and Cancer Pooled (Alonso-Sardon 2015)]]
