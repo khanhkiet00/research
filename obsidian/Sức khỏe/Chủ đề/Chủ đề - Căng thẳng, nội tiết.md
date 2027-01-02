@@ -575,4 +575,5 @@ tags: [chu-de]
 - [[Công nhân vận hành lò hơi, nhà máy điện, nóng, ồn và trực đêm]]: ghi mực nước và áp mỗi giờ, nút tai, làm ẩm tro, ngủ trước ca đêm, đo huyết áp
 - [[Công nhân nhà máy phân bón, thức ăn chăn nuôi, bụi và bao nặng]]: không vào silo một mình, hút bụi tại chỗ, bao kê ngang hông, mùi khai thì chạy ngược gió
 - [[Công nhân làm ván ép, gỗ dán, keo, bụi gỗ và máy ép nóng]]: hút hơi keo tại máy ép, khẩu trang đúng loại, hai nút bấm, nút tai
+- [[Công nhân nhà máy dược, bụi thuốc, mặc đồ kín và đứng máy]]: khai dị ứng thuốc, khẩu trang khi cân trộn, uống nước mỗi lần ra, khò khè đỡ ngày nghỉ thì đi khám
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
