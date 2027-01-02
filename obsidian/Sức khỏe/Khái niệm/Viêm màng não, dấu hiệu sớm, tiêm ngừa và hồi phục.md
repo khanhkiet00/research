@@ -68,6 +68,8 @@ Lịch hồi phục, cách thử bằng ly và các câu nói là lời khuyên 
 
 - **Tiết canh và liên cầu lợn:** xem [[Liên cầu lợn, tiết canh và thịt sống, nhận ra sớm và phục hồi]]
 
+- **Viên bổ:** xem [[Viên bổ sau viêm màng não, kẽm, vitamin D và omega-3]]
+
 ## Bài báo
 
 - [[One Year After Meningococcal Meningitis (Duval 2022)]]
