@@ -65,6 +65,8 @@ Hỏi "em cần gì" thay vì "lại tới tháng à". Làm bớt việc nhà. N
 
 - **Căng đau vú trước kỳ** xem [[Đau vú và cục ở vú, khi nào khám và vận động]]
 
+- **Viên bổ quanh kỳ kinh:** xem [[Viên bổ khi đau bụng kinh và khó chịu trước kỳ, magie, B6, omega-3]]
+
 ## Bài báo
 
 - [[Exercise for PMS (Pearce 2020)]]

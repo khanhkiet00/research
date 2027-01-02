@@ -599,6 +599,7 @@ tags: [chu-de]
 - [[Viên bổ khi gan nhiễm mỡ, vitamin E, omega-3 và các loại giải độc gan]]: giảm cân và tập là chính, vitamin E phải do bác sĩ kê, bỏ trà thải độc.
 - [[Tóc bạc sớm, thiếu chất gì và viên bổ có làm đen lại không]]: phần lớn do gen, kiểm B12, sắt, tuyến giáp, chưa viên nào làm đen lại.
 - [[Viên bổ cho hội chứng ruột kích thích, dầu bạc hà, chất xơ và men vi sinh]]: thử psyllium trước, viên dầu bạc hà khi đau quặn.
+- [[Viên bổ khi đau bụng kinh và khó chịu trước kỳ, magie, B6, omega-3]]: chườm ấm và vận động trước, vitamin D khi thiếu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

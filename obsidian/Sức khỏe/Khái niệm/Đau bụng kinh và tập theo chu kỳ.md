@@ -61,6 +61,8 @@ Sức tập những ngày đầu kỳ chỉ giảm **rất nhỏ** và mỗi ng�
 - **Thuốc** xem [[Uống thuốc an toàn]]
 - **Gừng** xem [[Nghệ, gừng, tỏi]]
 
+- **Viên bổ quanh kỳ kinh:** xem [[Viên bổ khi đau bụng kinh và khó chịu trước kỳ, magie, B6, omega-3]]
+
 ## Bài báo
 
 - [[Heat for Period Pain (Yuan 2026)]]
