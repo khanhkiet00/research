@@ -41,6 +41,8 @@ Vẫn nên ăn cá 2–3 bữa mỗi tuần, chọn cá nhỏ ít thủy ngân, 
 
 - Cho trẻ em: [[Trẻ ăn cá, trứng và hải sản, bao nhiêu là vừa]]
 
+- Muốn mua viên: [[Viên dầu cá omega-3, ai cần, liều bao nhiêu và cách đọc nhãn]]
+
 ## Bài báo
 
 - [[Fish Intake and Heart Deaths (Jiang 2021)]]

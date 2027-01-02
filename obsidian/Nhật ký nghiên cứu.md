@@ -8,15 +8,22 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 ## Hàng chờ
 
-Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
+Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-2. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-3. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-4. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-5. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-6. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Omega-3 cho tập luyện, trí nhớ, giấc ngủ và tâm trạng, giúp tới đâu
+2. Bản đồ thực phẩm chức năng, loại nào đáng mua, loại nào nên bỏ qua
+3. Uống nhiều viên bổ cùng lúc, tương tác và giờ uống trong ngày
+4. Viên vitamin D, liều nào, khi nào xét nghiệm và dấu hiệu thừa
+5. Viên curcumin từ nghệ, đau khớp, lá gan và chất tiêu đen
+6. Viên kẽm, ai cần, cảm lạnh và chuyện uống thừa
+7. Biotin và viên mọc tóc, cứng móng, có đáng uống không
+8. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+9. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+10. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+11. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+12. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+13. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+14. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1866,3 +1873,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Người chặt mía thuê, nắng gắt, dao và uống nước]] (7 bài báo mới)
 - 02/01/2027: [[Người lột dừa, làm xơ dừa, dao sắc, bụi và cúi lâu]] (3 bài báo mới)
 - 02/01/2027: [[Người trồng thanh long, chong đèn, tỉa cành và gai]] (6 bài báo mới)
+- 02/01/2027: [[Viên dầu cá omega-3, ai cần, liều bao nhiêu và cách đọc nhãn]] (13 bài báo mới)
