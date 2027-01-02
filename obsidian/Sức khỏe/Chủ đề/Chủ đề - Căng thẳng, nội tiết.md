@@ -600,4 +600,5 @@ tags: [chu-de]
 - [[Thợ giàn giáo, cốt pha, leo cao, vác ống và dây an toàn]]: luôn còn một móc dây, gắn lan can ngay, ngủ đủ, không ai đứng dưới khi tháo
 - [[Công nhân nhà máy đồ hộp, trái cây, hơi nóng và tay ướt]]: găng có lót thay giữa ca, đổi khâu cho cổ tay nghỉ, nồi hấp hết áp mới mở
 - [[Công nhân luyện thép, cán thép, lò nóng, ồn và bỏng]]: nghỉ dài về thì làm nhẹ lại cho quen nóng, uống ly nhỏ đều, che tai hai lớp
+- [[Người hút cát, khai thác cát trên sông, nắng, ồn và té nước]]: mặc phao suốt ca, không làm đêm một mình, che tai cạnh máy nổ, đừng tắm gần hố cát
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
