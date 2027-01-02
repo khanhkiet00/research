@@ -69,6 +69,8 @@ Cách kê ghế, pha màu và lịch tập là **kiến thức chung**. Phần l
 
 - **Nhà máy gạch men, sứ vệ sinh** xem [[Công nhân nhà máy gạch men, sứ vệ sinh, bụi, lò nung và bê nặng]]
 
+- **Nhà máy sợi, dệt** xem [[Công nhân kéo sợi, dệt vải, bụi bông, tiếng ồn và ca đêm]]
+
 ## Bài báo
 
 - [[Potters Learn to Fear Clay Dust (Vicku 2026)]]
