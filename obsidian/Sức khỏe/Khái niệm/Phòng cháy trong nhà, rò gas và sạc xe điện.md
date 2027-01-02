@@ -81,6 +81,8 @@ Các số về xe điện **chỉ đếm người đã bỏng**. Chúng cho bi�
 
 - **Pin dự phòng, pin cũ và sạc điện thoại** xem [[Pin sạc dự phòng, pin cũ và sạc điện thoại ban đêm]]
 
+- **Người đi chữa cháy** xem [[Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ]]
+
 ## Bài báo
 
 - [[Night Fires From E-bike Chargers (Wang Xiqiao 2024)]]

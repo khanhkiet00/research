@@ -49,6 +49,8 @@ Người làm ca lâu năm nên đo huyết áp, đường huyết và mỡ máu
 - **Ngủ trưa và làm ca đêm** liên quan tới [[Bữa sáng, ăn khuya và nhịn ăn gián đoạn]]
 - **Ngủ trưa và làm ca đêm** cần chú ý [[Caffeine]]
 
+- **Trực cứu hỏa 24 giờ** xem [[Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ]]
+
 ## Bài báo
 
 - [[Short Nap and Thinking (Dutheil 2021)]]
