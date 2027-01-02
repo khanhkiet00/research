@@ -59,6 +59,8 @@ Có một dấu hiệu chưa có nghĩa là mắc bệnh, chỉ là nên đượ
 
 - **Giữ sức cho cô giữ trẻ** xem [[Cô giữ trẻ, bế trẻ nhiều, hay lây bệnh và giữ sức]]
 
+- **Có nên mua vitamin, kẽm, men vi sinh cho trẻ hay cảm** xem [[Viên bổ cho trẻ hay cảm cúm, vitamin C, D, kẽm và men vi sinh]]
+
 ## Bài báo
 
 - [[Sick Days After Starting Daycare (Schuez-Havupalo 2017)]]
