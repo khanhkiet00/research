@@ -50,6 +50,8 @@ Phần "Làm gì" là lời khuyên chung về an toàn nghề nghiệp. Các b�
 
 - **Thợ sửa đồng hồ, thợ khóa** xem [[Thợ sửa đồng hồ, thợ khóa, nhìn gần, tay nhỏ và ngồi cúi]]
 
+- **Xi mạ kim loại** xem [[Thợ xi mạ kim loại, axit, da tay, hơi độc và sàn ướt]]
+
 ## Bài báo
 
 - [[Goldsmith Neck and Back Pain in India (Ghosh 2010)]]

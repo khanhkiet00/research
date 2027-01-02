@@ -578,4 +578,5 @@ tags: [chu-de]
 - [[Công nhân nhà máy dược, bụi thuốc, mặc đồ kín và đứng máy]]: khai dị ứng thuốc, khẩu trang khi cân trộn, uống nước mỗi lần ra, khò khè đỡ ngày nghỉ thì đi khám
 - [[Kỹ sư công trường, đi lại giữa nắng, áp lực tiến độ và bữa ăn]]: chốt giờ tắt máy, ăn trưa trước 13 giờ, đi nắng sớm hoặc chiều, xin thêm người khi quá tải
 - [[Người lái xe nâng, rung, ngoái cổ và an toàn trong kho]]: dừng nhìn còi rồi mới lùi, đổi bên ngoái cổ, xuống xe ba điểm chạm, lối đi bộ riêng
+- [[Thợ xi mạ kim loại, axit, da tay, hơi độc và sàn ướt]]: hút hơi ở miệng bể, khẩu trang đúng loại, găng dài, khám mũi và thử nước tiểu đều
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
