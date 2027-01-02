@@ -57,6 +57,8 @@ Hai, ba kiểu có thể đi cùng nhau.
 
 - **Ăn vài miếng đã no, ói đồ ăn từ nhiều giờ trước:** xem [[Liệt dạ dày, bữa nhỏ, món mềm và vận động nhẹ]]
 
+- **Viên bổ:** xem [[Viên bổ khi khó tiêu, đầy hơi, gừng, artichoke, bạc hà và men tiêu hóa]]
+
 ## Bài báo
 
 - [[British Functional Dyspepsia Guideline (Black 2022)]]
