@@ -63,6 +63,8 @@ Vitamin B2, magie, coenzyme Q10 có thể giảm cơn chút ít, bằng chứng 
 
 - **Nhói như điện từ gáy lên đầu:** xem [[Đau thần kinh chẩm sau gáy, tư thế, gối ngủ và xoa cổ]]
 
+- **Viên bổ ngừa đau nửa đầu:** xem [[Viên bổ cho người đau nửa đầu, magie, B2 và CoQ10]]
+
 ## Bài báo
 
 - [[Lifestyle and Migraine Attacks (Quartetti 2025)]]

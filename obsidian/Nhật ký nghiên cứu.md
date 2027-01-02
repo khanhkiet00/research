@@ -10,20 +10,19 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ cho người đau nửa đầu, magie, B2 và CoQ10
-2. Viên bổ cho nam giới khó có con, kẽm, CoQ10 và axit folic, có giúp không
-3. Viên bổ khi đang uống thuốc trầm cảm, động kinh, loại nào đụng thuốc
-4. Viên bổ khi gan nhiễm mỡ, vitamin E, omega-3 và các loại giải độc gan
-5. Tóc bạc sớm, thiếu chất gì và viên bổ có làm đen lại không
-6. Viên bổ cho hội chứng ruột kích thích, dầu bạc hà, chất xơ và men vi sinh
-7. Viên bổ khi đau bụng kinh và khó chịu trước kỳ, magie, B6, omega-3
-8. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-9. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-10. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-11. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-12. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-13. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-14. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ cho nam giới khó có con, kẽm, CoQ10 và axit folic, có giúp không
+2. Viên bổ khi đang uống thuốc trầm cảm, động kinh, loại nào đụng thuốc
+3. Viên bổ khi gan nhiễm mỡ, vitamin E, omega-3 và các loại giải độc gan
+4. Tóc bạc sớm, thiếu chất gì và viên bổ có làm đen lại không
+5. Viên bổ cho hội chứng ruột kích thích, dầu bạc hà, chất xơ và men vi sinh
+6. Viên bổ khi đau bụng kinh và khó chịu trước kỳ, magie, B6, omega-3
+7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1915,3 +1914,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ cho phụ nữ mãn kinh, ngoài mầm đậu nành còn gì]] (6 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị gút, vitamin C, anh đào và những lời đồn]] (6 bài báo mới)
 - 02/01/2027: [[Sụn vi cá mập, dầu gan cá mập và squalene, có đáng uống không]] (9 bài báo mới)
+- 02/01/2027: [[Viên bổ cho người đau nửa đầu, magie, B2 và CoQ10]] (5 bài báo mới)

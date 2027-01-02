@@ -49,6 +49,8 @@ Bảng gợi ý, mức 350 mg và danh sách dấu hiệu là kiến thức chun
 - Táo bón: [[Táo bón, đầy hơi và đường ruột]], [[Chất xơ psyllium và thuốc nhuận tràng, dùng sao cho an toàn]]
 - Đau đầu: [[Đau đầu và đau nửa đầu]]
 
+- **Viên bổ ngừa đau nửa đầu:** xem [[Viên bổ cho người đau nửa đầu, magie, B2 và CoQ10]]
+
 ## Bài báo
 
 - [[Magnesium for Insomnia in Older Adults (Mah 2021)]]
