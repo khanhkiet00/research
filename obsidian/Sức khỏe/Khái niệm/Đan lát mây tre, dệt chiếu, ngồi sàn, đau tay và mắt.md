@@ -57,6 +57,8 @@ Cách kê, ngâm nan, lịch nghỉ và bài tập tay là lời khuyên chung. 
 
 - **Làm hoa giấy, hàng mã** xem [[Người làm hoa giấy, hàng mã, keo, phẩm màu và ngồi lâu]]
 
+- **Làm chổi đót** xem [[Người làm chổi đót, bụi bông đót, ngồi sàn và buộc tay]]
+
 ## Bài báo
 
 - [[Weavers Aches Pooled Across Countries (Geto 2025)]]
