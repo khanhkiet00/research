@@ -78,6 +78,8 @@ Bảng từng giai đoạn và phần chờ kết quả là lời khuyên chung,
 - **Có thai rồi** thì xem [[Vận động khi mang thai và sau sinh]] và [[Ăn uống khi mang thai]]
 - **Không giữ được** thì xem [[Sau sảy thai, nghỉ ngơi, ăn uống và vận động lại]]
 
+- **Viên bổ:** xem [[Viên bổ khi làm IVF, CoQ10, DHEA, vitamin D và omega-3]]
+
 ## Bài báo
 
 - [[Bed Rest After Embryo Transfer and Live Birth (Rodriguez-Purata 2022)]]

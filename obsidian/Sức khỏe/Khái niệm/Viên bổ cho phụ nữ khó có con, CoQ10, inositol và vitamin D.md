@@ -62,6 +62,8 @@ Axit folic, phần từ phía nam, thời điểm khám, thứ nên tránh, tác
 - NAC: [[Viên NAC (N-acetylcysteine), lá phổi, lá gan và lời đồn]]
 - Quảng cáo sai: [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Khi đã vào chu kỳ IVF:** xem [[Viên bổ khi làm IVF, CoQ10, DHEA, vitamin D và omega-3]]
+
 ## Bài báo
 
 - [[CoQ10 Before IVF With Low Egg Reserve (Lin 2024)]]
