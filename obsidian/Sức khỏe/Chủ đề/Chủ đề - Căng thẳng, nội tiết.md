@@ -560,4 +560,5 @@ tags: [chu-de]
 - [[Người phát tờ rơi, đứng nắng, đi bộ nhiều và bị từ chối]]: ca sớm hoặc chiều, đứng chỗ râm, chốt tiền bằng tin nhắn, không ôm lời từ chối
 - [[Thợ may rèm, lắp rèm, leo thang và khoan tường]]: cắt vải trên bàn cao, dời thang thay vì với, dây rèm để ngoài tầm trẻ
 - [[Thợ tiện, phay, cơ khí chính xác, dầu cắt gọt và tiếng ồn]]: không găng khi trục quay, kính luôn đeo, hút sương dầu ra ngoài, phoi gỡ bằng móc
+- [[Công nhân đóng chai nước, bia, tiếng ồn, kính vỡ và lặp tay]]: nút tai từ cửa xưởng, chai vỡ không nhặt tay, đo khí trước khi vào bồn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

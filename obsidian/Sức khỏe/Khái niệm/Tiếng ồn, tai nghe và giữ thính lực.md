@@ -77,6 +77,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Đứng máy ép nhựa** xem [[Công nhân ép nhựa, hơi nhựa nóng, tiếng ồn và ca đêm]]
 
+- **Chuyền đóng chai** xem [[Công nhân đóng chai nước, bia, tiếng ồn, kính vỡ và lặp tay]]
+
 ## Bài báo
 
 - [[Unsafe Listening in Youth (Dillard 2022)]]
