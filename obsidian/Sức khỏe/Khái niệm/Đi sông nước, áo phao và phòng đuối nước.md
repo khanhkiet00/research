@@ -88,6 +88,8 @@ Cách mặc áo phao, bảng xem đò, cách xử trí khi lật ghe là lời k
 
 - **Đi biển đánh cá** xem [[Ngư dân, đi biển đánh cá, áo phao, say sóng và giữ sức]]
 
+- **Người chèo đò, lái xuồng** xem [[Người chèo đò, lái xuồng, nắng, nước và vai lưng]]
+
 ## Bài báo
 
 - [[Peer Training Raises Life Jacket Wear (Oporia 2023)]]

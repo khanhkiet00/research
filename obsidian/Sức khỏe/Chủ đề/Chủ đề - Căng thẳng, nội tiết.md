@@ -507,4 +507,5 @@ tags: [chu-de]
 - [[Thợ lắp pin mặt trời, mái nóng, điện và đi lại trên cao]]: có nắng là tấm pin có điện, móc dây trước khi bước lên mái
 - [[Thợ lợp mái, chống thấm, nắng nóng và ngã cao]]: chưa móc dây thì chưa bước lên mái
 - [[Nhân viên siêu thị, xếp kệ, đứng quầy và ca tối]]: đồ nặng để tầm hông, hai ca cách nhau ít nhất 11 giờ
+- [[Người chèo đò, lái xuồng, nắng, nước và vai lưng]]: áo phao cả khi nước lặng, đổi tay chèo sau mỗi chuyến
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
