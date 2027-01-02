@@ -73,6 +73,8 @@ Cách sắp kệ, tư thế nhấc và lịch tập là **kiến thức chung**.
 
 - **Làm kho lạnh, hàng đông** xem [[Làm trong kho lạnh, hàng đông lạnh, tay lạnh và áo ấm]]
 
+- **Xưởng làm thùng carton** xem [[Công nhân làm bao bì carton, máy cắt, bụi giấy và cuộn nặng]]
+
 ## Bài báo
 
 - [[Guideline to Cut Lifting Load at Work (Kuijer 2014)]]

@@ -555,4 +555,5 @@ tags: [chu-de]
 - [[Thợ làm nệm, bọc ghế, bụi mút, keo xịt và cúi lâu]]: hỏi thành phần keo, xịt có quạt hút và mặt nạ lọc hơi, kê ghế ngang hông
 - [[Công nhân chế biến thủy sản, lạnh, tay ướt, đứng lâu và dị ứng]]: găng hai lớp, khẩu trang đều, nghỉ ấm tay, khò khè trong ca thì đi khám sớm
 - [[Công nhân ép nhựa, hơi nhựa nóng, tiếng ồn và ca đêm]]: khóa máy trước khi gỡ kẹt, nút tai từ ngày đầu, hút hơi nhựa, ngủ ngay sau ca đêm
+- [[Công nhân làm bao bì carton, máy cắt, bụi giấy và cuộn nặng]]: khóa máy rồi mới gỡ giấy kẹt, kê thùng ngang hông, hút bụi, nút tai
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
