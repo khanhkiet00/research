@@ -628,6 +628,7 @@ tags: [chu-de]
 - [[Viên bổ khi loét dạ dày, nhiễm HP, men vi sinh, nghệ và kẽm]]: thuốc diệt HP là chính, men vi sinh giúp bớt tác dụng phụ
 - [[Viên bổ khi ù tai, ginkgo, kẽm và magie, có đỡ không]]: chưa viên nào làm tắt tiếng ù, thiếu B12 mới bù
 - [[Viên bổ khi hay bị nhiệt miệng, B12, kẽm và lysine]]: thử máu trước, thiếu B12, sắt, kẽm mới bù
+- [[Viên bổ khi bị zona và đau sau zona, vitamin C, B12, có đỡ không]]: thuốc kháng virus trong 72 giờ là chính, chưa viên nào ngừa được
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

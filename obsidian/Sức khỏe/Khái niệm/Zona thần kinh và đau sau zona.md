@@ -58,6 +58,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Vệt rát đỏ sau khi ngủ dậy, chạm sâu róm:** xem [[Kiến ba khoang, sâu róm và phỏng rát da do côn trùng]]
 
+- **Viên bổ khi bị zona** xem [[Viên bổ khi bị zona và đau sau zona, vitamin C, B12, có đỡ không]]
+
 ## Bài báo
 
 - [[Shingles Risk Factors (Steinmann 2024)]]
