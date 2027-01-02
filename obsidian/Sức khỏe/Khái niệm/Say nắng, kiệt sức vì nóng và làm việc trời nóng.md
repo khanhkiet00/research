@@ -71,6 +71,8 @@ Kiệt sức: nghỉ hết ngày đó, hôm sau làm nhẹ. Từng sốc nhiệt
 
 - **Làm muối giữa nắng gắt:** xem [[Diêm dân, người làm muối, nắng gắt, da tay và mắt]]
 
+- **Làm lò gạch, lò đúc** xem [[Thợ lò gạch, đúc kim loại, hơi nóng, bụi và uống nước]]
+
 ## Bài báo
 
 - [[Heatstroke for Emergency Clinicians (Bridwell 2026)]]
