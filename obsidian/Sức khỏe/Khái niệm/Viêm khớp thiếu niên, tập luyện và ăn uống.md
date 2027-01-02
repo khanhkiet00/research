@@ -78,6 +78,8 @@ Thuốc giảm đau tối theo đơn, chăn ấm, giờ ngủ đều. Con ngủ 
 - [[Viêm khớp dạng thấp và đau nhiều khớp]], [[Viêm khớp vảy nến và viêm gân bám, ăn uống và vận động]], [[Lupus, ăn uống, vận động và che nắng]]
 - [[Vận động cho trẻ em và thiếu niên]], [[Thể dục giữa giờ và vận động trong lớp học]], [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ viêm khớp thiếu niên, vitamin D, omega-3 và axit folic]]
+
 ## Bài báo
 
 - [[Exercise Trials in Juvenile Arthritis (Tong 2026)]]
