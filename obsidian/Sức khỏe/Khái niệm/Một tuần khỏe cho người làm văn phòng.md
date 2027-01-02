@@ -67,6 +67,8 @@ Nếu dùng: **đứng 15–30 phút rồi ngồi**, đổi qua lại. Đừng �
 
 - **Máy in và phòng làm việc bí gió** xem [[Máy in, mực in và không khí trong phòng làm việc]]
 
+- **Ngồi quầy tiếp khách** xem [[Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ]]
+
 ## Bài báo
 
 - [[Sit Less at Work Trial (Edwardson 2022)]]

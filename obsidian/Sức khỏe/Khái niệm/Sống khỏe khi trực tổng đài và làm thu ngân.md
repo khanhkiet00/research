@@ -79,6 +79,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Căng thẳng** xem [[Căng thẳng]]
 - **Vận động ngắn** xem [[Vận động ngắn trong ngày]]
 
+- **Lễ tân, ngồi quầy** xem [[Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ]]
+
 ## Bài báo
 
 - [[Health Programs for Call Agents (Bell 2024)]]
