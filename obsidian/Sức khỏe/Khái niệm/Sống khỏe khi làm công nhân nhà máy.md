@@ -92,6 +92,8 @@ Ngủ đủ **7 giờ**, kể cả ngủ bù ngày nghỉ. Ca đêm: phòng tố
 
 - **Làm kho, đóng gói** xem [[Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng]]
 
+- **Lắp ráp điện tử** xem [[Công nhân lắp ráp điện tử, soi kính, ngồi chuyền và ca xoay]]
+
 ## Bài báo
 
 - [[Body Pain in Vietnamese Seafood Workers (Tran 2016)]]

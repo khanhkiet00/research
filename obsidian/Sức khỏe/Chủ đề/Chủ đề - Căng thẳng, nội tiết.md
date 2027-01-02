@@ -549,4 +549,5 @@ tags: [chu-de]
 - [[Người làm dưa muối, cà muối thuê, tay ướt, mặn và cúi lâu]]: găng có lót, nghỉ tay khô mỗi giờ, không chui vào bồn chưa thông gió
 - [[Thợ thêu tay, thêu máy, mắt, cổ và ngồi lâu]]: làm 25 nghỉ 5, khung có giá ngang ngực, đèn rọi bên, kính nhìn gần
 - [[Dân phòng, tuần tra đêm, ngủ thiếu và đi bộ nhiều]]: đi hai người, áo phản quang, ngược chiều xe, chia tốp 2 tới 3 giờ, ngủ bù
+- [[Công nhân lắp ráp điện tử, soi kính, ngồi chuyền và ca xoay]]: kéo mâm lại gần, kê kính lên tầm mắt, nghỉ mắt 20 phút một lần, đổi trạm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
