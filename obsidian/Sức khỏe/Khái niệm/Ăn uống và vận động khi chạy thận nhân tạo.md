@@ -69,6 +69,8 @@ Mỗi người khác nhau theo xét nghiệm. Đây là khung để bàn với b
 
 - **Viên bổ nào tránh, viên nào cần:** xem [[Viên bổ khi bệnh thận mạn, loại nào nên tránh, loại nào cần]]
 
+- **Viên bổ:** xem [[Viên bổ cho người đang lọc máu, vitamin tan trong nước, sắt và loại phải tránh]]
+
 ## Bài báo
 
 - [[Nutrition Guide for Dialysis in India (ISN 2020)]]
