@@ -53,6 +53,8 @@ Chỉ khi **bác sĩ đã khám và cho về nhà:**
 - **Viêm túi thừa** khác [[Ăn uống và vận động khi viêm loét đại tràng, Crohn|viêm loét đại tràng]]
 - **Viêm túi thừa** cần nội soi để loại trừ [[Polyp và phòng ung thư đại tràng|ung thư đại tràng]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị túi thừa đại tràng, chất xơ, men vi sinh và vitamin D]]
+
 ## Bài báo
 
 - [[Medical Management of Diverticulitis (Peery 2020)]]
