@@ -78,6 +78,8 @@ Trong năm đầu, tập ở nhà giúp đi thêm trung bình khoảng **89 mét
 
 - **Ngón tay trắng bệch khi lạnh:** xem [[Hiện tượng Raynaud, ngón tay trắng bệch khi lạnh và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi hay lạnh tay chân hoặc bị Raynaud, dầu cá, ginkgo, sắt và vitamin D]]
+
 ## Bài báo
 
 - [[Raynaud Practical Guide (Ramahi 2022)]]

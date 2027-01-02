@@ -80,6 +80,8 @@ Cách xử lý lúc có cơn, mẹo trong nhà, lịch tập và phần ăn uố
 
 - **Làm trong kho lạnh** xem [[Làm trong kho lạnh, hàng đông lạnh, tay lạnh và áo ấm]]
 
+- **Viên bổ:** xem [[Viên bổ khi hay lạnh tay chân hoặc bị Raynaud, dầu cá, ginkgo, sắt và vitamin D]]
+
 ## Bài báo
 - [[How Common Is Raynaud (Garner 2015)]]
 - [[Non-drug Care for Raynaud in Scleroderma (Kumar 2026)]]
