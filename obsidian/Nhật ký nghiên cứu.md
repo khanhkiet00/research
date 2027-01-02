@@ -10,19 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi vảy nến, vitamin D, omega-3 và nghệ, có đỡ không
-2. Viên bổ cho người suy giáp, viêm giáp Hashimoto, selen, sắt và i-ốt
-3. Viên bổ khi từng bị sỏi thận, vitamin C, canxi, magie và citrat
-4. Viên bổ khi loãng xương, ngoài canxi và vitamin D còn gì
-5. Viên bổ khi buồng trứng đa nang, inositol, vitamin D, omega-3
-6. Viên bổ khi mất ngủ, ngoài melatonin còn gì, magie, valerian, lạc tiên
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ cho người suy giáp, viêm giáp Hashimoto, selen, sắt và i-ốt
+2. Viên bổ khi từng bị sỏi thận, vitamin C, canxi, magie và citrat
+3. Viên bổ khi loãng xương, ngoài canxi và vitamin D còn gì
+4. Viên bổ khi buồng trứng đa nang, inositol, vitamin D, omega-3
+5. Viên bổ khi mất ngủ, ngoài melatonin còn gì, magie, valerian, lạc tiên
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1936,3 +1935,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ cho người sau mổ giảm cân hoặc cắt dạ dày, loại nào phải uống suốt đời]] (8 bài báo mới)
 - 02/01/2027: [[Viên bổ khi tê tay chân, axit alpha-lipoic, B12 và những loại gây tê thêm]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ khi viêm loét đại tràng hoặc Crohn, sắt, vitamin D, nghệ và men vi sinh]] (13 bài báo mới)
+- 02/01/2027: [[Viên bổ khi vảy nến, vitamin D, omega-3 và nghệ, có đỡ không]] (8 bài báo mới)

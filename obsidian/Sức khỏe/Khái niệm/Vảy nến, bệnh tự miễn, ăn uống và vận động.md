@@ -69,6 +69,8 @@ Ngủ 7–9 giờ, giờ giấc đều. Giảm căng thẳng, vì nhiều ngư�
 - **Thuốc** xem [[Uống thuốc an toàn]]
 - **Chống nắng** xem [[Kem chống nắng]]
 
+- **Viên bổ khi vảy nến** xem [[Viên bổ khi vảy nến, vitamin D, omega-3 và nghệ, có đỡ không]]
+
 ## Bài báo
 
 - [[Weight Loss for Psoriasis (Morrow 2025)]]
