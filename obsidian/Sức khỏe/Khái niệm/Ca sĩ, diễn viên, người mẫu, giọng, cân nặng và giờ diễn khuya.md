@@ -50,6 +50,8 @@ Lịch ngày diễn là lời khuyên chung. Các bài chủ yếu mới đọc 
 - Ăn thiếu: [[Tập nhiều mà ăn thiếu (RED-S), mất kinh, mệt mỏi, gãy mệt và cách ăn đủ]]
 - Diễn khuya: [[Thức khuya, cú đêm và cách giảm hại]]
 
+- **Thợ trang điểm** xem [[Thợ trang điểm, dậy sớm, đứng cúi và vệ sinh cọ]]
+
 ## Bài báo
 
 - [[Voice Problems in Actors and Singers (Prebil 2020)]]
