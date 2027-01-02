@@ -514,4 +514,5 @@ tags: [chu-de]
 - [[Thợ khoan giếng, đào giếng, khí ngạt và tiếng ồn]]: đo khí trước khi xuống, không nhảy xuống cứu người ngất
 - [[Họa sĩ, vẽ tranh, màu vẽ, dung môi và ngồi lâu]]: không ngậm cọ, mở cửa khi dùng dầu thông, đứng dậy mỗi 30 phút
 - [[Người cắt cỏ thuê, máy cắt cỏ, tiếng ồn và đá văng]]: đeo kính và tấm che mặt, có người tới gần thì nhả ga
+- [[Người giữ xe, đứng bãi, khói xe, nắng mưa và ca khuya]]: đứng đầu gió xa ống xả, khách nóng thì nói nhỏ lại và gọi thêm người
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

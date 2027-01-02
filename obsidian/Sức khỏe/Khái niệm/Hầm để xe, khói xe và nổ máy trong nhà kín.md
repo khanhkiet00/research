@@ -66,6 +66,8 @@ Các bước ở nhà ống, hầm xe và trong ô tô là lời khuyên chung d
 
 - **Đứng bơm xăng mỗi ngày:** xem [[Nhân viên cây xăng, hơi xăng, đứng ngoài đường và ca đêm]]
 
+- **Người giữ xe** xem [[Người giữ xe, đứng bãi, khói xe, nắng mưa và ca khuya]]
+
 ## Bài báo
 
 - [[Air in a University Parking Garage (Gonzalez 2022)]]
