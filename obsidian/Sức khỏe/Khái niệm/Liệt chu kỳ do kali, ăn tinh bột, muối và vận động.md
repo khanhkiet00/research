@@ -67,6 +67,8 @@ Lịch ăn, cách tập và mẹo hằng ngày phần lớn là lời khuyên ch
 
 - **Kali thấp kèm sỏi thận hoặc khô miệng:** xem [[Toan hóa ống thận, ăn uống, xương và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị liệt chu kỳ do kali, kali, magie và viên tăng lực]]
+
 ## Bài báo
 
 - [[Lifestyle and Diet in Periodic Paralysis (Politano 2026)]]

@@ -758,6 +758,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị porphyria, sắt, vitamin D và thảo dược nên tránh]]: viên sắt hại dạng này mà có thể cần cho dạng khác.
 - [[Viên bổ sau sốt rét, sắt, axit folic và vitamin A]]: chữa xong và thử máu rồi mới tính viên sắt.
 - [[Viên bổ sau điếc đột ngột, magie, kẽm và ginkgo]]: đi khám trong ngày, viên bổ không thay được corticoid.
+- [[Viên bổ khi bị liệt chu kỳ do kali, kali, magie và viên tăng lực]]: viên kali là thuốc, bỏ cam thảo và viên giảm cân trước.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
