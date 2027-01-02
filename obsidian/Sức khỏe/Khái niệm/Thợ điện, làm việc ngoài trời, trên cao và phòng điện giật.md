@@ -72,6 +72,8 @@ Các bước cắt khóa thử, khoảng cách, cách đặt thang, giờ nghỉ
 
 - **Thợ viễn thông, kéo cáp** xem [[Thợ viễn thông, kéo cáp, leo trụ, nắng và điện]]
 
+- **Trực trạm biến áp, điện cao thế** xem [[Công nhân trạm biến áp, điện cao thế, trực đêm và nắng]]
+
 ## Bài báo
 
 - [[Severe Accidents of US Electrical Contractors (Gholizadeh 2021)]]
