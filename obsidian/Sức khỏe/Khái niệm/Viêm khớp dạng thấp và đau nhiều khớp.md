@@ -82,6 +82,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - Riêng cho trẻ em: [[Viêm khớp thiếu niên, tập luyện và ăn uống]]
 
+- **Viên bổ nào giúp thêm:** xem [[Viên bổ khi viêm khớp dạng thấp, omega-3, nghệ và vitamin D, có bớt sưng không]]
+
 ## Bài báo
 
 - [[Exercise and Weight in Joint Diseases (Gwinnutt 2022)]]
