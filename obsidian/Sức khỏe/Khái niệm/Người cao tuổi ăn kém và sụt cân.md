@@ -86,6 +86,8 @@ Ngồi thẳng 90 độ, cằm hơi cúi, miếng nhỏ, không nói khi nhai, *
 
 - **Dọn bớt viên bổ:** xem [[Người cao tuổi uống nhiều viên bổ, lợi ít hay hại nhiều]]
 
+- **Chọn sữa dinh dưỡng, đọc nhãn:** xem [[Sữa bột và sữa dinh dưỡng pha sẵn cho người lớn, khi nào đáng mua]]
+
 ## Bài báo
 
 - [[Nutrition Drinks for Poor Appetite (Li 2021)]]
