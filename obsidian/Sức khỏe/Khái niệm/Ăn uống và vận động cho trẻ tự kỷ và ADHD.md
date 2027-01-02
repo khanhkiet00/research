@@ -81,6 +81,8 @@ Tập buổi sáng 20–30 phút, đặt chuông nhắc ăn, chuẩn bị đồ 
 
 - **Hội chứng X dễ gãy:** xem [[Hội chứng X dễ gãy, học tập, sinh hoạt và vận động]]
 
+- **Viên bổ, omega-3 và melatonin:** xem [[Viên bổ cho trẻ tăng động và trẻ tự kỷ, omega-3, magie, melatonin, có giúp không]]
+
 ## Bài báo
 
 - [[Exercise and Self-Control in ADHD (Liu 2025)]]
