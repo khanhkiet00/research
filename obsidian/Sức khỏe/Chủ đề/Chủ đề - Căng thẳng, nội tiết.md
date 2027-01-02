@@ -545,4 +545,5 @@ tags: [chu-de]
 - [[Nhân viên photocopy, đóng sách, bụi mực, đứng máy và nóng]]: máy gần cửa, lau mực bằng khăn ẩm, ngồi lúc máy chạy
 - [[Người làm ảo thuật, xiếc, tập tay, ngã và đi diễn xa]]: khởi động 15 phút, đệm và người đỡ, mệt thì bỏ trò trên cao
 - [[Người xay xát lúa gạo, bụi trấu, tiếng ồn và máy cuốn]]: áo gọn, lưới che dây cu-roa, tắt máy mới gỡ kẹt, nút tai và khẩu trang lọc bụi
+- [[Người rang cà phê, khói rang, hơi nóng và vác bao]]: kho thông gió và máy báo CO, không ngủ trong kho, che máy xay
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

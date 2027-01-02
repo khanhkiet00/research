@@ -46,6 +46,8 @@ Phần "Làm gì" là lời khuyên chung, trừ việc hút gió máy xay. Các
 - Nghề gần giống: [[Sức khỏe cho người làm bếp, bán hàng và phục vụ]]
 - Tai: [[Tiếng ồn, tai nghe và giữ thính lực]]
 
+- **Rang, xay cà phê** xem [[Người rang cà phê, khói rang, hơi nóng và vác bao]]
+
 ## Bài báo
 
 - [[Noise for Baristas in Portland (Pursley 2016)]]
