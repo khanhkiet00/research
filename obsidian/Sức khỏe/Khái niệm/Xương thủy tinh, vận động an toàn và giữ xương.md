@@ -65,6 +65,8 @@ Bảng bế bé, bài tập và phần ăn là lời khuyên chung, dựa một 
 - [[Canxi, vitamin D và xương]]: phần dinh dưỡng chung.
 - [[Tập luyện khi loãng xương và sau gãy xương]]: cách tập khi xương yếu ở người lớn.
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ bị xương thủy tinh hoặc còi xương, canxi và vitamin D]]
+
 ## Bài báo
 
 - [[Rehabilitation Consensus for Brittle Bone Children (Mueller 2018)]]

@@ -744,6 +744,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị tâm thần phân liệt hoặc lưỡng cực, omega-3, vitamin D và NAC]]: không thay thuốc. Tránh cỏ St John, viên giảm cân, nước tăng lực. Uống lithium thì giữ đủ nước.
 - [[Viên bổ khi bị Guillain-Barré hoặc liệt mặt, vitamin B1, B12 và vitamin D]]: thử máu rồi bù khi thiếu. Yếu chân tăng nhanh thì cấp cứu, đừng ở nhà uống 3B.
 - [[Viên bổ khi bị viêm màng bồ đào, omega-3, vitamin D và nghệ]]: thuốc của bác sĩ là chính. Thử vitamin D, nghệ và dầu cá chưa đủ bằng chứng.
+- [[Viên bổ cho trẻ bị xương thủy tinh hoặc còi xương, canxi và vitamin D]]: còi xương thì bù đúng liều. Xương thủy tinh thì giữ đủ, uống dư không cứng xương hơn.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

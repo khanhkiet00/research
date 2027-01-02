@@ -67,6 +67,8 @@ Chạy nhảy ngoài trời mỗi ngày giúp xương chắc và ngủ ngon. Tr�
 
 - Thèm ăn đất, đá lạnh: [[Trẻ ăn đất, ăn giấy và món không phải thức ăn]]
 
+- **Viên bổ cho trẻ còi xương:** xem [[Viên bổ cho trẻ bị xương thủy tinh hoặc còi xương, canxi và vitamin D]]
+
 ## Bài báo
 
 - [[Screening Toddlers for Iron Deficiency in Asia (Jalaludin 2025)]]
