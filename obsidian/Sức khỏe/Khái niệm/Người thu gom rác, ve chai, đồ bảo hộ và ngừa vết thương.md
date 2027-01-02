@@ -63,6 +63,8 @@ Mốc giờ sau khi bị kim đâm, tiêm ngừa, đồ nghề và cách gói đ
 - [[Người dọn phòng, lao công, hóa chất tẩy rửa và giữ sức khi làm]]
 - [[Vết thương nhỏ, côn trùng và rắn cắn]]
 
+- **Quét đường, cây xanh** xem [[Công nhân quét đường, cây xanh, khói bụi, nắng và ca khuya]]
+
 ## Bài báo
 
 - [[Waste Pickers at Johannesburg Landfills (Ramatsoma 2026)]]

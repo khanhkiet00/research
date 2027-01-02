@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Công nhân quét đường, cây xanh, khói bụi, nắng và ca khuya
-2. Thợ sửa điện lạnh, leo mái, gas lạnh và nóng trên trần
-3. Biên tập viên, phát thanh viên, người dẫn chương trình, giữ giọng và giờ giấc
-4. Lái tàu hỏa, lái phà, ca đêm, ngồi lâu và giữ tỉnh táo
-5. Thợ in, nhà in, mùi mực, tiếng ồn và đứng máy
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thợ sửa điện lạnh, leo mái, gas lạnh và nóng trên trần
+2. Biên tập viên, phát thanh viên, người dẫn chương trình, giữ giọng và giờ giấc
+3. Lái tàu hỏa, lái phà, ca đêm, ngồi lâu và giữ tỉnh táo
+4. Thợ in, nhà in, mùi mực, tiếng ồn và đứng máy
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1726,3 +1725,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Làm trong kho lạnh, hàng đông lạnh, tay lạnh và áo ấm]] (14 bài báo mới)
 - 02/01/2027: [[Đan lát mây tre, dệt chiếu, ngồi sàn, đau tay và mắt]] (8 bài báo mới)
 - 02/01/2027: [[Hộ lý, chăm người bệnh trong viện, đỡ người nặng và giữ sức]] (13 bài báo mới)
+- 02/01/2027: [[Công nhân quét đường, cây xanh, khói bụi, nắng và ca khuya]] (11 bài báo mới)
