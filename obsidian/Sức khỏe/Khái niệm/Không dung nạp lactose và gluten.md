@@ -63,6 +63,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Galactosemia là bệnh khác, sữa không lactose cũng không dùng được:** xem [[Hội chứng 22q11 và galactosemia, ăn uống và lớn lên]]
 
+- **Viên bổ và men tiêu:** xem [[Viên bổ cho người không dung nạp lactose hoặc gluten, men lactase, sắt và canxi]]
+
 ## Bài báo
 
 - [[Lactose Malabsorption Update (Misselwitz 2019)]]
