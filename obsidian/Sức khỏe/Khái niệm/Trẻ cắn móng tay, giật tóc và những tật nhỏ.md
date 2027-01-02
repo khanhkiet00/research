@@ -70,6 +70,8 @@ Cách phân biệt, mẹo và câu mẫu là lời khuyên chung, không thay vi
 - [[Trẻ hiếu động, khó ngồi yên và cách đỡ con mỗi ngày]]
 - [[Khen con, phần thưởng và bảng dán sao]]
 
+- **Viên bổ khi bị tic:** xem [[Viên bổ cho người hay bị tic hoặc Tourette, magie, omega-3 và NAC]]
+
 ## Bài báo
 - [[Nail Biting in Korean Pupils (Oh Yunhye 2020)]]
 - [[Nail Biting Lessons in Egypt (Rashwan 2025)]]
