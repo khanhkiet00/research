@@ -45,6 +45,8 @@ Phần "Làm gì" phần lớn là lời khuyên chung. Các bài chủ yếu m�
 - Tai: [[Tiếng ồn, tai nghe và giữ thính lực]]
 - Quá tải: [[Kiệt sức vì công việc và cách hồi phục]]
 
+- **Thợ labo, làm răng giả** xem [[Thợ làm răng giả, labo nha khoa, bụi, hóa chất và ngồi cúi]]
+
 ## Bài báo
 
 - [[Aches in Dental Workers Pooled (Chenna 2022)]]

@@ -606,4 +606,5 @@ tags: [chu-de]
 - [[Người làm đồ chơi, lắp ráp nhựa, sơn nhỏ và ngồi lâu]]: hút hơi keo ngay chỗ làm, kẹp giữ đồ, đổi khâu, tê chân thì đi khám
 - [[Người lái ca nô, xuồng du lịch, sóng dằn, nắng và áo phao]]: tắt máy khi có người dưới nước, khách yếu ngồi phía sau, áo phao cài khóa mới chạy
 - [[Công nhân nhà máy mỹ phẩm, nước hoa, mùi hương và da tay]]: đậy nắp, hút hơi, đổi găng khi ngứa, kem dưỡng không mùi sau ca
+- [[Thợ làm răng giả, labo nha khoa, bụi, hóa chất và ngồi cúi]]: hút bụi ngay đầu mũi mài, lau ướt, không chạm nhựa lỏng bằng tay trần
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
