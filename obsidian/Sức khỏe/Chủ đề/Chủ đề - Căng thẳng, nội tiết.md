@@ -465,4 +465,5 @@ tags: [chu-de]
 - [[Trồng nấm, trồng rau nhà lưới, hơi ẩm, bụi bào tử và cúi lâu]]: ho sốt vài giờ sau khi vào nhà nấm là dấu hiệu đi khám phổi; quạt hút trước, khẩu trang lọc bụi mịn, kệ vừa tầm.
 - [[Thợ sơn nhà, sơn xe, hơi dung môi, vai và đứng thang]]: nối cán con lăn để khuỷu dưới vai, dời thang thay vì với, sơn xe hai thành phần cần mặt nạ cấp khí sạch.
 - [[Thợ mỏ, làm trong hầm, bụi đá, phổi và giữ sức]]: uống đủ nước trước khi xuống hầm, khoan ướt, mặt nạ ôm kín, chụp phổi đều dù chưa khó thở.
+- [[Thợ đóng giày, thuộc da, keo dán, hơi dung môi và ngồi cúi]]: tê chân rồi yếu chân ở người quét keo là phải ngưng và khám; hút gió ra xa mặt, tránh keo có hexane.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

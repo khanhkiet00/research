@@ -59,6 +59,8 @@ Các bước gỡ keo và phòng ngừa là lời khuyên chung, ghép từ vài
 
 - **Hóa chất, mạt sắt, bụi vào mắt** xem [[Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc]]
 
+- **Quét keo giày mỗi ngày:** xem [[Thợ đóng giày, thuộc da, keo dán, hơi dung môi và ngồi cúi]]
+
 ## Bài báo
 
 - [[Superglue in the Eye, 58 Patients (Malepati 2024)]]
