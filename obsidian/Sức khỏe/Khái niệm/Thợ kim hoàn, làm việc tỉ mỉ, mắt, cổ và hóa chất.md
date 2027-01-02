@@ -48,6 +48,8 @@ Phần "Làm gì" là lời khuyên chung về an toàn nghề nghiệp. Các b�
 
 - **Thợ sửa điện thoại, hàn mạch** xem [[Thợ sửa điện thoại, hàn mạch, khói hàn và mỏi mắt]]
 
+- **Thợ sửa đồng hồ, thợ khóa** xem [[Thợ sửa đồng hồ, thợ khóa, nhìn gần, tay nhỏ và ngồi cúi]]
+
 ## Bài báo
 
 - [[Goldsmith Neck and Back Pain in India (Ghosh 2010)]]

@@ -498,4 +498,5 @@ tags: [chu-de]
 - [[Bảo trì thang máy, làm trong giếng thang, điện và leo cao]]: khóa nguồn, treo biển, thử lại; móc dây trên đầu, làm hai người
 - [[Nhân viên trạm thu phí, ngồi cabin, khói xe và ca đêm]]: gió sạch vào cabin, đứng dậy mỗi giờ, chuyển khách nóng cho trưởng ca
 - [[Nấu rượu thủ công, hơi cồn, lửa bếp và nếm thử mỗi ngày]]: nếm thì nhổ ra, hơi cồn tránh lửa, mờ mắt sau uống rượu là cấp cứu
+- [[Thợ sửa đồng hồ, thợ khóa, nhìn gần, tay nhỏ và ngồi cúi]]: nâng món đồ lên gần mắt, rửa tay sau khi cắt chìa đồng
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
