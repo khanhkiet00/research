@@ -731,6 +731,7 @@ tags: [chu-de]
 - [[Viên bổ khi bệnh cơ tim phì đại hoặc viêm cơ tim, CoQ10, magie và viên trước tập]]: tránh viên trước tập, viên đốt mỡ và nước tăng lực. Chưa viên bổ nào được chứng minh giúp cơ tim phì đại.
 - [[Viên bổ cho người máu khó đông, sắt, vitamin K và loại làm dễ chảy máu]]: vitamin K không chữa được bệnh. Đáng thử máu là vitamin D và ferritin. Tránh viên nghệ, tỏi, bạch quả.
 - [[Viên bổ khi có hội chứng Turner hoặc Klinefelter, canxi, vitamin D giữ xương]]: hormon bác sĩ cho mới là thứ giữ xương chính. Thử máu vitamin D rồi mới bù.
+- [[Viên bổ khi bị hội chứng Cushing hoặc suy tuyến yên, vitamin D, canxi và cam thảo]]: xin đo vitamin D vì xương dễ gãy. Tránh cam thảo và viên khớp trôi nổi, và đừng ngưng đột ngột nếu lỡ uống lâu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

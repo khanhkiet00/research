@@ -60,6 +60,8 @@ Phần một ngày, vận động và sau mổ là lời khuyên chung. Phần l
 - [[Bệnh to đầu chi, khớp, giấc ngủ và vận động]]
 - [[Trẻ thiếu hormone tăng trưởng, ăn ngủ và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị hội chứng Cushing hoặc suy tuyến yên, vitamin D, canxi và cam thảo]]
+
 ## Bài báo
 
 - [[Life Quality Questionnaire for Hypopituitarism (Ishii 2012)]]

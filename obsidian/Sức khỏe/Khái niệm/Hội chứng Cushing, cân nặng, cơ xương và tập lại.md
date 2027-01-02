@@ -68,6 +68,8 @@ Bảng tập, món ăn và cách nhận ra thuốc đáng nghi là lời khuyên
 
 - **Bệnh tuyến yên làm tay chân to ra** xem [[Bệnh to đầu chi, khớp, giấc ngủ và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị hội chứng Cushing hoặc suy tuyến yên, vitamin D, canxi và cam thảo]]
+
 ## Bài báo
 
 - [[Cushing Muscle Weakness Review (Reincke 2021)]]
