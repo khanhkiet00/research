@@ -14,7 +14,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 2. Viên vitamin A, beta-caroten và dầu gan cá, ai không nên uống
 3. Uống viên bổ khi đang dùng kháng sinh, thuốc tuyến giáp và thuốc dạ dày, cách bao lâu
 4. Sữa bột và sữa dinh dưỡng pha sẵn cho người lớn, khi nào đáng mua
-5. Người hay uống rượu bia, viên giải rượu và viên bổ gan, có giúp gì không
+5. Viên bổ khi cho con bú, loại nào qua sữa và loại nào nên tránh
 6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
 7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
 8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
