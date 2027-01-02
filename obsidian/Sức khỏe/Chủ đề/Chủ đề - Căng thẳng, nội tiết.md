@@ -593,4 +593,5 @@ tags: [chu-de]
 - [[Công nhân nhà máy sữa, sàn ướt, lạnh và rửa máy]]: không trộn hai chất rửa, kính và găng dài, ủng chống trượt, văng xút thì xả nước 15 tới 20 phút
 - [[Công nhân trạm trộn bê tông, bụi xi măng, ồn và xe ra vào]]: không chui bồn một mình, xịt nước trước khi đục, dính vữa thì rửa ngay
 - [[Người trồng rừng, đi dốc, nắng, côn trùng và dao rựa]]: quỳ một gối thay vì cúi gập, rựa có bao, nghỉ trưa dài, không làm một mình
+- [[Nhân viên mặt đất sân bay, tiếng ồn, nắng và ca xoay]]: che tai từ lúc ra sân đỗ, đo thính lực và huyết áp, nghỉ trong mát giữa hai chuyến
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

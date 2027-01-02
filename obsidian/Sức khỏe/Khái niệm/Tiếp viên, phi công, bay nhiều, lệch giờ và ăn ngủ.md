@@ -65,6 +65,8 @@ Cách ngủ theo chuyến, món ăn và bài tập là **kiến thức chung**; 
 - [[Đi công tác, tập trong phòng khách sạn]]
 - [[Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ]]
 
+- **Nhân viên mặt đất** xem [[Nhân viên mặt đất sân bay, tiếng ồn, nắng và ca xoay]]
+
 ## Bài báo
 
 - [[Cabin Crew Tiredness Scoping Review (Wen 2023)]]
