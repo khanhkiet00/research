@@ -657,6 +657,7 @@ tags: [chu-de]
 - [[Viên bổ quanh ngày tiêm ngừa, men vi sinh, vitamin D và kẽm]]: không cần mua thêm, đừng uống hạ sốt phòng trước
 - [[Viên bổ cho người không dung nạp lactose hoặc gluten, men lactase, sắt và canxi]]: lactase uống cùng bữa, viên tiêu gluten thì không tin được
 - [[Viên bổ mắt cho trẻ cận thị, lutein, dầu cá và việt quất]]: chưa viên nào làm ngừng tăng độ, ra ngoài trời 2 giờ tốt hơn
+- [[Viên bổ khi mất mùi, mất vị, kẽm, vitamin A và omega-3]]: tập ngửi trước, kẽm không giúp rõ nếu không thiếu
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

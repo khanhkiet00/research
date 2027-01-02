@@ -84,6 +84,8 @@ Món ăn, mốc cân nặng và cách giữ an toàn là lời khuyên chung. C�
 - **Rò gas** xem [[Phòng cháy trong nhà, rò gas và sạc xe điện]]
 - **Sau COVID** xem [[Phổi khỏe khi bị COPD và hậu COVID]]
 
+- **Viên bổ:** xem [[Viên bổ khi mất mùi, mất vị, kẽm, vitamin A và omega-3]]
+
 ## Bài báo
 
 - [[Smell Training After COVID, 8 Trials (Asseri 2025)]]

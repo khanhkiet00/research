@@ -10,16 +10,15 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi mất mùi, mất vị, kẽm, vitamin A và omega-3
-2. Viên bổ cho phụ nữ khó có con, CoQ10, inositol và vitamin D
-3. Viên bổ cho trẻ biếng ăn, lysine, kẽm và siro ăn ngon
-4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ cho phụ nữ khó có con, CoQ10, inositol và vitamin D
+2. Viên bổ cho trẻ biếng ăn, lysine, kẽm và siro ăn ngon
+3. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+4. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+5. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+6. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+7. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+8. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1981,3 +1980,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ quanh ngày tiêm ngừa, men vi sinh, vitamin D và kẽm]] (13 bài báo mới)
 - 02/01/2027: [[Viên bổ cho người không dung nạp lactose hoặc gluten, men lactase, sắt và canxi]] (14 bài báo mới)
 - 02/01/2027: [[Viên bổ mắt cho trẻ cận thị, lutein, dầu cá và việt quất]] (9 bài báo mới)
+- 02/01/2027: [[Viên bổ khi mất mùi, mất vị, kẽm, vitamin A và omega-3]] (10 bài báo mới)
