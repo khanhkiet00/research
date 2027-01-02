@@ -67,6 +67,8 @@ Lịch tập, cách ngủ và phần xử trí là **kiến thức chung**. Ph�
 - [[Kiểu ăn Địa Trung Hải với nguyên liệu Việt]]
 - [[Học ép tim và dùng máy sốc tim cho người thường]]
 
+- **Nhân viên xe cấp cứu** xem [[Nhân viên xe cấp cứu, ca đêm, khiêng cáng và chuyện nặng lòng]]
+
 ## Bài báo
 
 - [[Fitness and Heart Risk in Firefighters Pooled (Ras 2023)]]

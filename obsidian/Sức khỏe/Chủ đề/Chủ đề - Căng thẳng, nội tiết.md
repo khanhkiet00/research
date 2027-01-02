@@ -596,4 +596,5 @@ tags: [chu-de]
 - [[Nhân viên mặt đất sân bay, tiếng ồn, nắng và ca xoay]]: che tai từ lúc ra sân đỗ, đo thính lực và huyết áp, nghỉ trong mát giữa hai chuyến
 - [[Công nhân nhà máy kính, cắt kính, mảnh vỡ và hơi nóng]]: kính rơi thì buông, găng chống cắt, mài ướt, ngón không gập sau vết cắt thì đi viện
 - [[Thợ khắc dấu, khắc laser, khói, mắt và ngồi cúi]]: chờ vài phút mới mở nắp, không khắc nhựa PVC, kính đúng bước sóng, kính lúp để khỏi cúi
+- [[Nhân viên xe cấp cứu, ca đêm, khiêng cáng và chuyện nặng lòng]]: nâng theo nhịp đếm, chợp mắt ở trạm, hộp đồ ăn mang theo, nói chuyện sau ca nặng
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
