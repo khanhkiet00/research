@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Công nhân làm ván ép, gỗ dán, keo, bụi gỗ và máy ép nóng
 3. Công nhân nhà máy dược, bụi thuốc, mặc đồ kín và đứng máy
 4. Kỹ sư công trường, đi lại giữa nắng, áp lực tiến độ và bữa ăn
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Người lái xe nâng, rung, ngoái cổ và an toàn trong kho
+6. Thợ làm đá mỹ nghệ, mài bóng, bụi, tiếng ồn và tay rung
+7. Công nhân nhà máy giấy, hơi nóng, ồn, ca xoay và cuộn lớn
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
