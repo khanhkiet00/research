@@ -65,6 +65,8 @@ Khoảng **1 trong 8 người** bị, nhiều người tự đỡ sau vài tuầ
 - **Chất xơ** xem [[Chất xơ]]
 - **Nghệ** xem [[Nghệ, gừng, tỏi]]
 
+- **Viên nghệ, dầu cá, lecithin khi có sỏi mật:** xem [[Viên bổ khi bị sỏi mật hoặc đã cắt túi mật, lecithin, nghệ và dầu cá]]
+
 ## Bài báo
 
 - [[Very-Low-Calorie Diets and Gallstones (Johansson 2014)]]

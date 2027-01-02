@@ -49,6 +49,8 @@ Cột "Nên làm", mốc 4–8 tuần và danh sách người nên tránh là l�
 
 - **Nghệ cho viêm loét đại tràng** xem [[Viên bổ khi viêm loét đại tràng hoặc Crohn, sắt, vitamin D, nghệ và men vi sinh]]
 
+- **Có sỏi mật mà uống viên nghệ:** xem [[Viên bổ khi bị sỏi mật hoặc đã cắt túi mật, lecithin, nghệ và dầu cá]]
+
 ## Bài báo
 
 - [[Turmeric for Knee Pain, Ten Trials (Hidayat 2025)]]
