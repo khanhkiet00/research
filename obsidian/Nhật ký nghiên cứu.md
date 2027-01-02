@@ -14,7 +14,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 2. Viên bổ cho nam giới khó có con, kẽm, CoQ10 và axit folic, có giúp không
 3. Viên bổ khi đang uống thuốc trầm cảm, động kinh, loại nào đụng thuốc
 4. Viên bổ khi gan nhiễm mỡ, vitamin E, omega-3 và các loại giải độc gan
-5. Viên bổ cho tóc bạc sớm, đồng, B12 và hà thủ ô, có đen lại không
+5. Tóc bạc sớm, thiếu chất gì và viên bổ có làm đen lại không
 6. Viên bổ cho hội chứng ruột kích thích, dầu bạc hà, chất xơ và men vi sinh
 7. Viên bổ khi đau bụng kinh và khó chịu trước kỳ, magie, B6, omega-3
 8. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
