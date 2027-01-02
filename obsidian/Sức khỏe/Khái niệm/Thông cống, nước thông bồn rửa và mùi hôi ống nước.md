@@ -73,6 +73,8 @@ Các bước thông cống và bảng mùi là lời khuyên chung. Mới đọc
 - **Thông cống, nước thông bồn rửa và mùi hôi ống nước** liên quan [[Bồn cầu, nắp bồn cầu và phòng vệ sinh sạch]]
 - **Thông cống, nước thông bồn rửa và mùi hôi ống nước** liên quan [[Thuốc nhỏ mắt, nước muối và chăm mắt hằng ngày]]
 
+- **Công nhân xử lý nước thải** xem [[Công nhân xử lý nước thải, khí độc, mùi hôi và rửa tay]]
+
 ## Bài báo
 
 - [[Drain Unblocker on the Face (Papadopoulou 2023)]]
