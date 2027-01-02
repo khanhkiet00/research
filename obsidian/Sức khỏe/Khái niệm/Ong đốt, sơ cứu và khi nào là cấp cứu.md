@@ -69,6 +69,8 @@ Việc tháo nhẫn, không ở một mình, vào xe đóng kín và cách nhìn
 
 - **Ngất sau khi ong đốt:** nên hỏi bác sĩ về [[Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động]]
 
+- **Người nuôi ong lấy mật** xem [[Người nuôi ong lấy mật, ong đốt, khiêng thùng và sống theo mùa hoa]]
+
 ## Bài báo
 - [[German Sting Allergy Guideline (Rueff 2023)]]
 - [[Removing a Bee Stinger Review (Lee 2020)]]
