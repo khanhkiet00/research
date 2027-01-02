@@ -67,6 +67,8 @@ Bảng chỗ ngồi, nhịp nghỉ và cách giữ kim là lời khuyên chung. 
 - **May vá, đan móc và ngồi máy may lâu** liên quan [[Tê tay và hội chứng ống cổ tay]]
 - **May vá, đan móc và ngồi máy may lâu** liên quan [[Sống khỏe khi làm công nhân nhà máy]]
 
+- **Dệt, nhuộm vải** xem [[Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi]]
+
 ## Bài báo
 
 - [[Pain in Garment Workers Worldwide (Gebrye 2025)]]

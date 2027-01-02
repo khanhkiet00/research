@@ -94,6 +94,8 @@ Thấy phải làm cho kịp đơn, phải đẹp để đăng, hay mua đồ qu
 
 - **Làm bánh thành nghề** xem [[Thợ làm bánh, bụi bột mì, lò nóng và dậy sớm]]
 
+- **Làm gốm, dệt, nhuộm cho an toàn** xem [[Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi]]
+
 ## Bài báo
 
 - [[Cooking Programs and Mood Review (Farmer 2017)]]

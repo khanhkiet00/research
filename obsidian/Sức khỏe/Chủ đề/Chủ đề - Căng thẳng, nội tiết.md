@@ -443,4 +443,5 @@ tags: [chu-de]
 - [[Tiệm giặt ủi, hơi nóng, hóa chất và đứng lâu]]: kê máy vừa tầm, hút hơi nóng, không trộn hóa chất
 - [[Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ]]: hiểu khách thật thay vì cười gượng, câu nói sẵn khi khách giận
 - [[Người giúp việc nhà, giờ nghỉ, tay, lưng và tinh thần]]: thỏa thuận giờ nghỉ từ ngày đầu, mỗi ngày một việc nặng
+- [[Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi]]: đất sét để ướt, pha màu trong hộp kín, 45 phút đứng lên một lần
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
