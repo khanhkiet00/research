@@ -61,6 +61,8 @@ Thiếu vitamin A gây quáng gà. Trẻ nhỏ thì uống vitamin A theo đợt
 - **Cận** xem [[Cận thị, thời gian ngoài trời và màn hình]]
 - **Quảng cáo** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Viên bổ khi khô mắt** xem [[Viên bổ khi khô mắt, omega-3, vitamin A và lutein]]
+
 ## Bài báo
 
 - [[Lutein and Cataract Surgery (AREDS2 2013)]]

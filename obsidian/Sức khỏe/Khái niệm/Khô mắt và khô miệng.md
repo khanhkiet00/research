@@ -63,6 +63,8 @@ Nguyên nhân khác: thở miệng, ngáy, uống ít nước, rượu, thuốc 
 
 - **Sưng dưới hàm hoặc má mỗi lần ăn:** xem [[Sỏi và viêm tuyến nước bọt, uống nước, món chua và xoa má]]
 
+- **Viên bổ khi khô mắt** xem [[Viên bổ khi khô mắt, omega-3, vitamin A và lutein]]
+
 ## Bài báo
 
 - [[Omega-3 for Dry Eye Trial (DREAM 2018)]]

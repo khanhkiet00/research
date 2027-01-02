@@ -621,6 +621,7 @@ tags: [chu-de]
 - [[Viên bổ khi loãng xương, ngoài canxi và vitamin D còn gì]]: không viên nào thay thuốc, tránh stronti vì làm sai số đo xương
 - [[Viên bổ khi buồng trứng đa nang, inositol, vitamin D, omega-3]]: chưa viên nào chắc, uống metformin thì hỏi B12
 - [[Viên bổ cho người thiếu men G6PD hoặc thalassemia, loại nào phải tránh]]: G6PD tránh vitamin C liều cao, thalassemia không tự uống sắt
+- [[Viên bổ khi khô mắt, omega-3, vitamin A và lutein]]: omega-3 không hơn viên giả ở thử nghiệm lớn nhất
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
