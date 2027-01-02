@@ -55,6 +55,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Trước kỳ** xem [[Hội chứng tiền kinh nguyệt, ăn uống và vận động]]
 - **Đau lâu ngày** xem [[Đau cơ xơ hóa và đau mạn, vận động, ngủ và ăn uống]]
 
+- **Viên bổ cho hai bệnh này:** xem [[Viên bổ khi lạc nội mạc tử cung và u xơ, vitamin D, trà xanh, omega-3]]
+
 ## Bài báo
 
 - [[Exercise for Endometriosis (Xie 2025)]]
