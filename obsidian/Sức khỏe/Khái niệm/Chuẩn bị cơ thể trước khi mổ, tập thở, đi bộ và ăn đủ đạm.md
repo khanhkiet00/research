@@ -83,6 +83,8 @@ Kế hoạch mỗi ngày, lượng đạm, cách dọn nhà là hướng dẫn c
 - Thay khớp → [[Thay khớp gối, khớp háng, tập trước và sau mổ]]
 - Thuốc lá → [[Bỏ thuốc lá]]
 
+- **Viên bổ phải ngừng trước mổ:** xem [[Viên bổ trước khi mổ, loại nào phải ngừng và ngừng bao lâu]]
+
 ## Bài báo
 
 - [[Prehab Before Surgery, All Kinds Pooled (Cambriel 2023)]]

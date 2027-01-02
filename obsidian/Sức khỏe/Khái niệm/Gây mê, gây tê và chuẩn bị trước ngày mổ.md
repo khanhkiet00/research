@@ -88,6 +88,8 @@ Danh sách chuẩn bị và phần sau mổ là lời khuyên chung. **Lời d�
 
 - **Tập và ăn trước ngày mổ** xem [[Chuẩn bị cơ thể trước khi mổ, tập thở, đi bộ và ăn đủ đạm]]
 
+- **Viên bổ phải ngừng trước mổ:** xem [[Viên bổ trước khi mổ, loại nào phải ngừng và ngừng bao lâu]]
+
 ## Bài báo
 
 - [[Fasting Before Surgery, World Consensus (Ruggeberg 2026)]]
