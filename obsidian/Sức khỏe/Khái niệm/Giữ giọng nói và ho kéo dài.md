@@ -70,6 +70,8 @@ Ho nhẹ, không sốt: đi bộ, tập nhẹ được. **Sốt, tức ngực, k
 
 - **Dây thanh yếu hoặc liệt:** xem [[Liệt dây thanh, nuốt an toàn và tập giọng]]
 
+- **Nghề thuyết minh, dẫn đoàn** xem [[Hướng dẫn viên du lịch, đi nhiều, nói nhiều và ăn uống thất thường]]
+
 ## Bài báo
 
 - [[Cough Guideline for Adults (Kardos 2025)]]

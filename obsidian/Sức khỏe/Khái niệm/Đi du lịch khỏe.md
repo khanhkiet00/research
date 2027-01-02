@@ -70,6 +70,8 @@ Cơ thể tự chỉnh khoảng **1 giờ mỗi ngày khi bay về đông**, 2 g
 
 - **Sốt dài ngày kèm đau bụng:** xem [[Thương hàn, ăn uống an toàn và hồi phục]]
 
+- **Người dẫn đoàn** xem [[Hướng dẫn viên du lịch, đi nhiều, nói nhiều và ăn uống thất thường]]
+
 ## Bài báo
 
 - [[Motion Sickness Overview (Leung 2019)]]

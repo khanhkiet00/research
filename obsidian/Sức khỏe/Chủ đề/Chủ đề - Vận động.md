@@ -548,4 +548,5 @@ tags: [chu-de]
 - [[Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ]]: tập sức bền và sức mạnh, ngủ bù, tắm ngay sau khi dính khói
 - [[Nhạc công, đau tay vai, giữ tai và lịch tập đàn]]: tăng giờ tập từ từ, 25–30 phút nghỉ 5 phút, đeo nút tai
 - [[Tài xế xe tải đường dài, ngủ, ăn và vận động trên đường]]: buồn ngủ thì dừng xe ngủ, mỗi lần dừng đi bộ, mang đồ ăn nhà
+- [[Hướng dẫn viên du lịch, đi nhiều, nói nhiều và ăn uống thất thường]]: dùng loa đeo, ăn trước khách, ba lô nhẹ dưới 10% cân nặng
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
