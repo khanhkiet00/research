@@ -54,6 +54,8 @@ Bảng việc nên làm là kiến thức an toàn chung. Các bài chủ yếu 
 
 - **Người lau kính nhà cao tầng** xem [[Người lau kính nhà cao tầng, đu dây, nắng gió và vai]]
 
+- **Trong nhà máy kính** xem [[Công nhân nhà máy kính, cắt kính, mảnh vỡ và hơi nóng]]
+
 ## Bài báo
 
 - [[Gear Use and Accidents on Egyptian Sites (Sehsah 2020)]]

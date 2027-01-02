@@ -594,4 +594,5 @@ tags: [chu-de]
 - [[Công nhân trạm trộn bê tông, bụi xi măng, ồn và xe ra vào]]: không chui bồn một mình, xịt nước trước khi đục, dính vữa thì rửa ngay
 - [[Người trồng rừng, đi dốc, nắng, côn trùng và dao rựa]]: quỳ một gối thay vì cúi gập, rựa có bao, nghỉ trưa dài, không làm một mình
 - [[Nhân viên mặt đất sân bay, tiếng ồn, nắng và ca xoay]]: che tai từ lúc ra sân đỗ, đo thính lực và huyết áp, nghỉ trong mát giữa hai chuyến
+- [[Công nhân nhà máy kính, cắt kính, mảnh vỡ và hơi nóng]]: kính rơi thì buông, găng chống cắt, mài ướt, ngón không gập sau vết cắt thì đi viện
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
