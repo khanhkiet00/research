@@ -43,6 +43,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - Dưới 18 tuổi: [[Tuổi teen muốn có cơ, tập gym, whey và creatine]]
 
+- Dầu cá khi tập: xem [[Omega-3 cho tập luyện, trí nhớ, giấc ngủ và tâm trạng, giúp tới đâu]]
+
 ## Bài báo
 
 - [[Creatine Questions and Misconceptions (Antonio 2021)]]
