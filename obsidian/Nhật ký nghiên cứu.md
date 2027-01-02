@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi đau vú theo chu kỳ, vitamin E, dầu hoa anh thảo và hạt lanh
-2. Viên bổ khi bị nấm móng, nấm da và lang ben, tinh dầu tràm, tỏi và men vi sinh
-3. Viên bổ khi nứt môi, nứt khóe miệng, vitamin B2, sắt và kẽm
-4. Viên bổ khi đau gót chân, viêm cân gan chân, vitamin D, magie và collagen
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi bị nấm móng, nấm da và lang ben, tinh dầu tràm, tỏi và men vi sinh
+2. Viên bổ khi nứt môi, nứt khóe miệng, vitamin B2, sắt và kẽm
+3. Viên bổ khi đau gót chân, viêm cân gan chân, vitamin D, magie và collagen
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2118,3 +2117,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 03/01/2027: [[Viên bổ khi bị mụn cóc, hạt cơm, kẽm uống và những cách chữa khác]] (14 bài báo mới)
 - 03/01/2027: [[Viên bổ khi hay bị viêm âm đạo do vi khuẩn, men vi sinh và vitamin D]] (15 bài báo mới)
 - 03/01/2027: [[Viên bổ khi bị nứt kẽ hậu môn, chất xơ, magie và ăn uống]] (7 bài báo mới)
+- 03/01/2027: [[Viên bổ khi đau vú theo chu kỳ, vitamin E, dầu hoa anh thảo và hạt lanh]] (9 bài báo mới)

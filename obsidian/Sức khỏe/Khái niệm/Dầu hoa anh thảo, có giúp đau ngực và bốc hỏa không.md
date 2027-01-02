@@ -59,6 +59,8 @@ Phòng mát, áo nhiều lớp dễ cởi, bớt rượu và món cay nếu th�
 - **Omega-6** xem [[Dầu hạt, omega-6 và tin đồn gây viêm]]
 - **Hạt lanh** xem [[Hạt chia, hạt lanh, hạt é và cách dùng]]
 
+- **So với các viên khác cho đau vú:** xem [[Viên bổ khi đau vú theo chu kỳ, vitamin E, dầu hoa anh thảo và hạt lanh]]
+
 ## Bài báo
 
 - [[Primrose Oil and Vitamin E for Breast Pain (Kumari 2024)]]

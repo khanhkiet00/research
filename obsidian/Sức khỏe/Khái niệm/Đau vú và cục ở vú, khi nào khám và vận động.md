@@ -78,6 +78,8 @@ Cách chọn áo, chườm, lịch tập, thời hạn khám và các câu nói 
 
 - **Sau điều trị ung thư vú** xem [[Ung thư vú, vận động và ăn uống sau điều trị]]
 
+- **Viên bổ:** xem [[Viên bổ khi đau vú theo chu kỳ, vitamin E, dầu hoa anh thảo và hạt lanh]]
+
 ## Bài báo
 
 - [[Breast Pain in 840 Patients (Dogan 2025)]]
