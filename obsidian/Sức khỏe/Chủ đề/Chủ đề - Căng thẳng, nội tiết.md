@@ -536,4 +536,5 @@ tags: [chu-de]
 - [[Người đánh giày, sửa giày dạo, cúi lâu và hơi xi, keo]]: dán keo chỗ thoáng, đậy nắp ngay, ghế thấp và hộp gác giày
 - [[Người trồng lan, cây cảnh, bê chậu, tưới nước và cắt tỉa]]: xe đẩy chậu, bàn ngang hông, kéo bén, găng khi có gai và khi trộn giá thể
 - [[Nhân viên trông bảo tàng, đứng lâu, đi chậm và buồn chán]]: đi một vòng mỗi 15 phút, ngồi vài phút mỗi giờ, đổi phòng giữa ca
+- [[Người nấu mật mía, đường thốt nốt, bếp nóng và trèo cây]]: không trèo khi choáng hay cây ướt, chảo đầy hai phần ba, đổi người khuấy
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

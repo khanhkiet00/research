@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Người nấu mật mía, đường thốt nốt, bếp nóng và trèo cây
-2. Thợ sơn mài, khảm trai, dị ứng sơn ta và bụi vỏ
-3. Người làm kẹo, mứt thủ công, đường nóng, bỏng và đứng lâu
-4. Người làm nón lá, lồng đèn, khâu tay, ngồi sàn và mắt
-5. Người gói bánh chưng, nấu cỗ thuê, nồi lớn, thức đêm và bỏng
-6. Người quét vôi, trét tường, bụi vôi, mắt và giơ tay cao
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thợ sơn mài, khảm trai, dị ứng sơn ta và bụi vỏ
+2. Người làm kẹo, mứt thủ công, đường nóng, bỏng và đứng lâu
+3. Người làm nón lá, lồng đèn, khâu tay, ngồi sàn và mắt
+4. Người gói bánh chưng, nấu cỗ thuê, nồi lớn, thức đêm và bỏng
+5. Người quét vôi, trét tường, bụi vôi, mắt và giơ tay cao
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1789,3 +1788,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Người đánh giày, sửa giày dạo, cúi lâu và hơi xi, keo]] (4 bài báo mới)
 - 02/01/2027: [[Người trồng lan, cây cảnh, bê chậu, tưới nước và cắt tỉa]] (9 bài báo mới)
 - 02/01/2027: [[Nhân viên trông bảo tàng, đứng lâu, đi chậm và buồn chán]] (6 bài báo mới)
+- 02/01/2027: [[Người nấu mật mía, đường thốt nốt, bếp nóng và trèo cây]] (6 bài báo mới)

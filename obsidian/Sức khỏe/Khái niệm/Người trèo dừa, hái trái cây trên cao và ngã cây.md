@@ -55,6 +55,8 @@ Bảng việc nên làm là lời khuyên an toàn chung. Các bài chủ yếu 
 - An toàn: [[Leo thang xếp, đứng ghế với đồ trên cao và sửa chữa trong nhà]], [[Sức khỏe cho thợ xây và người làm việc trên cao]], [[Sấm sét, mưa dông khi ở ngoài trời]]
 - Trẻ em: [[Sân chơi, cầu trượt và cho trẻ leo trèo mạo hiểm vừa sức]]
 
+- **Trèo thốt nốt, nấu đường** xem [[Người nấu mật mía, đường thốt nốt, bếp nóng và trèo cây]]
+
 ## Bài báo
 
 - [[Head Injuries From Tree Falls in Ziguinchor (Cisse 2025)]]
