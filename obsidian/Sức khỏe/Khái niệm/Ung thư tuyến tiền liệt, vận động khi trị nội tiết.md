@@ -76,6 +76,8 @@ Lịch tập, cách siết, mốc thời gian và lời dặn ăn uống là l�
 - Xương yếu: [[Tập luyện khi loãng xương và sau gãy xương]]
 - Khi chữa ung thư: [[Vận động khi trị ung thư và sau mổ]]
 
+- **Viên bổ:** xem [[Viên bổ sau ung thư tuyến tiền liệt, selen, vitamin E, lycopene và vitamin D]]
+
 ## Bài báo
 
 - [[Weights or Cardio During Prostate Treatment (Murphy Kira 2025)]]
