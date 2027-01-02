@@ -565,6 +565,7 @@ tags: [chu-de]
 - [[Biotin và viên mọc tóc, cứng móng, có đáng uống không]]: không thiếu thì hầu như không giúp, lại làm sai xét nghiệm
 - [[Viên vitamin C liều cao, cảm lạnh và sỏi thận]]: không ngăn được cảm, liều cao dễ gây sỏi ở nam
 - [[Chiết xuất trà xanh dạng viên, giảm cân và lá gan]]: giảm cân rất ít, hiếm khi hại gan nặng, uống trà pha lành hơn
+- [[Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6]]: chỉ giúp người thiếu thật, thừa B6 lâu ngày gây tê
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

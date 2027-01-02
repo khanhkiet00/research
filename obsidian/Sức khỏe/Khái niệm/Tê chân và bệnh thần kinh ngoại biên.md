@@ -76,6 +76,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Chỉ tê khi chạy hoặc đạp xe** xem [[Tê bàn chân khi chạy hoặc đạp xe, chỉnh giày và cách đạp]]
 
+- **Thừa B6 cũng gây tê:** xem [[Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6]]
+
 ## Bài báo
 
 - [[Diagnosis of Peripheral Neuropathy (Lehmann 2020)]]

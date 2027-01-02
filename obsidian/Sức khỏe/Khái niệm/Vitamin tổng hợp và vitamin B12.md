@@ -54,6 +54,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Thiếu B12 dù ăn đủ thịt cá:** xem [[Viêm dạ dày tự miễn, thiếu B12, ăn uống và mệt mỏi]]
 
+- **Viên 3B:** xem [[Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6]]
+
 ## Bài báo
 
 - [[Multivitamins and Mortality in US Cohorts (Loftfield 2024)]]

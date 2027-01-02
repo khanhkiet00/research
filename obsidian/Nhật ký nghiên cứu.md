@@ -10,19 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6
-2. Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận
-3. Viên axit folic, sắt và DHA cho phụ nữ chuẩn bị mang thai
-4. Viên NAC (N-acetylcysteine), lá phổi, lá gan và lời đồn
-5. Bột rau xanh và viên rau củ, có thay được rau không
-6. Viên vitamin E, tim mạch và nguy cơ chảy máu
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận
+2. Viên axit folic, sắt và DHA cho phụ nữ chuẩn bị mang thai
+3. Viên NAC (N-acetylcysteine), lá phổi, lá gan và lời đồn
+4. Bột rau xanh và viên rau củ, có thay được rau không
+5. Viên vitamin E, tim mạch và nguy cơ chảy máu
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1884,3 +1883,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên vitamin C liều cao, cảm lạnh và sỏi thận]] (8 bài báo mới)
 - 02/01/2027: [[Chiết xuất trà xanh dạng viên, giảm cân và lá gan]] (5 bài báo mới)
 - 02/01/2027: [[Melatonin dạng viên, liều nhỏ, lệch múi giờ và mua sao cho đúng]] (7 bài báo mới)
+- 02/01/2027: [[Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6]] (9 bài báo mới)
