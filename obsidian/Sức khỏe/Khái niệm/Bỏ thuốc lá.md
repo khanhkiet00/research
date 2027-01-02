@@ -63,6 +63,8 @@ Không hút trong nhà và trên xe, kể cả khi mở cửa. Khói bám lại 
 
 - **Viên bổ nào người hút thuốc phải tránh** xem [[Viên bổ cho người hút thuốc hoặc uống nhiều rượu, B1, vitamin C và beta-caroten]]
 
+- **Viên bổ:** xem [[Viên bổ khi đang cai thuốc lá, NAC, vitamin C và omega-3]]
+
 ## Bài báo
 
 - [[Quit Smoking Medicines (Lindson 2023)]]
