@@ -98,6 +98,8 @@ Các mốc thời gian, số kg, ăn uống và đời thường là lời khuy�
 - Khó chịu do thuốc → [[Tác dụng phụ của thuốc, khi nào gọi bác sĩ và khi nào ráng chờ]]
 - Vết mổ → [[Đau sau mổ, chăm vết mổ và những ngày đầu về nhà]]
 
+- **Viên bổ:** xem [[Viên bổ sau nhồi máu cơ tim hoặc đặt stent, omega-3, CoQ10 và viên dễ chảy máu]]
+
 ## Bài báo
 
 - [[Exercise After Stent or Bypass (Shi 2025)]]
