@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Nhân viên siêu thị, xếp kệ, đứng quầy và ca tối
 3. Người chèo đò, lái xuồng, nắng, nước và vai lưng
 4. Người rửa chén thuê, tay ướt, sàn trơn và đứng lâu
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Công nhân làm đường, trải nhựa nóng, bụi và xe chạy sát
+6. Người trồng chè, hái chè, đồi dốc, cúi lâu và nắng
+7. Thợ khoan giếng, đào giếng, khí ngạt và tiếng ồn
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
