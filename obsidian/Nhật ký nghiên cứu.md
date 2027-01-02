@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Đau mu bàn chân, viêm gân duỗi, buộc dây giày chặt và cách tập
 2. Làm việc quỳ gối, thợ lát gạch, đau gối, miếng lót và cách tập
 3. Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Cơ chày trước, tập nâng mũi chân cho đỡ vấp và đỡ đau cẳng chân
+5. Đau ngón chân thứ hai, sưng gốc ngón, băng ngón và chọn giày
+6. Tê bàn chân khi chạy hoặc đạp xe, chỉnh giày và cách đạp
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
