@@ -82,6 +82,8 @@ Khế và nước ép khế có thể gây **ngộ độc thần kinh và suy th
 
 - **Tiểu màu trà sau viêm họng:** xem [[Bệnh thận IgA, ăn nhạt, đạm và vận động]]
 
+- **Viên bổ nào hại thận:** xem [[Thực phẩm chức năng và lá gan, lá thận, dấu hiệu phải ngừng ngay]]
+
 ## Bài báo
 
 - [[Plant-Based Diets and Kidneys (Kim 2024)]]

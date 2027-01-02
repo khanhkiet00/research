@@ -69,6 +69,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Uống nhiều viên bổ một lúc:** xem [[Uống nhiều viên bổ cùng lúc, tương tác và giờ uống trong ngày]]
 
+- **Dấu hiệu viên bổ hại gan, thận:** xem [[Thực phẩm chức năng và lá gan, lá thận, dấu hiệu phải ngừng ngay]]
+
 ## Bài báo
 
 - [[Antibiotic Self-medication in Vietnam (Doan 2025)]]
