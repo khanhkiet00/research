@@ -84,6 +84,8 @@ Thử 4–6 tuần không dời được mà ảnh hưởng học, làm. Ngáy t
 
 - **Livestream, bán hàng online buổi tối:** xem [[Bán hàng online, livestream khuya, giọng, mắt và giấc ngủ]]
 
+- **Thức trắng chạy đồ án, bản vẽ:** xem [[Kiến trúc sư, người vẽ thiết kế, chạy hạn, thức trắng và ngồi nhiều]]
+
 ## Bài báo
 
 - [[One Week of Short Sleep in Men (Buxton 2010)]]
