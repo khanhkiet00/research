@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Người đánh giày, sửa giày dạo, cúi lâu và hơi xi, keo
 3. Người trồng lan, cây cảnh, bê chậu, tưới nước và cắt tỉa
 4. Nhân viên trông bảo tàng, đứng lâu, đi chậm và buồn chán
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Người nấu mật mía, đường thốt nốt, bếp nóng và trèo cây
+6. Thợ sơn mài, khảm trai, dị ứng sơn ta và bụi vỏ
+7. Người làm kẹo, mứt thủ công, đường nóng, bỏng và đứng lâu
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
