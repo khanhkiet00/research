@@ -81,6 +81,8 @@ Các bước sơ cứu, bảng chọn kính và việc nghỉ ngơi là lời kh
 - Đỏ mắt: [[Đau mắt đỏ, chắp lẹo và kính áp tròng]]
 - Chớp sáng, đốm đen: [[Bong võng mạc, ruồi bay trước mắt và sinh hoạt sau mổ]]
 
+- **Đau mắt hàn và khói hàn** xem [[Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe]]
+
 ## Bài báo
 
 - [[First Aid for Pool Chemicals (Ross 2021)]]
