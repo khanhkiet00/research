@@ -64,6 +64,8 @@ Mẹo uống nước, bảng món ăn và mức tập phần lớn là lời khu
 - [[Phình động mạch và suy tĩnh mạch sâu, vận động an toàn]]
 - [[Ăn uống và vận động khi chạy thận nhân tạo]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị thận đa nang, nước, omega-3 và vitamin B3]]
+
 ## Bài báo
 - [[Polycystic Kidney Review (Chebib 2025)]]
 - [[Water Trial Plan for Polycystic Kidney (Wong 2018)]]
