@@ -49,6 +49,8 @@ Thuộc [[Chủ đề - Vận động]] và [[Chủ đề - Căng thẳng, nội
 
 - **Viên bổ đụng thuốc trầm cảm, động kinh:** xem [[Viên bổ khi đang uống thuốc trầm cảm, động kinh, loại nào đụng thuốc]]
 
+- **Viên bổ:** xem [[Viên bổ khi hay lo âu, omega-3, magie, oải hương và hoa cúc]]
+
 ## Bài báo
 
 - [[Exercise for Depression (Noetel 2024)]]
