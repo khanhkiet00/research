@@ -73,6 +73,8 @@ Mẹo ăn, bài tập, mốc cân nặng và chăm răng là lời khuyên y kho
 - Khô miệng: [[Khô mắt và khô miệng]]
 - Ăn khi chữa bệnh: [[Ăn uống khi trị ung thư]]
 
+- **Kẽm, mật ong, glutamin khi xạ trị:** xem [[Viên bổ khi xạ trị vùng đầu cổ, kẽm, glutamin, mật ong và viên trị khô miệng]]
+
 ## Bài báo
 
 - [[Jaw Exercise to Prevent a Stiff Mouth (Wang Ya-Hui 2022)]]
