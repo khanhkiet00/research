@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ
 2. Thợ làm bánh, bụi bột mì, lò nóng và dậy sớm
 3. Cô giữ trẻ, bế trẻ nhiều, hay lây bệnh và giữ sức
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Ngư dân, đi biển đánh cá, áo phao, say sóng và giữ sức
+5. Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng
+6. Tiệm giặt ủi, hơi nóng, hóa chất và đứng lâu
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
