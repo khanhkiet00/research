@@ -80,6 +80,8 @@ Nam thiếu niên đá bóng nhiều hay có chân vòng kiềng hơn, nhưng ch
 
 - **Vòm sụp dần khi đã lớn, đau mặt trong cổ chân:** xem [[Viêm gân chày sau, sụp vòm ở người lớn, lót giày và tập nhón gót]]
 
+- **Mũi chân hướng ra hoặc hướng vào** xem [[Đi chữ bát, mũi chân hướng ra hoặc hướng vào, có cần sửa không]]
+
 ## Bài báo
 
 - [[Short Foot Exercise for Flat Feet (Huang 2022)]]
