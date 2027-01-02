@@ -589,4 +589,5 @@ tags: [chu-de]
 - [[Công nhân nhà máy đường, bã mía, nóng, ồn và mùa vụ]]: phun ẩm bã mía, nghỉ chỗ mát mỗi giờ, nước điện giải, khám phổi và thận sau mùa
 - [[Công nhân tái chế nhựa, phân loại rác, bụi và vật nhọn]]: đổ rác ra bàn rồi gắp bằng kẹp, găng chống đâm, hút khói khi nung, kim đâm thì đi viện ngay
 - [[Thợ viễn thông, kéo cáp, leo trụ, nắng và điện]]: coi dây lạ là có điện, hai móc an toàn, leo trước 10 giờ hoặc sau 15 giờ, giông thì không leo
+- [[Người đo đạc, khảo sát địa hình, đi bộ nắng, côn trùng và lạc đường]]: để lại tuyến đi và giờ về, ủng cao cổ, bản đồ ngoại tuyến, lạc thì dừng
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

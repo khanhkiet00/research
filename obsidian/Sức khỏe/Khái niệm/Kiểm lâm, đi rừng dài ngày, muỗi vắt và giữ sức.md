@@ -56,6 +56,8 @@ Các phần trên là lời khuyên chung. Các bài ở đây mới đọc tóm
 - Rắn, côn trùng: [[Vết thương nhỏ, côn trùng và rắn cắn]]
 - Chân: [[Phồng rộp, tím móng chân khi chạy và đi bộ đường dài, chọn vớ và giày]]
 
+- **Người đo đạc, khảo sát** xem [[Người đo đạc, khảo sát địa hình, đi bộ nắng, côn trùng và lạc đường]]
+
 ## Bài báo
 
 - [[Treated Hammocks in Ninh Thuan (Thang 2009)]]
