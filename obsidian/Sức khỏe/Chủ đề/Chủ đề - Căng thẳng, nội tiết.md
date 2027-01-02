@@ -467,4 +467,5 @@ tags: [chu-de]
 - [[Thợ mỏ, làm trong hầm, bụi đá, phổi và giữ sức]]: uống đủ nước trước khi xuống hầm, khoan ướt, mặt nạ ôm kín, chụp phổi đều dù chưa khó thở.
 - [[Thợ đóng giày, thuộc da, keo dán, hơi dung môi và ngồi cúi]]: tê chân rồi yếu chân ở người quét keo là phải ngưng và khám; hút gió ra xa mặt, tránh keo có hexane.
 - [[Nhân viên cây xăng, hơi xăng, đứng ngoài đường và ca đêm]]: đứng đầu gió, cò ngắt thì thôi, không ăn cạnh trụ bơm, để áo làm lại chỗ làm, thử máu mỗi năm.
+- [[Thợ lặn, lặn bắt hải sản, tai, khớp và lên mặt nước chậm]]: lên chậm, không nín thở khi lên, nghỉ dài giữa chuyến; đau khớp hay tê sau lặn là đi viện có buồng áp.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

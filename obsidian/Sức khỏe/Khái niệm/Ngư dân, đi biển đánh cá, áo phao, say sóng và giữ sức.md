@@ -65,6 +65,8 @@ Phần cứu người, thời tiết, chia ca và ăn uống là **kiến thức
 - [[Sức khỏe cho nông dân và người làm ruộng]]
 - [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]]
 
+- **Lặn bắt hải sản:** xem [[Thợ lặn, lặn bắt hải sản, tai, khớp và lên mặt nước chậm]]
+
 ## Bài báo
 
 - [[How US Fishers Die at Sea (Lucas 2017)]]
