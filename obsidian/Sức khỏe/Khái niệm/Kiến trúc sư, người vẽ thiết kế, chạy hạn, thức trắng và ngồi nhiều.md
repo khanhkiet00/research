@@ -52,6 +52,8 @@ Lịch và mẹo là lời khuyên chung. Các bài chủ yếu mới đọc tó
 - Mắt: [[Mỏi mắt khi dùng máy tính]]
 - Cầu toàn: [[Cầu toàn, so sánh mình với người khác và tử tế với bản thân]]
 
+- **Kỹ sư công trường** xem [[Kỹ sư công trường, đi lại giữa nắng, áp lực tiến độ và bữa ăn]]
+
 ## Bài báo
 
 - [[Eight Hour Sleep Challenge for Design Students (King 2018)]]

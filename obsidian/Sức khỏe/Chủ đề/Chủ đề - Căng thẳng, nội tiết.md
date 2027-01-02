@@ -576,4 +576,5 @@ tags: [chu-de]
 - [[Công nhân nhà máy phân bón, thức ăn chăn nuôi, bụi và bao nặng]]: không vào silo một mình, hút bụi tại chỗ, bao kê ngang hông, mùi khai thì chạy ngược gió
 - [[Công nhân làm ván ép, gỗ dán, keo, bụi gỗ và máy ép nóng]]: hút hơi keo tại máy ép, khẩu trang đúng loại, hai nút bấm, nút tai
 - [[Công nhân nhà máy dược, bụi thuốc, mặc đồ kín và đứng máy]]: khai dị ứng thuốc, khẩu trang khi cân trộn, uống nước mỗi lần ra, khò khè đỡ ngày nghỉ thì đi khám
+- [[Kỹ sư công trường, đi lại giữa nắng, áp lực tiến độ và bữa ăn]]: chốt giờ tắt máy, ăn trưa trước 13 giờ, đi nắng sớm hoặc chiều, xin thêm người khi quá tải
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
