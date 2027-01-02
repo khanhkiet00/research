@@ -54,6 +54,8 @@ Thay bằng gì rẻ hơn: **trái cây đỏ tím tại chỗ** như thanh long
 - **Đồ uống khi tập** xem [[Nước tăng lực và nước thể thao]]
 - **Thực phẩm bổ sung** xem [[Creatine và thực phẩm bổ sung khi tập gym]]
 
+- **Viên bổ khi bị gút:** xem [[Viên bổ khi bị gút, vitamin C, anh đào và những lời đồn]]
+
 ## Bài báo
 
 - [[Tart Cherry and Athlete Recovery Pooled (Daab 2026)]]

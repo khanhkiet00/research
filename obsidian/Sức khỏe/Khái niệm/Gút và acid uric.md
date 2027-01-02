@@ -48,6 +48,8 @@ Tránh thuốc "gia truyền trị gút" không rõ thành phần, vì có loạ
 
 - **Sưng nóng giống gút nhưng acid uric bình thường** xem [[Giả gút (lắng đọng canxi ở khớp), ăn uống và vận động]]
 
+- **Viên bổ khi bị gút:** xem [[Viên bổ khi bị gút, vitamin C, anh đào và những lời đồn]]
+
 ## Bài báo
 
 - [[Role of Diet in Gout (Danve 2021)]]
