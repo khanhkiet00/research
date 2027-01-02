@@ -10,19 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ sau sinh, sắt, DHA, vitamin D và canxi
-2. Viên bổ khi bị tiểu đường thai kỳ hoặc lo tiền sản giật, inositol, canxi và vitamin D
-3. Viên bổ khi bị thận đa nang, nước, omega-3 và vitamin B3
-4. Viên bổ cho trẻ bị sởi, thủy đậu hoặc tay chân miệng, vitamin A, kẽm và vitamin C
-5. Viên bổ khi bị hội chứng nôn chu kỳ, CoQ10, carnitine và vitamin B2
-6. Viên bổ cho người bị nhiễm giun sán, sắt, vitamin A và kẽm
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi bị tiểu đường thai kỳ hoặc lo tiền sản giật, inositol, canxi và vitamin D
+2. Viên bổ khi bị thận đa nang, nước, omega-3 và vitamin B3
+3. Viên bổ cho trẻ bị sởi, thủy đậu hoặc tay chân miệng, vitamin A, kẽm và vitamin C
+4. Viên bổ khi bị hội chứng nôn chu kỳ, CoQ10, carnitine và vitamin B2
+5. Viên bổ cho người bị nhiễm giun sán, sắt, vitamin A và kẽm
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2094,3 +2093,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 03/01/2027: [[Viên bổ cho người hay bị tic hoặc Tourette, magie, omega-3 và NAC]] (13 bài báo mới)
 - 03/01/2027: [[Viên bổ cho trẻ dị ứng đạm sữa bò, canxi, vitamin D và men vi sinh]] (14 bài báo mới)
 - 03/01/2027: [[Viên bổ cho người từng bị ung thư da, nicotinamide, vitamin D và beta-caroten]] (13 bài báo mới)
+- 03/01/2027: [[Viên bổ sau sinh, sắt, DHA, vitamin D và canxi]] (17 bài báo mới)

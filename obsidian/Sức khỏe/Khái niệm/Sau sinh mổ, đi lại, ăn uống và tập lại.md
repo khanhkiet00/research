@@ -88,6 +88,8 @@ Phần lịch tập, tư thế, ở cữ và dấu hiệu nguy hiểm là lời 
 - **Mệt và buồn** xem [[Lần đầu làm cha mẹ, chăm con và chăm mình]]
 - **Cục máu đông** xem [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi]]
 
+- **Viên bổ sau sinh:** xem [[Viên bổ sau sinh, sắt, DHA, vitamin D và canxi]]
+
 ## Bài báo
 
 - [[When to Resume Activities After Birth (Frijmersum 2024)]]
