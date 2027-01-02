@@ -558,6 +558,7 @@ tags: [chu-de]
 - [[Tập nhiều mà ăn thiếu (RED-S), mất kinh, mệt mỏi, gãy mệt và cách ăn đủ]]: tập nhiều mà mất kinh, mệt, đau xương là ăn chưa đủ; ăn thêm đều đặn trước khi nghĩ tới thuốc.
 - [[Viên dầu cá omega-3, ai cần, liều bao nhiêu và cách đọc nhãn]]: đọc dòng EPA + DHA, ăn cá đều thì đa số không cần viên
 - [[Bản đồ thực phẩm chức năng, loại nào đáng mua, loại nào nên bỏ qua]]: trang gom mọi loại viên bổ, xếp theo mức đáng tiền
+- [[Uống nhiều viên bổ cùng lúc, tương tác và giờ uống trong ngày]]: cộng nhãn để khỏi trùng chất, tách canxi với sắt
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

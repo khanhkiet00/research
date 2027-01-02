@@ -67,6 +67,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Nuốt đau, vướng sau khi uống thuốc:** xem [[Viêm thực quản do thuốc, uống thuốc đúng tư thế và ăn uống]]
 
+- **Uống nhiều viên bổ một lúc:** xem [[Uống nhiều viên bổ cùng lúc, tương tác và giờ uống trong ngày]]
+
 ## Bài báo
 
 - [[Antibiotic Self-medication in Vietnam (Doan 2025)]]
