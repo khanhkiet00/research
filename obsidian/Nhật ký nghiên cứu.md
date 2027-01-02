@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên vitamin E, tim mạch và nguy cơ chảy máu
-2. Kiểm nghiệm, GMP và tem trên hộp thực phẩm chức năng, tin tới đâu
-3. Thực phẩm chức năng và lá gan, lá thận, dấu hiệu phải ngừng ngay
-4. Người cao tuổi uống nhiều viên bổ, lợi ít hay hại nhiều
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Kiểm nghiệm, GMP và tem trên hộp thực phẩm chức năng, tin tới đâu
+2. Thực phẩm chức năng và lá gan, lá thận, dấu hiệu phải ngừng ngay
+3. Người cao tuổi uống nhiều viên bổ, lợi ít hay hại nhiều
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1886,3 +1885,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận]] (9 bài báo mới)
 - 02/01/2027: [[Viên axit folic, sắt và DHA cho phụ nữ chuẩn bị mang thai]] (8 bài báo mới)
 - 02/01/2027: [[Viên NAC (N-acetylcysteine), lá phổi, lá gan và lời đồn]] (9 bài báo mới)
+- 02/01/2027: [[Viên vitamin E, tim mạch và nguy cơ chảy máu]] (10 bài báo mới)

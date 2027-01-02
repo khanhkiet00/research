@@ -60,6 +60,8 @@ Bệnh gan mật, viêm ruột, viêm tụy mạn, đã cắt dạ dày hoặc r
 - **Vitamin A** cần cẩn thận khi [[Ăn uống khi mang thai|mang thai]]
 - **Vitamin E, K** cần dầu mỡ để hấp thu, xem [[Dầu ăn, mỡ và chất béo]]
 
+- **Viên vitamin E:** xem [[Viên vitamin E, tim mạch và nguy cơ chảy máu]]
+
 ## Bài báo
 
 - [[Vitamin A Upper Limit (EFSA 2024)]]
