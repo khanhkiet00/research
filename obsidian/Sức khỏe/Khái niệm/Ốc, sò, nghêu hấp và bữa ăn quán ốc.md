@@ -66,6 +66,8 @@ Nghêu, ốc hấp ít béo, là phần đạm tốt cho bữa tối. Ăn cùng 
 - [[Ăn buffet, chợ đêm và ăn thử nhiều món]]
 - [[Thiếu máu và thiếu sắt]]
 
+- **Người cào nghêu, bắt ốc** xem [[Người cào nghêu, bắt ốc, ngâm nước, cúi lâu và da tay chân]]
+
 ## Bài báo
 
 - [[Mussels as a Protein Food (Yaghubi 2021)]]
