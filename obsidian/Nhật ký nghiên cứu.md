@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Công nhân nhà máy mỹ phẩm, nước hoa, mùi hương và da tay
 2. Thợ làm răng giả, labo nha khoa, bụi, hóa chất và ngồi cúi
 3. Thợ đốt than củi, hầm than, khói, nóng và khí CO
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Người chặt mía thuê, nắng gắt, dao và uống nước
+5. Người lột dừa, làm xơ dừa, dao sắc, bụi và cúi lâu
+6. Người trồng thanh long, chong đèn, tỉa cành và gai
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
