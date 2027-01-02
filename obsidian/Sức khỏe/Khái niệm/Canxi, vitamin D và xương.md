@@ -53,6 +53,8 @@ Phụ nữ từ 65 tuổi, nam từ 70 tuổi, hoặc sớm hơn nếu từng g�
 
 - **Thử máu thấy canxi cao:** xem [[Cường cận giáp và canxi máu cao, uống nước, ăn uống và vận động]]
 
+- **Liều viên và dấu hiệu thừa:** xem [[Viên vitamin D, liều nào, khi nào xét nghiệm và dấu hiệu thừa]]
+
 ## Bài báo
 
 - [[Calcium Plus Vitamin D and Fractures (Weaver 2015)]]
