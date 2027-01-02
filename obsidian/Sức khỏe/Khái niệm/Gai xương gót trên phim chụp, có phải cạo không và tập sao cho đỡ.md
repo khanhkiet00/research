@@ -61,6 +61,8 @@ Bài tập, mốc 3 tháng và 6–12 tháng là cách làm chung trong điều 
 - Bắp chân xem [[Nhón gót, tập bắp chân cho khỏe và đỡ chuột rút]]
 - Giảm cân xem [[Giảm cân bền và giữ cân]]
 
+- **Viên bổ khi đau gót:** xem [[Viên bổ khi đau gót chân, viêm cân gan chân, vitamin D, magie và collagen]]
+
 ## Bài báo
 
 - [[Heel Spurs in Older People (Menz 2008)]]

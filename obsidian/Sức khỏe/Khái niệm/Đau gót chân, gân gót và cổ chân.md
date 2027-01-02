@@ -71,6 +71,8 @@ Chưa đỡ sau khoảng 3 tháng tập đều thì hỏi bác sĩ về sóng xu
 
 - **Phim ghi "gai gót"** xem [[Gai xương gót trên phim chụp, có phải cạo không và tập sao cho đỡ]]
 
+- **Viên bổ khi đau gót:** xem [[Viên bổ khi đau gót chân, viêm cân gan chân, vitamin D, magie và collagen]]
+
 ## Bài báo
 
 - [[Heel Pain Best Practice (Morrissey 2021)]]
