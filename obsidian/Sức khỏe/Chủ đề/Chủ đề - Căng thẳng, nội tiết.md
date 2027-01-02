@@ -583,4 +583,5 @@ tags: [chu-de]
 - [[Công nhân giết mổ, chế biến thịt, dao sắc, lạnh và lặp tay]]: dao bén, găng chống cắt có lót ấm, nghỉ ngắn nhiều lần, tập sức mạnh cho tay vai
 - [[Công nhân nhà máy mì gói, bánh kẹo, nóng, bụi bột và chuyền nhanh]]: rót bột thấp và có hút bụi, lau ẩm, uống nước đều, đổi khâu, khò khè thì khám sớm
 - [[Công nhân xử lý nước thải, khí độc, mùi hôi và rửa tay]]: không xuống hố khi chưa đo khí, máy báo khí ở ngực, rửa tay trước ăn, tắm trước khi về
+- [[Công nhân giàn khoan dầu khí, ca dài ngày, xa nhà và ngủ]]: giữ một kiểu ca cả đợt, bịt mắt nút tai, tập 20 phút, về bờ chừa vài ngày lấy lại nhịp
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

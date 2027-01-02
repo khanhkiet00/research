@@ -48,6 +48,8 @@ Phần "Làm gì" và bài tập là lời khuyên chung. Các bài ở đây m�
 - Khí độc: [[Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà]]
 - Phổi: [[Phổi khỏe khi bị COPD và hậu COVID]], [[Bỏ thuốc lá]]
 
+- **Làm ngoài giàn khoan** xem [[Công nhân giàn khoan dầu khí, ca dài ngày, xa nhà và ngủ]]
+
 ## Bài báo
 
 - [[Dehydrated Before the Shift in Miners (Polkinghorne 2013)]]
