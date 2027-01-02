@@ -67,6 +67,8 @@ Thiếu sắt: thịt đỏ, gan (không khi mang thai), huyết, đậu, rau xa
 
 - Giật mình đầu giấc, tiếng nổ trong đầu: [[Giật mình khi sắp ngủ và cảm giác hụt chân]]
 
+- **Viên sắt, magie, vitamin D cho chân không yên** xem [[Viên bổ khi chân không yên và chuột rút đêm, sắt và magie]]
+
 ## Bài báo
 
 - [[Restless Legs Treatment Changes (Mogavero 2026)]]

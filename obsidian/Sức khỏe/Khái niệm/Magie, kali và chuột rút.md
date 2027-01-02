@@ -67,6 +67,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Chọn loại viên magie:** xem [[Viên magie, loại nào cho ngủ, chuột rút và táo bón]]
 
+- **Vitamin K2 và các viên khác cho chuột rút đêm** xem [[Viên bổ khi chân không yên và chuột rút đêm, sắt và magie]]
+
 ## Bài báo
 
 - [[Electrolytes and Muscle Cramps (Patil 2026)]]
