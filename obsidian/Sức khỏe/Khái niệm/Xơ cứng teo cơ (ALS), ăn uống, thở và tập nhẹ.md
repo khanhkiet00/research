@@ -66,6 +66,8 @@ Lời khuyên về cân, chia bữa, dọn nhà, ghi âm giọng và chia ca là
 - Bệnh thần kinh cơ khác → [[Đa xơ cứng, nhược cơ và bệnh cơ, ăn uống và vận động]]
 - Ngồi xe lăn → [[Vận động và ăn uống khi ngồi xe lăn]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị xơ cứng teo cơ (ALS), vitamin E, B12 và năng lượng thêm]]
+
 ## Bài báo
 
 - [[Exercise in ALS Meta-Analysis (Ren 2025)]]
