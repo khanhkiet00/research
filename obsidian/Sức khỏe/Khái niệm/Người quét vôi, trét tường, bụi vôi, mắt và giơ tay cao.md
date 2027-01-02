@@ -48,6 +48,8 @@ Bảng việc nên làm là lời khuyên chung. Các bài chủ yếu đọc ph
 - Mắt, da: [[Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc]], [[Chăm sóc da tay và chai tay]]
 - Bụi: [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]]
 
+- **Làm trần thạch cao** xem [[Thợ làm trần thạch cao, bụi bột trét, ngửa cổ và bê tấm]]
+
 ## Bài báo
 
 - [[Wet Cement on the Thigh (Zahoor 2024)]]
