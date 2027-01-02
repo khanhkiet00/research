@@ -26,6 +26,17 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 **Chưa tìm thấy** thử nghiệm siro ăn ngon hay vitamin tổng hợp ở trẻ Việt Nam khỏe mạnh nhưng biếng ăn.
 
+## Lysine và kẽm trong siro ăn ngon
+
+| Chất | Nghiên cứu nói gì | Nên làm |
+|---|---|---|
+| **Lysine** | Có ích ở trẻ ăn gần như toàn ngũ cốc. **Chưa tìm thấy** thử nghiệm đo riêng việc ăn ngon | Trẻ có ăn thịt, cá, trứng, sữa, đậu thì thường đã đủ |
+| **Kẽm** | 80 trẻ biếng ăn: ăn nhiều hơn chút sau 12 tuần, **không nặng hơn, không cao hơn** | Hỏi bác sĩ, dùng có hạn. Dư gây buồn nôn, thiếu đồng |
+| **Thêm đạm, axit amin** | Giúp trẻ suy dinh dưỡng, còn trẻ khỏe thì không rõ | Ưu tiên đồ ăn thật |
+| **Đa vi chất** | 373 trẻ: không cao hơn khi tính chung | Chỉ khi ăn rất ít loại |
+
+Trẻ kén ăn hay thiếu kẽm hơn, nhưng chưa biết cái nào có trước. Thử một loại trong tối đa 2–3 tháng, ghi cân nặng đầu và cuối, không đổi thì ngừng.
+
 ## Men vi sinh khác men tiêu hóa
 
 - **Men vi sinh:** vi khuẩn hoặc nấm men có lợi.
@@ -72,6 +83,11 @@ Hỏi ba câu:
 
 ## Bài báo
 
+- [[Zinc for Poor Appetite in Preschoolers (Khademian 2014)]]
+- [[Zinc Level and Picky Eating in Taiwan (Chao 2021)]]
+- [[Zinc or Multivitamins and Child Height (Chhagan 2010)]]
+- [[Lysine for Child Growth Review (Gunarathne 2025)]]
+- [[Extra Protein or Amino Acids for Small Children (Arsenault 2017)]]
 - [[Cyproheptadine Trial in Jakarta (Sari 2026)]]
 - [[Cyproheptadine Records in Taiwan (Lin 2021)]]
 - [[Cyproheptadine Side Effects (Bertrand 2021)]]
