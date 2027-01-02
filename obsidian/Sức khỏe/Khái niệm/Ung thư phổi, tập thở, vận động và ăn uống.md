@@ -81,6 +81,8 @@ Mức tập, lịch hồi phục, cách thở, lời dặn về beta caroten và
 - Khi hóa trị: [[Ăn uống khi trị ung thư]], [[Vận động khi trị ung thư và sau mổ]]
 - Phổi yếu lâu dài: [[Phổi khỏe khi bị COPD và hậu COVID]]
 
+- **Viên bổ, loại nào tránh:** xem [[Viên bổ cho người ung thư phổi, omega-3, vitamin D và vì sao tránh beta-caroten]]
+
 ## Bài báo
 
 - [[Intervals Around Lung Cancer Surgery (Li Dongjun 2026)]]

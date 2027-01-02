@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ cho người ung thư phổi, omega-3, vitamin D và vì sao tránh beta-caroten
-2. Viên bổ khi bị bệnh thận IgA, omega-3, vitamin D và men vi sinh
-3. Viên bổ khi tăng tiểu cầu nguyên phát, dầu cá, sắt và thảo dược loãng máu
-4. Viên bổ khi bị viêm gan tự miễn hoặc xơ gan mật, vitamin tan trong dầu và thảo dược hại gan
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi bị bệnh thận IgA, omega-3, vitamin D và men vi sinh
+2. Viên bổ khi tăng tiểu cầu nguyên phát, dầu cá, sắt và thảo dược loãng máu
+3. Viên bổ khi bị viêm gan tự miễn hoặc xơ gan mật, vitamin tan trong dầu và thảo dược hại gan
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2034,3 +2033,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi bị viêm dạ dày tự miễn, B12 uống hay tiêm, sắt và vitamin D]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị hội chứng Sjögren, omega-3, vitamin D và viên trị khô]] (8 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị bệnh Wilson hoặc thừa sắt, kẽm, vitamin C và nhãn có đồng]] (10 bài báo mới)
+- 02/01/2027: [[Viên bổ cho người ung thư phổi, omega-3, vitamin D và vì sao tránh beta-caroten]] (12 bài báo mới)
