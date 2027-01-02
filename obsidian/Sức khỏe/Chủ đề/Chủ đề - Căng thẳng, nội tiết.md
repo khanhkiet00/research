@@ -521,4 +521,5 @@ tags: [chu-de]
 - [[Người nuôi chim yến, nhà yến, bụi phân chim và phổi]]: không quét khô phân chim, đeo khẩu trang lọc bụi, thay đồ trước khi vào nhà
 - [[Thợ thổi thủy tinh, lò nóng, mắt và phổi]]: uống trước khi khát, kính lọc hồng ngoại khi nhìn lò, không mài khô
 - [[Người đạp xích lô, chở khách, nắng, gối và sức bền]]: yên đủ cao, số nhẹ đạp đều, uống trước khi khát, nghỉ giữa trưa
+- [[Người trồng tiêu, leo thang hái tiêu, nắng và thuốc trừ sâu]]: dời thang thay vì với, phun xuôi gió và che kín, tắm xong mới ôm con
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

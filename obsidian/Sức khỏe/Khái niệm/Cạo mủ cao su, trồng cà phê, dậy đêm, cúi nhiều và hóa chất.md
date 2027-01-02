@@ -46,6 +46,8 @@ Phần "Làm gì" là lời khuyên chung, chưa có thử nghiệm trực tiế
 - Nắng nóng: [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]]
 - Quỳ nhiều: [[Làm việc quỳ gối, thợ lát gạch, đau gối, miếng lót và cách tập]]
 
+- **Người trồng tiêu** xem [[Người trồng tiêu, leo thang hái tiêu, nắng và thuốc trừ sâu]]
+
 ## Bài báo
 
 - [[Low Back Pain in Thai Rubber Farmers (Udom 2016)]]
