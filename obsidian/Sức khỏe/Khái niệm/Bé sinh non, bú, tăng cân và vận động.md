@@ -86,6 +86,8 @@ Sợ, buồn, thấy có lỗi là chuyện hay gặp, và **không phải lỗi
 
 - **Bụng chướng, nôn xanh, phân có máu ở bé non:** xem [[Viêm ruột hoại tử ở bé sinh non, sữa mẹ và ăn uống sau này]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ sinh non, vitamin D, sắt, DHA và men vi sinh]]
+
 ## Bài báo
 
 - [[Skin-to-Skin Care Saves Small Babies (Sivanandan 2023)]]

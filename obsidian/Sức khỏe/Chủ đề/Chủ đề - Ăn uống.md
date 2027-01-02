@@ -710,6 +710,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị viêm mạch máu tự miễn, vitamin D, canxi, axit folic và thảo dược nên tránh]]: vitamin D và canxi vì xương, tránh viên thiên nhiên trộn thuốc lén
 - [[Viên bổ khi xạ trị vùng đầu cổ, kẽm, glutamin, mật ong và viên trị khô miệng]]: tránh viên chống oxy hóa liều cao khi xạ trị, mật ong và kẽm phải hỏi trước
 - [[Viên bổ khi bị đa u tủy hoặc u lympho, vitamin D, trà xanh và vitamin C]]: đang tiêm bortezomib thì bỏ viên trà xanh và vitamin C liều cao.
+- [[Viên bổ cho trẻ sinh non, vitamin D, sắt, DHA và men vi sinh]]: vitamin D và sắt theo đơn, men vi sinh không tự mua.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
