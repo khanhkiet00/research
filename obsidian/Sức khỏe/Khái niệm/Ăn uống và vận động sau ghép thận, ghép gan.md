@@ -67,6 +67,8 @@ Nghiên cứu nói về bưởi chùm (grapefruit). Bưởi Việt Nam ít dữ 
 
 - **Bé bị teo đường mật trước ghép gan:** xem [[Teo đường mật ở bé, ăn uống và chăm sau mổ]]
 
+- **Viên bổ:** xem [[Viên bổ sau ghép thận, ghép gan, loại nào phải tránh]]
+
 ## Bài báo
 
 - [[Diets After Kidney Transplant (Cyrino 2021)]]

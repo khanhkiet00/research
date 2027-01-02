@@ -670,6 +670,7 @@ tags: [chu-de]
 - [[Viên bổ cho người viêm gan C và sau khi chữa khỏi]]: thuốc mới chữa khỏi được, viên bổ gan thì không
 - [[Viên bổ khi rối loạn cương, L-arginine, nhân sâm và hàng trộn thuốc]]: viên công hiệu ngay dễ là hàng giấu thuốc, nên khám tim mạch
 - [[Viên bổ cho người không ăn cá hoặc dị ứng hải sản, omega-3 từ tảo và i-ốt]]: dầu tảo thay được dầu cá, xem cả vỏ viên nang
+- [[Viên bổ sau ghép thận, ghép gan, loại nào phải tránh]]: không uống thêm viên nào khi phòng khám ghép chưa đồng ý
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
