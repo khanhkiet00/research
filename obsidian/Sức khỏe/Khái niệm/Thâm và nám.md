@@ -15,6 +15,8 @@ Thuộc [[Chủ đề - Nắng và sắc tố]]
 - [[Kem chống nắng]] giúp ngừa tái phát **Thâm và nám**
 - [[Mụn]] để lại **Thâm và nám**
 
+- **Quầng thâm quanh mắt:** xem [[Viên bổ khi có quầng thâm, bọng mắt, sắt, vitamin K và collagen]]
+
 ## Bài báo
 
 - [[Tinted vs Untinted Sunscreen in Melasma (Polena 2025)]]: Sau 5 tháng hè, kem có màu làm vết nám bớt lệch màu so với da xung quanh. Điểm nặng nhẹ do bác sĩ chấm thì hai loại như nhau.
