@@ -56,6 +56,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Tâm trạng** xem [[Trầm cảm, lo âu và vận động]]
 - **Tiêm ngừa** xem [[Khám sức khỏe và tiêm ngừa cho người lớn]]
 
+- **Viên bổ và thuốc HIV:** xem [[Viên bổ khi đang uống thuốc HIV, loại phải tránh và loại cần cách giờ]]
+
 ## Bài báo
 
 - [[Exercise and Strength With HIV (Perez Chaparro 2018)]]

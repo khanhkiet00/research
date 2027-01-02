@@ -10,20 +10,19 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi đang uống thuốc HIV, loại phải tránh và loại cần cách giờ
-2. Viên bổ quanh ngày hiến máu, sắt, vitamin C và B12
-3. Viên bổ khi hay phù chân, magie, B6 và các viên lợi tiểu thảo dược
-4. Viên bổ khi nổi mề đay kéo dài, vitamin D, quercetin và men vi sinh
-5. Viên bổ quanh ngày tiêm ngừa, men vi sinh, vitamin D và kẽm
-6. Viên bổ cho người không dung nạp lactose hoặc gluten, men lactase, sắt và canxi
-7. Viên bổ mắt cho trẻ cận thị, lutein, dầu cá và việt quất
-8. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-9. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-10. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-11. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-12. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-13. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-14. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ quanh ngày hiến máu, sắt, vitamin C và B12
+2. Viên bổ khi hay phù chân, magie, B6 và các viên lợi tiểu thảo dược
+3. Viên bổ khi nổi mề đay kéo dài, vitamin D, quercetin và men vi sinh
+4. Viên bổ quanh ngày tiêm ngừa, men vi sinh, vitamin D và kẽm
+5. Viên bổ cho người không dung nạp lactose hoặc gluten, men lactase, sắt và canxi
+6. Viên bổ mắt cho trẻ cận thị, lutein, dầu cá và việt quất
+7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1978,3 +1977,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi đang dùng thuốc giảm cân dạng tiêm, đạm, B12 và chất xơ]] (16 bài báo mới)
 - 02/01/2027: [[Viên bổ khi uống corticoid dài ngày, canxi, vitamin D và kali]] (12 bài báo mới)
 - 02/01/2027: [[Viên bổ cho người làm ca đêm, vitamin D, melatonin và caffeine]] (15 bài báo mới)
+- 02/01/2027: [[Viên bổ khi đang uống thuốc HIV, loại phải tránh và loại cần cách giờ]] (18 bài báo mới)

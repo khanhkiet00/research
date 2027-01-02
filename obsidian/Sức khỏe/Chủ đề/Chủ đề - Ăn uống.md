@@ -651,6 +651,7 @@ tags: [chu-de]
 - [[Viên bổ khi hay bị nấm candida, men vi sinh, tỏi và chuyện kiêng đường]]: xét nghiệm trước, men vi sinh chỉ đi kèm thuốc
 - [[Viên bổ khi đang dùng thuốc giảm cân dạng tiêm, đạm, B12 và chất xơ]]: đạm, nước, chất xơ trước, viên bổ chỉ bù khi thiếu
 - [[Viên bổ khi uống corticoid dài ngày, canxi, vitamin D và kali]]: canxi và vitamin D là nền, hỏi về thuốc xương sớm
+- [[Viên bổ khi đang uống thuốc HIV, loại phải tránh và loại cần cách giờ]]: khoáng chất có thể bám thuốc, St John's wort thì tránh
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
