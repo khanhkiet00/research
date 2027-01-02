@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Làm bún, bánh tráng, hơi nóng, dậy sớm và tay ướt
 3. Làm nhang, phơi nhang, bụi bột và ngồi lâu
 4. Thợ rèn, lò nóng, búa nặng và tiếng ồn
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Bảo trì thang máy, làm trong giếng thang, điện và leo cao
+6. Nhân viên trạm thu phí, ngồi cabin, khói xe và ca đêm
+7. Nấu rượu thủ công, hơi cồn, lửa bếp và nếm thử mỗi ngày
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
