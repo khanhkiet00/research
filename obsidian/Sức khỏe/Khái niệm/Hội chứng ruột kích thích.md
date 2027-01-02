@@ -76,6 +76,8 @@ Phở, bún nước ngoài hàng hay có nhiều hành tỏi trong nước dùng
 
 - **Nghi SIBO:** xem [[Vi khuẩn phát triển quá mức ở ruột non, ăn uống và sinh hoạt]]
 
+- **Viên bổ cho ruột kích thích:** xem [[Viên bổ cho hội chứng ruột kích thích, dầu bạc hà, chất xơ và men vi sinh]]
+
 ## Bài báo
 
 - [[Diets for IBS Compared (Haghbin 2024)]]

@@ -64,6 +64,8 @@ Rau, đậu, trái cây, ngũ cốc nguyên hạt mỗi ngày. Một hũ sữa c
 
 - Cho trẻ em: [[Vitamin, siro ăn ngon và men tiêu hóa cho trẻ, có cần không]]
 
+- **Viên bổ cho ruột kích thích:** xem [[Viên bổ cho hội chứng ruột kích thích, dầu bạc hà, chất xơ và men vi sinh]]
+
 ## Bài báo
 
 - [[Probiotics With Antibiotics in Children Overview (Yang 2023)]]
