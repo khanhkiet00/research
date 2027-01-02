@@ -59,6 +59,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Cách thuốc bao nhiêu giờ:** xem [[Uống viên bổ khi đang dùng kháng sinh, thuốc tuyến giáp và thuốc dạ dày, cách bao lâu]]
 
+- **Viên i-ốt, viên tảo bẹ:** xem [[Viên i-ốt và viên tảo bẹ (kelp), vì sao dễ làm rối tuyến giáp]]
+
 ## Bài báo
 
 - [[Nutrition and Thyroid Myths and Facts (Ruggeri 2026)]]

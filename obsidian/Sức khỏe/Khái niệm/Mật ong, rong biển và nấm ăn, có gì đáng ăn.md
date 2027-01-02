@@ -57,6 +57,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Nấm hái trong rừng:** xem [[Ngộ độc nấm rừng, nhận ra và hồi phục]]
 
+- **Viên i-ốt, viên tảo bẹ:** xem [[Viên i-ốt và viên tảo bẹ (kelp), vì sao dễ làm rối tuyến giáp]]
+
 ## Bài báo
 
 - [[Honey and Metabolic Health (Ahmed 2023)]]
