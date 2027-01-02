@@ -71,6 +71,8 @@ Nếu dùng: **đứng 15–30 phút rồi ngồi**, đổi qua lại. Đừng �
 
 - **Lập trình viên, làm quá giờ** xem [[Lập trình viên, làm máy tính nhiều giờ, mắt, cổ và ngủ trễ]]
 
+- **Kế toán, ngân hàng** mùa cao điểm: xem [[Kế toán, ngân hàng, mùa cao điểm, ngồi nhiều và lo sai sót]]
+
 ## Bài báo
 
 - [[Sit Less at Work Trial (Edwardson 2022)]]
