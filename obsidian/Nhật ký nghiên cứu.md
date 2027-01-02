@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Thợ sửa điện thoại, hàn mạch, khói hàn và mỏi mắt
 3. Người bán thịt, bán cá ở chợ, dao, tay ướt và đứng lâu
 4. Nuôi tôm, nuôi cá, thức đêm canh ao và tay ngâm nước
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Người nuôi ong lấy mật, ong đốt, khiêng thùng và sống theo mùa hoa
+6. Phụ xe buýt, soát vé, đứng trên xe lắc và giữ giọng
+7. Thợ trang điểm, dậy sớm, đứng cúi và vệ sinh cọ
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
