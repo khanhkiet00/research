@@ -13,13 +13,17 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 1. Viên bổ khi đang uống thuốc HIV, loại phải tránh và loại cần cách giờ
 2. Viên bổ quanh ngày hiến máu, sắt, vitamin C và B12
 3. Viên bổ khi hay phù chân, magie, B6 và các viên lợi tiểu thảo dược
-4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Viên bổ khi nổi mề đay kéo dài, vitamin D, quercetin và men vi sinh
+5. Viên bổ quanh ngày tiêm ngừa, men vi sinh, vitamin D và kẽm
+6. Viên bổ cho người không dung nạp lactose hoặc gluten, men lactase, sắt và canxi
+7. Viên bổ mắt cho trẻ cận thị, lutein, dầu cá và việt quất
+8. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+9. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+10. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+11. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+12. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+13. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+14. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
