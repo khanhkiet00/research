@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Người cào nghêu, bắt ốc, ngâm nước, cúi lâu và da tay chân
 3. Người chăn vịt chạy đồng, chăn trâu, nắng, nước ruộng và ngủ chòi
 4. Thợ làm đàn, sửa nhạc cụ, bụi gỗ, keo và tai nghe
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Nghệ nhân múa rối nước, ngâm nước, vai và giữ ấm
+6. Người làm hoa giấy, hàng mã, keo, phẩm màu và ngồi lâu
+7. Nhân viên rạp chiếu phim, ca tối, tiếng ồn và đứng quầy
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
