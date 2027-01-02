@@ -81,6 +81,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Lễ tân, ngồi quầy** xem [[Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ]]
 
+- **Nhân viên trạm thu phí** xem [[Nhân viên trạm thu phí, ngồi cabin, khói xe và ca đêm]]
+
 ## Bài báo
 
 - [[Health Programs for Call Agents (Bell 2024)]]
