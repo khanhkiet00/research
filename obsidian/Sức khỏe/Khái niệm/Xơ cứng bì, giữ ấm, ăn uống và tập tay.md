@@ -71,6 +71,8 @@ Các bài tập tay cụ thể, mẹo giữ ấm, chăm răng và đo huyết á
 - Khó nuốt → [[Ăn uống khi khó nuốt, dễ sặc]]
 - Bệnh tự miễn khác → [[Lupus, ăn uống, vận động và che nắng]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị xơ cứng bì, vitamin D, sắt và men vi sinh]]
+
 ## Bài báo
 
 - [[Online Hand Exercises in Scleroderma (Kwakkenbos 2022)]]

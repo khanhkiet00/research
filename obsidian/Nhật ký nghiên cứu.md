@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi bị xơ cứng bì, vitamin D, sắt và men vi sinh
-2. Viên bổ khi có ruồi bay trước mắt hoặc sau mổ võng mạc, lutein và omega-3
-3. Viên bổ sau ung thư tuyến tiền liệt, selen, vitamin E, lycopene và vitamin D
-4. Viên bổ cho trẻ bại não, vitamin D, canxi, omega-3 và chất xơ
-5. Viên bổ sau ghép tủy xương, vitamin D, kẽm và vì sao coi chừng men vi sinh
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi có ruồi bay trước mắt hoặc sau mổ võng mạc, lutein và omega-3
+2. Viên bổ sau ung thư tuyến tiền liệt, selen, vitamin E, lycopene và vitamin D
+3. Viên bổ cho trẻ bại não, vitamin D, canxi, omega-3 và chất xơ
+4. Viên bổ sau ghép tủy xương, vitamin D, kẽm và vì sao coi chừng men vi sinh
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2024,3 +2023,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ cho trẻ có hội chứng Down, kẽm, vitamin D và viên quảng cáo tăng trí]] (14 bài báo mới)
 - 02/01/2027: [[Viên bổ cho người chấn thương tủy sống ngồi xe lăn, vitamin D, omega-3 và cranberry]] (10 bài báo mới)
 - 02/01/2027: [[Viên bổ khi khó nuốt, viên nào được nghiền và dạng nước, bột thay thế]] (15 bài báo mới)
+- 02/01/2027: [[Viên bổ khi bị xơ cứng bì, vitamin D, sắt và men vi sinh]] (9 bài báo mới)
