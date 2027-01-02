@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Thợ đóng giày, thuộc da, keo dán, hơi dung môi và ngồi cúi
 3. Nhân viên cây xăng, hơi xăng, đứng ngoài đường và ca đêm
 4. Thợ lặn, lặn bắt hải sản, tai, khớp và lên mặt nước chậm
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Nghiên cứu sinh, nhà khoa học, áp lực đăng bài, thức khuya và ngồi nhiều
+6. Kỹ thuật viên xét nghiệm, đứng nhỏ mẫu, hóa chất, cổ tay và ca trực
+7. Tài xế xe tải đường dài, container, ăn quán, ngủ cabin và buồn ngủ
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
