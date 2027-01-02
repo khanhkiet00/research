@@ -520,4 +520,5 @@ tags: [chu-de]
 - [[Người lau kính nhà cao tầng, đu dây, nắng gió và vai]]: hai dây, hai điểm neo, hai người; bị treo yên thì đưa xuống ngay
 - [[Người nuôi chim yến, nhà yến, bụi phân chim và phổi]]: không quét khô phân chim, đeo khẩu trang lọc bụi, thay đồ trước khi vào nhà
 - [[Thợ thổi thủy tinh, lò nóng, mắt và phổi]]: uống trước khi khát, kính lọc hồng ngoại khi nhìn lò, không mài khô
+- [[Người đạp xích lô, chở khách, nắng, gối và sức bền]]: yên đủ cao, số nhẹ đạp đều, uống trước khi khát, nghỉ giữa trưa
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

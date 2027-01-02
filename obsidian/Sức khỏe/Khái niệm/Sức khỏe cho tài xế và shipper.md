@@ -106,6 +106,8 @@ Khám sức khỏe và **đo huyết áp, đường huyết** mỗi năm.
 
 - **Người dạy lái xe** xem [[Người dạy lái xe, ngồi ghế phụ, nói nhiều và căng thẳng]]
 
+- **Người đạp xích lô** xem [[Người đạp xích lô, chở khách, nắng, gối và sức bền]]
+
 ## Bài báo
 
 - [[Body Pain in Food Delivery Riders (Alrashidi 2026)]]
