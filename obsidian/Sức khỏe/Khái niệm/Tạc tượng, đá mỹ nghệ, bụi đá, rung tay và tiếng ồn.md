@@ -48,6 +48,8 @@ Phần "Làm gì" và bài tập là lời khuyên chung. Các bài ở đây m�
 - Ồn: [[Tiếng ồn, tai nghe và giữ thính lực]]
 - Mắt: [[Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc]]
 
+- **Múa rối nước** xem [[Nghệ nhân múa rối nước, ngâm nước, vai và giữ ấm]]
+
 ## Bài báo
 
 - [[Sculptors With Silicosis in India (Ojha 2024)]]
