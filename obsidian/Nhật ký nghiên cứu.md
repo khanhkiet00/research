@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Melatonin dạng viên, liều nhỏ, lệch múi giờ và mua sao cho đúng
-2. Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6
-3. Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận
-4. Viên axit folic, sắt và DHA cho phụ nữ chuẩn bị mang thai
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6
+2. Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận
+3. Viên axit folic, sắt và DHA cho phụ nữ chuẩn bị mang thai
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1881,3 +1880,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên magie, loại nào cho ngủ, chuột rút và táo bón]] (10 bài báo mới)
 - 02/01/2027: [[Viên vitamin C liều cao, cảm lạnh và sỏi thận]] (8 bài báo mới)
 - 02/01/2027: [[Chiết xuất trà xanh dạng viên, giảm cân và lá gan]] (5 bài báo mới)
+- 02/01/2027: [[Melatonin dạng viên, liều nhỏ, lệch múi giờ và mua sao cho đúng]] (7 bài báo mới)

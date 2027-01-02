@@ -14,6 +14,8 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 
 - **Đang uống thuốc ngủ, muốn bớt** xem [[Thuốc ngủ, dùng ngắn ngày và cách giảm dần]]
 
+- **Viên melatonin:** xem [[Melatonin dạng viên, liều nhỏ, lệch múi giờ và mua sao cho đúng]]
+
 ## Bài báo
 
 - [[Components of CBT for Insomnia (Furukawa 2024)]]: Phần có ích: đổi suy nghĩ về giấc ngủ, giới hạn giờ nằm giường, chỉ lên giường khi buồn ngủ. Chỉ dạy “vệ sinh giấc ngủ” thì gần như không thêm tác dụng.
