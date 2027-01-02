@@ -53,6 +53,8 @@ Người làm ca lâu năm nên đo huyết áp, đường huyết và mỡ máu
 
 - **Làm ca kèm đổi múi giờ** xem [[Tiếp viên, phi công, bay nhiều, lệch giờ và ăn ngủ]]
 
+- **Viên bổ cho ca đêm:** xem [[Viên bổ cho người làm ca đêm, vitamin D, melatonin và caffeine]]
+
 ## Bài báo
 
 - [[Short Nap and Thinking (Dutheil 2021)]]
