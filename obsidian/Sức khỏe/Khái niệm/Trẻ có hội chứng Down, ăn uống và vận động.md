@@ -76,6 +76,8 @@ Dùng **biểu đồ tăng trưởng riêng** cho trẻ có hội chứng Down. 
 
 - **Hội chứng Williams:** xem [[Hội chứng Williams, ăn uống, học tập và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ có hội chứng Down, kẽm, vitamin D và viên quảng cáo tăng trí]]
+
 ## Bài báo
 
 - [[Exercise and Balance in Down Syndrome (Lei 2025)]]

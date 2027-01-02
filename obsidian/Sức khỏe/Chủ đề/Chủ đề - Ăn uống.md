@@ -685,6 +685,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị bệnh sarcoid, vì sao coi chừng vitamin D và canxi]]: bệnh tự kích hoạt vitamin D nên dễ cao canxi, phải thử máu trước
 - [[Viên bổ khi bị nhược cơ, magie, men gạo đỏ và viên nào nên tránh]]: không tự uống magie, tránh quinin, hỏi vitamin D khi dùng corticoid
 - [[Viên bổ cho người bị xơ nang, vitamin tan trong dầu, omega-3 và kẽm]]: vitamin A, D, E, K uống cùng bữa và men tụy, đổi thuốc thì thử lại
+- [[Viên bổ cho trẻ có hội chứng Down, kẽm, vitamin D và viên quảng cáo tăng trí]]: chưa viên nào giúp thông minh hơn, thử tuyến giáp và vitamin D trước
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
