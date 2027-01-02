@@ -457,4 +457,5 @@ tags: [chu-de]
 - [[Nhà báo, phóng viên, giờ giấc thất thường, tin buồn và ăn uống]]: đừng đè nén hình ảnh xấu, hãy phân biệt "lúc đó" với "bây giờ"; mang đồ ăn theo, luân phiên mảng buồn.
 - [[Thủ thư, người làm thư viện, bê sách, bụi giấy và ngồi quầy]]: chồng sách nhỏ, xe đẩy, bục có tay vịn, tách riêng sách mốc và đổi việc mỗi giờ.
 - [[Phiên dịch, biên dịch, nói nhiều, tập trung cao và mệt đầu óc]]: dịch song song đổi người mỗi 20 phút, xin tài liệu trước, 20 phút im lặng sau buổi.
+- [[Nhân viên công tác xã hội, nghe chuyện buồn và giữ sức]]: quá nhiều hồ sơ và vai trò mờ làm cạn sức nhất; 10 phút trống sau mỗi cuộc gặp, gặp người giám sát mỗi tuần.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

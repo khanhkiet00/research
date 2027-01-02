@@ -72,6 +72,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Làm việc tại nhà** dễ mất ranh giới, xem [[Sống khỏe khi làm việc tại nhà]]
 - **Hồi phục** nhờ [[Đọc sách, sở thích và nghỉ ngơi]] và [[Ánh sáng ban ngày và thiên nhiên]]
 
+- **Nghề giúp người, nghe chuyện đau:** xem [[Nhân viên công tác xã hội, nghe chuyện buồn và giữ sức]]
+
 ## Bài báo
 
 - [[Workplace Changes and Exhaustion (Bes 2023)]]
