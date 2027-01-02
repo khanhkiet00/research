@@ -553,4 +553,5 @@ tags: [chu-de]
 - [[Người làm chổi đót, bụi bông đót, ngồi sàn và buộc tay]]: đập bông ngoài trời, khẩu trang N95, bàn kẹp giữ cán, ghế thấp có tựa
 - [[Người làm nến, xà phòng thủ công, sáp nóng, kiềm và hương liệu]]: rắc xút vào nước, kính kín, sáp đun cách thủy, bỏng hóa chất thì xối nước 20 phút
 - [[Thợ làm nệm, bọc ghế, bụi mút, keo xịt và cúi lâu]]: hỏi thành phần keo, xịt có quạt hút và mặt nạ lọc hơi, kê ghế ngang hông
+- [[Công nhân chế biến thủy sản, lạnh, tay ướt, đứng lâu và dị ứng]]: găng hai lớp, khẩu trang đều, nghỉ ấm tay, khò khè trong ca thì đi khám sớm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

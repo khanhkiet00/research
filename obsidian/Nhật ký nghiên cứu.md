@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Công nhân chế biến thủy sản, lạnh, tay ướt, đứng lâu và dị ứng
-2. Công nhân ép nhựa, hơi nhựa nóng, tiếng ồn và ca đêm
-3. Công nhân làm bao bì carton, máy cắt, bụi giấy và cuộn nặng
-4. Thợ vẽ tranh tường, đứng giàn, sơn và ngửa cổ
-5. Người phát tờ rơi, đứng nắng, đi bộ nhiều và bị từ chối
-6. Thợ may rèm, lắp rèm, leo thang và khoan tường
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Công nhân ép nhựa, hơi nhựa nóng, tiếng ồn và ca đêm
+2. Công nhân làm bao bì carton, máy cắt, bụi giấy và cuộn nặng
+3. Thợ vẽ tranh tường, đứng giàn, sơn và ngửa cổ
+4. Người phát tờ rơi, đứng nắng, đi bộ nhiều và bị từ chối
+5. Thợ may rèm, lắp rèm, leo thang và khoan tường
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1807,3 +1806,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Người làm chổi đót, bụi bông đót, ngồi sàn và buộc tay]] (3 bài báo mới)
 - 02/01/2027: [[Người làm nến, xà phòng thủ công, sáp nóng, kiềm và hương liệu]] (6 bài báo mới)
 - 02/01/2027: [[Thợ làm nệm, bọc ghế, bụi mút, keo xịt và cúi lâu]] (6 bài báo mới)
+- 02/01/2027: [[Công nhân chế biến thủy sản, lạnh, tay ướt, đứng lâu và dị ứng]] (5 bài báo mới)

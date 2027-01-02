@@ -56,6 +56,8 @@ Cách mặc nhiều lớp, mẹo nghỉ và an toàn cửa kho là lời khuyên
 - [[Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng]] · [[Sống khỏe khi làm công nhân nhà máy]]
 - [[Tê tay và hội chứng ống cổ tay]] · [[Mất nước và bù nước]]
 
+- **Chế biến thủy sản** xem [[Công nhân chế biến thủy sản, lạnh, tay ướt, đứng lâu và dị ứng]]
+
 ## Bài báo
 
 - [[Frozen Food Workers in Thailand (Thetkathuek 2014)]]
