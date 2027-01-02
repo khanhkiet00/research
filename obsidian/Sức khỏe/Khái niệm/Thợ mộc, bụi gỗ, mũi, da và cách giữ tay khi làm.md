@@ -64,6 +64,8 @@ Phần sơ cứu, mốc ba tuần và mẹo dùng máy là **kiến thức chung
 
 - **Thợ đốn cây, xẻ gỗ** xem [[Thợ đốn cây, xẻ gỗ, cưa máy và giữ tay chân]]
 
+- **Bọc ghế, làm nệm** xem [[Thợ làm nệm, bọc ghế, bụi mút, keo xịt và cúi lâu]]
+
 ## Bài báo
 
 - [[Wood Dust and Cancer Pooled (Alonso-Sardon 2015)]]
