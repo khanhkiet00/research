@@ -64,6 +64,8 @@ Phần hiểu lầm, mẹo trong bếp, tập luyện và sinh hoạt sau ra vi�
 - [[Chóng mặt tư thế, tiền đình và bài tập giữ thăng bằng]]
 - [[Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn]]
 
+- **Người bán thịt, bán cá ở chợ** xem [[Người bán thịt, bán cá ở chợ, dao, tay ướt và đứng lâu]]
+
 ## Bài báo
 - [[Life After Strep suis in Vietnam (Huong 2018)]]
 - [[Strep suis Deaths in Northern Thailand (Rayanakorn 2019)]]
