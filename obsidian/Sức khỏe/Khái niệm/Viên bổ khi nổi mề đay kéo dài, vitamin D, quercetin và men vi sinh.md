@@ -61,6 +61,8 @@ Dấu hiệu nguy hiểm, niacin, vỏ liễu, viên gia truyền và cách th�
 - Keo ong: [[Keo ong, có đỡ viêm họng và lở miệng không]]
 - Dị ứng mũi: [[Viên bổ cho người hen và viêm mũi dị ứng, vitamin D, quercetin, men vi sinh]]
 
+- **Ngứa mà không nổi sẩn:** xem [[Viên bổ khi hay bị ngứa da không rõ nguyên nhân, omega-3, vitamin D và sắt]]
+
 ## Bài báo
 
 - [[Vitamin D for Hives Pooled Trials (Li 2021)]]

@@ -58,6 +58,8 @@ Các bước ở phần "Làm gì cụ thể" và mục cảnh báo là hướng
 - Viên cho da: [[Astaxanthin và hyaluronic acid dạng uống, có lợi cho da và sức bền không]], [[Collagen, nước uống]]
 - Bệnh da khác: [[Viên bổ khi vảy nến, vitamin D, omega-3 và nghệ, có đỡ không]]
 
+- **Ngứa không rõ nguyên nhân:** xem [[Viên bổ khi hay bị ngứa da không rõ nguyên nhân, omega-3, vitamin D và sắt]]
+
 ## Bài báo
 
 - [[Supplements for Eczema Plain Review (Schlichte 2016)]]

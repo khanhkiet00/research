@@ -66,6 +66,8 @@ Hai bảng nên tránh và được dặn uống phần lớn là hướng dẫn
 - Vitamin C: [[Viên vitamin C liều cao, cảm lạnh và sỏi thận]]
 - Sỏi: [[Sỏi thận]]
 
+- **Ngứa khi chạy thận:** xem [[Viên bổ khi hay bị ngứa da không rõ nguyên nhân, omega-3, vitamin D và sắt]]
+
 ## Bài báo
 
 - [[Supplement Use With Weak Kidneys in the US (Kurani 2019)]]

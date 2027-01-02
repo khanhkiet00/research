@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi hay bị ngứa da không rõ nguyên nhân, omega-3, vitamin D và sắt
-2. Viên bổ khi móng giòn, móng dễ gãy, biotin, sắt và collagen
-3. Viên bổ khi hay bị sâu răng, vitamin D, men vi sinh và xylitol
-4. Viên bổ khi hay bị lẹo, chắp mắt, omega-3, vitamin A và vệ sinh mi
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi móng giòn, móng dễ gãy, biotin, sắt và collagen
+2. Viên bổ khi hay bị sâu răng, vitamin D, men vi sinh và xylitol
+3. Viên bổ khi hay bị lẹo, chắp mắt, omega-3, vitamin A và vệ sinh mi
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2124,3 +2123,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 03/01/2027: [[Viên bổ khi đau gót chân, viêm cân gan chân, vitamin D, magie và collagen]] (14 bài báo mới)
 - 03/01/2027: [[Viên bổ khi bị nám và tàn nhang, glutathione, vitamin C và viên chống nắng uống]] (12 bài báo mới)
 - 03/01/2027: [[Viên bổ khi bị sẹo lồi hoặc rạn da, vitamin E, hành tây và collagen]] (12 bài báo mới)
+- 03/01/2027: [[Viên bổ khi hay bị ngứa da không rõ nguyên nhân, omega-3, vitamin D và sắt]] (15 bài báo mới)

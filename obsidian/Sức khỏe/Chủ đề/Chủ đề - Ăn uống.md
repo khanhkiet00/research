@@ -780,6 +780,7 @@ tags: [chu-de]
 - [[Viên bổ khi đau gót chân, viêm cân gan chân, vitamin D, magie và collagen]]: chưa viên nào được chứng minh; giãn cân gan chân, đổi giày, chia giờ đứng
 - [[Viên bổ khi bị nám và tàn nhang, glutathione, vitamin C và viên chống nắng uống]]: kem chống nắng có màu là nền; viên chỉ giúp thêm chút ít; không truyền glutathione
 - [[Viên bổ khi bị sẹo lồi hoặc rạn da, vitamin E, hành tây và collagen]]: chưa viên uống nào làm phẳng sẹo; silicone và khám sớm mới có ích
+- [[Viên bổ khi hay bị ngứa da không rõ nguyên nhân, omega-3, vitamin D và sắt]]: quá 6 tuần thì tìm nguyên nhân; dưỡng ẩm trước, sắt chỉ khi thiếu
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
