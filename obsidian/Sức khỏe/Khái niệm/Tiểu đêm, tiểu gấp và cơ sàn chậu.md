@@ -78,6 +78,8 @@ Thở ra lúc nhấc, giảm tạ, tạm đổi nhảy thành đạp xe. Giảm 
 
 - **Tiểu rất nhiều, nước tiểu trong, khát cả đêm** xem [[Đái tháo nhạt, uống nước và sinh hoạt]]
 
+- **Viên bổ:** xem [[Viên bổ khi tiểu gấp, són tiểu, hạt bí, vitamin D và magie]]
+
 ## Bài báo
 
 - [[Nocturia Practical Approach (Oelke 2017)]]

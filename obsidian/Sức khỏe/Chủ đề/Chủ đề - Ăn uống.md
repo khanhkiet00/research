@@ -665,6 +665,7 @@ tags: [chu-de]
 - [[Viên bổ sau sảy thai, sắt, axit folic và vitamin D]]: thử thiếu sắt, giữ axit folic, không viên nào chắc ngừa được lần sau
 - [[Viên bổ cho trẻ thừa cân, vitamin D, chất xơ và omega-3]]: không viên nào giúp con giảm cân, thiếu vitamin D thì bù
 - [[Viên bổ cho người từng bị cục máu đông, loại nào nên tránh]]: không viên nào thay thuốc chống đông, hỏi trước khi uống
+- [[Viên bổ khi tiểu gấp, són tiểu, hạt bí, vitamin D và magie]]: tập cơ sàn chậu trước, vitamin D không giảm són tiểu
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
