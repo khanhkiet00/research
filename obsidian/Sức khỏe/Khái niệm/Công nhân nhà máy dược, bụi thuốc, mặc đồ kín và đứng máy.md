@@ -49,6 +49,8 @@ Bảng việc nên làm là lời khuyên chung. Các bài chủ yếu đọc ph
 - Nghề gần: [[Dược sĩ, nhân viên nhà thuốc, đứng quầy, ca dài và căng thẳng]], [[Kỹ thuật viên xét nghiệm, đứng nhỏ mẫu, hóa chất, cổ tay và ca trực]], [[Công nhân lắp ráp điện tử, soi kính, ngồi chuyền và ca xoay]]
 - Giữ sức: [[Chân khỏe để leo cầu thang và đứng lâu]], [[Hen suyễn và vận động]], [[Mất nước và bù nước]], [[Chăm sóc da tay và chai tay]]
 
+- **Nhà máy mỹ phẩm, nước hoa** xem [[Công nhân nhà máy mỹ phẩm, nước hoa, mùi hương và da tay]]
+
 ## Bài báo
 
 - [[Asthma From Making Antibiotics (Diaz Angulo 2011)]]
