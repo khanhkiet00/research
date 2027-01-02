@@ -461,4 +461,5 @@ tags: [chu-de]
 - [[Ca sĩ, diễn viên, người mẫu, giọng, cân nặng và giờ diễn khuya]]: khởi động giọng, im lặng giữa các bài, ăn đủ bữa; cân nặng bình thường vẫn có thể đang ăn uống không ổn.
 - [[Thợ kim hoàn, làm việc tỉ mỉ, mắt, cổ và hóa chất]]: kê việc ngang ngực, que hàn không cadimi, quạt hút sát điểm hàn, không làm trong phòng ngủ.
 - [[Môi giới, nhân viên bảo hiểm, gặp khách nhiều, ăn ngoài và áp lực doanh số]]: đổi hẹn nhậu thành hẹn sáng, ăn nhẹ trước khi tiếp khách, đặt mục tiêu theo việc mình kiểm soát được.
+- [[Diêm dân, người làm muối, nắng gắt, da tay và mắt]]: ra ruộng sớm, nghỉ trưa dài trong chòi, uống từng ngụm, che mắt vì nắng dội từ mặt ruộng.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

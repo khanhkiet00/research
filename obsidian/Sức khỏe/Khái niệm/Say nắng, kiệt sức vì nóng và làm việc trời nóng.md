@@ -69,6 +69,8 @@ Kiệt sức: nghỉ hết ngày đó, hôm sau làm nhẹ. Từng sốc nhiệt
 
 - **Người khó ra mồ hôi vì da đóng vảy dày:** xem [[Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt]]
 
+- **Làm muối giữa nắng gắt:** xem [[Diêm dân, người làm muối, nắng gắt, da tay và mắt]]
+
 ## Bài báo
 
 - [[Heatstroke for Emergency Clinicians (Bridwell 2026)]]
