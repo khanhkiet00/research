@@ -76,6 +76,8 @@ Ho nhẹ, không sốt: đi bộ, tập nhẹ được. **Sốt, tức ngực, k
 
 - **Người làm đài, dẫn chương trình** xem [[Biên tập viên, phát thanh viên, người dẫn chương trình, giữ giọng và giờ giấc]]
 
+- **Phụ xe buýt, soát vé** xem [[Phụ xe buýt, soát vé, đứng trên xe lắc và giữ giọng]]
+
 ## Bài báo
 
 - [[Cough Guideline for Adults (Kardos 2025)]]
