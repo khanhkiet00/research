@@ -64,6 +64,8 @@ Lịch tập và cách chia bữa là lời khuyên chung, cần chỉnh theo lo
 - [[Mệt mỏi kéo dài]]
 - [[Tinh bột quanh buổi tập và tập khi ăn keto]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị bệnh ty thể, CoQ10, creatine và vitamin B2]]
+
 ## Bài báo
 
 - [[Exercise Protocols in Mitochondrial Disease (Martin 2026)]]
