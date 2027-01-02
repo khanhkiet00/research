@@ -75,6 +75,8 @@ Cách chăm túi, mốc thời gian, lời dặn về thuốc và mức tập l�
 
 - **Sống với một quả thận:** xem [[Chỉ có một quả thận, uống nước, ăn uống và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị ung thư bàng quang hoặc ung thư thận, vitamin D, selen và vitamin E]]
+
 ## Bài báo
 
 - [[Two Weeks of Prep Before Bladder Removal (Jensen 2019)]]
