@@ -72,6 +72,8 @@ Các bước xử trí, mốc thời gian đổi tư thế, bài tập và cách
 - Táo bón: [[Táo bón, đầy hơi và đường ruột]]
 - Tinh thần: [[Trầm cảm, lo âu và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ cho người chấn thương tủy sống ngồi xe lăn, vitamin D, omega-3 và cranberry]]
+
 ## Bài báo
 
 - [[Arm Crank Intervals at Home (Farrow 2024)]]

@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ cho người chấn thương tủy sống ngồi xe lăn, vitamin D, omega-3 và cranberry
-2. Viên bổ khi khó nuốt, viên nào được nghiền và dạng nước, bột thay thế
-3. Viên bổ khi bị xơ cứng bì, vitamin D, sắt và men vi sinh
-4. Viên bổ khi có ruồi bay trước mắt hoặc sau mổ võng mạc, lutein và omega-3
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi khó nuốt, viên nào được nghiền và dạng nước, bột thay thế
+2. Viên bổ khi bị xơ cứng bì, vitamin D, sắt và men vi sinh
+3. Viên bổ khi có ruồi bay trước mắt hoặc sau mổ võng mạc, lutein và omega-3
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2021,3 +2020,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi bị nhược cơ, magie, men gạo đỏ và viên nào nên tránh]] (13 bài báo mới)
 - 02/01/2027: [[Viên bổ cho người bị xơ nang, vitamin tan trong dầu, omega-3 và kẽm]] (16 bài báo mới)
 - 02/01/2027: [[Viên bổ cho trẻ có hội chứng Down, kẽm, vitamin D và viên quảng cáo tăng trí]] (14 bài báo mới)
+- 02/01/2027: [[Viên bổ cho người chấn thương tủy sống ngồi xe lăn, vitamin D, omega-3 và cranberry]] (10 bài báo mới)
