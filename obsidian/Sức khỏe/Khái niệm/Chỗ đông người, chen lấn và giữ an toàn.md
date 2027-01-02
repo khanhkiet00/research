@@ -78,6 +78,8 @@ Các bước đứng, thoát và chuẩn bị là lời khuyên an toàn chung, 
 - Lễ hội, xem phim → [[Đi xem phim, bảo tàng, lễ hội và đời sống văn hóa]]
 - Hồi sức, sơ cứu → [[Sơ cứu tại nhà]]
 
+- **Người đứng ra tổ chức:** xem [[Người tổ chức sự kiện, đứng lâu, khuân đồ và ngủ thiếu]]
+
 ## Bài báo
 
 - [[Itaewon Crush, What Is Known About Injuries (Chang 2024)]]
