@@ -80,6 +80,8 @@ Mốc sau mổ, cách nằm úp, lịch khám và phần thể thao là hướng
 - Mắt người lớn tuổi → [[Giữ mắt khỏe khi lớn tuổi]]
 - Tiểu đường → [[Biến chứng mắt do tiểu đường, giữ đường huyết và khám mắt]]
 
+- **Viên bổ, enzym dứa, lutein:** xem [[Viên bổ khi có ruồi bay trước mắt hoặc sau mổ võng mạc, lutein và omega-3]]
+
 ## Bài báo
 
 - [[New Flashes and Floaters Checked Early (Nixon 2023)]]
