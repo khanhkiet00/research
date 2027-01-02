@@ -480,4 +480,5 @@ tags: [chu-de]
 - [[Công nhân quét đường, cây xanh, khói bụi, nắng và ca khuya]]: áo phản quang, khẩu trang lọc bụi mịn, làm chậm mấy ngày nắng đầu.
 - [[Thợ sửa điện lạnh, leo mái, gas lạnh và nóng trên trần]]: mùi lạ trong phòng kín thì ra ngoài ngay, trần nóng thì chia quãng ngắn
 - [[Biên tập viên, phát thanh viên, người dẫn chương trình, giữ giọng và giờ giấc]]: ngủ đủ, nước trong tầm tay, chừa 5 phút im lặng trước khi lên sóng
+- [[Thợ in, nhà in, mùi mực, tiếng ồn và đứng máy]]: lúc rửa máy hít nhiều nhất, bật hút gió và đeo bảo vệ tai
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

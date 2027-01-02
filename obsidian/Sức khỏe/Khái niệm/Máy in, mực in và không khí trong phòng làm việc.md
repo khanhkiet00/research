@@ -66,6 +66,8 @@ Chỗ đặt máy, cách thay mực và bảng nhịp mở cửa là lời khuy�
 - **Máy in, mực in và không khí trong phòng làm việc** liên quan [[Cây trong nhà, chăm cây và góc xanh để thư giãn]]
 - **Máy in, mực in và không khí trong phòng làm việc** liên quan [[Khô mắt và khô miệng]]
 
+- **Người làm trong nhà in** xem [[Thợ in, nhà in, mùi mực, tiếng ồn và đứng máy]]
+
 ## Bài báo
 
 - [[Printer and Copier Particles Review (Pirela 2017)]]
