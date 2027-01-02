@@ -78,6 +78,8 @@ Ngưng uống, **giữ lại hộp và hóa đơn**, chụp ảnh quảng cáo. 
 
 - **Thuốc giả, cách tra và mua an toàn** xem [[Thuốc giả và thực phẩm chức năng giả, cách nhận ra và mua an toàn]]
 
+- Xem toàn cảnh: [[Bản đồ thực phẩm chức năng, loại nào đáng mua, loại nào nên bỏ qua]]
+
 ## Bài báo
 
 - [[Hidden Drugs in Supplements, FDA Warnings (Tucker 2018)]]
