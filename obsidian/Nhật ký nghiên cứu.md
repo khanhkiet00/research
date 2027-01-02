@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Tài xế xe tải đường dài, ngủ, ăn và vận động trên đường
 2. Người giúp việc nhà, giờ nghỉ, tay, lưng và tinh thần
 3. Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Tiếp viên, phi công, bay nhiều, lệch giờ và ăn ngủ
+5. Hướng dẫn viên du lịch, đi nhiều, nói nhiều và ăn uống thất thường
+6. Thợ chụp ảnh, quay phim, vác máy, cúi gập và làm việc đêm
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
