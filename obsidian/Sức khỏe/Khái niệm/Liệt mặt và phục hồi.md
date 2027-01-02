@@ -70,6 +70,8 @@ Tốt nhất nhờ chuyên viên vật lý trị liệu chỉ bài. **Kích đi�
 
 - **Mặt co giật chứ không liệt:** xem [[Giật mí mắt và co thắt nửa mặt, ngủ, cà phê và căng thẳng]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị Guillain-Barré hoặc liệt mặt, vitamin B1, B12 và vitamin D]]
+
 ## Bài báo
 
 - [[Facial Nerve Palsy Guideline (Lee 2026)]]

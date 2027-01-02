@@ -68,6 +68,8 @@ Bảng tập, luật dừng và mẹo trong nhà phần lớn là lời khuyên 
 - [[Ngộ độc thực phẩm và ăn uống khi hồi phục]]
 - [[Nạng, gậy, xe lăn và đi lại khi bị thương ở chân]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị Guillain-Barré hoặc liệt mặt, vitamin B1, B12 và vitamin D]]
+
 ## Bài báo
 - [[Guillain-Barre in Ten Steps (Leonhard 2019)]]
 - [[Long Term Life After Guillain-Barre (Zahir Hussain 2026)]]
