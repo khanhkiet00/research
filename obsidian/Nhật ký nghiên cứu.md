@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ cho trẻ bại não, vitamin D, canxi, omega-3 và chất xơ
-2. Viên bổ sau ghép tủy xương, vitamin D, kẽm và vì sao coi chừng men vi sinh
-3. Viên bổ khi bị hội chứng thận hư, vitamin D, omega-3 và viên nào nên tránh
-4. Viên bổ khi bị viêm đa cơ hoặc viêm da cơ, creatine, vitamin D và thảo dược
-5. Viên bổ khi bị hội chứng ruột ngắn, B12, magie, kẽm và vitamin tan trong dầu
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ sau ghép tủy xương, vitamin D, kẽm và vì sao coi chừng men vi sinh
+2. Viên bổ khi bị hội chứng thận hư, vitamin D, omega-3 và viên nào nên tránh
+3. Viên bổ khi bị viêm đa cơ hoặc viêm da cơ, creatine, vitamin D và thảo dược
+4. Viên bổ khi bị hội chứng ruột ngắn, B12, magie, kẽm và vitamin tan trong dầu
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2027,3 +2026,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi bị xơ cứng bì, vitamin D, sắt và men vi sinh]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ khi có ruồi bay trước mắt hoặc sau mổ võng mạc, lutein và omega-3]] (11 bài báo mới)
 - 02/01/2027: [[Viên bổ sau ung thư tuyến tiền liệt, selen, vitamin E, lycopene và vitamin D]] (15 bài báo mới)
+- 02/01/2027: [[Viên bổ cho trẻ bại não, vitamin D, canxi, omega-3 và chất xơ]] (9 bài báo mới)

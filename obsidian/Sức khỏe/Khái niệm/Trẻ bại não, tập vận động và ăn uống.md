@@ -73,6 +73,8 @@ Oxy cao áp, nắn sọ, bấm huyệt mạnh, thuốc bổ não. **Tế bào g�
 
 - **Loạn dưỡng cơ, teo cơ tủy** xem [[Loạn dưỡng cơ và teo cơ tủy ở trẻ, vận động và ăn uống]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ bại não, vitamin D, canxi, omega-3 và chất xơ]]
+
 ## Bài báo
 
 - [[What Works in Cerebral Palsy (Novak 2020)]]
