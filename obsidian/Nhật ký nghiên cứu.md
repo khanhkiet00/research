@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thợ nhôm kính, khoan cắt, mảnh kính và leo cao
-2. Người làm nghề mai táng, giữ tinh thần, vệ sinh và khiêng nặng
-3. Thợ sửa điện thoại, hàn mạch, khói hàn và mỏi mắt
-4. Người bán thịt, bán cá ở chợ, dao, tay ướt và đứng lâu
-5. Nuôi tôm, nuôi cá, thức đêm canh ao và tay ngâm nước
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Người làm nghề mai táng, giữ tinh thần, vệ sinh và khiêng nặng
+2. Thợ sửa điện thoại, hàn mạch, khói hàn và mỏi mắt
+3. Người bán thịt, bán cá ở chợ, dao, tay ướt và đứng lâu
+4. Nuôi tôm, nuôi cá, thức đêm canh ao và tay ngâm nước
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1732,3 +1731,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Lái tàu hỏa, lái phà, ca đêm, ngồi lâu và giữ tỉnh táo]] (14 bài báo mới)
 - 02/01/2027: [[Thợ in, nhà in, mùi mực, tiếng ồn và đứng máy]] (7 bài báo mới)
 - 02/01/2027: [[Bán vé số dạo, đi bộ cả ngày, nắng mưa và bữa ăn]] (11 bài báo mới)
+- 02/01/2027: [[Thợ nhôm kính, khoan cắt, mảnh kính và leo cao]] (8 bài báo mới)

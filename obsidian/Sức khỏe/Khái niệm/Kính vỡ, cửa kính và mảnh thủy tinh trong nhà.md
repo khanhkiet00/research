@@ -71,6 +71,8 @@ Các bước dọn và bảng phòng ngừa là lời khuyên chung. Mới đọ
 
 - **Kẹt tay vào cửa, va góc bàn** xem [[Kẹt tay vào cửa, cửa kính và góc nhọn trong nhà]]
 
+- **Người làm nghề nhôm kính** xem [[Thợ nhôm kính, khoan cắt, mảnh kính và leo cao]]
+
 ## Bài báo
 
 - [[Glass Doors, a Preventable Injury (Bhattacharya 2024)]]
