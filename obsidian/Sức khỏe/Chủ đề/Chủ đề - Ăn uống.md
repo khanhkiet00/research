@@ -771,6 +771,7 @@ tags: [chu-de]
 - [[Viên bổ cho trẻ bị nhiễm chì, sắt, canxi và vitamin C]]: cắt nguồn chì trước, bù sắt nếu thiếu.
 - [[Viên bổ khi tắc tia sữa và viêm vú, lecithin và men vi sinh]]: lecithin chưa có thử nghiệm; men vi sinh hứa hẹn nhưng hãng trả tiền
 - [[Viên bổ khi bị viêm tụy cấp, men vi sinh, omega-3 và khi nào ăn lại]]: đang bệnh thì không tự uống men vi sinh; ăn lại sớm khi bác sĩ cho
+- [[Viên bổ khi bị mụn cóc, hạt cơm, kẽm uống và những cách chữa khác]]: axit salicylic bôi trước; kẽm liều cao chỉ khi bác sĩ kê
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

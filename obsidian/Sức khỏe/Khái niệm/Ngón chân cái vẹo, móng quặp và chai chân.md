@@ -57,6 +57,8 @@ Khớp ngón cái **sưng đỏ đột ngột ban đêm** thì nghĩ tới gút.
 
 - **Đau sưng gốc ngón thứ hai** xem [[Đau ngón chân thứ hai, sưng gốc ngón, băng ngón và chọn giày]]
 
+- **Mụn cóc lòng bàn chân:** xem [[Viên bổ khi bị mụn cóc, hạt cơm, kẽm uống và những cách chữa khác]]
+
 ## Bài báo
 
 - [[Bunion Care Without Surgery Compared (Ying 2021)]]

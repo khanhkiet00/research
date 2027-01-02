@@ -49,6 +49,8 @@ Bảng "Nên làm", mức 40 mg, cách đọc nhãn và câu về loại xịt m
 
 - **Viên bổ cho nam giới khó có con:** xem [[Viên bổ cho nam giới khó có con, kẽm, CoQ10 và axit folic, có giúp không]]
 
+- **Mụn cóc:** xem [[Viên bổ khi bị mụn cóc, hạt cơm, kẽm uống và những cách chữa khác]]
+
 ## Bài báo
 
 - [[Zinc for Colds, 28 Trials (Hunter 2021)]]
