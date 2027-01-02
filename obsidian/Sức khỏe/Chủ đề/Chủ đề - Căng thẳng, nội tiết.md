@@ -525,4 +525,5 @@ tags: [chu-de]
 - [[Người bán sách báo cũ, bụi giấy, ngồi lâu và nấm mốc]]: sách mốc để riêng ngay cửa, lau bụi ngoài trời, 30 phút đứng dậy một lần
 - [[Người điều khiển máy bay không người lái phun thuốc, mắt, cổ và hóa chất]]: mang găng từ lúc mở nắp chai, đứng đầu gió, gió mạnh thì nghỉ
 - [[Người nuôi tằm, ươm tơ, tay ướt, bụi tơ và hơi nóng]]: thông gió bụi tơ, dùng vợt thay tay trong nồi kén, bôi kem cuối ca
+- [[Người làm nước mắm, thùng chượp, khí ngạt và nâng nặng]]: không chui thùng chượp một mình, thấy người ngất thì không nhảy xuống, gọi 114
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

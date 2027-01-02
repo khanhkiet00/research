@@ -70,6 +70,8 @@ Huyết áp cao, suy tim, bệnh thận, từng đột quỵ. Trẻ dưới 1 tu
 
 - Nêm cho trẻ: [[Trẻ ăn mặn, nước chấm và cách nêm cho con]]
 
+- **Người làm nước mắm** xem [[Người làm nước mắm, thùng chượp, khí ngạt và nâng nặng]]
+
 ## Bài báo
 
 - [[Salt Sources and Substitutes in Vietnam (Taylor 2021)]]

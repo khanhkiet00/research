@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Người làm nước mắm, thùng chượp, khí ngạt và nâng nặng
-2. Người đan lưới, vá lưới, ngồi sàn, ngón tay và mắt
-3. Người cào nghêu, bắt ốc, ngâm nước, cúi lâu và da tay chân
-4. Người chăn vịt chạy đồng, chăn trâu, nắng, nước ruộng và ngủ chòi
-5. Thợ làm đàn, sửa nhạc cụ, bụi gỗ, keo và tai nghe
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Người đan lưới, vá lưới, ngồi sàn, ngón tay và mắt
+2. Người cào nghêu, bắt ốc, ngâm nước, cúi lâu và da tay chân
+3. Người chăn vịt chạy đồng, chăn trâu, nắng, nước ruộng và ngủ chòi
+4. Thợ làm đàn, sửa nhạc cụ, bụi gỗ, keo và tai nghe
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1777,3 +1776,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Người bán sách báo cũ, bụi giấy, ngồi lâu và nấm mốc]] (10 bài báo mới)
 - 02/01/2027: [[Người điều khiển máy bay không người lái phun thuốc, mắt, cổ và hóa chất]] (7 bài báo mới)
 - 02/01/2027: [[Người nuôi tằm, ươm tơ, tay ướt, bụi tơ và hơi nóng]] (8 bài báo mới)
+- 02/01/2027: [[Người làm nước mắm, thùng chượp, khí ngạt và nâng nặng]] (6 bài báo mới)
