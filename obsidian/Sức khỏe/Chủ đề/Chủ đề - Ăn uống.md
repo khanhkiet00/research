@@ -778,6 +778,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị nấm móng, nấm da và lang ben, tinh dầu tràm, tỏi và men vi sinh]]: cần thuốc nấm, không viên bổ nào thay được; giặt nóng và giữ khô
 - [[Viên bổ khi nứt môi, nứt khóe miệng, vitamin B2, sắt và kẽm]]: sáp không mùi và bỏ liếm môi trước; hay bị lại thì đo sắt, B12
 - [[Viên bổ khi đau gót chân, viêm cân gan chân, vitamin D, magie và collagen]]: chưa viên nào được chứng minh; giãn cân gan chân, đổi giày, chia giờ đứng
+- [[Viên bổ khi bị nám và tàn nhang, glutathione, vitamin C và viên chống nắng uống]]: kem chống nắng có màu là nền; viên chỉ giúp thêm chút ít; không truyền glutathione
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

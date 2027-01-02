@@ -48,6 +48,8 @@ Thứ có bằng chứng tốt hơn là chống nắng mỗi ngày và thuốc b
 
 - **Viên NAC:** xem [[Viên NAC (N-acetylcysteine), lá phổi, lá gan và lời đồn]]
 
+- **Nám và các viên khác:** xem [[Viên bổ khi bị nám và tàn nhang, glutathione, vitamin C và viên chống nắng uống]]
+
 ## Bài báo
 
 - [[Glutathione for Skin Lightening Critical Review (Aloraini 2026)]]

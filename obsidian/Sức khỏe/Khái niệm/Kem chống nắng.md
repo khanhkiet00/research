@@ -14,6 +14,8 @@ Thuộc [[Chủ đề - Nắng và sắc tố]]
 - **Kem chống nắng** làm chậm [[Lão hóa da]]
 - **Kem chống nắng** giúp ngừa tái phát [[Thâm và nám]]
 
+- **Viên uống khi bị nám:** xem [[Viên bổ khi bị nám và tàn nhang, glutathione, vitamin C và viên chống nắng uống]]
+
 ## Bài báo
 
 - [[Photoaging Update 2026 (Tsai 2026)]]: Thử nghiệm ở Úc trên 903 người: bôi chống nắng hằng ngày giúp da lão hóa ít hơn 24% so với bôi tùy ý.
