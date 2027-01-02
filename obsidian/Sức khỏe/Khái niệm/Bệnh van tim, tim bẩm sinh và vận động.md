@@ -68,6 +68,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Kèm tăng áp phổi:** xem [[Tăng áp phổi, vận động an toàn và ăn nhạt]]
 
+- **Viên bổ:** xem [[Viên bổ khi bệnh van tim hoặc đã thay van tim, vitamin K, omega-3 và thảo dược loãng máu]]
+
 ## Bài báo
 
 - [[Valve Disease in Athletes (Petek 2021)]]

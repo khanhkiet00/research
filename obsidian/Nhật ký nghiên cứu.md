@@ -10,19 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi bệnh van tim hoặc đã thay van tim, vitamin K, omega-3 và thảo dược loãng máu
-2. Viên bổ trước và sau thay khớp gối, khớp háng, đạm, vitamin D và sắt
-3. Viên bổ khi bị bệnh Behçet, vitamin D, kẽm và omega-3
-4. Viên bổ khi cường cận giáp hoặc canxi máu cao, canxi, vitamin D và vitamin A
-5. Viên bổ khi bị xơ phổi, NAC, vitamin D và omega-3
-6. Viên bổ sau ung thư thực quản hoặc dạ dày, B12, sắt và sữa dinh dưỡng
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ trước và sau thay khớp gối, khớp háng, đạm, vitamin D và sắt
+2. Viên bổ khi bị bệnh Behçet, vitamin D, kẽm và omega-3
+3. Viên bổ khi cường cận giáp hoặc canxi máu cao, canxi, vitamin D và vitamin A
+4. Viên bổ khi bị xơ phổi, NAC, vitamin D và omega-3
+5. Viên bổ sau ung thư thực quản hoặc dạ dày, B12, sắt và sữa dinh dưỡng
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2055,3 +2054,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi suy tuyến thượng thận, DHEA, cam thảo và vitamin D]] (7 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị ung thư bàng quang hoặc ung thư thận, vitamin D, selen và vitamin E]] (13 bài báo mới)
 - 02/01/2027: [[Viên bổ sau nằm hồi sức dài ngày, đạm, vitamin D và HMB]] (14 bài báo mới)
+- 02/01/2027: [[Viên bổ khi bệnh van tim hoặc đã thay van tim, vitamin K, omega-3 và thảo dược loãng máu]] (9 bài báo mới)

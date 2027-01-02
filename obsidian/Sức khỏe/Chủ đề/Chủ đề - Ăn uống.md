@@ -717,6 +717,7 @@ tags: [chu-de]
 - [[Viên bổ sau ung thư buồng trứng hoặc tử cung, vitamin D, sắt và thảo dược nội tiết]]: chưa viên nào giúp sống lâu hơn, tránh viên nội tiết thảo dược.
 - [[Viên bổ khi bị ung thư bàng quang hoặc ung thư thận, vitamin D, selen và vitamin E]]: Viên vitamin E làm ung thư bàng quang sớm tái phát nhiều hơn trong một thử nghiệm 270 người, selen không giúp.
 - [[Viên bổ sau nằm hồi sức dài ngày, đạm, vitamin D và HMB]]: Sau hồi sức, tập có hướng dẫn giúp cơ khỏe lại, viên HMB hầu như không. Kiểm tra thiếu máu trước khi mua viên sắt.
+- [[Viên bổ khi bệnh van tim hoặc đã thay van tim, vitamin K, omega-3 và thảo dược loãng máu]]: Van cơ học thì không viên nào thay được warfarin, và vitamin K2 không làm van bớt vôi hóa.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
