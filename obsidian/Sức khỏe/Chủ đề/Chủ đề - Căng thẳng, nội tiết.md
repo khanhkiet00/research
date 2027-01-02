@@ -431,4 +431,5 @@ tags: [chu-de]
 - [[Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe]]: hút khói tại mối hàn, mặt nạ đúng độ tối, không hàn chỗ kín
 - [[Thợ mộc, bụi gỗ, mũi, da và cách giữ tay khi làm]]: hút bụi tại máy, khẩu trang lọc bụi khi chà nhám, que đẩy gỗ
 - [[Thợ sửa xe, dầu nhớt, xăng, da tay và tư thế làm việc]]: găng nitrile, không rửa tay bằng xăng, kê xe lên cao
+- [[Người dọn phòng, lao công, hóa chất tẩy rửa và giữ sức khi làm]]: không trộn chất tẩy, đổ ra khăn thay vì xịt, tập cho cơ khỏe
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

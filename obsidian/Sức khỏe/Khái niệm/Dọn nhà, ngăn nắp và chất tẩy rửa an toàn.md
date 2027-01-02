@@ -69,6 +69,8 @@ Dùng **một loại mỗi lần**, xả nước sạch rồi mới dùng loại
 
 - **Thông cống, mùi hôi ống nước** xem [[Thông cống, nước thông bồn rửa và mùi hôi ống nước]]
 
+- **Làm nghề dọn dẹp mỗi ngày** xem [[Người dọn phòng, lao công, hóa chất tẩy rửa và giữ sức khi làm]]
+
 ## Bài báo
 
 - [[Heavy Cleaning Product Use and Lungs (Dai 2026)]]
