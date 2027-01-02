@@ -68,6 +68,8 @@ Thường do **khô, gió thổi thẳng, quá lạnh hoặc phòng bí**. Tăng
 
 - **Nhà mái tôn, chống nóng cho nhà** xem [[Nhà mái tôn, nhà nóng và cách làm mát ít tốn điện]]
 
+- **Người sửa máy lạnh** xem [[Thợ sửa điện lạnh, leo mái, gas lạnh và nóng trên trần]]
+
 ## Bài báo
 
 - [[Bedroom Temperature and Older Sleepers (Baniassadi 2023)]]

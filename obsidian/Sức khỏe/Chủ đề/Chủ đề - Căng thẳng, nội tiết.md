@@ -478,4 +478,5 @@ tags: [chu-de]
 - [[Đan lát mây tre, dệt chiếu, ngồi sàn, đau tay và mắt]]: kê món đồ lên ngang khuỷu, đủ sáng, nửa giờ đứng dậy một lần.
 - [[Hộ lý, chăm người bệnh trong viện, đỡ người nặng và giữ sức]]: gọi thêm người, nâng giường ngang hông, trượt thay vì nhấc.
 - [[Công nhân quét đường, cây xanh, khói bụi, nắng và ca khuya]]: áo phản quang, khẩu trang lọc bụi mịn, làm chậm mấy ngày nắng đầu.
+- [[Thợ sửa điện lạnh, leo mái, gas lạnh và nóng trên trần]]: mùi lạ trong phòng kín thì ra ngoài ngay, trần nóng thì chia quãng ngắn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
