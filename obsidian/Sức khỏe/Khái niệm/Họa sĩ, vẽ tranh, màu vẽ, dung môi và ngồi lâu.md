@@ -54,6 +54,8 @@ Bảng việc nên làm phần lớn là lời khuyên chung. Các bài chủ y�
 - Thân thể: [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]], [[Mỏi mắt khi dùng máy tính]], [[Tê tay và hội chứng ống cổ tay]]
 - Lòng và trẻ nhỏ: [[Trẻ học nhạc, vẽ và chơi nghệ thuật, lợi gì cho con]], [[Xếp hình, rubik và tô màu, có thư giãn và luyện trí nhớ không]], [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]
 
+- **Sơn mài, khảm trai** xem [[Thợ sơn mài, khảm trai, dị ứng sơn ta và bụi vỏ]]
+
 ## Bài báo
 
 - [[What Art Students Know About Toxic Paint (Ibenegbu 2021)]]

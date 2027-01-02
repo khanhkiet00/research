@@ -9,5 +9,6 @@ tags: [chu-de]
 - [[Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt]]: Bệnh do gen, không lây. Tắm ngâm mềm, lau vảy nhẹ, bôi kem ngay, tránh nóng và nhờ bác sĩ kiểm tra vitamin D.
 - [[Ly thượng bì bọng nước, chăm da, ăn uống và vận động]]: nhấc chứ không kéo, ăn nhiều đạm hơn, vẫn vận động.
 - [[U máu và bớt mạch máu ở bé, theo dõi và sinh hoạt]]: chụp ảnh mỗi tuần, khám trong tháng đầu nếu ở mặt hay vùng tã.
+- [[Thợ sơn mài, khảm trai, dị ứng sơn ta và bụi vỏ]]: sơn ta còn ướt dễ gây dị ứng, găng nitrile, rửa ngay, mài ướt
 - [[Dưỡng ẩm]]: Kem dưỡng bổ sung nước và chất béo cho lớp sừng. Chỉ một quy trình nền đơn giản cũng đã giúp da khá hơn trong nhiều thử nghiệm.
 - [[Loại da]]: “Da dầu”, “da khô”, “da nhạy cảm” phần lớn là tự cảm nhận, và chỉ khớp yếu tới vừa với số đo bằng máy. Nên dựa vào phản ứng thật của da hơn là nhãn.
