@@ -62,6 +62,8 @@ Các bước ở nhà ống, hầm xe và trong ô tô là lời khuyên chung d
 - **Hầm để xe, khói xe và nổ máy trong nhà kín** liên quan [[Ở chung cư tầng cao, thang máy và chuyện vận động]]
 - **Hầm để xe, khói xe và nổ máy trong nhà kín** liên quan [[Phòng cháy trong nhà, rò gas và sạc xe điện]]
 
+- **Làm nghề sửa xe** xem [[Thợ sửa xe, dầu nhớt, xăng, da tay và tư thế làm việc]]
+
 ## Bài báo
 
 - [[Air in a University Parking Garage (Gonzalez 2022)]]

@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thợ sửa xe, dầu nhớt, xăng, da tay và tư thế làm việc
-2. Người dọn phòng, lao công, hóa chất tẩy rửa và giữ sức khi làm
-3. Thợ điện, làm việc ngoài trời, trên cao và phòng điện giật
-4. Chạy lên dốc, tập dốc cho khỏe chân và chạy bền
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Người dọn phòng, lao công, hóa chất tẩy rửa và giữ sức khi làm
+2. Thợ điện, làm việc ngoài trời, trên cao và phòng điện giật
+3. Chạy lên dốc, tập dốc cho khỏe chân và chạy bền
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1662,3 +1661,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Tê bàn chân khi chạy hoặc đạp xe, chỉnh giày và cách đạp]] (11 bài báo mới)
 - 02/01/2027: [[Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe]] (13 bài báo mới)
 - 02/01/2027: [[Thợ mộc, bụi gỗ, mũi, da và cách giữ tay khi làm]] (11 bài báo mới)
+- 02/01/2027: [[Thợ sửa xe, dầu nhớt, xăng, da tay và tư thế làm việc]] (14 bài báo mới)

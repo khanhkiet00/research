@@ -430,4 +430,5 @@ tags: [chu-de]
 - [[Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng]]: tê còn kéo dài sau khi tắt máy thì bớt máy rung và đi khám sớm; đừng trông vào găng.
 - [[Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe]]: hút khói tại mối hàn, mặt nạ đúng độ tối, không hàn chỗ kín
 - [[Thợ mộc, bụi gỗ, mũi, da và cách giữ tay khi làm]]: hút bụi tại máy, khẩu trang lọc bụi khi chà nhám, que đẩy gỗ
+- [[Thợ sửa xe, dầu nhớt, xăng, da tay và tư thế làm việc]]: găng nitrile, không rửa tay bằng xăng, kê xe lên cao
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
