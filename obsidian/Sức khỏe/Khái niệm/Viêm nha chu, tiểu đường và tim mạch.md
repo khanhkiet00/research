@@ -49,6 +49,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Viêm nha chu** gây [[Hôi miệng, nấc cụt và ợ hơi|hôi miệng]]
 - **Viêm nha chu** nặng hơn khi hút thuốc, xem [[Bỏ thuốc lá]]
 
+- **Omega-3, vitamin C, men vi sinh cho nướu** xem [[Viên bổ khi viêm nha chu, chảy máu chân răng, vitamin C, CoQ10 và men vi sinh]]
+
 ## Bài báo
 
 - [[Gum Treatment and HbA1c (Umezaki 2025)]]
