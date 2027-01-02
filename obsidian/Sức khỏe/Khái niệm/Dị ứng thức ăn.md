@@ -64,6 +64,8 @@ Có người ăn bánh mì hay tôm bình thường, nhưng **ăn rồi đi tậ
 
 - **Đỏ bừng, ngất nhiều lần mà thử dị ứng không ra:** xem [[Bệnh tế bào mast, món dễ gây cơn, nhiệt độ và vận động]]
 
+- **Viên bổ khi dị ứng hải sản:** xem [[Viên bổ cho người không ăn cá hoặc dị ứng hải sản, omega-3 từ tảo và i-ốt]]
+
 ## Bài báo
 
 - [[Food Allergy in Vietnamese Adults (Le 2020)]]
