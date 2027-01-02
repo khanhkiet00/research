@@ -10,19 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi đang uống thuốc lao, B6, vitamin D, kẽm và chuyện gan
-2. Viên bổ khi viêm xoang mạn, bromelain, quercetin và NAC
-3. Viên bổ khi hay bị nấm candida, men vi sinh, tỏi và chuyện kiêng đường
-4. Viên bổ khi đang dùng thuốc giảm cân dạng tiêm, đạm, B12 và chất xơ
-5. Viên bổ khi uống corticoid dài ngày, canxi, vitamin D và kali
-6. Viên bổ cho người làm ca đêm, vitamin D, melatonin và caffeine
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi viêm xoang mạn, bromelain, quercetin và NAC
+2. Viên bổ khi hay bị nấm candida, men vi sinh, tỏi và chuyện kiêng đường
+3. Viên bổ khi đang dùng thuốc giảm cân dạng tiêm, đạm, B12 và chất xơ
+4. Viên bổ khi uống corticoid dài ngày, canxi, vitamin D và kali
+5. Viên bổ cho người làm ca đêm, vitamin D, melatonin và caffeine
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1971,3 +1970,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi bị sỏi mật hoặc đã cắt túi mật, lecithin, nghệ và dầu cá]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ khi cường giáp, bệnh Graves, selen, L-carnitine và i-ốt]] (11 bài báo mới)
 - 02/01/2027: [[Viên bổ khi ốm nghén và thiếu máu trong thai kỳ, gừng, B6 và sắt]] (8 bài báo mới)
+- 02/01/2027: [[Viên bổ khi đang uống thuốc lao, B6, vitamin D, kẽm và chuyện gan]] (17 bài báo mới)

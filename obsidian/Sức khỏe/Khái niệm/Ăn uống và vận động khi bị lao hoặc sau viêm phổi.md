@@ -79,6 +79,8 @@ Khoảng **một nửa** người khỏi lao phổi còn tổn thương hoặc t
 - **Thuốc lá** xem [[Bỏ thuốc lá]]
 - **Uống thuốc** xem [[Uống thuốc an toàn]]
 
+- **Viên bổ khi uống thuốc lao:** xem [[Viên bổ khi đang uống thuốc lao, B6, vitamin D, kẽm và chuyện gan]]
+
 ## Bài báo
 
 - [[Nutrition Roadmap for Tuberculosis (Sinha 2025)]]
