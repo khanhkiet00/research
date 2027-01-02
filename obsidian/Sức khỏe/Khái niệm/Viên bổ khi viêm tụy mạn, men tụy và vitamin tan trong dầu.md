@@ -55,6 +55,8 @@ Phần "Làm gì cụ thể", dòng dầu cá và khung cảnh báo là hướng
 - Mỡ máu: [[Mỡ máu cao]]
 - Rượu, thuốc lá: [[Viên bổ cho người hút thuốc hoặc uống nhiều rượu, B1, vitamin C và beta-caroten]]
 
+- **Lúc viêm cấp:** xem [[Viên bổ khi bị viêm tụy cấp, men vi sinh, omega-3 và khi nào ăn lại]]
+
 ## Bài báo
 
 - [[Antioxidant Pills for Chronic Pancreatitis Pain (Mohta 2020)]]
