@@ -72,6 +72,8 @@ Ho nhẹ, không sốt: đi bộ, tập nhẹ được. **Sốt, tức ngực, k
 
 - **Nghề thuyết minh, dẫn đoàn** xem [[Hướng dẫn viên du lịch, đi nhiều, nói nhiều và ăn uống thất thường]]
 
+- **Người dịch nói cả buổi:** xem [[Phiên dịch, biên dịch, nói nhiều, tập trung cao và mệt đầu óc]]
+
 ## Bài báo
 
 - [[Cough Guideline for Adults (Kardos 2025)]]

@@ -456,4 +456,5 @@ tags: [chu-de]
 - [[Pha chế cà phê, đứng quầy, cổ tay, tiếng ồn và uống nhiều cà phê]]: giữ cổ tay thẳng, đổi vị trí mỗi giờ, nhấp rồi nhổ khi nếm, bật hút gió lúc xay nhiều.
 - [[Nhà báo, phóng viên, giờ giấc thất thường, tin buồn và ăn uống]]: đừng đè nén hình ảnh xấu, hãy phân biệt "lúc đó" với "bây giờ"; mang đồ ăn theo, luân phiên mảng buồn.
 - [[Thủ thư, người làm thư viện, bê sách, bụi giấy và ngồi quầy]]: chồng sách nhỏ, xe đẩy, bục có tay vịn, tách riêng sách mốc và đổi việc mỗi giờ.
+- [[Phiên dịch, biên dịch, nói nhiều, tập trung cao và mệt đầu óc]]: dịch song song đổi người mỗi 20 phút, xin tài liệu trước, 20 phút im lặng sau buổi.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
