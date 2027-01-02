@@ -60,6 +60,8 @@ Dậy đúng giờ, bớt cà phê sau trưa, phòng tối mát, bỏ điện th
 - **Viên giúp ngủ** xem [[L-theanine, glycine và viên giúp ngủ không kê đơn]]
 - **Quảng cáo sai** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Các viên khác khi buồng trứng đa nang** xem [[Viên bổ khi buồng trứng đa nang, inositol, vitamin D, omega-3]]
+
 ## Bài báo
 
 - [[Inositol Review for PCOS Guideline (Fitz 2024)]]

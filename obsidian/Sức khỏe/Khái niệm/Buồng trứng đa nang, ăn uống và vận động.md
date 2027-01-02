@@ -75,6 +75,8 @@ Nên kiểm tra **tuyến giáp, prolactin**, cùng **đường huyết, mỡ m�
 
 - **Một nang đơn lẻ, đau bụng đột ngột** xem [[U nang buồng trứng, khi nào cấp cứu và tập luyện]]
 
+- **Viên bổ khi buồng trứng đa nang** xem [[Viên bổ khi buồng trứng đa nang, inositol, vitamin D, omega-3]]
+
 ## Bài báo
 
 - [[PCOS Guideline Nordic View (Forslund 2023)]]

@@ -10,19 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi buồng trứng đa nang, inositol, vitamin D, omega-3
-2. Viên bổ khi mất ngủ, ngoài melatonin còn gì, magie, valerian, lạc tiên
-3. Viên bổ cho người thiếu men G6PD hoặc thalassemia, loại nào phải tránh
-4. Viên bổ khi khô mắt, omega-3, vitamin A và lutein
-5. Viên bổ sau đột quỵ, omega-3, vitamin B và viên hoạt huyết
-6. Viên bổ cho tuổi teen, loại nào cần, loại nào nên tránh
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi mất ngủ, ngoài melatonin còn gì, magie, valerian, lạc tiên
+2. Viên bổ cho người thiếu men G6PD hoặc thalassemia, loại nào phải tránh
+3. Viên bổ khi khô mắt, omega-3, vitamin A và lutein
+4. Viên bổ sau đột quỵ, omega-3, vitamin B và viên hoạt huyết
+5. Viên bổ cho tuổi teen, loại nào cần, loại nào nên tránh
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1940,3 +1939,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ cho người suy giáp, viêm giáp Hashimoto, selen, sắt và i-ốt]] (10 bài báo mới)
 - 02/01/2027: [[Viên bổ khi từng bị sỏi thận, vitamin C, canxi, magie và citrat]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ khi loãng xương, ngoài canxi và vitamin D còn gì]] (10 bài báo mới)
+- 02/01/2027: [[Viên bổ khi buồng trứng đa nang, inositol, vitamin D, omega-3]] (12 bài báo mới)
