@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ
 2. Nhạc công, đau tay vai, giữ tai và lịch tập đàn
 3. Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Tài xế xe tải đường dài, ngủ, ăn và vận động trên đường
+5. Người giúp việc nhà, giờ nghỉ, tay, lưng và tinh thần
+6. Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
