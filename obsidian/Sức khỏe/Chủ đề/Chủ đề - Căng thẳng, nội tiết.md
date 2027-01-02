@@ -472,4 +472,5 @@ tags: [chu-de]
 - [[Kỹ thuật viên xét nghiệm, đứng nhỏ mẫu, hóa chất, cổ tay và ca trực]]: khay mẫu thấp và gần, đổi việc mỗi 20 tới 30 phút, tập tạ cổ vai ba buổi mỗi tuần, kim đâm là báo ngay.
 - [[Lái máy xúc, xe cẩu, rung toàn thân, ngồi cabin lâu và mắt]]: chỉnh ghế theo cân nặng, chạy chậm chỗ xóc, mỗi giờ xuống đi 5 phút, không nhảy khỏi cabin.
 - [[Kiểm lâm, đi rừng dài ngày, muỗi vắt và giữ sức]]: võng có mùng tẩm thuốc, ống quần nhét vào vớ, không đi một mình, sốt sau chuyến rừng là thử máu.
+- [[Tạc tượng, đá mỹ nghệ, bụi đá, rung tay và tiếng ồn]]: đá ướt, máy có hút, mặt nạ ôm kín, không quét khô, thay áo trước khi bế con.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

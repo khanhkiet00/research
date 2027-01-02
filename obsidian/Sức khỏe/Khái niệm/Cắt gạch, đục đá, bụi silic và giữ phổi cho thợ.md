@@ -64,6 +64,8 @@ Cách chọn mặt nạ, lịch khám và cách dọn là **kiến thức chung*
 
 - **Làm trong hầm mỏ:** xem [[Thợ mỏ, làm trong hầm, bụi đá, phổi và giữ sức]]
 
+- **Tạc tượng, khắc đá:** xem [[Tạc tượng, đá mỹ nghệ, bụi đá, rung tay và tiếng ồn]]
+
 ## Bài báo
 
 - [[Wet Blade Plus Suction When Cutting Stone (Cooper 2015)]]
