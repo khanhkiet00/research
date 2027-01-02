@@ -75,6 +75,8 @@ Cách vệ sinh, giờ thay băng, lịch nghỉ và các câu nói là lời kh
 
 - **Giang mai, lậu, chlamydia** xem [[Bệnh lây qua đường tình dục, xét nghiệm và phòng ngừa]]
 
+- **Viên bổ khi hay bị nấm:** xem [[Viên bổ khi hay bị nấm candida, men vi sinh, tỏi và chuyện kiêng đường]]
+
 ## Bài báo
 
 - [[Feminine Hygiene Habits Reviewed (Lohova-Matisa 2025)]]
