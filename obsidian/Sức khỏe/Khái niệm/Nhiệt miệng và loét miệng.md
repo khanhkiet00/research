@@ -64,6 +64,8 @@ Tập bình thường được. Khi đau không ăn đủ thì giảm nhẹ bu�
 
 - **Viên bổ khi hay nhiệt miệng** xem [[Viên bổ khi hay bị nhiệt miệng, B12, kẽm và lysine]]
 
+- **Mụn nước ở viền môi (mụn rộp)** xem [[Viên bổ khi hay bị mụn rộp môi, lysine, kẽm và keo ong]]
+
 ## Bài báo
 
 - [[Mouth Ulcers and Systemic Disease (Elias 2022)]]
