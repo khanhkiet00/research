@@ -60,6 +60,8 @@ Hai bảng dấu hiệu và phần "Làm gì" là kiến thức chung. Các bài
 - Gan: [[Gan nhiễm mỡ]], [[Ăn uống và vận động khi viêm gan B hoặc xơ gan]]
 - Mua đúng: [[Kiểm nghiệm, GMP và tem trên hộp thực phẩm chức năng, tin tới đâu]]
 
+- **Viên bổ khi viêm gan B, xơ gan:** xem [[Viên bổ khi viêm gan B hoặc xơ gan, kẽm, đạm và những loại phải tránh]]
+
 ## Bài báo
 
 - [[Causes of Drug Liver Injury in 2025 (Bjornsson 2026)]]
