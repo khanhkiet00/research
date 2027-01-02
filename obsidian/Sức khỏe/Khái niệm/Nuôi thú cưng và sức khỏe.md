@@ -67,6 +67,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Nuôi cá cảnh, hồ cá** xem [[Nuôi cá cảnh, hồ cá trong nhà và thư giãn]]
 
+- **Làm nghề thú y, cắt tỉa lông** xem [[Nhân viên thú y, chăm chó mèo, vết cắn, dị ứng và tinh thần]]
+
 ## Bài báo
 
 - [[Pets, Activity and Mood (Martins 2023)]]

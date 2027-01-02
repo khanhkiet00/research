@@ -82,6 +82,8 @@ Trẻ nhỏ học lý thuyết rồi cũng quên khi thấy chó. Vì vậy **ng
 - Sợ chó: [[Sợ gián, sợ nhện, sợ chó và cách bớt sợ]]
 - Tiêm ngừa: [[Khám sức khỏe và tiêm ngừa cho người lớn]], [[Ngại đi khám, sợ bác sĩ, sợ kim tiêm và cách bớt sợ]]
 
+- **Bị cắn khi làm nghề** xem [[Nhân viên thú y, chăm chó mèo, vết cắn, dị ứng và tinh thần]]
+
 ## Bài báo
 
 - [[Dog Bite Video for Rural Children (Shen 2015)]]
