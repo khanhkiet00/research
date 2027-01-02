@@ -86,6 +86,8 @@ Cách mặc áo phao, bảng xem đò, cách xử trí khi lật ghe là lời k
 - Con học bơi → [[Trẻ học bơi và tập bơi theo đội]]
 - Trẻ về quê có ao, kênh → [[Trẻ về quê, chơi ở vườn ao và an toàn cho con]]
 
+- **Đi biển đánh cá** xem [[Ngư dân, đi biển đánh cá, áo phao, say sóng và giữ sức]]
+
 ## Bài báo
 
 - [[Peer Training Raises Life Jacket Wear (Oporia 2023)]]

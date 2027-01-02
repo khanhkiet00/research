@@ -69,6 +69,8 @@ Mẹo chọn chỗ, chọn áo phao và ăn uống là lời khuyên thông thư
 - Chuẩn bị chuyến đi: [[Đi du lịch khỏe]]
 - Ăn ở biển: [[Tôm, cua, mực và hải sản, ăn bao nhiêu là vừa]]
 
+- **Ngư dân đi biển dài ngày** xem [[Ngư dân, đi biển đánh cá, áo phao, say sóng và giữ sức]]
+
 ## Bài báo
 
 - [[Anti-Nausea Drug on Pacific Boat Trips (Polymeropoulos 2020)]]

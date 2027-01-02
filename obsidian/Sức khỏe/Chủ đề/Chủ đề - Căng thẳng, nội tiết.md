@@ -439,4 +439,5 @@ tags: [chu-de]
 - [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]]: không cắt khô, hút bụi tại máy, mặt nạ ôm kín, khám phổi định kỳ
 - [[Thợ làm bánh, bụi bột mì, lò nóng và dậy sớm]]: đậy nắp khi trộn, lau ướt, hắt hơi trong ca thì đi khám sớm
 - [[Cô giữ trẻ, bế trẻ nhiều, hay lây bệnh và giữ sức]]: để trẻ tự leo, mở thoáng, rửa tay sau thay tã, lại gần rồi nói
+- [[Ngư dân, đi biển đánh cá, áo phao, say sóng và giữ sức]]: lên boong là mặc phao, chia ca ngủ, có tin bão thì ở nhà
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
