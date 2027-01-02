@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Người dọn phòng, lao công, hóa chất tẩy rửa và giữ sức khi làm
 2. Thợ điện, làm việc ngoài trời, trên cao và phòng điện giật
 3. Chạy lên dốc, tập dốc cho khỏe chân và chạy bền
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Người bán hàng rong, đứng ngoài đường, khói bụi và ăn uống
+5. Người thu gom rác, ve chai, đồ bảo hộ và ngừa vết thương
+6. Chăn nuôi heo gà, bụi chuồng, phổi và rửa tay sau khi làm
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
