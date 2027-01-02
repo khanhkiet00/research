@@ -76,6 +76,8 @@ Xin giấy bác sĩ. Buồn, mất hứng thú trên 2 tuần thì đi khám.
 - **Nâng người bệnh** xem [[Bê đồ nặng và đau lưng cấp]]
 - **Ngáy** xem [[Ngáy và ngưng thở khi ngủ]]
 
+- **Cảnh sát giao thông** xem [[Cảnh sát giao thông, đứng đường, khói xe, ca kíp và căng thẳng]]
+
 ## Bài báo
 
 - [[Night Shifts and Heart Disease (Xi 2025)]]
