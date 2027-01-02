@@ -83,6 +83,8 @@ Bù chỗ trống bằng sách, nhạc, đi bộ, gọi bạn. Không theo tin v
 
 - Nói với con về phim sợ, tin xấu: [[Trẻ xem phim sợ, cảnh đánh nhau và tin xấu]]
 
+- **Người làm ra tin:** xem [[Nhà báo, phóng viên, giờ giấc thất thường, tin buồn và ăn uống]]
+
 ## Bài báo
 
 - [[Minutes of Bad News (Buchanan 2021)]]

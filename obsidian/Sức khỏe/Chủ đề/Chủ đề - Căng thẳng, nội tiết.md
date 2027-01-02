@@ -454,4 +454,5 @@ tags: [chu-de]
 - [[Bán hàng online, livestream khuya, giọng, mắt và giấc ngủ]]: chốt giờ live cố định, cho giọng nghỉ giữa buổi, tắt đèn lớn ngay khi xong và để tin nhắn tới sáng.
 - [[Luật sư, người làm văn phòng luật, giờ dài, căng thẳng và rượu bia]]: ôm việc và nơi làm dễ dãi với rượu gắn nhất với căng thẳng; đổi nhậu tối thành ăn trưa, chốt giờ ngừng tin nhắn.
 - [[Pha chế cà phê, đứng quầy, cổ tay, tiếng ồn và uống nhiều cà phê]]: giữ cổ tay thẳng, đổi vị trí mỗi giờ, nhấp rồi nhổ khi nếm, bật hút gió lúc xay nhiều.
+- [[Nhà báo, phóng viên, giờ giấc thất thường, tin buồn và ăn uống]]: đừng đè nén hình ảnh xấu, hãy phân biệt "lúc đó" với "bây giờ"; mang đồ ăn theo, luân phiên mảng buồn.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
