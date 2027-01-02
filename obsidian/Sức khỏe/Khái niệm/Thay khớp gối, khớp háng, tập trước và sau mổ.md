@@ -78,6 +78,8 @@ Lịch tập, phần chuẩn bị nhà và phần khi nào mổ là lời khuyê
 - Cục máu đông → [[Vận động và sinh hoạt sau cục máu đông ở chân, phổi]]
 - Tập ở nhà → [[Vật lý trị liệu và tập đúng bài được giao ở nhà]]
 
+- **Viên bổ:** xem [[Viên bổ trước và sau thay khớp gối, khớp háng, đạm, vitamin D và sắt]]
+
 ## Bài báo
 
 - [[Exercise Types Before Knee Replacement (Wu 2026)]]

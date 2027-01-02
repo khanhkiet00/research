@@ -565,4 +565,5 @@ tags: [chu-de]
 - [[Viên bổ cho người chạy bộ đường dài, sắt, vitamin D và nitrat]]: thử ferritin trước, bù sắt khi thiếu mới giúp chạy khỏe
 - [[Viên bổ khi viêm gân, collagen, vitamin C và nghệ]]: tập tải dần mới chữa gân, collagen chỉ giúp thêm chút
 - [[Viên bổ cho người bơi lội và chơi thể thao trời nóng ẩm]]: nước và bữa ăn là đủ, tránh nắng gắt quan trọng hơn viên
+- [[Viên bổ trước và sau thay khớp gối, khớp háng, đạm, vitamin D và sắt]]: Thử thiếu máu sớm trước mổ, thiếu gì bù nấy. Đạm giúp bớt teo cơ đùi, vitamin D chưa thấy giúp đi tốt hơn.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
