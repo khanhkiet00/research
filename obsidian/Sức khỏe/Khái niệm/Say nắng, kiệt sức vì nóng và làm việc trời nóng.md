@@ -73,6 +73,8 @@ Kiệt sức: nghỉ hết ngày đó, hôm sau làm nhẹ. Từng sốc nhiệt
 
 - **Làm lò gạch, lò đúc** xem [[Thợ lò gạch, đúc kim loại, hơi nóng, bụi và uống nước]]
 
+- **Viên bổ, cháy nắng, rôm sảy:** xem [[Viên bổ khi hay cháy nắng, rôm sảy, làm việc ngoài trời nóng, vitamin C, E và astaxanthin]]
+
 ## Bài báo
 
 - [[Heatstroke for Emergency Clinicians (Bridwell 2026)]]

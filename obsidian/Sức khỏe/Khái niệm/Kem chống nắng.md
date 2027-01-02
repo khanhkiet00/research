@@ -16,6 +16,8 @@ Thuộc [[Chủ đề - Nắng và sắc tố]]
 
 - **Viên uống khi bị nám:** xem [[Viên bổ khi bị nám và tàn nhang, glutathione, vitamin C và viên chống nắng uống]]
 
+- **Viên chống nắng uống và rôm sảy:** xem [[Viên bổ khi hay cháy nắng, rôm sảy, làm việc ngoài trời nóng, vitamin C, E và astaxanthin]]
+
 ## Bài báo
 
 - [[Photoaging Update 2026 (Tsai 2026)]]: Thử nghiệm ở Úc trên 903 người: bôi chống nắng hằng ngày giúp da lão hóa ít hơn 24% so với bôi tùy ý.
