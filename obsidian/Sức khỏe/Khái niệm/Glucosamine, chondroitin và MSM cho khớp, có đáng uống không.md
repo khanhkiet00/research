@@ -59,6 +59,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Warfarin và viên bổ sung** cần xem [[Uống thuốc an toàn]]
 - **Lời hứa "tái tạo sụn"** thuộc nhóm [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Sụn và dầu gan cá mập:** xem [[Sụn vi cá mập, dầu gan cá mập và squalene, có đáng uống không]]
+
 ## Bài báo
 
 - [[Supplements for Osteoarthritis (Bowden 2027)]]

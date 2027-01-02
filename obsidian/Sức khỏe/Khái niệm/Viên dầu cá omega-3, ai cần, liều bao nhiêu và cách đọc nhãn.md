@@ -58,6 +58,8 @@ Mức 250–500 mg, con số 300 mg trong viên 1000 mg, mẹo đọc nhãn, cá
 
 - **Dầu bị ôi, lẫn kim loại:** xem [[Viên dầu cá bị ôi và lẫn kim loại nặng, kiểm nghiệm nói gì]]
 
+- **Sụn và dầu gan cá mập:** xem [[Sụn vi cá mập, dầu gan cá mập và squalene, có đáng uống không]]
+
 ## Bài báo
 
 - [[Omega-3 and Atrial Fibrillation by Dose (Gencer 2021)]]

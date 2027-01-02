@@ -592,6 +592,7 @@ tags: [chu-de]
 - [[Viên bổ khi bệnh thận mạn, loại nào nên tránh, loại nào cần]]: tránh vitamin C liều cao, viên kali, thuốc nam không rõ vị.
 - [[Viên bổ cho phụ nữ mãn kinh, ngoài mầm đậu nành còn gì]]: omega-3 và thiên ma Bắc Mỹ không giảm bốc hỏa.
 - [[Viên bổ khi bị gút, vitamin C, anh đào và những lời đồn]]: không cần thêm vitamin C, không viên nào thay thuốc hạ acid uric.
+- [[Sụn vi cá mập, dầu gan cá mập và squalene, có đáng uống không]]: không chữa ung thư, chưa chứng minh cho khớp, không đáng mua.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
