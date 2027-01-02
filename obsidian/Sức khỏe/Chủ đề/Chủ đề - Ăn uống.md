@@ -761,6 +761,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị liệt chu kỳ do kali, kali, magie và viên tăng lực]]: viên kali là thuốc, bỏ cam thảo và viên giảm cân trước.
 - [[Viên bổ cho trẻ bị galactosemia hoặc hội chứng 22q11, canxi và vitamin D]]: hỏi viên có lactose không, canh cả thiếu lẫn thừa canxi.
 - [[Viên bổ cho trẻ hay viêm tai giữa, xylitol, vitamin D, kẽm và men vi sinh]]: bỏ khói thuốc và tiêm ngừa đủ trước khi nghĩ tới men hay viên.
+- [[Viên bổ khi bị giác mạc hình chóp hoặc sau ghép giác mạc, vitamin B2, vitamin D và vitamin C]]: uống B2 không thay được chiếu giác mạc.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

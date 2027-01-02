@@ -73,6 +73,8 @@ Cách thay thế dụi mắt, chăm kính và chọn môn tập là lời khuyê
 
 - **Giác mạc hình chóp** nặng có thể cần ghép: xem [[Ghép giác mạc, chăm mắt và sinh hoạt sau mổ]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị giác mạc hình chóp hoặc sau ghép giác mạc, vitamin B2, vitamin D và vitamin C]]
+
 ## Bài báo
 
 - [[Rubbing and Pressing the Worse Eye (Debourdeau 2022)]]
