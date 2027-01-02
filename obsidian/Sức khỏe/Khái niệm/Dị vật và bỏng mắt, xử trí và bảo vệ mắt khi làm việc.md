@@ -83,6 +83,8 @@ Các bước sơ cứu, bảng chọn kính và việc nghỉ ngơi là lời kh
 
 - **Đau mắt hàn và khói hàn** xem [[Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe]]
 
+- **Vôi, xi măng vào mắt** xem [[Người quét vôi, trét tường, bụi vôi, mắt và giơ tay cao]]
+
 ## Bài báo
 
 - [[First Aid for Pool Chemicals (Ross 2021)]]
