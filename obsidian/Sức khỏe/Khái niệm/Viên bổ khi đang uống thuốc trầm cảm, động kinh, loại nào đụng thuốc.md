@@ -58,6 +58,8 @@ Phần lớn cột "Nên làm", dấu hiệu cấp cứu, chuyện kava và caff
 - Trầm cảm: [[Trầm cảm, lo âu và vận động]]
 - Uống nhiều viên: [[Uống nhiều viên bổ cùng lúc, tương tác và giờ uống trong ngày]]
 
+- **Tâm thần phân liệt, lưỡng cực:** xem [[Viên bổ khi bị tâm thần phân liệt hoặc lưỡng cực, omega-3, vitamin D và NAC]]
+
 ## Bài báo
 
 - [[Pros and Cons of St Johns Wort (Canenguez Benitez 2022)]]
