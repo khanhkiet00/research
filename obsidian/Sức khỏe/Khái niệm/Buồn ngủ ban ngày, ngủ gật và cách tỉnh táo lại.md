@@ -69,6 +69,8 @@ Thuộc [[Chủ đề - Giấc ngủ]]
 
 - **Ngủ đủ mà ngày nào cũng gục** xem [[Ngủ rũ, giấc ngủ, ăn uống và sinh hoạt an toàn]]
 
+- **Buồn ngủ khi lái xe đường dài** xem [[Tài xế xe tải đường dài, ngủ, ăn và vận động trên đường]]
+
 ## Bài báo
 
 - [[Risk Factors for Daytime Sleepiness (Theorell-Haglow 2025)]]

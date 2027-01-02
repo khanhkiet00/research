@@ -547,4 +547,5 @@ tags: [chu-de]
 - [[Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng]]: đổi chỗ để hàng trước, trên 25 kg thì hai người hoặc dùng máy
 - [[Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ]]: tập sức bền và sức mạnh, ngủ bù, tắm ngay sau khi dính khói
 - [[Nhạc công, đau tay vai, giữ tai và lịch tập đàn]]: tăng giờ tập từ từ, 25–30 phút nghỉ 5 phút, đeo nút tai
+- [[Tài xế xe tải đường dài, ngủ, ăn và vận động trên đường]]: buồn ngủ thì dừng xe ngủ, mỗi lần dừng đi bộ, mang đồ ăn nhà
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

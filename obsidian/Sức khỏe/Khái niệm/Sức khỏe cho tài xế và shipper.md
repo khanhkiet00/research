@@ -102,6 +102,8 @@ Khám sức khỏe và **đo huyết áp, đường huyết** mỗi năm.
 - **Trời nóng** xem [[Ăn uống khi làm việc nặng và ngoài trời]]
 - **Bê đồ** xem [[Bê đồ nặng và đau lưng cấp]]
 
+- **Xe tải đường dài, ngủ trên xe** xem [[Tài xế xe tải đường dài, ngủ, ăn và vận động trên đường]]
+
 ## Bài báo
 
 - [[Body Pain in Food Delivery Riders (Alrashidi 2026)]]
