@@ -603,4 +603,5 @@ tags: [chu-de]
 - [[Người hút cát, khai thác cát trên sông, nắng, ồn và té nước]]: mặc phao suốt ca, không làm đêm một mình, che tai cạnh máy nổ, đừng tắm gần hố cát
 - [[Người dựng rạp, dựng sân khấu, khiêng khung, điện và leo cao]]: ngước tìm dây điện, neo đủ góc, gió lên thì cho khách ra, nghỉ rồi mới tháo
 - [[Công nhân trạm biến áp, điện cao thế, trực đêm và nắng]]: cắt, khóa, thử, tiếp đất; lo điện giật, nóng và thiếu ngủ nhiều hơn lo từ trường
+- [[Người làm đồ chơi, lắp ráp nhựa, sơn nhỏ và ngồi lâu]]: hút hơi keo ngay chỗ làm, kẹp giữ đồ, đổi khâu, tê chân thì đi khám
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

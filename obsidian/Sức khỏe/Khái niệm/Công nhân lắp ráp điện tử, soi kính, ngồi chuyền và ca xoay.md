@@ -50,6 +50,8 @@ Bảng việc nên làm là lời khuyên chung. Các bài chủ yếu đọc ph
 - Mắt, tay: [[Mỏi mắt khi dùng máy tính]], [[Tê tay và hội chứng ống cổ tay]]
 - Ca đêm: [[Sức khỏe khi làm đêm lâu năm, bảo vệ và y tá]]
 
+- **Xưởng đồ chơi** xem [[Người làm đồ chơi, lắp ráp nhựa, sơn nhỏ và ngồi lâu]]
+
 ## Bài báo
 
 - [[Sore Shoulders in a Taiwan Electronics Plant (Chu 2021)]]
