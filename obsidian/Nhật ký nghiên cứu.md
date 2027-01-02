@@ -10,14 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Người làm ảo thuật, xiếc, tập tay, ngã và đi diễn xa
-2. Người xay xát lúa gạo, bụi trấu, tiếng ồn và máy cuốn
-3. Người rang cà phê, khói rang, hơi nóng và vác bao
-4. Người làm dưa muối, cà muối thuê, tay ướt, mặn và cúi lâu
-5. Thợ thêu tay, thêu máy, mắt, cổ và ngồi lâu
-6. Dân phòng, tuần tra đêm, ngủ thiếu và đi bộ nhiều
-7. Công nhân lắp ráp điện tử, soi kính, ngồi chuyền và ca xoay
-8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Người xay xát lúa gạo, bụi trấu, tiếng ồn và máy cuốn
+2. Người rang cà phê, khói rang, hơi nóng và vác bao
+3. Người làm dưa muối, cà muối thuê, tay ướt, mặn và cúi lâu
+4. Thợ thêu tay, thêu máy, mắt, cổ và ngồi lâu
+5. Dân phòng, tuần tra đêm, ngủ thiếu và đi bộ nhiều
+6. Công nhân lắp ráp điện tử, soi kính, ngồi chuyền và ca xoay
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1798,3 +1797,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Người quét vôi, trét tường, bụi vôi, mắt và giơ tay cao]] (9 bài báo mới)
 - 02/01/2027: [[Thợ in lụa, in áo, hơi mực, đứng lâu và cổ tay]] (5 bài báo mới)
 - 02/01/2027: [[Nhân viên photocopy, đóng sách, bụi mực, đứng máy và nóng]] (2 bài báo mới)
+- 02/01/2027: [[Người làm ảo thuật, xiếc, tập tay, ngã và đi diễn xa]] (7 bài báo mới)

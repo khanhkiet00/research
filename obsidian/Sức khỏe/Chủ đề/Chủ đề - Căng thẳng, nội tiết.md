@@ -543,4 +543,5 @@ tags: [chu-de]
 - [[Người quét vôi, trét tường, bụi vôi, mắt và giơ tay cao]]: kính kín, can nước rửa mắt sẵn, cho vôi vào nước, kê giàn ngang ngực
 - [[Thợ in lụa, in áo, hơi mực, đứng lâu và cổ tay]]: mực gốc nước, rửa khung ngoài trời, găng nitrile, không hút dung môi bằng miệng
 - [[Nhân viên photocopy, đóng sách, bụi mực, đứng máy và nóng]]: máy gần cửa, lau mực bằng khăn ẩm, ngồi lúc máy chạy
+- [[Người làm ảo thuật, xiếc, tập tay, ngã và đi diễn xa]]: khởi động 15 phút, đệm và người đỡ, mệt thì bỏ trò trên cao
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
