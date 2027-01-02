@@ -72,6 +72,8 @@ Giờ để nguội, hạn thay túi, cách chườm và cách ủi là lời kh
 - **Điện** xem [[Điện giật và an toàn điện trong nhà]]
 - **Hóa chất làm tóc** xem [[Nhuộm tóc, uốn duỗi tóc và hóa chất ở tiệm tóc, an toàn tới đâu]]
 
+- **Ủi đồ thuê cả ngày** xem [[Tiệm giặt ủi, hơi nóng, hóa chất và đứng lâu]]
+
 ## Bài báo
 
 - [[Child Burns in South Wales (Battle 2016)]]

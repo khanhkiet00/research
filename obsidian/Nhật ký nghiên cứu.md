@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tiệm giặt ủi, hơi nóng, hóa chất và đứng lâu
-2. Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ
-3. Nhạc công, đau tay vai, giữ tai và lịch tập đàn
-4. Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ
+2. Nhạc công, đau tay vai, giữ tai và lịch tập đàn
+3. Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1674,3 +1673,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Cô giữ trẻ, bế trẻ nhiều, hay lây bệnh và giữ sức]] (12 bài báo mới)
 - 02/01/2027: [[Ngư dân, đi biển đánh cá, áo phao, say sóng và giữ sức]] (13 bài báo mới)
 - 02/01/2027: [[Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng]] (11 bài báo mới)
+- 02/01/2027: [[Tiệm giặt ủi, hơi nóng, hóa chất và đứng lâu]] (9 bài báo mới)

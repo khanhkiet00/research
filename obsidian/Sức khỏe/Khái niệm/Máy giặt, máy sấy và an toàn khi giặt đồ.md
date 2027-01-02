@@ -65,6 +65,8 @@ Bảy thói quen, phần máy sấy, sơ cứu và tư thế là lời khuyên c
 - **Cổ tay** xem [[Tê tay và hội chứng ống cổ tay]]
 - **Đồ cũ** xem [[Đồ cũ, quần áo đã qua sử dụng và cách làm sạch]]
 
+- **Mở tiệm giặt ủi** xem [[Tiệm giặt ủi, hơi nóng, hóa chất và đứng lâu]]
+
 ## Bài báo
 
 - [[Spin Cycle Arm Fractures in a Boy (Mencia 2022)]]
