@@ -81,6 +81,8 @@ Số dưới là **ước tính** cho 28 g, khoảng một nắm nhỏ.
 - **Hạt Brazil** xem [[Selen trong cá, trứng, hạt Brazil, thiếu và thừa]]
 - **Hạt ngày Tết** xem [[Trái cây sấy, mứt, hạt rang và khay bánh kẹo]]
 
+- **Người chẻ, bóc hạt điều** xem [[Công nhân chẻ hạt điều, nhựa vỏ điều, da tay và ngồi lâu]]
+
 ## Bài báo
 
 - [[Tree Nuts, Peanuts and Heart Risk Trials (Houston 2023)]]
