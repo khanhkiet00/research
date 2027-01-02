@@ -62,6 +62,8 @@ Mẹo ăn, đánh răng và che gió phần lớn là lời khuyên chung. Phầ
 - [[Răng miệng và ăn uống]]
 - [[Khám răng định kỳ và cạo vôi răng]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị đau dây thần kinh số V, vitamin B12, axit alpha-lipoic và magie]]
+
 ## Bài báo
 
 - [[Food and Weather Triggers in Trigeminal Neuralgia (Koh 2021)]]
