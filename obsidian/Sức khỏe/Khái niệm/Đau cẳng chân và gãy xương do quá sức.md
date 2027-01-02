@@ -76,6 +76,8 @@ X-quang lúc đầu **có thể bình thường**. Vẫn nghi thì cần MRI.
 
 - **Căng cứng, tê khi chạy, nghỉ thì hết** xem [[Đau căng tức cẳng chân khi chạy, hội chứng khoang mạn và cách đổi kiểu chạy]]
 
+- **Tập cơ phía trước cẳng chân** xem [[Cơ chày trước, tập nâng mũi chân cho đỡ vấp và đỡ đau cẳng chân]]
+
 ## Bài báo
 
 - [[Shin Splints Risk Factors (Newman 2013)]]

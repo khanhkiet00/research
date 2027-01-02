@@ -52,6 +52,8 @@ Nên đi khám và tập có người hướng dẫn nếu có một trong ba đ
 - **Thăng bằng và ngừa té ngã** đi cùng [[Tập sức mạnh sau 60 tuổi]]
 - **Thăng bằng và ngừa té ngã** cần [[Đạm cho người lớn tuổi]] để giữ cơ chân
 
+- **Hay quẹt mũi chân, tập cơ kéo mũi chân lên** xem [[Cơ chày trước, tập nâng mũi chân cho đỡ vấp và đỡ đau cẳng chân]]
+
 ## Bài báo
 
 - [[Tai Chi for Fall Prevention (Chen 2023)]]
