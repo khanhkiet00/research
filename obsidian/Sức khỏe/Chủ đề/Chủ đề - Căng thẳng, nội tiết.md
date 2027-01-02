@@ -509,4 +509,5 @@ tags: [chu-de]
 - [[Nhân viên siêu thị, xếp kệ, đứng quầy và ca tối]]: đồ nặng để tầm hông, hai ca cách nhau ít nhất 11 giờ
 - [[Người chèo đò, lái xuồng, nắng, nước và vai lưng]]: áo phao cả khi nước lặng, đổi tay chèo sau mỗi chuyến
 - [[Người rửa chén thuê, tay ướt, sàn trơn và đứng lâu]]: giày chống trượt, găng có lót vải, kem tay khi tháo găng
+- [[Công nhân làm đường, trải nhựa nóng, bụi và xe chạy sát]]: có rào giữa mình và dòng xe, uống nước trước khi khát
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -54,6 +54,8 @@ Bảng trên là lời khuyên chung về an toàn lao động. Các bài chỉ 
 - [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]] · [[Bụi mịn và không khí trong nhà]]
 - [[Ngủ trưa và làm ca đêm]] · [[Tiếng ồn, tai nghe và giữ thính lực]] · [[Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng]]
 
+- **Công nhân làm đường, trải nhựa** xem [[Công nhân làm đường, trải nhựa nóng, bụi và xe chạy sát]]
+
 ## Bài báo
 
 - [[Street Sweepers and Office Staff in Zahedan (Habybabady 2018)]]
