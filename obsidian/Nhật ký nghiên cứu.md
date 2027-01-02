@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thư ký, công chức, việc hành chính, ngồi lâu và tiếp dân
-2. Thợ mỏ, làm trong hầm, bụi đá, phổi và giữ sức
-3. Thợ đóng giày, thuộc da, keo dán, hơi dung môi và ngồi cúi
-4. Nhân viên cây xăng, hơi xăng, đứng ngoài đường và ca đêm
-5. Thợ lặn, lặn bắt hải sản, tai, khớp và lên mặt nước chậm
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thợ mỏ, làm trong hầm, bụi đá, phổi và giữ sức
+2. Thợ đóng giày, thuộc da, keo dán, hơi dung môi và ngồi cúi
+3. Nhân viên cây xăng, hơi xăng, đứng ngoài đường và ca đêm
+4. Thợ lặn, lặn bắt hải sản, tai, khớp và lên mặt nước chậm
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1711,3 +1710,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Diêm dân, người làm muối, nắng gắt, da tay và mắt]] (6 bài báo mới)
 - 02/01/2027: [[Trồng nấm, trồng rau nhà lưới, hơi ẩm, bụi bào tử và cúi lâu]] (8 bài báo mới)
 - 02/01/2027: [[Thợ sơn nhà, sơn xe, hơi dung môi, vai và đứng thang]] (11 bài báo mới)
+- 02/01/2027: [[Thư ký, công chức, việc hành chính, ngồi lâu và tiếp dân]] (9 bài báo mới)

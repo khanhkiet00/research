@@ -73,6 +73,8 @@ Nếu dùng: **đứng 15–30 phút rồi ngồi**, đổi qua lại. Đừng �
 
 - **Kế toán, ngân hàng** mùa cao điểm: xem [[Kế toán, ngân hàng, mùa cao điểm, ngồi nhiều và lo sai sót]]
 
+- **Việc hành chính, tiếp dân:** xem [[Thư ký, công chức, việc hành chính, ngồi lâu và tiếp dân]]
+
 ## Bài báo
 
 - [[Sit Less at Work Trial (Edwardson 2022)]]
