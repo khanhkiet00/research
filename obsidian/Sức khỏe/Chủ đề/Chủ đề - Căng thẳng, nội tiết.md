@@ -437,4 +437,5 @@ tags: [chu-de]
 - [[Người thu gom rác, ve chai, đồ bảo hộ và ngừa vết thương]]: gắp bằng kẹp, giày đế dày, tiêm uốn ván và viêm gan B
 - [[Chăn nuôi heo gà, bụi chuồng, phổi và rửa tay sau khi làm]]: không xuống hầm phân cứu người, làm ướt trước khi quét, thay ủng và rửa tay
 - [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]]: không cắt khô, hút bụi tại máy, mặt nạ ôm kín, khám phổi định kỳ
+- [[Thợ làm bánh, bụi bột mì, lò nóng và dậy sớm]]: đậy nắp khi trộn, lau ướt, hắt hơi trong ca thì đi khám sớm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

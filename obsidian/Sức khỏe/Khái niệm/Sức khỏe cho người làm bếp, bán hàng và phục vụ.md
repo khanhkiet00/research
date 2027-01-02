@@ -93,6 +93,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Bán hàng rong ngoài đường** xem [[Người bán hàng rong, đứng ngoài đường, khói bụi và ăn uống]]
 
+- **Thợ làm bánh** xem [[Thợ làm bánh, bụi bột mì, lò nóng và dậy sớm]]
+
 ## Bài báo
 
 - [[Aches in Restaurant Workers (Makki 2026)]]

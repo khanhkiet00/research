@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thợ làm bánh, bụi bột mì, lò nóng và dậy sớm
-2. Cô giữ trẻ, bế trẻ nhiều, hay lây bệnh và giữ sức
-3. Ngư dân, đi biển đánh cá, áo phao, say sóng và giữ sức
-4. Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng
-5. Tiệm giặt ủi, hơi nóng, hóa chất và đứng lâu
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Cô giữ trẻ, bế trẻ nhiều, hay lây bệnh và giữ sức
+2. Ngư dân, đi biển đánh cá, áo phao, say sóng và giữ sức
+3. Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng
+4. Tiệm giặt ủi, hơi nóng, hóa chất và đứng lâu
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1671,3 +1670,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Người thu gom rác, ve chai, đồ bảo hộ và ngừa vết thương]] (9 bài báo mới)
 - 02/01/2027: [[Chăn nuôi heo gà, bụi chuồng, phổi và rửa tay sau khi làm]] (11 bài báo mới)
 - 02/01/2027: [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]] (11 bài báo mới)
+- 02/01/2027: [[Thợ làm bánh, bụi bột mì, lò nóng và dậy sớm]] (9 bài báo mới)

@@ -92,6 +92,8 @@ Thấy phải làm cho kịp đơn, phải đẹp để đăng, hay mua đồ qu
 
 - **May vá, đan móc sao cho khỏi đau cổ** xem [[May vá, đan móc và ngồi máy may lâu]]
 
+- **Làm bánh thành nghề** xem [[Thợ làm bánh, bụi bột mì, lò nóng và dậy sớm]]
+
 ## Bài báo
 
 - [[Cooking Programs and Mood Review (Farmer 2017)]]
