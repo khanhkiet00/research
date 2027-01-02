@@ -62,6 +62,8 @@ Phần ăn vặt, tập và mẹo ở trường là lời khuyên chung. Phần 
 - [[Canxi, vitamin D và xương]]
 - [[Bạch tạng, che nắng, mắt và sinh hoạt]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị porphyria, sắt, vitamin D và thảo dược nên tránh]]
+
 ## Bài báo
 
 - [[Carbs and Acute Porphyria (Solares 2022)]]

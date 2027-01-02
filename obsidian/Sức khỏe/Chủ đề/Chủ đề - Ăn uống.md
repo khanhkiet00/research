@@ -755,6 +755,7 @@ tags: [chu-de]
 - [[Viên bổ cho trẻ bị sởi, thủy đậu hoặc tay chân miệng, vitamin A, kẽm và vitamin C]]: vitamin A chỉ dành cho sởi và phải đúng liều, hai bệnh kia chưa viên nào chứng minh có ích.
 - [[Viên bổ khi bị hội chứng nôn chu kỳ, CoQ10, carnitine và vitamin B2]]: CoQ10 và carnitine là hàng hai, chứng cứ nhỏ, ngủ đều và không nhịn đói là nền.
 - [[Viên bổ cho người bị nhiễm giun sán, sắt, vitamin A và kẽm]]: thuốc giun trước, bù sắt khi xét nghiệm thiếu, viên bổ không ngăn tái nhiễm.
+- [[Viên bổ khi bị porphyria, sắt, vitamin D và thảo dược nên tránh]]: viên sắt hại dạng này mà có thể cần cho dạng khác.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
