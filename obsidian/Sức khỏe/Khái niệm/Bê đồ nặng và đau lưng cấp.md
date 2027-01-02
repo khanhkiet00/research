@@ -56,6 +56,8 @@ Phần lớn đỡ nhiều trong vài tuần. Đau chưa đỡ sau 4–6 tuần 
 
 - Hành lý khi đi xa: [[Kéo vali, xách hành lý nặng khi đi xa]]
 
+- **Nâng hàng cả ngày ở kho** xem [[Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng]]
+
 ## Bài báo
 
 - [[Lifting Techniques Commentary (Washmuth 2022)]]

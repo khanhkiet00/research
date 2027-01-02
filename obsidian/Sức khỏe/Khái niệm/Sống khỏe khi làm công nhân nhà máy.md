@@ -90,6 +90,8 @@ Ngủ đủ **7 giờ**, kể cả ngủ bù ngày nghỉ. Ca đêm: phòng tố
 
 - **Làm nghề hàn** xem [[Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe]]
 
+- **Làm kho, đóng gói** xem [[Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng]]
+
 ## Bài báo
 
 - [[Body Pain in Vietnamese Seafood Workers (Tran 2016)]]
