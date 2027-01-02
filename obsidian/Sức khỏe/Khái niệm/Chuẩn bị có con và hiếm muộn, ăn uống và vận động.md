@@ -85,6 +85,8 @@ Chuyện này dễ gây căng thẳng cho cả hai. **Không phải lỗi của 
 
 - **Viên bổ cho nam giới khó có con:** xem [[Viên bổ cho nam giới khó có con, kẽm, CoQ10 và axit folic, có giúp không]]
 
+- **Viên bổ phía nữ:** xem [[Viên bổ cho phụ nữ khó có con, CoQ10, inositol và vitamin D]]
+
 ## Bài báo
 
 - [[Weight Loss Before Conception (Caldwell 2024)]]
