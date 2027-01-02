@@ -69,6 +69,8 @@ Lời khuyên về món ăn, tờ thông tin trong cặp, chỗ ngồi ở trư�
 
 - **Yếu cơ do thiếu men (Pompe):** xem [[Bệnh Gaucher và Pompe, ăn uống và vận động khi thiếu men]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ loạn dưỡng cơ, creatine, vitamin D và canxi]]
+
 ## Bài báo
 
 - [[Exercise Training in Duchenne Review (Hammer 2021)]]

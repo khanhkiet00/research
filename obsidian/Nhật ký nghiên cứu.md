@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ cho trẻ loạn dưỡng cơ, creatine, vitamin D và canxi
-2. Viên bổ khi bị bệnh Huntington, creatine, CoQ10 và omega-3
-3. Viên bổ khi bệnh cơ tim phì đại hoặc viêm cơ tim, CoQ10, magie và viên trước tập
-4. Viên bổ cho người máu khó đông, sắt, vitamin K và loại làm dễ chảy máu
-5. Viên bổ khi có hội chứng Turner hoặc Klinefelter, canxi, vitamin D giữ xương
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi bị bệnh Huntington, creatine, CoQ10 và omega-3
+2. Viên bổ khi bệnh cơ tim phì đại hoặc viêm cơ tim, CoQ10, magie và viên trước tập
+3. Viên bổ cho người máu khó đông, sắt, vitamin K và loại làm dễ chảy máu
+4. Viên bổ khi có hội chứng Turner hoặc Klinefelter, canxi, vitamin D giữ xương
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2064,3 +2063,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ cho trẻ tim bẩm sinh, sắt, vitamin D và năng lượng thêm]] (14 bài báo mới)
 - 02/01/2027: [[Viên bổ khi phình động mạch, omega-3, vitamin E và thảo dược tăng huyết áp]] (14 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị xơ cứng teo cơ (ALS), vitamin E, B12 và năng lượng thêm]] (11 bài báo mới)
+- 02/01/2027: [[Viên bổ cho trẻ loạn dưỡng cơ, creatine, vitamin D và canxi]] (10 bài báo mới)

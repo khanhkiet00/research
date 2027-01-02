@@ -726,6 +726,7 @@ tags: [chu-de]
 - [[Viên bổ cho trẻ tim bẩm sinh, sắt, vitamin D và năng lượng thêm]]: đủ năng lượng và đạm theo ê-kíp tim quan trọng nhất. Bé tim tím có thể cạn sắt dù hồng cầu không thấp.
 - [[Viên bổ khi phình động mạch, omega-3, vitamin E và thảo dược tăng huyết áp]]: chưa viên nào giữ túi phình khỏi lớn. Tránh viên giảm cân, viên trước tập và cam thảo liều cao vì dễ làm huyết áp vọt lên.
 - [[Viên bổ khi bị xơ cứng teo cơ (ALS), vitamin E, B12 và năng lượng thêm]]: chưa viên nào làm bệnh chậm lại. Giữ cân và nuốt an toàn đáng lo hơn CoQ10, creatine hay vitamin E.
+- [[Viên bổ cho trẻ loạn dưỡng cơ, creatine, vitamin D và canxi]]: đủ vitamin D và canxi để giữ xương là đáng làm nhất. Không tự ngưng corticoid để đổi sang viên bổ.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
