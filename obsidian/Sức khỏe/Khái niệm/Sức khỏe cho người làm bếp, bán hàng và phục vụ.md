@@ -99,6 +99,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Phục vụ tiệc cưới** xem [[Phục vụ tiệc cưới, bưng mâm, đứng lâu và về khuya]]
 
+- **Người rửa chén thuê** xem [[Người rửa chén thuê, tay ướt, sàn trơn và đứng lâu]]
+
 ## Bài báo
 
 - [[Aches in Restaurant Workers (Makki 2026)]]
