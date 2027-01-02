@@ -46,6 +46,8 @@ Khám sớm giúp tìm nguyên nhân chữa được như thiếu B12, suy giáp
 - **Giữ trí nhớ khi lớn tuổi** cần kiểm soát [[Ăn uống và vận động khi huyết áp cao|huyết áp]]
 - **Giữ trí nhớ khi lớn tuổi** cần [[Bỏ thuốc lá]]
 
+- **Viên bổ và trí nhớ:** xem [[Viên bổ và trí nhớ tuổi già, vitamin B, omega-3 và viên tổng hợp, có ngừa lẫn không]]
+
 ## Bài báo
 
 - [[Lancet Dementia Prevention (Livingston 2020)]]

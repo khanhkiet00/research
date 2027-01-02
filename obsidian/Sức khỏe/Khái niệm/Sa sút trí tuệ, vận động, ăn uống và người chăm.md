@@ -76,6 +76,8 @@ Khóa gas, cất dao, thuốc và hóa chất. Tay vịn, đèn đêm, thảm ch
 - **Tiểu đêm** xem [[Tiểu đêm, tiểu gấp và cơ sàn chậu]]
 - **Căng thẳng** xem [[Căng thẳng]]
 
+- **Viên bổ và trí nhớ:** xem [[Viên bổ và trí nhớ tuổi già, vitamin B, omega-3 và viên tổng hợp, có ngừa lẫn không]]
+
 ## Bài báo
 
 - [[Exercise in Alzheimer Disease (Zhou 2022)]]
