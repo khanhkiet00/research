@@ -56,6 +56,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Viên 3B:** xem [[Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6]]
 
+- **Ăn chay cần viên nào:** xem [[Người ăn chay cần uống viên bổ nào, B12, sắt, omega-3 từ tảo]]
+
 ## Bài báo
 
 - [[Multivitamins and Mortality in US Cohorts (Loftfield 2024)]]

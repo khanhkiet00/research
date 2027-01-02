@@ -59,6 +59,8 @@ Trà, cà phê nên uống cách bữa 1 giờ vì cản hấp thu sắt.
 
 - **Ở chùa, ngồi thiền nhiều** xem [[Tu sĩ, người ngồi thiền lâu, ăn chay và vận động]]
 
+- **Uống viên nào khi ăn chay:** xem [[Người ăn chay cần uống viên bổ nào, B12, sắt, omega-3 từ tảo]]
+
 ## Bài báo
 
 - [[Nutrients in Plant-Based Diets (Neufingerl 2021)]]
