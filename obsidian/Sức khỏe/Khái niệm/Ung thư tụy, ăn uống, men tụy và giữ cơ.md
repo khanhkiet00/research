@@ -74,6 +74,8 @@ Cách ăn, cách uống men, số lần tập và các dấu hiệu là lời kh
 - Tập khi chữa ung thư: [[Vận động khi trị ung thư và sau mổ]]
 - Trước mổ: [[Chuẩn bị cơ thể trước khi mổ, tập thở, đi bộ và ăn đủ đạm]]
 
+- **Viên bổ, vitamin nào hay thiếu:** xem [[Viên bổ khi bị ung thư tụy hoặc sau cắt tụy, men tụy, omega-3 và vitamin tan trong dầu]]
+
 ## Bài báo
 
 - [[Enzyme Pills and Living With Pancreatic Cancer (Picozzi 2025)]]
