@@ -49,6 +49,8 @@ Bảng việc nên làm là lời khuyên chung. Các bài chủ yếu đọc ph
 - Nhà máy: [[Sống khỏe khi làm công nhân nhà máy]], [[Công nhân ép nhựa, hơi nhựa nóng, tiếng ồn và ca đêm]], [[Thợ in, nhà in, mùi mực, tiếng ồn và đứng máy]]
 - Nâng, tai: [[Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng]], [[Tiếng ồn, tai nghe và giữ thính lực]]
 
+- **Nhà máy giấy** xem [[Công nhân nhà máy giấy, hơi nóng, ồn, ca xoay và cuộn lớn]]
+
 ## Bài báo
 
 - [[Aches in an Indian Box Factory (Kulkarni 2024)]]
