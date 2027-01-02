@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Nuôi bò, vắt sữa bò, cổ tay, bị bò đá và dậy sớm
 3. Nhân viên quán bar, DJ, tiếng ồn, khói thuốc và thức khuya
 4. Cảnh sát giao thông, đứng đường, khói xe, ca kíp và căng thẳng
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Làm bún, bánh tráng, hơi nóng, dậy sớm và tay ướt
+6. Làm nhang, phơi nhang, bụi bột và ngồi lâu
+7. Thợ rèn, lò nóng, búa nặng và tiếng ồn
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
