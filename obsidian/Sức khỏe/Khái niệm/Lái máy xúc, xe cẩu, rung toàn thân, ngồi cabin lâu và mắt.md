@@ -47,6 +47,8 @@ Phần "Làm gì" và bài tập là lời khuyên chung. Các bài ở đây m�
 - Tỉnh táo: [[Buồn ngủ ban ngày, ngủ gật và cách tỉnh táo lại]]
 - Nhịn tiểu: [[Nhịn tiểu, nhịn đi cầu và thói quen nhà vệ sinh]]
 
+- **Xe nâng trong kho** xem [[Người lái xe nâng, rung, ngoái cổ và an toàn trong kho]]
+
 ## Bài báo
 
 - [[Vibration and Back Pain in Tanzanian Operators (Nyarubeli 2026)]]

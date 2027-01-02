@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Người lái xe nâng, rung, ngoái cổ và an toàn trong kho
-2. Thợ xi mạ kim loại, axit, da tay, hơi độc và sàn ướt
-3. Công nhân nhà máy giấy, hơi nóng, ồn, ca xoay và cuộn lớn
-4. Công nhân giết mổ, chế biến thịt, dao sắc, lạnh và lặp tay
-5. Công nhân nhà máy mì gói, bánh kẹo, nóng, bụi bột và chuyền nhanh
-6. Công nhân xử lý nước thải, khí độc, mùi hôi và rửa tay
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thợ xi mạ kim loại, axit, da tay, hơi độc và sàn ướt
+2. Công nhân nhà máy giấy, hơi nóng, ồn, ca xoay và cuộn lớn
+3. Công nhân giết mổ, chế biến thịt, dao sắc, lạnh và lặp tay
+4. Công nhân nhà máy mì gói, bánh kẹo, nóng, bụi bột và chuyền nhanh
+5. Công nhân xử lý nước thải, khí độc, mùi hôi và rửa tay
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1831,3 +1830,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Công nhân làm ván ép, gỗ dán, keo, bụi gỗ và máy ép nóng]] (6 bài báo mới)
 - 02/01/2027: [[Công nhân nhà máy dược, bụi thuốc, mặc đồ kín và đứng máy]] (6 bài báo mới)
 - 02/01/2027: [[Kỹ sư công trường, đi lại giữa nắng, áp lực tiến độ và bữa ăn]] (7 bài báo mới)
+- 02/01/2027: [[Người lái xe nâng, rung, ngoái cổ và an toàn trong kho]] (6 bài báo mới)
