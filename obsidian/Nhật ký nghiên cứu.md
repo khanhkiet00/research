@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi đi du lịch, say xe, tiêu chảy và lệch giờ, gừng, men vi sinh
-2. Viên bổ khi hay hôi miệng, khô miệng, kẽm, men vi sinh và viên bạc hà
-3. Viên bổ khi run tay, ra mồ hôi tay chân, B1, magie và viên an thần thảo dược
-4. Viên bổ khi cúm, sốt xuất huyết, sau ốm dậy, loại nào có ích, loại nào nên tránh
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi hay hôi miệng, khô miệng, kẽm, men vi sinh và viên bạc hà
+2. Viên bổ khi run tay, ra mồ hôi tay chân, B1, magie và viên an thần thảo dược
+3. Viên bổ khi cúm, sốt xuất huyết, sau ốm dậy, loại nào có ích, loại nào nên tránh
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1962,3 +1961,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi huyết áp thấp, hay hoa mắt, sắt, B12 và sâm]] (10 bài báo mới)
 - 02/01/2027: [[Viên bổ khi viêm nha chu, chảy máu chân răng, vitamin C, CoQ10 và men vi sinh]] (12 bài báo mới)
 - 02/01/2027: [[Viên bổ khi gãy xương và vết thương lâu lành, đạm, kẽm, vitamin C]] (7 bài báo mới)
+- 02/01/2027: [[Viên bổ khi đi du lịch, say xe, tiêu chảy và lệch giờ, gừng, men vi sinh]] (6 bài báo mới)

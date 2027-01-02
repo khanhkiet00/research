@@ -72,6 +72,8 @@ Cơ thể tự chỉnh khoảng **1 giờ mỗi ngày khi bay về đông**, 2 g
 
 - **Người dẫn đoàn** xem [[Hướng dẫn viên du lịch, đi nhiều, nói nhiều và ăn uống thất thường]]
 
+- **Gừng, men vi sinh, melatonin khi đi xa** xem [[Viên bổ khi đi du lịch, say xe, tiêu chảy và lệch giờ, gừng, men vi sinh]]
+
 ## Bài báo
 
 - [[Motion Sickness Overview (Leung 2019)]]

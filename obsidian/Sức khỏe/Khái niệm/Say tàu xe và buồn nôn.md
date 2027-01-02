@@ -77,6 +77,8 @@ Nghỉ mỗi 15 đến 20 phút, ngồi xa màn hình, bật đèn phòng, giả
 
 - Đi tàu biển, cano và áo phao: [[Đi tàu, ra đảo và say sóng]]
 
+- **Viên gừng và viên bổ mang theo khi đi xa** xem [[Viên bổ khi đi du lịch, say xe, tiêu chảy và lệch giờ, gừng, men vi sinh]]
+
 ## Bài báo
 
 - [[Motion Sickness Overview (Leung 2019)]]
