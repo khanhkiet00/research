@@ -10,11 +10,14 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Tài xế xe tải đường dài, container, ăn quán, ngủ cabin và buồn ngủ
+1. Lái máy xúc, xe cẩu, rung toàn thân, ngồi cabin lâu và mắt
 2. Kiểm lâm, đi rừng dài ngày, muỗi vắt và giữ sức
 3. Tạc tượng, đá mỹ nghệ, bụi đá, rung tay và tiếng ồn
 4. Tu sĩ, người ngồi thiền lâu, ăn chay và vận động
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Thợ lò gạch, đúc kim loại, hơi nóng, bụi và uống nước
+6. Làm trong kho lạnh, hàng đông lạnh, tay lạnh và áo ấm
+7. Đan lát mây tre, dệt chiếu, ngồi sàn, đau tay và mắt
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
