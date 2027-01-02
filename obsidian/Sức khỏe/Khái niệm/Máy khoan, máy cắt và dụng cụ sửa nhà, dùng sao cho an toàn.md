@@ -69,6 +69,8 @@ Hai bảng và các bước làm là lời khuyên chung. Mới đọc tóm tắ
 - **Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn** cần [[Sơ cứu tại nhà]]
 - **Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn** liên quan [[Tiếng ồn, tai nghe và giữ thính lực]]
 
+- **Làm mộc thường xuyên, bụi gỗ** xem [[Thợ mộc, bụi gỗ, mũi, da và cách giữ tay khi làm]]
+
 ## Bài báo
 
 - [[Circular Saw Injuries in Eastern India (Jain 2023)]]

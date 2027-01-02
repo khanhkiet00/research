@@ -429,4 +429,5 @@ tags: [chu-de]
 - [[Giày bảo hộ lao động, đau chân và chọn sao cho đỡ mỏi]]: vừa bề rộng, chừa 1 cm trước mũi cứng, đế chống trượt, thay khi chỗ mòn to hơn đầu cục pin.
 - [[Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng]]: tê còn kéo dài sau khi tắt máy thì bớt máy rung và đi khám sớm; đừng trông vào găng.
 - [[Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe]]: hút khói tại mối hàn, mặt nạ đúng độ tối, không hàn chỗ kín
+- [[Thợ mộc, bụi gỗ, mũi, da và cách giữ tay khi làm]]: hút bụi tại máy, khẩu trang lọc bụi khi chà nhám, que đẩy gỗ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
