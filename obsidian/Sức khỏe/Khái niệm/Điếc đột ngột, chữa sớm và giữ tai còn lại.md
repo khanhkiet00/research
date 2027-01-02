@@ -82,6 +82,8 @@ Cách thử tại nhà, lưu ý khi uống thuốc và mẹo sống với một 
 - Tiếng ồn → [[Tiếng ồn, tai nghe và giữ thính lực]]
 - Máy trợ thính → [[Máy trợ thính và lãng tai ở người lớn tuổi]]
 
+- **Viên bổ:** xem [[Viên bổ sau điếc đột ngột, magie, kẽm và ginkgo]]
+
 ## Bài báo
 
 - [[Steroids Within 14 Days of Sudden Deafness (Huynh Pauline 2025)]]
