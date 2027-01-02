@@ -63,6 +63,8 @@ Cho bú hoặc hút như bình thường, không bóp mạnh, chườm mát cho 
 - **Cho con bú** xem [[Ăn uống và vận động khi cho con bú]]
 - **Quảng cáo sai** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Tắc tia sữa:** xem [[Viên bổ khi tắc tia sữa và viêm vú, lecithin và men vi sinh]]
+
 ## Bài báo
 
 - [[Soy Phosphatidylserine and Memory (Kato-Kataoka 2010)]]

@@ -769,6 +769,7 @@ tags: [chu-de]
 - [[Viên bổ khi nhiễm HPV, folat, kẽm và chiết xuất nấm]]: đa số tự hết, chưa viên nào thay được tái khám.
 - [[Viên bổ khi bị hội chứng ống cổ tay, vitamin B6, B12 và axit alpha-lipoic]]: viên không gỡ được chỗ ép, B6 liều cao còn gây tê.
 - [[Viên bổ cho trẻ bị nhiễm chì, sắt, canxi và vitamin C]]: cắt nguồn chì trước, bù sắt nếu thiếu.
+- [[Viên bổ khi tắc tia sữa và viêm vú, lecithin và men vi sinh]]: lecithin chưa có thử nghiệm; men vi sinh hứa hẹn nhưng hãng trả tiền
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

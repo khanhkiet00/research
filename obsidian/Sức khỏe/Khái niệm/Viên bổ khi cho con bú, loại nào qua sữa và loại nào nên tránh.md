@@ -61,6 +61,8 @@ Bảng viên nên tránh, cách theo dõi bé và dấu hiệu đi khám là ki�
 - Vitamin D của bé: [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]]
 - Vitamin A: [[Viên vitamin A, beta-caroten và dầu gan cá, ai không nên uống]]
 
+- **Tắc tia sữa:** xem [[Viên bổ khi tắc tia sữa và viêm vú, lecithin và men vi sinh]]
+
 ## Bài báo
 
 - [[What Breastfeeding Mothers Lack (Carretero-Krug 2024)]]
