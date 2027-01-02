@@ -73,6 +73,8 @@ Bảng chỗ ngồi, nhịp nghỉ và cách giữ kim là lời khuyên chung. 
 
 - **Thợ thêu** xem [[Thợ thêu tay, thêu máy, mắt, cổ và ngồi lâu]]
 
+- **May và lắp rèm** xem [[Thợ may rèm, lắp rèm, leo thang và khoan tường]]
+
 ## Bài báo
 
 - [[Pain in Garment Workers Worldwide (Gebrye 2025)]]

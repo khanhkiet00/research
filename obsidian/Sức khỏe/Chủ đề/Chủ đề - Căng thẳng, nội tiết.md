@@ -558,4 +558,5 @@ tags: [chu-de]
 - [[Công nhân làm bao bì carton, máy cắt, bụi giấy và cuộn nặng]]: khóa máy rồi mới gỡ giấy kẹt, kê thùng ngang hông, hút bụi, nút tai
 - [[Thợ vẽ tranh tường, đứng giàn, sơn và ngửa cổ]]: nâng giàn cho tay ngang ngực, mặt nạ lọc hơi khi xịt sơn, đi theo bóng râm
 - [[Người phát tờ rơi, đứng nắng, đi bộ nhiều và bị từ chối]]: ca sớm hoặc chiều, đứng chỗ râm, chốt tiền bằng tin nhắn, không ôm lời từ chối
+- [[Thợ may rèm, lắp rèm, leo thang và khoan tường]]: cắt vải trên bàn cao, dời thang thay vì với, dây rèm để ngoài tầm trẻ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
