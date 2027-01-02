@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nhân viên quán bar, DJ, tiếng ồn, khói thuốc và thức khuya
-2. Cảnh sát giao thông, đứng đường, khói xe, ca kíp và căng thẳng
-3. Làm bún, bánh tráng, hơi nóng, dậy sớm và tay ướt
-4. Làm nhang, phơi nhang, bụi bột và ngồi lâu
-5. Thợ rèn, lò nóng, búa nặng và tiếng ồn
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Cảnh sát giao thông, đứng đường, khói xe, ca kíp và căng thẳng
+2. Làm bún, bánh tráng, hơi nóng, dậy sớm và tay ướt
+3. Làm nhang, phơi nhang, bụi bột và ngồi lâu
+4. Thợ rèn, lò nóng, búa nặng và tiếng ồn
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1741,3 +1740,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Phụ xe buýt, soát vé, đứng trên xe lắc và giữ giọng]] (8 bài báo mới)
 - 02/01/2027: [[Thợ trang điểm, dậy sớm, đứng cúi và vệ sinh cọ]] (8 bài báo mới)
 - 02/01/2027: [[Nuôi bò, vắt sữa bò, cổ tay, bị bò đá và dậy sớm]] (9 bài báo mới)
+- 02/01/2027: [[Nhân viên quán bar, DJ, tiếng ồn, khói thuốc và thức khuya]] (10 bài báo mới)

@@ -490,4 +490,5 @@ tags: [chu-de]
 - [[Phụ xe buýt, soát vé, đứng trên xe lắc và giữ giọng]]: một tay luôn bám, xe dừng hẳn mới thu tiền, dùng loa thay cho la
 - [[Thợ trang điểm, dậy sớm, đứng cúi và vệ sinh cọ]]: nâng ghế khách ngang mặt mình, mỗi khách một bộ cọ sạch
 - [[Nuôi bò, vắt sữa bò, cổ tay, bị bò đá và dậy sớm]]: nói khẽ, lại gần từ phía vai bò, luôn chừa lối thoát
+- [[Nhân viên quán bar, DJ, tiếng ồn, khói thuốc và thức khuya]]: nút tai từ đầu ca, quán cấm hút hẳn, không uống trong ca
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

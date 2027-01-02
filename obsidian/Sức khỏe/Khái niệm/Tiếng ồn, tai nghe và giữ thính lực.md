@@ -73,6 +73,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Tiếng pháo, tiếng nổ gần tai** xem [[Pháo hoa, tiếng nổ lớn và an toàn dịp lễ]]
 
+- **Nhân viên quán bar, DJ** xem [[Nhân viên quán bar, DJ, tiếng ồn, khói thuốc và thức khuya]]
+
 ## Bài báo
 
 - [[Unsafe Listening in Youth (Dillard 2022)]]
