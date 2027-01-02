@@ -65,6 +65,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Kết quả máu báo kali cao hoặc thấp:** xem [[Kali máu cao hoặc thấp, ăn uống và vận động]]
 
+- **Chọn loại viên magie:** xem [[Viên magie, loại nào cho ngủ, chuột rút và táo bón]]
+
 ## Bài báo
 
 - [[Electrolytes and Muscle Cramps (Patil 2026)]]
