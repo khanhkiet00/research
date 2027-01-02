@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** 4 người đều nhẹ cân. Sau khi truyền men, 3 người lên cân và cả 4 người xương đặc hơn.
 
-**Loại bằng chứng và giới hạn:** Chỉ 4 người.
+**Loại bằng chứng và giới hạn:** Chỉ 4 người, và cả 4 còn được cho canxi, vitamin D và L-alanine, 2 người có thêm thuốc giữ xương, nên không biết phần nào có tác dụng.
 
 Khái niệm: [[Viên bổ khi bị bệnh Gaucher hoặc Pompe, vitamin D, canxi và đạm]]
 

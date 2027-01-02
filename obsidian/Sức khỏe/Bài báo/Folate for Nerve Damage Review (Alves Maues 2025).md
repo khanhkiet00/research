@@ -8,9 +8,9 @@ da_doc: false
 
 # Folate Supplementation for Peripheral Neuropathy: A Systematic Review
 
-**Phát hiện chính:** Folate dạng hoạt tính có vẻ giảm tê đau ở người bị tổn thương thần kinh ngoại biên.
+**Phát hiện chính:** Folate có vẻ giảm tê đau ở người bị tổn thương thần kinh ngoại biên, nhưng bằng chứng mới ở mức hứa hẹn.
 
-**Loại bằng chứng và giới hạn:** Chủ yếu là người tiểu đường. Các tác giả chính làm cho một hãng dược.
+**Loại bằng chứng và giới hạn:** Không nói riêng về đau dây thần kinh số V. Hai tác giả là nhân viên, một người là cố vấn của một hãng dược.
 
 Khái niệm: [[Viên bổ khi bị đau dây thần kinh số V, vitamin B12, axit alpha-lipoic và magie]]
 

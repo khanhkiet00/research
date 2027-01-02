@@ -10,7 +10,7 @@ da_doc: false
 
 **Phát hiện chính:** 22 nghiên cứu: trẻ Kawasaki có vitamin D thấp hơn trẻ khỏe một chút. Vitamin D thấp không cho thấy làm mạch vành hư nhiều hơn.
 
-**Loại bằng chứng và giới hạn:** Chỉ thấy đi cùng nhau. Phần lớn là trẻ Trung Quốc, các nghiên cứu khác nhau nhiều.
+**Loại bằng chứng và giới hạn:** Chỉ thấy đi cùng nhau. Mối liên hệ rõ nhất ở trẻ Trung Quốc.
 
 Khái niệm: [[Viên bổ cho trẻ từng bị Kawasaki, omega-3, CoQ10 và thuốc chống đông]]
 
