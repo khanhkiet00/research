@@ -82,6 +82,8 @@ Trang này cho khoảng 10–18 tuổi. Trẻ nhỏ hơn xem [[Ăn uống cho tr
 
 - Ăn quán sau giờ học: [[Đồ ăn nhanh và quán ăn sau giờ học của tuổi teen]]
 
+- **Viên bổ cho tuổi teen** xem [[Viên bổ cho tuổi teen, loại nào cần, loại nào nên tránh]]
+
 ## Bài báo
 
 - [[Vietnamese Growth Spurt Timing (Ho 2026)]]

@@ -62,6 +62,8 @@ Bảng theo lứa tuổi, năm câu hỏi và lời khuyên mua là kiến thứ
 - Vitamin D, canxi: [[Viên vitamin D, liều nào, khi nào xét nghiệm và dấu hiệu thừa]], [[Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận]]
 - Khám định kỳ: [[Khám sức khỏe và tiêm ngừa cho người lớn]]
 
+- **Tuổi teen** xem [[Viên bổ cho tuổi teen, loại nào cần, loại nào nên tránh]]
+
 ## Bài báo
 
 - [[US Supplement Trends by Age (Kantor 2016)]]
