@@ -789,6 +789,7 @@ tags: [chu-de]
 - [[Viên bổ và siro khi ho kéo dài, khàn tiếng, mật ong, lá thường xuân và gừng]]: mật ong trước khi ngủ, từ 1 tuổi; ho quá 8 tuần hay khàn quá 3 tuần thì khám
 - [[Viên bổ khi làm IVF, CoQ10, DHEA, vitamin D và omega-3]]: axit folic là chính; CoQ10 hỏi bác sĩ, DHEA không tự mua
 - [[Viên bổ khi hay cháy nắng, rôm sảy, làm việc ngoài trời nóng, vitamin C, E và astaxanthin]]: viên uống không thay được áo, nón, kem; rôm sảy cần mát và khô
+- [[Viên bổ khi bị mộng thịt, mắt đỏ vì gió bụi, omega-3, vitamin C và nước mắt nhân tạo]]: không viên nào làm tan mộng; kính UV400 và nước mắt nhân tạo mới đáng mua
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

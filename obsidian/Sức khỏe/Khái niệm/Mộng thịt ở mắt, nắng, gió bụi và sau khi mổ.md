@@ -74,6 +74,8 @@ Lịch tập, tắm, bơi, tiêu chí chọn nón và các câu hỏi là lời 
 - Mắt loạn thị: [[Loạn thị và nhược thị, đeo kính và tập mắt đúng cách]]
 - Mổ mắt người lớn tuổi: [[Đục thủy tinh thể, khi nào mổ và chăm mắt sau mổ]]
 
+- **Viên bổ và thuốc nhỏ:** xem [[Viên bổ khi bị mộng thịt, mắt đỏ vì gió bụi, omega-3, vitamin C và nước mắt nhân tạo]]
+
 ## Bài báo
 
 - [[Pterygium for Community Eye Workers (Singh 2017)]]
