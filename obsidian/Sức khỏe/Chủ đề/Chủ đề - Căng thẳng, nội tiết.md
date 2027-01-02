@@ -533,4 +533,5 @@ tags: [chu-de]
 - [[Nghệ nhân múa rối nước, ngâm nước, vai và giữ ấm]]: đồ lội kín, áo ấm bên trong, thay đồ khô ngay, tập vai hai buổi mỗi tuần
 - [[Người làm hoa giấy, hàng mã, keo, phẩm màu và ngồi lâu]]: mở cửa khi dùng keo, kho giấy xa lửa, đổi khâu để tay được nghỉ
 - [[Nhân viên rạp chiếu phim, ca tối, tiếng ồn và đứng quầy]]: nghỉ ít nhất 11 giờ giữa hai ca, đèn khi dọn phòng, không đứng sát loa
+- [[Người đánh giày, sửa giày dạo, cúi lâu và hơi xi, keo]]: dán keo chỗ thoáng, đậy nắp ngay, ghế thấp và hộp gác giày
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

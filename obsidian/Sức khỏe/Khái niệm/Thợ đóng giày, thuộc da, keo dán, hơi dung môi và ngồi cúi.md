@@ -48,6 +48,8 @@ Phần "Làm gì" và cách tự thử là lời khuyên chung. Các bài chủ 
 - Ngồi cúi: [[May vá, đan móc và ngồi máy may lâu]]
 - Nhà máy: [[Sống khỏe khi làm công nhân nhà máy]]
 
+- **Đánh giày, sửa giày dạo** xem [[Người đánh giày, sửa giày dạo, cúi lâu và hơi xi, keo]]
+
 ## Bài báo
 
 - [[Shoe Glue and Weak Legs in Turkey (Panpalli Ates 2026)]]
