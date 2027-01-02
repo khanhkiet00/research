@@ -65,6 +65,8 @@ Mốc giờ sau khi bị kim đâm, tiêm ngừa, đồ nghề và cách gói đ
 
 - **Quét đường, cây xanh** xem [[Công nhân quét đường, cây xanh, khói bụi, nắng và ca khuya]]
 
+- **Nhà máy tái chế nhựa, phân loại rác** xem [[Công nhân tái chế nhựa, phân loại rác, bụi và vật nhọn]]
+
 ## Bài báo
 
 - [[Waste Pickers at Johannesburg Landfills (Ramatsoma 2026)]]
