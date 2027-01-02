@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Công nhân giàn khoan dầu khí, ca dài ngày, xa nhà và ngủ
 3. Công nhân sơn tĩnh điện, bụi sơn, lò sấy và mặc đồ kín
 4. Công nhân nhà máy thuốc lá, bụi lá, mùi và đứng chuyền
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Công nhân nhà máy đường, bã mía, nóng, ồn và mùa vụ
+6. Công nhân tái chế nhựa, phân loại rác, bụi và vật nhọn
+7. Công nhân làm sợi thủy tinh, tấm cách nhiệt, ngứa da và bụi
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
