@@ -91,6 +91,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 
 - **Người chăn vịt, chăn trâu** xem [[Người chăn vịt chạy đồng, chăn trâu, nắng, nước ruộng và ngủ chòi]]
 
+- **Xay xát lúa gạo** xem [[Người xay xát lúa gạo, bụi trấu, tiếng ồn và máy cuốn]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]
