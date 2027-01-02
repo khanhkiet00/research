@@ -80,6 +80,7 @@ tags: [chu-de]
 - [[Ngủ rũ, giấc ngủ, ăn uống và sinh hoạt an toàn]]: buồn ngủ ập đến dù ngủ đủ; vài giấc ngắn 15 đến 20 phút và tập nhẹ giúp mỗi ngày.
 - [[Tiếp viên, phi công, bay nhiều, lệch giờ và ăn ngủ]]: chuyến ngắn giữ giờ nhà, ở lâu theo nắng nơi đến
 - [[Kiến trúc sư, người vẽ thiết kế, chạy hạn, thức trắng và ngồi nhiều]]: ngủ đủ trước hạn nộp không làm bài kém; lỡ thức trắng thì bù cả đêm, 3 giờ không đủ.
+- [[Lái tàu hỏa, lái phà, ca đêm, ngồi lâu và giữ tỉnh táo]]: lịch thất thường hại nhất, ngáy to kèm mệt thì đi đo giấc ngủ
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.

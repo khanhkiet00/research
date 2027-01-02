@@ -63,6 +63,8 @@ CPAP cần làm quen vài tuần. Chỉnh mặt nạ cho vừa quan trọng hơn
 
 - **Mới dùng máy CPAP** xem [[Máy thở CPAP khi ngủ, tập quen và giữ sạch]]
 
+- **Người lái tàu, lái phà** xem [[Lái tàu hỏa, lái phà, ca đêm, ngồi lâu và giữ tỉnh táo]]
+
 ## Bài báo
 
 - [[Sleep Apnea Treatments Umbrella Review (Figard 2025)]]
