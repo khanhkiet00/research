@@ -75,6 +75,8 @@ Cách chia giờ, chọn lót và bài tập là lời khuyên chung. Các bài 
 
 - **Giữ phổi khi cắt gạch** xem [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]]
 
+- **Thợ sửa ống nước** xem [[Thợ sửa ống nước, chui gầm bồn, quỳ gối và nước bẩn]]
+
 ## Bài báo
 
 - [[Work Strain and Meniscus Tears (Bahns 2021)]]
