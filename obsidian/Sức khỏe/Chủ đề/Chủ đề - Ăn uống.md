@@ -753,6 +753,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị tiểu đường thai kỳ hoặc lo tiền sản giật, inositol, canxi và vitamin D]]: canxi có bằng chứng tốt khi ăn ít canxi, inositol còn chưa chắc, men vi sinh nên hỏi trước.
 - [[Viên bổ khi bị thận đa nang, nước, omega-3 và vitamin B3]]: vitamin B3 và curcumin đã thử không thấy lợi, giữ huyết áp và ăn nhạt quan trọng hơn.
 - [[Viên bổ cho trẻ bị sởi, thủy đậu hoặc tay chân miệng, vitamin A, kẽm và vitamin C]]: vitamin A chỉ dành cho sởi và phải đúng liều, hai bệnh kia chưa viên nào chứng minh có ích.
+- [[Viên bổ khi bị hội chứng nôn chu kỳ, CoQ10, carnitine và vitamin B2]]: CoQ10 và carnitine là hàng hai, chứng cứ nhỏ, ngủ đều và không nhịn đói là nền.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

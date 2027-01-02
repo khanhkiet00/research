@@ -55,6 +55,8 @@ Mục khởi cơn và bữa phụ dựa trên các bài tổng quan. Cách ghi s
 - Say xe: [[Say tàu xe và buồn nôn]]
 - Căng thẳng: [[Căng thẳng]], [[Chánh niệm]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị hội chứng nôn chu kỳ, CoQ10, carnitine và vitamin B2]]
+
 ## Bài báo
 
 - [[Cyclic Vomiting Diagnosis and Care (Hayes 2018)]]
