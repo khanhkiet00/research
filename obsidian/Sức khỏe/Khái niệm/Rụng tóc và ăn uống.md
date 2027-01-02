@@ -78,6 +78,8 @@ Tóc dài khoảng 1 cm mỗi tháng, nên **cần 3–6 tháng mới thấy k�
 
 - **Tóc bạc sớm:** xem [[Tóc bạc sớm, thiếu chất gì và viên bổ có làm đen lại không]]
 
+- **Viên bổ khi rụng tóc từng mảng** xem [[Viên bổ khi bạch biến và rụng tóc từng mảng, vitamin D, kẽm, ginkgo]]
+
 ## Bài báo
 
 - [[Vitamins and Minerals in Hair Loss (Almohanna 2018)]]

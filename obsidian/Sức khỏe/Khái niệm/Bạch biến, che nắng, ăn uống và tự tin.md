@@ -80,6 +80,8 @@ Phần che nắng, tránh cọ xát, ăn uống và tự tin là lời khuyên c
 - Tuyến giáp → [[Tuyến giáp, i-ốt và ăn uống]]
 - Ngoại hình → [[Tuổi teen, ngoại hình và so sánh cơ thể trên mạng]]
 
+- **Viên bổ khi bạch biến** xem [[Viên bổ khi bạch biến và rụng tóc từng mảng, vitamin D, kẽm, ginkgo]]
+
 ## Bài báo
 
 - [[Food and Supplements for Vitiligo (Diaz 2025)]]
