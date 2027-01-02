@@ -58,6 +58,8 @@ Trong một nhóm 122 trẻ, khoảng 3 trên 4 đỡ hoặc hết với cách n
 
 - Chảy máu lâu cầm từ nhỏ: [[Máu khó đông ở trẻ, chơi thể thao và sinh hoạt an toàn]]
 
+- **Viên bổ:** xem [[Viên bổ khi dễ bầm tím, hay chảy máu cam, vitamin C, vitamin K và viên làm loãng máu]]
+
 ## Bài báo
 
 - [[Nasal Packing and Nosebleeds (Tran 2021)]]

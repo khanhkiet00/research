@@ -674,6 +674,7 @@ tags: [chu-de]
 - [[Viên bổ khi có polyp đại tràng, canxi, vitamin D, chất xơ và omega-3]]: chưa viên nào thay được soi lại đúng hẹn, canxi chỉ có tín hiệu nhỏ
 - [[Viên bổ khi tiền tiểu đường và mỡ bụng, vitamin D, quế, nghệ và berberin]]: berberin không giảm mỡ bụng, vitamin D chỉ giúp chút ít
 - [[Viên bổ sau điều trị ung thư vú, vitamin D, omega-3, đậu nành và nghệ]]: chưa viên nào chống được tái phát, viên nghệ có thể làm tamoxifen yếu đi
+- [[Viên bổ khi dễ bầm tím, hay chảy máu cam, vitamin C, vitamin K và viên làm loãng máu]]: thử công thức máu trước, viên C và K chỉ giúp khi thiếu thật
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
