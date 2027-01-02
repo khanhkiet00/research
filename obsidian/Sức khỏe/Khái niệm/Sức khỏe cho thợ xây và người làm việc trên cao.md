@@ -77,6 +77,8 @@ Khám sức khỏe nghề nghiệp, đo thính lực, chụp phổi nếu tiếp
 - **Da tay** xem [[Chăm sóc da tay và chai tay]]
 - **Sơ cứu** xem [[Sơ cứu tại nhà]]
 
+- **Việc phải quỳ nhiều** xem [[Làm việc quỳ gối, thợ lát gạch, đau gối, miếng lót và cách tập]]
+
 ## Bài báo
 
 - [[Exercise for Manual Workers (Bullo 2024)]]
