@@ -52,6 +52,8 @@ Bảng giờ uống, mức 500 mg canxi và mốc 3 tháng là kiến thức chu
 - Thuốc: [[Uống thuốc an toàn]], [[Uống thuốc đúng giờ, quên liều và cách nhớ]]
 - Kháng sinh: [[Thuốc kháng sinh, khi nào cần và uống sao cho đúng]]
 
+- **Ông bà uống cả nắm viên:** xem [[Người cao tuổi uống nhiều viên bổ, lợi ít hay hại nhiều]]
+
 ## Bài báo
 
 - [[Safety of Common Vitamins and Minerals (Moses 2021)]]

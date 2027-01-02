@@ -84,6 +84,8 @@ Ngồi thẳng 90 độ, cằm hơi cúi, miếng nhỏ, không nói khi nhai, *
 - **Khô miệng** xem [[Khô mắt và khô miệng]]
 - **Cô đơn** xem [[Bạn bè, cô đơn và sức khỏe]]
 
+- **Dọn bớt viên bổ:** xem [[Người cao tuổi uống nhiều viên bổ, lợi ít hay hại nhiều]]
+
 ## Bài báo
 
 - [[Nutrition Drinks for Poor Appetite (Li 2021)]]

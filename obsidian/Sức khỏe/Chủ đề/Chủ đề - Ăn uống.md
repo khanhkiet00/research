@@ -572,6 +572,7 @@ tags: [chu-de]
 - [[Viên vitamin E, tim mạch và nguy cơ chảy máu]]: không giúp tim, liều cao dễ chảy máu
 - [[Kiểm nghiệm, GMP và tem trên hộp thực phẩm chức năng, tin tới đâu]]: tem chỉ nói đúng nhãn, không nói có tác dụng
 - [[Thực phẩm chức năng và lá gan, lá thận, dấu hiệu phải ngừng ngay]]: tiểu sẫm, vàng mắt, phù thì ngừng hết và đi khám
+- [[Người cao tuổi uống nhiều viên bổ, lợi ít hay hại nhiều]]: mỗi viên phải có lý do, người dặn và ngày ngừng
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
