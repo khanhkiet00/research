@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Bảo trì thang máy, làm trong giếng thang, điện và leo cao
 3. Nhân viên trạm thu phí, ngồi cabin, khói xe và ca đêm
 4. Nấu rượu thủ công, hơi cồn, lửa bếp và nếm thử mỗi ngày
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Thợ sửa đồng hồ, thợ khóa, nhìn gần, tay nhỏ và ngồi cúi
+6. Giáo viên thể dục, nắng, giọng nói và chấn thương
+7. Nhân viên tư vấn tâm lý, nghe chuyện buồn và giữ sức cho mình
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
