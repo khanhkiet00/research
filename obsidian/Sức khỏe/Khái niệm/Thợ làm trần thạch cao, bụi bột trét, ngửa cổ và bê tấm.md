@@ -52,6 +52,8 @@ Bảng việc nên làm là lời khuyên chung. Các bài chủ yếu đọc ph
 - Nghề gần: [[Người quét vôi, trét tường, bụi vôi, mắt và giơ tay cao]], [[Thợ vẽ tranh tường, đứng giàn, sơn và ngửa cổ]], [[Sức khỏe cho thợ xây và người làm việc trên cao]]
 - Bụi, cổ: [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]], [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]]
 
+- **Bông thủy tinh, tấm cách nhiệt** xem [[Công nhân làm sợi thủy tinh, tấm cách nhiệt, ngứa da và bụi]]
+
 ## Bài báo
 
 - [[Who Breathes Silica at Work in the US (Doney 2020)]]
