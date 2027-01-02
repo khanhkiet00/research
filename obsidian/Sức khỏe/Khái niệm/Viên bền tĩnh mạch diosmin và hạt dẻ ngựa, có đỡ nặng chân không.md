@@ -56,6 +56,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Cục máu đông** xem [[Phình động mạch và suy tĩnh mạch sâu, vận động an toàn]]
 - **Bệnh trĩ** xem [[Bệnh trĩ và nứt hậu môn]]
 
+- **Diosmin khi bị trĩ** xem [[Viên bổ khi bị trĩ, diosmin, chất xơ và thuốc bôi thảo dược]]
+
 ## Bài báo
 
 - [[Low Dose Diosmin Trial (Serra 2021)]]

@@ -73,6 +73,8 @@ Rất hay gặp và thường đỡ sau sinh. Chất xơ, nước, ngâm ấm, n
 
 - **Cục sưng nóng đau, chảy mủ** xem [[Áp xe và rò hậu môn, vệ sinh, ăn uống và ngồi]]
 
+- **Viên bổ khi bị trĩ** xem [[Viên bổ khi bị trĩ, diosmin, chất xơ và thuốc bôi thảo dược]]
+
 ## Bài báo
 
 - [[Phone on the Toilet and Hemorrhoids (Karpuzcu 2026)]]
