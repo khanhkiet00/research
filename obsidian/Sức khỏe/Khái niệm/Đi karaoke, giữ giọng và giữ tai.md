@@ -80,6 +80,8 @@ Hát cùng một người, chọn bài ai cũng biết, chỉ vỗ tay cũng vui
 - [[Hàng xóm, tiếng ồn khu trọ và sống chung đông người]]
 - [[Rượu bia]]
 
+- **Người hát, diễn để sống:** xem [[Ca sĩ, diễn viên, người mẫu, giọng, cân nặng và giờ diễn khuya]]
+
 ## Bài báo
 
 - [[Hidden Hearing Damage After Festivals (De Poortere 2026)]]
