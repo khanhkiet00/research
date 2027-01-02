@@ -53,6 +53,8 @@ Bảng việc nên làm phần lớn là lời khuyên chung. Các bài chủ y�
 - Thân thể: [[Bê đồ nặng và đau lưng cấp]], [[Suy giãn tĩnh mạch chân]], [[Tê tay và hội chứng ống cổ tay]], [[Chọn giày và chăm sóc bàn chân]]
 - Nghỉ: [[Thức khuya, cú đêm và cách giảm hại]], [[Kiệt sức vì công việc và cách hồi phục]]
 
+- **Nhân viên rạp chiếu phim** xem [[Nhân viên rạp chiếu phim, ca tối, tiếng ồn và đứng quầy]]
+
 ## Bài báo
 
 - [[Muscle Load by Supermarket Department (Skovlund 2022b)]]
