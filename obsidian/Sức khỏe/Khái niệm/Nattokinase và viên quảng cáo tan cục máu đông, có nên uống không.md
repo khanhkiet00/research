@@ -61,6 +61,8 @@ Men lấy từ **natto**, đậu nành lên men của Nhật. Trong ống nghi�
 - **Men gạo đỏ** xem [[Men gạo đỏ và viên hạ mỡ máu không kê đơn, có an toàn không]]
 - **Quảng cáo sai** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Viên bổ sau đột quỵ, an cung ngưu hoàng** xem [[Viên bổ sau đột quỵ, omega-3, vitamin B và viên hoạt huyết]]
+
 ## Bài báo
 
 - [[Nattokinase Trials Pooled (Li Xinmin 2023)]]

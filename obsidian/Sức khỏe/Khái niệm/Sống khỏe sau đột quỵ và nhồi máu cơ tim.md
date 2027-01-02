@@ -79,6 +79,8 @@ Buồn, lo, mệt sau bệnh rất hay gặp. Nói với bác sĩ nếu kéo dà
 
 - **Đột quỵ ở người trẻ do mạch não hẹp dần:** xem [[Bệnh moyamoya, sinh hoạt, uống nước và vận động]]
 
+- **Viên bổ sau đột quỵ** xem [[Viên bổ sau đột quỵ, omega-3, vitamin B và viên hoạt huyết]]
+
 ## Bài báo
 
 - [[Cardiac Rehab Meta-analysis (Dibben 2023)]]
