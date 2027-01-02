@@ -76,6 +76,8 @@ Phần sinh hoạt, bài tập và ăn uống là lời khuyên chung. Mình ch�
 - **Giai đoạn muộn** dẫn tới [[Thay khớp gối, khớp háng, tập trước và sau mổ]]
 - **Chống gậy đúng cách** xem [[Nạng, gậy, xe lăn và đi lại khi bị thương ở chân]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị hoại tử chỏm xương đùi, vitamin D, canxi và omega-3]]
+
 ## Bài báo
 
 - [[Alcohol, Steroids and Bone Death Review (Konarski 2023)]]
