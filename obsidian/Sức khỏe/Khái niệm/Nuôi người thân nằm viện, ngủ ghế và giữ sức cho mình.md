@@ -84,6 +84,8 @@ Bảng ngủ ở viện, chia ca, ăn uống và cách đỡ là lời khuyên c
 - **Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình** liên quan [[Trẻ nằm viện, sợ khám bệnh và cách chuẩn bị cho con]]
 - **Nuôi người thân nằm viện, ngủ ghế và giữ sức cho mình** liên quan [[Ngủ trưa và làm ca đêm]]
 
+- **Cách đỡ người bệnh nặng** xem [[Hộ lý, chăm người bệnh trong viện, đỡ người nặng và giữ sức]]
+
 ## Bài báo
 
 - [[Sleep of Family Caregivers Review (Byun 2016)]]

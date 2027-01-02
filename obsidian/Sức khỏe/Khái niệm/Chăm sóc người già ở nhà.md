@@ -100,6 +100,8 @@ Các mốc giờ là hướng dẫn chuyên gia. Bằng chứng về số giờ 
 
 - **Thuê người chăm, chia giờ nghỉ** xem [[Người giúp việc nhà, giờ nghỉ, tay, lưng và tinh thần]]
 
+- **Đỡ, lật, chuyển người nằm lâu** xem [[Hộ lý, chăm người bệnh trong viện, đỡ người nặng và giữ sức]]
+
 ## Bài báo
 
 - [[Care of the Bedridden Patient (Lee 2025)]]
