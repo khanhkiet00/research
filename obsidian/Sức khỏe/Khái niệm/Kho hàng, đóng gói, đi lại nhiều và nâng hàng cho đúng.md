@@ -75,6 +75,8 @@ Cách sắp kệ, tư thế nhấc và lịch tập là **kiến thức chung**.
 
 - **Xưởng làm thùng carton** xem [[Công nhân làm bao bì carton, máy cắt, bụi giấy và cuộn nặng]]
 
+- **Nhà máy phân bón, thức ăn chăn nuôi** xem [[Công nhân nhà máy phân bón, thức ăn chăn nuôi, bụi và bao nặng]]
+
 ## Bài báo
 
 - [[Guideline to Cut Lifting Load at Work (Kuijer 2014)]]
