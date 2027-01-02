@@ -557,4 +557,5 @@ tags: [chu-de]
 - [[Công nhân ép nhựa, hơi nhựa nóng, tiếng ồn và ca đêm]]: khóa máy trước khi gỡ kẹt, nút tai từ ngày đầu, hút hơi nhựa, ngủ ngay sau ca đêm
 - [[Công nhân làm bao bì carton, máy cắt, bụi giấy và cuộn nặng]]: khóa máy rồi mới gỡ giấy kẹt, kê thùng ngang hông, hút bụi, nút tai
 - [[Thợ vẽ tranh tường, đứng giàn, sơn và ngửa cổ]]: nâng giàn cho tay ngang ngực, mặt nạ lọc hơi khi xịt sơn, đi theo bóng râm
+- [[Người phát tờ rơi, đứng nắng, đi bộ nhiều và bị từ chối]]: ca sớm hoặc chiều, đứng chỗ râm, chốt tiền bằng tin nhắn, không ôm lời từ chối
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

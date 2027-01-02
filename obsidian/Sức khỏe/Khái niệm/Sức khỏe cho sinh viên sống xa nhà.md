@@ -81,6 +81,8 @@ Khoảng **40%** sinh viên năm nhất trong một khảo sát ở Hà Nội ng
 
 - Gọi về nhà: [[Gọi điện, gọi video cho người thân ở xa]]
 
+- **Làm thêm phát tờ rơi** xem [[Người phát tờ rơi, đứng nắng, đi bộ nhiều và bị từ chối]]
+
 ## Bài báo
 
 - [[First-Year Student Weight Gain (Vadeboncoeur 2015)]]
