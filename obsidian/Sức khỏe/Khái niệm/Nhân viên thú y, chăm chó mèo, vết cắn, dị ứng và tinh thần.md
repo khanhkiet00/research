@@ -66,6 +66,8 @@ Cách giữ thú, chia việc và tập luyện là **kiến thức chung**. L�
 - [[Kiệt sức vì công việc và cách hồi phục]]
 - [[Bê đồ nặng và đau lưng cấp]]
 
+- **Nhân viên sở thú** xem [[Nhân viên sở thú, chăm thú lớn, vết cắn và dị ứng]]
+
 ## Bài báo
 
 - [[Hazards in Minnesota Vet Clinics (Fowler 2016)]]
