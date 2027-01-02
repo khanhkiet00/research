@@ -60,6 +60,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Rượu** xem [[Rượu bia]]
 - **Tim mạch** xem [[Ăn uống và vận động khi huyết áp cao]]
 
+- **Người làm trong nhà máy thuốc lá** xem [[Công nhân nhà máy thuốc lá, bụi lá, mùi và đứng chuyền]]
+
 ## Bài báo
 
 - [[Betel Without Tobacco and Mouth Cancer (Gupta Bhawna 2014)]]
