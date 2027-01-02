@@ -12,13 +12,18 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 
 1. Viên bổ sau đột quỵ, omega-3, vitamin B và viên hoạt huyết
 2. Viên bổ cho tuổi teen, loại nào cần, loại nào nên tránh
-3. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-4. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-5. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-6. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-7. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-8. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Viên bổ khi trĩ và suy giãn tĩnh mạch, diosmin, rutin, hạt dẻ ngựa
+4. Viên bổ khi loét dạ dày, nhiễm HP, men vi sinh, nghệ và kẽm
+5. Viên bổ khi da khô, chàm, vitamin D, men vi sinh và dầu hoa anh thảo
+6. Viên bổ khi ù tai, ginkgo, kẽm và magie, có đỡ không
+7. Viên bổ khi bạch biến và rụng tóc từng mảng, vitamin D, kẽm, ginkgo
+8. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+9. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+10. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+11. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+12. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+13. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+14. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
