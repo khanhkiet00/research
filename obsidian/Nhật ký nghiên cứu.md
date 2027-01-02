@@ -10,19 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ cho trẻ bị sởi, thủy đậu hoặc tay chân miệng, vitamin A, kẽm và vitamin C
-2. Viên bổ khi bị hội chứng nôn chu kỳ, CoQ10, carnitine và vitamin B2
-3. Viên bổ cho người bị nhiễm giun sán, sắt, vitamin A và kẽm
-4. Viên bổ cho người bị bạch tạng, vitamin D, lutein và viên chống nắng uống
-5. Viên bổ khi bị porphyria, sắt, vitamin D và thảo dược nên tránh
-6. Viên bổ sau sốt rét, sắt, axit folic và vitamin A
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi bị hội chứng nôn chu kỳ, CoQ10, carnitine và vitamin B2
+2. Viên bổ cho người bị nhiễm giun sán, sắt, vitamin A và kẽm
+3. Viên bổ cho người bị bạch tạng, vitamin D, lutein và viên chống nắng uống
+4. Viên bổ khi bị porphyria, sắt, vitamin D và thảo dược nên tránh
+5. Viên bổ sau sốt rét, sắt, axit folic và vitamin A
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2097,3 +2096,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 03/01/2027: [[Viên bổ sau sinh, sắt, DHA, vitamin D và canxi]] (17 bài báo mới)
 - 03/01/2027: [[Viên bổ khi bị tiểu đường thai kỳ hoặc lo tiền sản giật, inositol, canxi và vitamin D]] (14 bài báo mới)
 - 03/01/2027: [[Viên bổ khi bị thận đa nang, nước, omega-3 và vitamin B3]] (13 bài báo mới)
+- 03/01/2027: [[Viên bổ cho trẻ bị sởi, thủy đậu hoặc tay chân miệng, vitamin A, kẽm và vitamin C]] (13 bài báo mới)

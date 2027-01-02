@@ -58,6 +58,8 @@ Chia ca ngủ, uống đủ nước, ăn đúng bữa. **Trẻ hết sốt 24 gi
 
 - **Sưng đau trước tai** xem [[Quai bị, ăn uống, nghỉ ngơi và khi nào đi viện]]
 
+- **Viên bổ lúc ốm:** xem [[Viên bổ cho trẻ bị sởi, thủy đậu hoặc tay chân miệng, vitamin A, kẽm và vitamin C]]
+
 ## Bài báo
 
 - [[Varicella Zoster Review (Bubak 2026)]]
