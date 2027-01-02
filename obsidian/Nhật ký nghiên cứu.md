@@ -13,13 +13,16 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 1. Viên bổ sau sinh, sắt, DHA, vitamin D và canxi
 2. Viên bổ khi bị tiểu đường thai kỳ hoặc lo tiền sản giật, inositol, canxi và vitamin D
 3. Viên bổ khi bị thận đa nang, nước, omega-3 và vitamin B3
-4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Viên bổ cho trẻ bị sởi, thủy đậu hoặc tay chân miệng, vitamin A, kẽm và vitamin C
+5. Viên bổ khi bị hội chứng nôn chu kỳ, CoQ10, carnitine và vitamin B2
+6. Viên bổ cho người bị nhiễm giun sán, sắt, vitamin A và kẽm
+7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
