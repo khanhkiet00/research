@@ -67,6 +67,8 @@ Mỗi người khác nhau theo xét nghiệm. Đây là khung để bàn với b
 - **Huyết áp** xem [[Ăn uống và vận động khi huyết áp cao]]
 - **Người chăm** xem [[Chăm sóc người già ở nhà]]
 
+- **Viên bổ nào tránh, viên nào cần:** xem [[Viên bổ khi bệnh thận mạn, loại nào nên tránh, loại nào cần]]
+
 ## Bài báo
 
 - [[Nutrition Guide for Dialysis in India (ISN 2020)]]

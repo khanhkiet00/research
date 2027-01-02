@@ -84,6 +84,8 @@ Khế và nước ép khế có thể gây **ngộ độc thần kinh và suy th
 
 - **Viên bổ nào hại thận:** xem [[Thực phẩm chức năng và lá gan, lá thận, dấu hiệu phải ngừng ngay]]
 
+- **Viên bổ nào tránh, viên nào cần:** xem [[Viên bổ khi bệnh thận mạn, loại nào nên tránh, loại nào cần]]
+
 ## Bài báo
 
 - [[Plant-Based Diets and Kidneys (Kim 2024)]]
