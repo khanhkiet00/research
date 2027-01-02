@@ -85,6 +85,8 @@ Hỏi khoa **cơ xương khớp**, phục hồi chức năng hoặc phòng khám
 - **Đau cổ lưng** xem [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]]
 - **Ăn kiểu Địa Trung Hải** xem [[So sánh các kiểu ăn]]
 
+- **Viên bổ:** xem [[Viên bổ khi đau cơ xơ hóa, vitamin D, magie và CoQ10]]
+
 ## Bài báo
 
 - [[Exercise for Fibromyalgia (Wang 2026)]]
