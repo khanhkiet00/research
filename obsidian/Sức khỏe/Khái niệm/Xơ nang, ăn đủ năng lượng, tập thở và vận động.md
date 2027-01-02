@@ -67,6 +67,8 @@ Phần món ăn, tập và ngừa lây là lời khuyên chung. Mình chỉ đ�
 - [[Mất nước và bù nước]]: dấu hiệu thiếu nước, thiếu muối.
 - [[Người gầy muốn tăng cân khỏe mạnh]]: món nhiều năng lượng.
 
+- **Viên bổ:** xem [[Viên bổ cho người bị xơ nang, vitamin tan trong dầu, omega-3 và kẽm]]
+
 ## Bài báo
 
 - [[Overweight and Obesity in Cystic Fibrosis (Bailey 2022)]]

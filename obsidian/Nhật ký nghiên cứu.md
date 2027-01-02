@@ -10,16 +10,15 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ cho người bị xơ nang, vitamin tan trong dầu, omega-3 và kẽm
-2. Viên bổ cho trẻ có hội chứng Down, kẽm, vitamin D và viên quảng cáo tăng trí
-3. Viên bổ cho người chấn thương tủy sống ngồi xe lăn, vitamin D, omega-3 và cranberry
-4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ cho trẻ có hội chứng Down, kẽm, vitamin D và viên quảng cáo tăng trí
+2. Viên bổ cho người chấn thương tủy sống ngồi xe lăn, vitamin D, omega-3 và cranberry
+3. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+4. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+5. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+6. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+7. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+8. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2018,3 +2017,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi vi khuẩn phát triển quá mức ở ruột non, men vi sinh, tinh dầu và B12]] (12 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị bệnh sarcoid, vì sao coi chừng vitamin D và canxi]] (9 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị nhược cơ, magie, men gạo đỏ và viên nào nên tránh]] (13 bài báo mới)
+- 02/01/2027: [[Viên bổ cho người bị xơ nang, vitamin tan trong dầu, omega-3 và kẽm]] (16 bài báo mới)
