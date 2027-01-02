@@ -13,7 +13,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 1. Viên bổ khi chóng mặt, rối loạn tiền đình, ginkgo và vitamin D
 2. Viên bổ cho người hút thuốc hoặc uống nhiều rượu, B1, vitamin C và beta-caroten
 3. Viên bổ khi đục thủy tinh thể và tăng nhãn áp, lutein, ginkgo, vitamin C
-4. Viên bổ khi hay viêm đường tiểu, nam việt quất, D-mannose và men vi sinh
+4. Viên bổ khi hay bị mụn rộp môi, lysine, kẽm và keo ong
 5. Viên bổ khi viêm tụy mạn, men tụy và vitamin tan trong dầu
 6. Viên bổ khi huyết áp thấp, hay hoa mắt, sắt, B12 và sâm
 7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
