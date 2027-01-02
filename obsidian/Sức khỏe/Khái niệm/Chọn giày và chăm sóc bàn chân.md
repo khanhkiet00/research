@@ -74,6 +74,8 @@ Thường đỡ dần trong vài tháng. Chưa đỡ sau 6–8 tuần thì đi k
 
 - **Phồng rộp, tím móng khi chạy, đi dài** xem [[Phồng rộp, tím móng chân khi chạy và đi bộ đường dài, chọn vớ và giày]]
 
+- **Đau mu bàn chân, buộc dây giày** xem [[Đau mu bàn chân, viêm gân duỗi, buộc dây giày chặt và cách tập]]
+
 ## Bài báo
 
 - [[Running Shoes and Injury Update (Neubauer 2026)]]

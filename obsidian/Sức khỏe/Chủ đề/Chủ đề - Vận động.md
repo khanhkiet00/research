@@ -538,4 +538,5 @@ tags: [chu-de]
 - [[Nhịp bước khi chạy, bước ngắn hay dài và có nên đổi cách đáp chân]]: không đau thì đừng sửa dáng; đau trước gối thì thử bước nhanh hơn 5–10% ở cùng tốc độ.
 - [[Kẹt cổ chân phía trước, squat không xuống được và cách tập mềm cổ chân]]: căng bắp chân thì giãn, cấn mặt trước thì kê gót và đừng ép sâu.
 - [[Kẹt ngón khớp giữa, ngón cong không duỗi được, ngừa cứng và tập tay]]: khớp vững thì băng kèm ngón bên và cử động sớm; không tự duỗi thẳng được thì khám sớm.
+- [[Đau mu bàn chân, viêm gân duỗi, buộc dây giày chặt và cách tập]]: nới dây, chừa ô quanh chỗ đau; đau một điểm trên xương thì ngừng chạy và đi khám.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
