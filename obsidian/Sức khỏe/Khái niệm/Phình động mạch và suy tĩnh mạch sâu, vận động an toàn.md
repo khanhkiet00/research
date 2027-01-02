@@ -57,6 +57,8 @@ Tạ vẫn tập được, bớt đứng gồng yên lâu, nghỉ giữa hiệp 
 
 - **Bé gái và phụ nữ có hội chứng Turner** xem [[Hội chứng Turner, ăn uống, giữ xương và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi phình động mạch, omega-3, vitamin E và thảo dược tăng huyết áp]]
+
 ## Bài báo
 
 - [[Structured Exercise With Aortic Aneurysm (Oliveira 2020)]]
