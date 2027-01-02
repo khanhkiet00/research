@@ -76,6 +76,8 @@ Gợi ý cho núi Việt Nam, món ăn và câu nói là lời khuyên chung, d�
 - **Chuẩn bị chuyến đi** xem [[Leo núi, đi bộ đường dài và cắm trại]]
 - **Viên bạch quả** xem [[Viên bổ não ginkgo và viên bổ gan cây kế sữa, có đáng uống không]]
 
+- **Viên bổ:** xem [[Viên bổ khi lên vùng núi cao, sắt, bạch quả và chất chống oxy hóa]]
+
 ## Bài báo
 
 - [[Acute High-Altitude Sickness Review (Luks 2017)]]
