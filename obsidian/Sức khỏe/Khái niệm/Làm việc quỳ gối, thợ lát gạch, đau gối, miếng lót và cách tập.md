@@ -73,6 +73,8 @@ Cách chia giờ, chọn lót và bài tập là lời khuyên chung. Các bài 
 - Bàn chân rủ do ngồi xổm xem [[Rũ bàn chân do liệt thần kinh mác, ngồi vắt chân, nẹp và tập đi]]
 - Giày đi làm xem [[Giày bảo hộ lao động, đau chân và chọn sao cho đỡ mỏi]]
 
+- **Giữ phổi khi cắt gạch** xem [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]]
+
 ## Bài báo
 
 - [[Work Strain and Meniscus Tears (Bahns 2021)]]

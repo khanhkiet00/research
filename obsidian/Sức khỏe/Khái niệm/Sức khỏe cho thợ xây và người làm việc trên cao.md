@@ -81,6 +81,8 @@ Khám sức khỏe nghề nghiệp, đo thính lực, chụp phổi nếu tiếp
 
 - **Thợ điện, điện giật trên cao** xem [[Thợ điện, làm việc ngoài trời, trên cao và phòng điện giật]]
 
+- **Bụi khi cắt gạch, đục bê tông** xem [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]]
+
 ## Bài báo
 
 - [[Exercise for Manual Workers (Bullo 2024)]]
