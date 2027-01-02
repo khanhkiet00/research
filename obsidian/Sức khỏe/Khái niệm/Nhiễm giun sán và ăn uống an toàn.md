@@ -56,6 +56,8 @@ Thiếu máu không rõ lý do, bạch cầu ái toan cao, ngứa kéo dài, ti�
 
 [[Nội tạng, hải sản và đồ sống]] · [[Nấu ăn và bảo quản thức ăn an toàn]] · [[Rửa rau, thuốc trừ sâu và đồ hữu cơ]] · [[Nuôi thú cưng và sức khỏe]] · [[Thiếu máu và thiếu sắt]] · [[Nổi mề đay kéo dài và sinh hoạt]] · [[Ăn uống cho trẻ em]] · [[Sức khỏe cho nông dân và người làm ruộng]] · [[Làm vườn và việc nhà có tính là vận động]] · [[Uống thuốc an toàn]] · [[Ăn uống và vận động khi uống corticoid lâu ngày]]
 
+- **Viên bổ:** xem [[Viên bổ cho người bị nhiễm giun sán, sắt, vitamin A và kẽm]]
+
 ## Bài báo
 
 - [[Neglected Tropical Diseases in Vietnam (Pham 2022)]]
