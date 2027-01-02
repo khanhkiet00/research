@@ -70,6 +70,8 @@ Còn triệu chứng sau **4 tuần**, buồn chán kéo dài, chóng mặt mãi
 - **Va đầu** nguy hiểm hơn khi [[Ăn uống khi uống thuốc chống đông máu|uống thuốc chống đông]]
 - **Va đầu** giảm nhờ [[Đi làm bằng xe máy, xe đạp và đi bộ|đội mũ bảo hiểm]] và [[Thăng bằng và ngừa té ngã]]
 
+- **Viên bổ:** xem [[Viên bổ sau chấn động não, omega-3, magie và melatonin]]
+
 ## Bài báo
 
 - [[Amsterdam Concussion Statement Perspective (Nakayama 2024)]]

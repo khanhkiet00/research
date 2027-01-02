@@ -566,4 +566,5 @@ tags: [chu-de]
 - [[Viên bổ khi viêm gân, collagen, vitamin C và nghệ]]: tập tải dần mới chữa gân, collagen chỉ giúp thêm chút
 - [[Viên bổ cho người bơi lội và chơi thể thao trời nóng ẩm]]: nước và bữa ăn là đủ, tránh nắng gắt quan trọng hơn viên
 - [[Viên bổ trước và sau thay khớp gối, khớp háng, đạm, vitamin D và sắt]]: Thử thiếu máu sớm trước mổ, thiếu gì bù nấy. Đạm giúp bớt teo cơ đùi, vitamin D chưa thấy giúp đi tốt hơn.
+- [[Viên bổ sau chấn động não, omega-3, magie và melatonin]]: chưa viên nào chữa được. Nghỉ ngắn, ăn đủ, ngủ đủ, quay lại từng bước.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
