@@ -88,6 +88,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - [[Tiếng ồn, tai nghe và giữ thính lực]]
 - [[Trà sữa, nước ngọt và cách bớt dần]]
 
+- **Làm nghiên cứu, viết luận án:** xem [[Nghiên cứu sinh, nhà khoa học, áp lực đăng bài, thức khuya và ngồi nhiều]]
+
 ## Bài báo
 
 - [[Music With Lyrics While Studying (Souza 2023)]]
