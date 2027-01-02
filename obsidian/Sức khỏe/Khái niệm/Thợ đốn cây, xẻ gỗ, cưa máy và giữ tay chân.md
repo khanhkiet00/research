@@ -55,6 +55,8 @@ Bảng việc nên làm là lời khuyên an toàn chung, không thay khóa họ
 - Máy, ồn, rung: [[Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn]], [[Tiếng ồn, tai nghe và giữ thính lực]], [[Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng]]
 - Điện, nóng: [[Điện giật và an toàn điện trong nhà]], [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]]
 
+- **Người trồng rừng, phát cỏ** xem [[Người trồng rừng, đi dốc, nắng, côn trùng và dao rựa]]
+
 ## Bài báo
 
 - [[Logging Deaths by the Black Sea (Ketenci 2026)]]

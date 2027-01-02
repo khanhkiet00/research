@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Người trồng rừng, đi dốc, nắng, côn trùng và dao rựa
-2. Nhân viên mặt đất sân bay, tiếng ồn, nắng và ca xoay
-3. Công nhân nhà máy kính, cắt kính, mảnh vỡ và hơi nóng
-4. Thợ khắc dấu, khắc laser, khói, mắt và ngồi cúi
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Nhân viên mặt đất sân bay, tiếng ồn, nắng và ca xoay
+2. Công nhân nhà máy kính, cắt kính, mảnh vỡ và hơi nóng
+3. Thợ khắc dấu, khắc laser, khói, mắt và ngồi cúi
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1845,3 +1844,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Người đo đạc, khảo sát địa hình, đi bộ nắng, côn trùng và lạc đường]] (7 bài báo mới)
 - 02/01/2027: [[Công nhân nhà máy sữa, sàn ướt, lạnh và rửa máy]] (5 bài báo mới)
 - 02/01/2027: [[Công nhân trạm trộn bê tông, bụi xi măng, ồn và xe ra vào]] (6 bài báo mới)
+- 02/01/2027: [[Người trồng rừng, đi dốc, nắng, côn trùng và dao rựa]] (7 bài báo mới)
