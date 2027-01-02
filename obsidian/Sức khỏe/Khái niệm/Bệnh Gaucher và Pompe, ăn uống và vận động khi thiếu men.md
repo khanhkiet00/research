@@ -63,6 +63,8 @@ Bảng vận động và gợi ý ăn uống có phần là lời khuyên chung.
 
 - **Bệnh thiếu men khác:** xem [[Bệnh Fabry và mucopolysaccharidosis, sinh hoạt và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị bệnh Gaucher hoặc Pompe, vitamin D, canxi và đạm]]
+
 ## Bài báo
 
 - [[Nutritional Status in Gaucher Type 1 (Iaccarino Idelson 2022)]]
