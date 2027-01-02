@@ -561,4 +561,5 @@ tags: [chu-de]
 - [[Giáo viên thể dục, nắng, giọng nói và chấn thương]]: còi và hiệu tay thay giọng, học trò làm mẫu, đứng bóng râm
 - [[Omega-3 cho tập luyện, trí nhớ, giấc ngủ và tâm trạng, giúp tới đâu]]: không tăng cơ, bớt ê cơ rất ít
 - [[Người tập gym nên mua viên bổ nào trước, xếp theo bằng chứng]]: đủ đạm trước, rồi creatine, còn lại để sau
+- [[Nước điện giải, viên điện giải và gói bù muối, khi nào cần]]: tập dưới 1 giờ thì nước lọc là đủ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

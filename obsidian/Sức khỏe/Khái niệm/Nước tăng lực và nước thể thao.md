@@ -52,6 +52,8 @@ Một lon tăng lực 250–500 ml thường có 80–160 mg caffeine, có loạ
 
 - Trẻ em và tuổi teen: [[Trẻ uống nước ngọt, trà sữa và nước tăng lực]]
 
+- **Viên và gói điện giải:** xem [[Nước điện giải, viên điện giải và gói bù muối, khi nào cần]]
+
 ## Bài báo
 
 - [[Energy Drinks and the Heart (Mandato 2025)]]

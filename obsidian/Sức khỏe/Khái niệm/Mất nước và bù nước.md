@@ -75,6 +75,8 @@ Không có oresol: tạm dùng cháo loãng có muối, canh, nước dừa kèm
 - **Chuột rút** xem [[Magie, kali và chuột rút]]
 - **Nước tiểu nâu sau tập** xem [[Tiêu cơ vân, thoát vị và chấn thương nặng khi tập]]
 
+- **Viên và gói điện giải:** xem [[Nước điện giải, viên điện giải và gói bù muối, khi nào cần]]
+
 ## Bài báo
 
 - [[Urine Colour and Water Intake (Perrier 2015)]]
