@@ -14,7 +14,9 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Người hút cát, khai thác cát trên sông, nắng, ồn và té nước
 3. Người dựng rạp, dựng sân khấu, khiêng khung, điện và leo cao
 4. Công nhân trạm biến áp, điện cao thế, trực đêm và nắng
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Người làm đồ chơi, lắp ráp nhựa, sơn nhỏ và ngồi lâu
+6. Người lái ca nô, xuồng du lịch, sóng dằn, nắng và áo phao
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
