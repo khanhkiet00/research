@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Phục vụ tiệc cưới, bưng mâm, đứng lâu và về khuya
-2. Người dạy lái xe, ngồi ghế phụ, nói nhiều và căng thẳng
-3. Nhân viên sở thú, chăm thú lớn, vết cắn và dị ứng
-4. Thợ lắp pin mặt trời, mái nóng, điện và đi lại trên cao
-5. Thợ lợp mái, chống thấm, nắng nóng và ngã cao
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Người dạy lái xe, ngồi ghế phụ, nói nhiều và căng thẳng
+2. Nhân viên sở thú, chăm thú lớn, vết cắn và dị ứng
+3. Thợ lắp pin mặt trời, mái nóng, điện và đi lại trên cao
+4. Thợ lợp mái, chống thấm, nắng nóng và ngã cao
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1753,3 +1752,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Giáo viên thể dục, nắng, giọng nói và chấn thương]] (11 bài báo mới)
 - 02/01/2027: [[Nhân viên tư vấn tâm lý, nghe chuyện buồn và giữ sức cho mình]] (11 bài báo mới)
 - 02/01/2027: [[Thợ sửa ống nước, chui gầm bồn, quỳ gối và nước bẩn]] (7 bài báo mới)
+- 02/01/2027: [[Phục vụ tiệc cưới, bưng mâm, đứng lâu và về khuya]] (7 bài báo mới)

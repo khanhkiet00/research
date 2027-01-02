@@ -97,6 +97,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Pha chế cà phê:** xem [[Pha chế cà phê, đứng quầy, cổ tay, tiếng ồn và uống nhiều cà phê]]
 
+- **Phục vụ tiệc cưới** xem [[Phục vụ tiệc cưới, bưng mâm, đứng lâu và về khuya]]
+
 ## Bài báo
 
 - [[Aches in Restaurant Workers (Makki 2026)]]
