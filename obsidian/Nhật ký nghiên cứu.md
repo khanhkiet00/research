@@ -10,19 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi bị nấm móng, nấm da và lang ben, tinh dầu tràm, tỏi và men vi sinh
-2. Viên bổ khi nứt môi, nứt khóe miệng, vitamin B2, sắt và kẽm
-3. Viên bổ khi đau gót chân, viêm cân gan chân, vitamin D, magie và collagen
-4. Viên bổ khi bị nám và tàn nhang, glutathione, vitamin C và viên chống nắng uống
-5. Viên bổ khi bị sẹo lồi hoặc rạn da, vitamin E, hành tây và collagen
-6. Viên bổ khi hay bị ngứa da không rõ nguyên nhân, omega-3, vitamin D và sắt
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi nứt môi, nứt khóe miệng, vitamin B2, sắt và kẽm
+2. Viên bổ khi đau gót chân, viêm cân gan chân, vitamin D, magie và collagen
+3. Viên bổ khi bị nám và tàn nhang, glutathione, vitamin C và viên chống nắng uống
+4. Viên bổ khi bị sẹo lồi hoặc rạn da, vitamin E, hành tây và collagen
+5. Viên bổ khi hay bị ngứa da không rõ nguyên nhân, omega-3, vitamin D và sắt
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2121,3 +2120,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 03/01/2027: [[Viên bổ khi hay bị viêm âm đạo do vi khuẩn, men vi sinh và vitamin D]] (15 bài báo mới)
 - 03/01/2027: [[Viên bổ khi bị nứt kẽ hậu môn, chất xơ, magie và ăn uống]] (7 bài báo mới)
 - 03/01/2027: [[Viên bổ khi đau vú theo chu kỳ, vitamin E, dầu hoa anh thảo và hạt lanh]] (9 bài báo mới)
+- 03/01/2027: [[Viên bổ khi bị nấm móng, nấm da và lang ben, tinh dầu tràm, tỏi và men vi sinh]] (10 bài báo mới)

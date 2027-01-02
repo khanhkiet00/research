@@ -58,6 +58,8 @@ Có loại nấm mới (*Trichophyton indotineae*) hay kháng terbinafine, đã 
 - **Nấm da** cần chú ý khi [[Ăn uống và vận động khi tiểu đường|bị tiểu đường]]
 - **Nấm da** dễ lây ở [[Bơi, tắm biển và an toàn dưới nước|hồ bơi]]
 
+- **Viên bổ và tinh dầu:** xem [[Viên bổ khi bị nấm móng, nấm da và lang ben, tinh dầu tràm, tỏi và men vi sinh]]
+
 ## Bài báo
 
 - [[Athlete's Foot Treatment Trials (Ward 2022)]]

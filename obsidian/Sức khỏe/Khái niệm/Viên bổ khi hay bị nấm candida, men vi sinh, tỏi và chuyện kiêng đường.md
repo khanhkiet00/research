@@ -57,6 +57,8 @@ Lời khuyên về đồ lót, răng giả, mốc 3 đợt và dấu hiệu đi 
 
 - **Nếu do vi khuẩn:** xem [[Viên bổ khi hay bị viêm âm đạo do vi khuẩn, men vi sinh và vitamin D]]
 
+- **Nấm ở da và móng:** xem [[Viên bổ khi bị nấm móng, nấm da và lang ben, tinh dầu tràm, tỏi và men vi sinh]]
+
 ## Bài báo
 
 - [[Probiotics for Vaginal Yeast, Six Trials (Zahedifard 2023)]]
