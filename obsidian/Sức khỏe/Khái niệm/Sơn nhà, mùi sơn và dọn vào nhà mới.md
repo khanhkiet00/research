@@ -71,6 +71,8 @@ Mốc tuần và cách chọn đồ là lời khuyên chung, suy từ tốc đ�
 
 - **Nghi nhiễm chì, tìm nguồn trong nhà:** xem [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]
 
+- **Người sơn mỗi ngày:** xem [[Thợ sơn nhà, sơn xe, hơi dung môi, vai và đứng thang]]
+
 ## Bài báo
 
 - [[What Water-Based Coatings Give Off (Ruzickova 2025)]]
