@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Người trồng tiêu, leo thang hái tiêu, nắng và thuốc trừ sâu
 3. Người bán sách báo cũ, bụi giấy, ngồi lâu và nấm mốc
 4. Người điều khiển máy bay không người lái phun thuốc, mắt, cổ và hóa chất
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Người nuôi tằm, ươm tơ, tay ướt, bụi tơ và hơi nóng
+6. Người làm nước mắm, thùng chượp, khí ngạt và nâng nặng
+7. Người đan lưới, vá lưới, ngồi sàn, ngón tay và mắt
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
