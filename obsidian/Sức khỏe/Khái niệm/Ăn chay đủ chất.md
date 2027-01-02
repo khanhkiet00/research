@@ -57,6 +57,8 @@ Trà, cà phê nên uống cách bữa 1 giờ vì cản hấp thu sắt.
 - **Ăn chay đủ chất** cần chú ý [[Canxi, vitamin D và xương]]
 - **Ăn chay đủ chất** đi cùng [[Rau giàu dinh dưỡng]]
 
+- **Ở chùa, ngồi thiền nhiều** xem [[Tu sĩ, người ngồi thiền lâu, ăn chay và vận động]]
+
 ## Bài báo
 
 - [[Nutrients in Plant-Based Diets (Neufingerl 2021)]]

@@ -15,6 +15,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - Cho trẻ em: [[Trẻ tập yoga, hít thở và giãn cơ cho bớt căng thẳng]]
 
+- **Ngồi thiền lâu, tê chân, ăn chay** xem [[Tu sĩ, người ngồi thiền lâu, ăn chay và vận động]]
+
 ## Bài báo
 
 - [[Mindfulness and Perceived Stress (Rajan 2026)]]: Căng thẳng tự cảm nhận giảm ở mức vừa so với nhóm chứng.

@@ -556,4 +556,5 @@ tags: [chu-de]
 - [[Người tổ chức sự kiện, đứng lâu, khuân đồ và ngủ thiếu]]: hai kíp dựng và diễn, ngồi 10 phút mỗi 1 tới 2 giờ, nút tai gần loa, không lái xe sau đêm trắng.
 - [[Cứu hộ hồ bơi, nắng, tỉnh táo và thể lực bơi]]: đổi vị trí mỗi 20 tới 30 phút, che nắng kỹ, tập bơi kéo rồi ép tim khi đang mệt.
 - [[Thư ký, công chức, việc hành chính, ngồi lâu và tiếp dân]]: đứng khi đóng dấu, đi khi trình ký, 2 phút mỗi 30 tới 45 phút; sếp cho cả phòng cùng làm thì mới bền.
+- [[Tu sĩ, người ngồi thiền lâu, ăn chay và vận động]]: ăn chay không tự động khỏe, đủ đạm, đổi thế ngồi và đi bộ xen kẽ.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.
