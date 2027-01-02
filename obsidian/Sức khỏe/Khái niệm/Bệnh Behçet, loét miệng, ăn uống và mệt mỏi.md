@@ -65,6 +65,8 @@ Phần món ăn, chăm miệng và tập là lời khuyên chung. Mình chỉ đ
 - [[Viêm màng bồ đào, giữ thị lực và sinh hoạt]]: khi bệnh vào mắt.
 - [[Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động]]: nhóm bệnh gần.
 
+- **Viên bổ:** xem [[Viên bổ khi bị bệnh Behçet, vitamin D, kẽm và omega-3]]
+
 ## Bài báo
 
 - [[Foods and Stress Blamed for Behcet Flares (Shenavandeh 2020)]]
