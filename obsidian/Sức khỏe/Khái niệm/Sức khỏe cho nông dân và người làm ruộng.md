@@ -79,6 +79,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 
 - **Mùa cúm gia cầm, gà vịt ốm chết:** xem [[Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn]]
 
+- **Nuôi heo gà, bụi chuồng, hầm phân** xem [[Chăn nuôi heo gà, bụi chuồng, phổi và rửa tay sau khi làm]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]

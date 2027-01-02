@@ -58,6 +58,8 @@ Cách nhốt riêng con mới, rửa tay sau nhặt trứng, mẹo nhận gà ch
 - [[Sốt xuất huyết và cúm mùa]]
 - [[Trẻ về quê, chơi ở vườn ao và an toàn cho con]]
 
+- **Bụi chuồng, phổi và hầm phân** xem [[Chăn nuôi heo gà, bụi chuồng, phổi và rửa tay sau khi làm]]
+
 ## Bài báo
 - [[Who Caught Bird Flu in Vietnam 2004 (Dinh 2006)]]
 - [[Live Poultry Contact in Vietnam and Hong Kong (Fielding 2007)]]
