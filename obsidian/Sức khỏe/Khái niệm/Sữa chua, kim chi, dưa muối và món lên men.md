@@ -71,6 +71,8 @@ Bụng hay đầy hơi thì thử **2–3 muỗng sữa chua** hoặc **một mi
 - [[Ăn uống khi uống thuốc chống đông máu]]
 - [[Muối]]
 
+- **Làm dưa muối để bán** xem [[Người làm dưa muối, cà muối thuê, tay ướt, mặn và cúi lâu]]
+
 ## Bài báo
 
 - [[Eight Weeks of Fermented Vegetables (Baron 2024)]]
