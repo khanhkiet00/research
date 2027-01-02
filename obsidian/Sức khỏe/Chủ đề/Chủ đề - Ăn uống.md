@@ -644,6 +644,7 @@ tags: [chu-de]
 - [[Viên bổ khi run tay, ra mồ hôi tay chân, B1, magie và viên an thần thảo dược]]: xem lại cà phê, viên tăng lực, viên giảm cân trước khi mua thêm viên.
 - [[Viên bổ khi cúm, sốt xuất huyết, sau ốm dậy, loại nào có ích, loại nào nên tránh]]: chưa loại trừ sốt xuất huyết thì không aspirin, ibuprofen, tạm ngưng viên dễ chảy máu.
 - [[Viên bổ khi bị sỏi mật hoặc đã cắt túi mật, lecithin, nghệ và dầu cá]]: chưa có viên bổ nào làm tan sỏi, đang có sỏi thì không tự uống viên nghệ.
+- [[Viên bổ khi cường giáp, bệnh Graves, selen, L-carnitine và i-ốt]]: tránh tự uống i-ốt, tảo bẹ, biotin liều cao. Selen không giúp lui bệnh.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

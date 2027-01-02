@@ -62,6 +62,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]] · [[Chủ đề - Ăn u�
 
 - **Bỗng yếu hoặc liệt chân khi đang cường giáp:** xem [[Liệt chu kỳ do kali, ăn tinh bột, muối và vận động]]
 
+- **Selen, L-carnitine, vitamin D khi cường giáp:** xem [[Viên bổ khi cường giáp, bệnh Graves, selen, L-carnitine và i-ốt]]
+
 ## Bài báo
 
 - [[Hyperthyroidism Review (Lee 2023)]]
