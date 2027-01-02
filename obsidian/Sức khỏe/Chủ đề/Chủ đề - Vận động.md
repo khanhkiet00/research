@@ -558,4 +558,5 @@ tags: [chu-de]
 - [[Thư ký, công chức, việc hành chính, ngồi lâu và tiếp dân]]: đứng khi đóng dấu, đi khi trình ký, 2 phút mỗi 30 tới 45 phút; sếp cho cả phòng cùng làm thì mới bền.
 - [[Tu sĩ, người ngồi thiền lâu, ăn chay và vận động]]: ăn chay không tự động khỏe, đủ đạm, đổi thế ngồi và đi bộ xen kẽ.
 - [[Bán vé số dạo, đi bộ cả ngày, nắng mưa và bữa ăn]]: nghỉ trưa trong bóng mát, uống trước khi khát, ăn bữa có đạm
+- [[Giáo viên thể dục, nắng, giọng nói và chấn thương]]: còi và hiệu tay thay giọng, học trò làm mẫu, đứng bóng râm
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

@@ -71,6 +71,8 @@ Rửa tay sau tiết, mở cửa sổ, tiêm cúm mỗi năm. Kiểm tra mũi s�
 
 - **Cô giữ trẻ, cô mầm non** xem [[Cô giữ trẻ, bế trẻ nhiều, hay lây bệnh và giữ sức]]
 
+- **Giáo viên thể dục** xem [[Giáo viên thể dục, nắng, giọng nói và chấn thương]]
+
 ## Bài báo
 
 - [[Body Pain in Teachers (Tahernejad 2024)]]
