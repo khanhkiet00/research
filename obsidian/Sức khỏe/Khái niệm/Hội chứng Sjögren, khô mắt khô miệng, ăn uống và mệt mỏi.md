@@ -71,6 +71,8 @@ Món ăn gợi ý, lịch tập, mẹo ban đêm và tránh gió là lời khuy�
 - Khô hạn → [[Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm]]
 - Bệnh tự miễn khác → [[Lupus, ăn uống, vận động và che nắng]]
 
+- **Viên bổ, thử máu chất nào:** xem [[Viên bổ khi bị hội chứng Sjögren, omega-3, vitamin D và viên trị khô]]
+
 ## Bài báo
 
 - [[Exercise in Sjogren Meta-Analysis (Gao 2026)]]

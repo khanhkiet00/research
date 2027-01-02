@@ -697,6 +697,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị viêm đa cơ hoặc viêm da cơ, creatine, vitamin D và thảo dược]]: tránh tảo xoắn và viên tăng miễn dịch, hỏi vitamin D, creatine
 - [[Viên bổ khi bị hội chứng ruột ngắn, B12, magie, kẽm và vitamin tan trong dầu]]: cần viên theo xét nghiệm, B12 thường phải tiêm, không tự uống men vi sinh
 - [[Viên bổ khi bị viêm dạ dày tự miễn, B12 uống hay tiêm, sắt và vitamin D]]: B12 suốt đời, sắt uống không lên thì hỏi truyền, không uống riêng axit folic
+- [[Viên bổ khi bị hội chứng Sjögren, omega-3, vitamin D và viên trị khô]]: thử máu B12, sắt, vitamin D trước khi mua viên trị khô
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
