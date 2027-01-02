@@ -70,6 +70,8 @@ Các bước cắt khóa thử, khoảng cách, cách đặt thang, giờ nghỉ
 
 - **Thợ lắp pin mặt trời** xem [[Thợ lắp pin mặt trời, mái nóng, điện và đi lại trên cao]]
 
+- **Thợ viễn thông, kéo cáp** xem [[Thợ viễn thông, kéo cáp, leo trụ, nắng và điện]]
+
 ## Bài báo
 
 - [[Severe Accidents of US Electrical Contractors (Gholizadeh 2021)]]
