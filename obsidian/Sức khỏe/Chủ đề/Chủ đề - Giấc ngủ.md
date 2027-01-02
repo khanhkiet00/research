@@ -78,6 +78,7 @@ tags: [chu-de]
 - [[Thuốc ngủ, dùng ngắn ngày và cách giảm dần]]: chỉ vài đêm đến vài tuần, không rượu bia, sáng lơ mơ không lái xe, dùng lâu thì giảm dần cùng bác sĩ.
 - [[Máy thở CPAP khi ngủ, tập quen và giữ sạch]]: tập đeo ban ngày, chỉnh mặt nạ cho vừa, dùng ít nhất 4 giờ mỗi đêm.
 - [[Ngủ rũ, giấc ngủ, ăn uống và sinh hoạt an toàn]]: buồn ngủ ập đến dù ngủ đủ; vài giấc ngắn 15 đến 20 phút và tập nhẹ giúp mỗi ngày.
+- [[Tiếp viên, phi công, bay nhiều, lệch giờ và ăn ngủ]]: chuyến ngắn giữ giờ nhà, ở lâu theo nắng nơi đến
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.

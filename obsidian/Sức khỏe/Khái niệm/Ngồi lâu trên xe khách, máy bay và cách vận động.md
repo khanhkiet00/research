@@ -81,6 +81,8 @@ Rung chân nhẹ cũng có ích hơn ngồi yên hẳn.
 
 - Ngủ trên xe đêm: [[Ngủ trên xe giường nằm, tàu đêm và chuyến đi xa]]
 
+- **Làm nghề bay, lệch giờ** xem [[Tiếp viên, phi công, bay nhiều, lệch giờ và ăn ngủ]]
+
 ## Bài báo
 
 - [[Travel and Blood Clots Review (Johnson 2022)]]

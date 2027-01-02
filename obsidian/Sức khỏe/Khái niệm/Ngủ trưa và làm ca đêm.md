@@ -51,6 +51,8 @@ Người làm ca lâu năm nên đo huyết áp, đường huyết và mỡ máu
 
 - **Trực cứu hỏa 24 giờ** xem [[Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ]]
 
+- **Làm ca kèm đổi múi giờ** xem [[Tiếp viên, phi công, bay nhiều, lệch giờ và ăn ngủ]]
+
 ## Bài báo
 
 - [[Short Nap and Thinking (Dutheil 2021)]]
