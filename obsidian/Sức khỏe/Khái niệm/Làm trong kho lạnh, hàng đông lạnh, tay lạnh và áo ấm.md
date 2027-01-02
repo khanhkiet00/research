@@ -58,6 +58,8 @@ Cách mặc nhiều lớp, mẹo nghỉ và an toàn cửa kho là lời khuyên
 
 - **Chế biến thủy sản** xem [[Công nhân chế biến thủy sản, lạnh, tay ướt, đứng lâu và dị ứng]]
 
+- **Làm kem, đá cây** xem [[Người làm kem, nước đá cây, tay lạnh, dậy sớm và sàn trơn]]
+
 ## Bài báo
 
 - [[Frozen Food Workers in Thailand (Thetkathuek 2014)]]
