@@ -613,6 +613,7 @@ tags: [chu-de]
 - [[Viên bổ khi lạc nội mạc tử cung và u xơ, vitamin D, trà xanh, omega-3]]: omega-3 chưa bớt đau, vitamin D bù khi thiếu, viên trà xanh phải canh gan.
 - [[Viên bổ khi bị COPD và hậu COVID, vitamin D, NAC, đạm, có dễ thở hơn không]]: chưa viên nào làm phổi khỏe lại, ăn đủ đạm và tập phổi trước.
 - [[Viên bổ cho người sau mổ giảm cân hoặc cắt dạ dày, loại nào phải uống suốt đời]]: nhóm thật sự cần viên bổ suốt đời, nôn nhiều ngày thì coi chừng thiếu B1.
+- [[Viên bổ khi tê tay chân, axit alpha-lipoic, B12 và những loại gây tê thêm]]: tìm nguyên nhân trước, thừa B6 và thừa kẽm lại gây tê.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

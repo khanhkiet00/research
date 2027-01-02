@@ -78,6 +78,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Thừa B6 cũng gây tê:** xem [[Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6]]
 
+- **Viên bổ khi tê tay chân:** xem [[Viên bổ khi tê tay chân, axit alpha-lipoic, B12 và những loại gây tê thêm]]
+
 ## Bài báo
 
 - [[Diagnosis of Peripheral Neuropathy (Lehmann 2020)]]

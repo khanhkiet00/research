@@ -51,6 +51,8 @@ Bảng "Nên làm", danh sách ai dễ thiếu và hàm lượng viên 3B là ki
 - Mệt: [[Mệt mỏi kéo dài]]
 - Cộng nhãn: [[Uống nhiều viên bổ cùng lúc, tương tác và giờ uống trong ngày]]
 
+- **Viên bổ khi tê tay chân:** xem [[Viên bổ khi tê tay chân, axit alpha-lipoic, B12 và những loại gây tê thêm]]
+
 ## Bài báo
 
 - [[European Limit for Vitamin B6 (EFSA 2023)]]
