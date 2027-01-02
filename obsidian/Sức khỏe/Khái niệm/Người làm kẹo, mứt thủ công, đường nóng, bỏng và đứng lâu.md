@@ -48,6 +48,8 @@ Bảng việc nên làm là lời khuyên chung. Các bài chủ yếu đọc ph
 - Bỏng: [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]], [[Phòng bỏng cho trẻ và an toàn trong bếp]]
 - Ăn ngọt: [[Trái cây sấy, mứt, hạt rang và khay bánh kẹo]], [[Cốm, kẹo lạc, kẹo mạch nha và quà quê]]
 
+- **Nhà máy mì gói, bánh kẹo** xem [[Công nhân nhà máy mì gói, bánh kẹo, nóng, bụi bột và chuyền nhanh]]
+
 ## Bài báo
 
 - [[Mood in a Tunisian Sweets Factory (Daoud 2024)]]

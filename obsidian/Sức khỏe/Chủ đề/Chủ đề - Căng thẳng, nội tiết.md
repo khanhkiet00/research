@@ -581,4 +581,5 @@ tags: [chu-de]
 - [[Thợ xi mạ kim loại, axit, da tay, hơi độc và sàn ướt]]: hút hơi ở miệng bể, khẩu trang đúng loại, găng dài, khám mũi và thử nước tiểu đều
 - [[Công nhân nhà máy giấy, hơi nóng, ồn, ca xoay và cuộn lớn]]: đeo nút tai, máy báo khí, khóa nguồn trước khi gỡ giấy kẹt, chèn cuộn chống lăn
 - [[Công nhân giết mổ, chế biến thịt, dao sắc, lạnh và lặp tay]]: dao bén, găng chống cắt có lót ấm, nghỉ ngắn nhiều lần, tập sức mạnh cho tay vai
+- [[Công nhân nhà máy mì gói, bánh kẹo, nóng, bụi bột và chuyền nhanh]]: rót bột thấp và có hút bụi, lau ẩm, uống nước đều, đổi khâu, khò khè thì khám sớm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
