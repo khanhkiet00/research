@@ -83,6 +83,8 @@ Các bước mỗi tối, cách chọn giày, thay băng và lịch tập là h�
 
 - **Vết loét sâu, chảy mủ hoặc thấy xương:** xem [[Viêm tủy xương, ăn đủ đạm, nghỉ và tập lại]]
 
+- **Viên bổ:** xem [[Viên bổ cho vết loét chân tiểu đường và loét do nằm lâu, arginin, kẽm và vitamin C]]
+
 ## Bài báo
 
 - [[Full Cast or Removable Boot for Foot Ulcers (Li Bin 2023)]]

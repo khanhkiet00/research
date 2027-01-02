@@ -85,6 +85,8 @@ Mốc giờ, cách kê, cách cho ăn và vận động là lời khuyên chung 
 - Khó nuốt → [[Ăn uống khi khó nuốt, dễ sặc]]
 - Sau đột quỵ → [[Sống khỏe sau đột quỵ và nhồi máu cơ tim]]
 
+- **Viên bổ:** xem [[Viên bổ cho vết loét chân tiểu đường và loét do nằm lâu, arginin, kẽm và vitamin C]]
+
 ## Bài báo
 
 - [[How Often to Turn a Patient (Asiri 2023)]]
