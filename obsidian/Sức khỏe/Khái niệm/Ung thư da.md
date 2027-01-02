@@ -12,6 +12,8 @@ Thuộc [[Chủ đề - Nắng và sắc tố]]
 
 - [[Tia nắng]] góp phần gây **Ung thư da**
 
+- **Viên bổ:** xem [[Viên bổ cho người từng bị ung thư da, nicotinamide, vitamin D và beta-caroten]]
+
 ## Bài báo
 
 - [[Photoprotection and Skin Cancer (Gilaberte 2026)]]: Bôi chống nắng hằng ngày giảm 39% ung thư tế bào vảy sau 4,5 năm. Với ung thư tế bào đáy thì không thấy khác biệt.
