@@ -8,7 +8,7 @@ da_doc: false
 
 # Thyrotoxic periodic paralysis: case report and review of the literature
 
-**Phát hiện chính:** Một người 23 tuổi liệt tứ chi tái đi tái lại do cường giáp, thiếu cả kali và magie. Bù hai chất thì 12 giờ sau hết liệt; chữa cường giáp thì không bị lại.
+**Phát hiện chính:** Một người trẻ liệt tứ chi tái đi tái lại do cường giáp, thiếu cả kali và magie. Bù hai chất thì 12 giờ sau hết liệt; chữa cường giáp thì không bị lại.
 
 **Loại bằng chứng và giới hạn:** Một ca kèm tổng quan.
 

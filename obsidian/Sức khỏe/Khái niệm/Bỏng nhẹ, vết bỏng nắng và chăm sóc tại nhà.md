@@ -71,6 +71,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Bỏng do keo siêu dính đổ lên áo** xem [[Keo siêu dính, keo dán và dính keo vào da, mắt]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị bỏng, vitamin C, kẽm và glutamin]]
+
 ## Bài báo
 
 - [[Burn First Aid Guidelines (McLure 2021)]]
