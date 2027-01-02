@@ -73,6 +73,8 @@ Cách mặc, treo mùng, lịch ăn và tập là lời khuyên y khoa chung. Ph
 
 - **Kiểm lâm, đi tuần dài ngày:** xem [[Kiểm lâm, đi rừng dài ngày, muỗi vắt và giữ sức]]
 
+- **Viên bổ:** xem [[Viên bổ sau sốt rét, sắt, axit folic và vitamin A]]
+
 ## Bài báo
 
 - [[Malaria Risk in Ninh Thuan (Thang 2008)]]
