@@ -45,6 +45,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - Dầu cá khi tập: xem [[Omega-3 cho tập luyện, trí nhớ, giấc ngủ và tâm trạng, giúp tới đâu]]
 
+- **Mua loại nào trước:** xem [[Người tập gym nên mua viên bổ nào trước, xếp theo bằng chứng]]
+
 ## Bài báo
 
 - [[Creatine Questions and Misconceptions (Antonio 2021)]]

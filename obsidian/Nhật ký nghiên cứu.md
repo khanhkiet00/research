@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Người tập gym nên mua viên bổ nào trước, xếp theo bằng chứng
-2. Uống thực phẩm chức năng theo lứa tuổi 20, 30, 40, 50, có cần không
-3. Omega-3 từ tảo và dầu nhuyễn thể krill so với dầu cá
-4. Vitamin nhóm B liều cao trong nước tăng lực và viên sủi
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Uống thực phẩm chức năng theo lứa tuổi 20, 30, 40, 50, có cần không
+2. Omega-3 từ tảo và dầu nhuyễn thể krill so với dầu cá
+3. Vitamin nhóm B liều cao trong nước tăng lực và viên sủi
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1892,3 +1891,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Người cao tuổi uống nhiều viên bổ, lợi ít hay hại nhiều]] (7 bài báo mới)
 - 02/01/2027: [[Viên bổ trước khi mổ, loại nào phải ngừng và ngừng bao lâu]] (8 bài báo mới)
 - 02/01/2027: [[Người ăn chay cần uống viên bổ nào, B12, sắt, omega-3 từ tảo]] (6 bài báo mới)
+- 02/01/2027: [[Người tập gym nên mua viên bổ nào trước, xếp theo bằng chứng]] (10 bài báo mới)

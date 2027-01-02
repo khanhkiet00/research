@@ -43,6 +43,8 @@ Không cần: BCAA khi đã ăn đủ đạm, “đốt mỡ”, “tăng testos
 - **Ăn uống khi tập gym** giúp [[Tập gym cho người mới]] hiệu quả hơn
 - **Ăn uống khi tập gym** vẫn cần [[Rau giàu dinh dưỡng]] và [[Chất xơ]]
 
+- **Mua viên bổ nào trước:** xem [[Người tập gym nên mua viên bổ nào trước, xếp theo bằng chứng]]
+
 ## Bài báo
 
 - [[Protein Supplementation and Muscle Gains (Morton 2018)]]
