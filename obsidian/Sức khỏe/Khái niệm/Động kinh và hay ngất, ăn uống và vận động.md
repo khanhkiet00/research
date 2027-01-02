@@ -82,6 +82,8 @@ Khó phân biệt bằng mắt. **Quay video** giúp bác sĩ rất nhiều.
 
 - **Co giật do u não, sinh hoạt tại nhà** xem [[U não, đi lại, trí nhớ và sinh hoạt tại nhà]]
 
+- **Viên bổ đụng thuốc trầm cảm, động kinh:** xem [[Viên bổ khi đang uống thuốc trầm cảm, động kinh, loại nào đụng thuốc]]
+
 ## Bài báo
 
 - [[Sport Guidance for People with Epilepsy (Williams 2026)]]

@@ -56,6 +56,8 @@ Bảng giờ uống, mức 500 mg canxi và mốc 3 tháng là kiến thức chu
 
 - **Cách thuốc bao nhiêu giờ:** xem [[Uống viên bổ khi đang dùng kháng sinh, thuốc tuyến giáp và thuốc dạ dày, cách bao lâu]]
 
+- **Viên bổ đụng thuốc trầm cảm, động kinh:** xem [[Viên bổ khi đang uống thuốc trầm cảm, động kinh, loại nào đụng thuốc]]
+
 ## Bài báo
 
 - [[Safety of Common Vitamins and Minerals (Moses 2021)]]

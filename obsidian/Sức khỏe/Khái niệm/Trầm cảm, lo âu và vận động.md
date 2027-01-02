@@ -47,6 +47,8 @@ Thuộc [[Chủ đề - Vận động]] và [[Chủ đề - Căng thẳng, nội
 
 - Riêng cho tuổi teen: [[Tuổi teen buồn lâu, trầm cảm và cách cha mẹ đỡ con]]
 
+- **Viên bổ đụng thuốc trầm cảm, động kinh:** xem [[Viên bổ khi đang uống thuốc trầm cảm, động kinh, loại nào đụng thuốc]]
+
 ## Bài báo
 
 - [[Exercise for Depression (Noetel 2024)]]
