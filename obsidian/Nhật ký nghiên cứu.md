@@ -15,7 +15,7 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 3. Tê bàn chân khi chạy hoặc đạp xe, chỉnh giày và cách đạp
 4. Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe
 5. Thợ mộc, bụi gỗ, mũi, da và cách giữ tay khi làm
-6. Làm bếp quán ăn, nóng, đứng lâu, trơn trượt và ăn uống thất thường
+6. Thợ sửa xe, dầu nhớt, xăng, da tay và tư thế làm việc
 7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
