@@ -65,6 +65,8 @@ Phần đồ bảo hộ, xử trí mắt, mốc giờ và tư thế nghỉ là *
 - [[Sức khỏe cho thợ xây và người làm việc trên cao]]
 - [[Tiếng ồn, tai nghe và giữ thính lực]]
 
+- **Thợ rèn** xem [[Thợ rèn, lò nóng, búa nặng và tiếng ồn]]
+
 ## Bài báo
 
 - [[Welding Fumes and Lung Disease Review (Riccelli 2020)]]
