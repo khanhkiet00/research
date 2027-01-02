@@ -492,4 +492,5 @@ tags: [chu-de]
 - [[Nuôi bò, vắt sữa bò, cổ tay, bị bò đá và dậy sớm]]: nói khẽ, lại gần từ phía vai bò, luôn chừa lối thoát
 - [[Nhân viên quán bar, DJ, tiếng ồn, khói thuốc và thức khuya]]: nút tai từ đầu ca, quán cấm hút hẳn, không uống trong ca
 - [[Cảnh sát giao thông, đứng đường, khói xe, ca kíp và căng thẳng]]: đổi chốt theo giờ, khẩu trang khít mặt, ngủ bù có kế hoạch
+- [[Làm bún, bánh tráng, hơi nóng, dậy sớm và tay ướt]]: né hơi khi mở nắp, lau khô tay sau mỗi mẻ, cởi ngay áo thấm nước sôi
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
