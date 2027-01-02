@@ -65,6 +65,8 @@ Cách kê ghế, pha màu và lịch tập là **kiến thức chung**. Phần l
 
 - **Đan mây tre, dệt chiếu** xem [[Đan lát mây tre, dệt chiếu, ngồi sàn, đau tay và mắt]]
 
+- **Nuôi tằm, ươm tơ** xem [[Người nuôi tằm, ươm tơ, tay ướt, bụi tơ và hơi nóng]]
+
 ## Bài báo
 
 - [[Potters Learn to Fear Clay Dust (Vicku 2026)]]
