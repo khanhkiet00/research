@@ -663,6 +663,7 @@ tags: [chu-de]
 - [[Viên bổ khi ăn keto hoặc rất ít tinh bột, điện giải, chất xơ và vitamin]]: dễ thiếu chất xơ, B1, kali, viên bổ chỉ lấp một phần
 - [[Viên bổ khi đau cơ xơ hóa, vitamin D, magie và CoQ10]]: chưa viên nào chữa được, bù khi thiếu và tập nhẹ
 - [[Viên bổ sau sảy thai, sắt, axit folic và vitamin D]]: thử thiếu sắt, giữ axit folic, không viên nào chắc ngừa được lần sau
+- [[Viên bổ cho trẻ thừa cân, vitamin D, chất xơ và omega-3]]: không viên nào giúp con giảm cân, thiếu vitamin D thì bù
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

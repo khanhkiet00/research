@@ -65,6 +65,8 @@ Các chương trình tốt chỉ làm chỉ số cân nặng giảm **một chú
 
 - **Lúc sơ sinh rất mềm và bú yếu, lớn lên đói không biết no:** xem [[Hội chứng Prader-Willi, ăn uống, vận động và giữ cân]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ thừa cân, vitamin D, chất xơ và omega-3]]
+
 ## Bài báo
 
 - [[Childhood Overweight in Vietnam Landscape (Van Minh Hoang 2023)]]
