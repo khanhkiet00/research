@@ -65,6 +65,8 @@ Rắn cạp nia cắn có thể **không đau, không sưng**, nhưng sau đó s
 
 - **Bị ong đốt:** xem [[Ong đốt, sơ cứu và khi nào là cấp cứu]]
 
+- **Vết thương lâu lành, ăn và uống gì** xem [[Viên bổ khi gãy xương và vết thương lâu lành, đạm, kẽm, vitamin C]]
+
 ## Bài báo
 
 - [[Snakebite First Aid Review (Avau 2016)]]

@@ -76,6 +76,8 @@ Phần lịch tập, ăn uống và sơ cứu là lời khuyên chung. Mình ch�
 - **Ăn khi nằm viện** xem [[Ăn uống và vận động khi nằm viện hoặc sau mổ]]
 - **Trẻ em** xem [[Trẻ gãy xương, bó bột, ăn uống và vận động khi lành]]
 
+- **Có viên nào giúp xương mau liền không** xem [[Viên bổ khi gãy xương và vết thương lâu lành, đạm, kẽm, vitamin C]]
+
 ## Bài báo
 
 - [[Femoral Shaft Nailing in Lower-Income Countries (Ryan-Coker 2025)]]
