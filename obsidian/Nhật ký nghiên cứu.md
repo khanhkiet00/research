@@ -14,8 +14,8 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Thợ sửa ống nước, chui gầm bồn, quỳ gối và nước bẩn
 3. Phục vụ tiệc cưới, bưng mâm, đứng lâu và về khuya
 4. Người dạy lái xe, ngồi ghế phụ, nói nhiều và căng thẳng
-5. Nhân viên bốc dỡ hành lý sân bay, khiêng vali và tiếng ồn máy bay
-6. Người chơi game, livestream cả đêm, mắt, tay và giấc ngủ
+5. Nhân viên sở thú, chăm thú lớn, vết cắn và dị ứng
+6. Thợ lắp pin mặt trời, mái nóng, điện và đi lại trên cao
 7. Thợ lợp mái, chống thấm, nắng nóng và ngã cao
 8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
