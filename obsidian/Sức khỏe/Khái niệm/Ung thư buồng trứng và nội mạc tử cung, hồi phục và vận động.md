@@ -67,6 +67,8 @@ Lịch tập, mẹo ăn, cách theo dõi chân và chuyện gần gũi là lời
 - Khối u lành: [[U nang buồng trứng, khi nào cấp cứu và tập luyện]]
 - Nỗi lo: [[Sợ ung thư tái phát, tái khám và sống sau điều trị]]
 
+- **Viên bổ:** xem [[Viên bổ sau ung thư buồng trứng hoặc tử cung, vitamin D, sắt và thảo dược nội tiết]]
+
 ## Bài báo
 
 - [[Healthy Habits After Womb Cancer (von Gruenigen 2009)]]
