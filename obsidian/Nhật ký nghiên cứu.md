@@ -14,13 +14,16 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 2. Viên bổ khi bị gút, vitamin C, anh đào và những lời đồn
 3. Sụn vi cá mập, dầu gan cá mập và squalene, có đáng uống không
 4. Viên bổ cho người đau nửa đầu, magie, B2 và CoQ10
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Viên bổ cho nam giới khó có con, kẽm, CoQ10 và axit folic, có giúp không
+6. Viên bổ khi đang uống thuốc trầm cảm, động kinh, loại nào đụng thuốc
+7. Viên bổ khi gan nhiễm mỡ, vitamin E, omega-3 và các loại giải độc gan
+8. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+9. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+10. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+11. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+12. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+13. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+14. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
