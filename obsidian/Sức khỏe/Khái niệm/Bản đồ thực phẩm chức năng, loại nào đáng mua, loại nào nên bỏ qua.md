@@ -82,6 +82,8 @@ Cách xếp nhóm là tóm lại từ các ghi chú trong kho, không phải b�
 - Uống thuốc kèm: [[Uống thuốc an toàn]]
 - Ăn trước, viên sau: [[Thực đơn một tuần kiểu Việt]]
 
+- **Theo lứa tuổi:** xem [[Uống thực phẩm chức năng theo lứa tuổi 20, 30, 40, 50, có cần không]]
+
 ## Bài báo
 
 - [[Dietary Supplements, For Whom (Wierzejska 2021)]]

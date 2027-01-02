@@ -66,6 +66,8 @@ Nhà có người mắc ung thư, bệnh tim sớm thì hỏi bác sĩ để ki�
 
 - **Người đã cắt lách** cần thêm mũi tiêm: xem [[Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài]]
 
+- **Uống viên bổ theo tuổi có cần không:** xem [[Uống thực phẩm chức năng theo lứa tuổi 20, 30, 40, 50, có cần không]]
+
 ## Bài báo
 
 - [[Do General Health Checks Work (Wang 2026)]]

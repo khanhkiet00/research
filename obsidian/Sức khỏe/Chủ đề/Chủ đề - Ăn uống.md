@@ -575,6 +575,7 @@ tags: [chu-de]
 - [[Người cao tuổi uống nhiều viên bổ, lợi ít hay hại nhiều]]: mỗi viên phải có lý do, người dặn và ngày ngừng
 - [[Viên bổ trước khi mổ, loại nào phải ngừng và ngừng bao lâu]]: đưa danh sách cho bác sĩ ngay khi có lịch mổ
 - [[Người ăn chay cần uống viên bổ nào, B12, sắt, omega-3 từ tảo]]: B12 là bắt buộc khi thuần chay, sắt phải thử máu trước
+- [[Uống thực phẩm chức năng theo lứa tuổi 20, 30, 40, 50, có cần không]]: uống theo chỗ thiếu, không uống theo tuổi
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
