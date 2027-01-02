@@ -83,6 +83,8 @@ Bớt thảm, thú bông, đồ chất dưới gầm giường. Thú bông giặ
 
 - **Chọn và rửa máy tạo ẩm, máy hút ẩm** xem [[Máy tạo ẩm, máy hút ẩm và độ ẩm trong nhà]]
 
+- **Kho sách, giấy cũ bị mốc:** xem [[Thủ thư, người làm thư viện, bê sách, bụi giấy và ngồi quầy]]
+
 ## Bài báo
 
 - [[Damp Homes and New Asthma (Quansah 2012)]]
