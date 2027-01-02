@@ -52,6 +52,8 @@ Bảng việc nên làm là kiến thức an toàn chung. Các bài chủ yếu 
 - Keo và cao: [[Keo siêu dính, keo dán và dính keo vào da, mắt]], [[Sức khỏe cho thợ xây và người làm việc trên cao]]
 - Nghề gần: [[Thợ sửa điện lạnh, leo mái, gas lạnh và nóng trên trần]], [[Thợ hàn, khói hàn, đau mắt hàn và giữ phổi khỏe]], [[Thợ mộc, bụi gỗ, mũi, da và cách giữ tay khi làm]]
 
+- **Người lau kính nhà cao tầng** xem [[Người lau kính nhà cao tầng, đu dây, nắng gió và vai]]
+
 ## Bài báo
 
 - [[Gear Use and Accidents on Egyptian Sites (Sehsah 2020)]]
