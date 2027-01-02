@@ -83,6 +83,7 @@ tags: [chu-de]
 - [[Lái tàu hỏa, lái phà, ca đêm, ngồi lâu và giữ tỉnh táo]]: lịch thất thường hại nhất, ngáy to kèm mệt thì đi đo giấc ngủ
 - [[Viên magie, loại nào cho ngủ, chuột rút và táo bón]]: giúp ngủ chút ít, có ích nhất cho táo bón, thận yếu thì tránh
 - [[Melatonin dạng viên, liều nhỏ, lệch múi giờ và mua sao cho đúng]]: hợp với lệch múi giờ, liều nhỏ đúng giờ, để xa trẻ em
+- [[Viên bổ khi mất ngủ, ngoài melatonin còn gì, magie, valerian, lạc tiên]]: lợi nhỏ nếu có, trộn nhiều loại không hơn viên giả
 - [[Caffeine]]: Ảnh hưởng tùy liều và giờ uống. Liều lớn có thể phá giấc ngủ dù uống trước đó tới 12 giờ, và người uống không phải lúc nào cũng nhận ra.
 - [[Ánh sáng màn hình]]: Ánh sáng nhiều thành phần xanh vào buổi tối làm chậm melatonin và khó ngủ hơn. Thời gian dùng màn hình cũng đi cùng với ngủ muộn.
 - [[Chữa mất ngủ]]: Liệu pháp nhận thức hành vi (CBT-I) là lựa chọn đầu tay cho mất ngủ kéo dài. Phần có tác dụng là đổi suy nghĩ về giấc ngủ, giới hạn thời gian nằm giường và chỉ lên giường khi buồn ngủ.

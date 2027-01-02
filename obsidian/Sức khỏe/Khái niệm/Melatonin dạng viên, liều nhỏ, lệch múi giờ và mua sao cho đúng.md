@@ -52,6 +52,8 @@ Bảng "Gợi ý", mức 0,5–2 mg, mốc hai tuần và danh sách người c�
 - Cách làm tối phòng: [[Đèn ngủ, rèm cửa và phòng tối để ngủ ngon]]
 - Dời giờ ngủ: [[Đi ngủ sớm hơn 30 phút, cách dời giờ ngủ từ từ]]
 
+- **Ngoài melatonin còn gì** xem [[Viên bổ khi mất ngủ, ngoài melatonin còn gì, magie, valerian, lạc tiên]]
+
 ## Bài báo
 
 - [[Melatonin Shifts the Body Clock (Moon 2022)]]
