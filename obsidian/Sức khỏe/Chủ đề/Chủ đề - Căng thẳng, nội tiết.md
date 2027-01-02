@@ -566,4 +566,5 @@ tags: [chu-de]
 - [[Công nhân làm lốp xe, cao su, hơi nóng và nâng nặng]]: lăn lốp thay vì nhấc, đợi khói tan rồi mới lấy lốp, uống nước, đo phổi mỗi năm
 - [[Người làm kem, nước đá cây, tay lạnh, dậy sớm và sàn trơn]]: mùi khai là chạy ngược gió, kéo đá bằng móc, ủng chống trượt, sưởi tay đều
 - [[Thợ phụ hồ, trộn vữa, xách nặng, da tay và nắng]]: xô vơi, xe rùa, rửa vữa ngay, việc nặng làm sớm, uống nước đều
+- [[Công nhân nhà máy gạch men, sứ vệ sinh, bụi, lò nung và bê nặng]]: mài ướt, hút bụi, khẩu trang N95, không mang áo bụi về nhà, chụp phổi định kỳ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

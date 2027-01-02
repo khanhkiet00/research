@@ -67,6 +67,8 @@ Cách kê ghế, pha màu và lịch tập là **kiến thức chung**. Phần l
 
 - **Nuôi tằm, ươm tơ** xem [[Người nuôi tằm, ươm tơ, tay ướt, bụi tơ và hơi nóng]]
 
+- **Nhà máy gạch men, sứ vệ sinh** xem [[Công nhân nhà máy gạch men, sứ vệ sinh, bụi, lò nung và bê nặng]]
+
 ## Bài báo
 
 - [[Potters Learn to Fear Clay Dust (Vicku 2026)]]
