@@ -654,6 +654,7 @@ tags: [chu-de]
 - [[Viên bổ khi đang uống thuốc HIV, loại phải tránh và loại cần cách giờ]]: khoáng chất có thể bám thuốc, St John's wort thì tránh
 - [[Viên bổ quanh ngày hiến máu, sắt, vitamin C và B12]]: sắt là thứ đáng bù nhất, đo ferritin mới biết
 - [[Viên bổ khi hay phù chân, magie, B6 và các viên lợi tiểu thảo dược]]: tìm nguyên nhân trước, tránh trà cam thảo
+- [[Viên bổ quanh ngày tiêm ngừa, men vi sinh, vitamin D và kẽm]]: không cần mua thêm, đừng uống hạ sốt phòng trước
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

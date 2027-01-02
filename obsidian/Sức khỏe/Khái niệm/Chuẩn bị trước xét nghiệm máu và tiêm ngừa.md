@@ -65,6 +65,8 @@ Uống 1–2 ly nước trước đó, giữ ấm tay, mặc áo tay ngắn. Hay
 - **Chuẩn bị trước xét nghiệm máu và tiêm ngừa** giúp đọc đúng kết quả [[Mỡ máu cao]] và [[Gan nhiễm mỡ]]
 - **Tập nặng** liên quan [[Tập nâng cao và tập quá sức]]
 
+- **Viên bổ quanh ngày tiêm:** xem [[Viên bổ quanh ngày tiêm ngừa, men vi sinh, vitamin D và kẽm]]
+
 ## Bài báo
 
 - [[Fasting Not Required for Lipids (Nordestgaard 2016)]]
