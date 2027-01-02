@@ -67,6 +67,8 @@ Lời khuyên về chỗ đứng, khẩu trang, bữa ăn và cách nghỉ là *
 - [[Suy giãn tĩnh mạch chân]]
 - [[Giảm đau lưng bằng bài tập ngắn cho người đứng nhiều]]
 
+- **Người bán vé số dạo** xem [[Bán vé số dạo, đi bộ cả ngày, nắng mưa và bữa ăn]]
+
 ## Bài báo
 
 - [[Street Vendors and Breathing in Chennai (Muruganantham 2026)]]
