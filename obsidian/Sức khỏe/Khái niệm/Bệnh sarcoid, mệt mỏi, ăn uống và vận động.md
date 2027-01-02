@@ -66,6 +66,8 @@ Lịch tập theo tuần và câu nói sẵn là lời khuyên chung. Mình ch�
 - Uống corticoid → [[Ăn uống và vận động khi uống corticoid lâu ngày]]
 - Viêm trong mắt → [[Viêm màng bồ đào, giữ thị lực và sinh hoạt]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị bệnh sarcoid, vì sao coi chừng vitamin D và canxi]]
+
 ## Bài báo
 
 - [[Heavy Resistance Training in New Sarcoidosis (Kullberg 2020)]]
