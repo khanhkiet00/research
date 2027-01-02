@@ -58,6 +58,8 @@ Ba nghiên cứu lớn cùng cho thấy uống **rất nóng, rất thường xu
 - **Trà làm giảm hấp thu sắt**, xem [[Thiếu máu và thiếu sắt]]
 - **Uống muộn** làm khó ngủ, xem [[Chữa mất ngủ]]
 
+- **Trà xanh dạng viên:** xem [[Chiết xuất trà xanh dạng viên, giảm cân và lá gan]]
+
 ## Bài báo
 
 - [[Green Tea and Blood Lipids (Xu 2020)]]
