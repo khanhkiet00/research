@@ -54,6 +54,8 @@ Bảng việc nên làm là lời khuyên an toàn chung, không phải kết qu
 - Đứng và cổ tay: [[Giảm đau lưng bằng bài tập ngắn cho người đứng nhiều]], [[Tê tay và hội chứng ống cổ tay]], [[Suy giãn tĩnh mạch chân]]
 - Nghề gần: [[Ngư dân, đi biển đánh cá, áo phao, say sóng và giữ sức]], [[Người bán hàng rong, đứng ngoài đường, khói bụi và ăn uống]]
 
+- **Làm trong lò mổ, nhà máy thịt** xem [[Công nhân giết mổ, chế biến thịt, dao sắc, lạnh và lặp tay]]
+
 ## Bài báo
 
 - [[Sore Wrists in Iranian Meat Cutters (Jahangiri 2026)]]

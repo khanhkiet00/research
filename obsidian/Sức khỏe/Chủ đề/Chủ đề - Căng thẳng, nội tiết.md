@@ -580,4 +580,5 @@ tags: [chu-de]
 - [[Người lái xe nâng, rung, ngoái cổ và an toàn trong kho]]: dừng nhìn còi rồi mới lùi, đổi bên ngoái cổ, xuống xe ba điểm chạm, lối đi bộ riêng
 - [[Thợ xi mạ kim loại, axit, da tay, hơi độc và sàn ướt]]: hút hơi ở miệng bể, khẩu trang đúng loại, găng dài, khám mũi và thử nước tiểu đều
 - [[Công nhân nhà máy giấy, hơi nóng, ồn, ca xoay và cuộn lớn]]: đeo nút tai, máy báo khí, khóa nguồn trước khi gỡ giấy kẹt, chèn cuộn chống lăn
+- [[Công nhân giết mổ, chế biến thịt, dao sắc, lạnh và lặp tay]]: dao bén, găng chống cắt có lót ấm, nghỉ ngắn nhiều lần, tập sức mạnh cho tay vai
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
