@@ -91,6 +91,8 @@ Hỏi bác sĩ về vắc xin cúm và phế cầu, và loại vắc xin sống 
 
 - **Viên bổ khi lupus, đa xơ cứng:** xem [[Viên bổ khi lupus hoặc đa xơ cứng, vitamin D, omega-3 và viên tăng đề kháng]]
 
+- **Viên bổ khi nhược cơ:** xem [[Viên bổ khi bị nhược cơ, magie, men gạo đỏ và viên nào nên tránh]]
+
 ## Bài báo
 
 - [[Exercise Safety in Multiple Sclerosis (Learmonth 2023)]]
