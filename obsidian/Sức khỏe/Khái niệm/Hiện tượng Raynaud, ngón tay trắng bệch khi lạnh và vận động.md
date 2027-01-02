@@ -76,6 +76,8 @@ Cách xử lý lúc có cơn, mẹo trong nhà, lịch tập và phần ăn uố
 
 - **Xơ cứng bì** xem [[Xơ cứng bì, giữ ấm, ăn uống và tập tay]]
 
+- **Ngón trắng, tê ở người dùng máy rung** xem [[Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng]]
+
 ## Bài báo
 - [[How Common Is Raynaud (Garner 2015)]]
 - [[Non-drug Care for Raynaud in Scleroderma (Kumar 2026)]]
