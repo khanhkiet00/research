@@ -75,6 +75,8 @@ Lịch tầm soát là mức hay dùng ở nhiều nước, nơi bạn ở có t
 - Sợ khám: [[Ngại đi khám, sợ bác sĩ, sợ kim tiêm và cách bớt sợ]]
 - Thuốc lá: [[Bỏ thuốc lá]]
 
+- **Viên bổ:** xem [[Viên bổ khi nhiễm HPV, folat, kẽm và chiết xuất nấm]]
+
 ## Bài báo
 
 - [[HPV Vaccination Across Whole Populations (Henschke 2025)]]
