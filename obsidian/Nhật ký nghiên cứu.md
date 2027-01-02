@@ -11,13 +11,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
 1. Viên bổ mắt cho trẻ cận thị, lutein, dầu cá và việt quất
-2. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-3. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-4. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-5. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-6. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-7. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Viên bổ khi mất mùi, mất vị, kẽm, vitamin A và omega-3
+3. Viên bổ cho phụ nữ khó có con, CoQ10, inositol và vitamin D
+4. Viên bổ cho trẻ biếng ăn, lysine, kẽm và siro ăn ngon
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
