@@ -66,6 +66,8 @@ Các bước cắt khóa thử, khoảng cách, cách đặt thang, giờ nghỉ
 - [[Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng]]
 - [[Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc]]
 
+- **Thợ bảo trì thang máy** xem [[Bảo trì thang máy, làm trong giếng thang, điện và leo cao]]
+
 ## Bài báo
 
 - [[Severe Accidents of US Electrical Contractors (Gholizadeh 2021)]]

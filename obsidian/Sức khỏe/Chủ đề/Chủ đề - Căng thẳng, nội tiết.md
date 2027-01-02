@@ -495,4 +495,5 @@ tags: [chu-de]
 - [[Làm bún, bánh tráng, hơi nóng, dậy sớm và tay ướt]]: né hơi khi mở nắp, lau khô tay sau mỗi mẻ, cởi ngay áo thấm nước sôi
 - [[Làm nhang, phơi nhang, bụi bột và ngồi lâu]]: trộn bột ngoài trời có khẩu trang, 30 phút đứng dậy một lần
 - [[Thợ rèn, lò nóng, búa nặng và tiếng ồn]]: nút tai trước nhát búa đầu, kính ôm sát, uống nước theo giờ
+- [[Bảo trì thang máy, làm trong giếng thang, điện và leo cao]]: khóa nguồn, treo biển, thử lại; móc dây trên đầu, làm hai người
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
