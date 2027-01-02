@@ -82,6 +82,8 @@ Tập giúp khỏe, bớt mệt và **không làm bệnh nặng hơn** trong cá
 
 - **Kèm men gan cao, ngứa hoặc vàng da:** xem [[Viêm đường mật xơ cứng, ăn uống, mệt và vận động]]
 
+- **Viên bổ nào đáng uống** xem [[Viên bổ khi viêm loét đại tràng hoặc Crohn, sắt, vitamin D, nghệ và men vi sinh]]
+
 ## Bài báo
 
 - [[Diet Guideline for Bowel Inflammation (Lomer 2022)]]

@@ -614,6 +614,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị COPD và hậu COVID, vitamin D, NAC, đạm, có dễ thở hơn không]]: chưa viên nào làm phổi khỏe lại, ăn đủ đạm và tập phổi trước.
 - [[Viên bổ cho người sau mổ giảm cân hoặc cắt dạ dày, loại nào phải uống suốt đời]]: nhóm thật sự cần viên bổ suốt đời, nôn nhiều ngày thì coi chừng thiếu B1.
 - [[Viên bổ khi tê tay chân, axit alpha-lipoic, B12 và những loại gây tê thêm]]: tìm nguyên nhân trước, thừa B6 và thừa kẽm lại gây tê.
+- [[Viên bổ khi viêm loét đại tràng hoặc Crohn, sắt, vitamin D, nghệ và men vi sinh]]: bù sắt và vitamin D khi thiếu, không bỏ thuốc để uống thảo dược
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

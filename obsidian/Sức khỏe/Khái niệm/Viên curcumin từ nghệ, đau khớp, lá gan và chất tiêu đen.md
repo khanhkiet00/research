@@ -47,6 +47,8 @@ Cột "Nên làm", mốc 4–8 tuần và danh sách người nên tránh là l�
 - Viên khớp khác: [[Glucosamine, chondroitin và MSM cho khớp, có đáng uống không]], [[Nhũ hương (boswellia) và bromelain, có bớt đau khớp không]]
 - Nhìn toàn cảnh: [[Bản đồ thực phẩm chức năng, loại nào đáng mua, loại nào nên bỏ qua]]
 
+- **Nghệ cho viêm loét đại tràng** xem [[Viên bổ khi viêm loét đại tràng hoặc Crohn, sắt, vitamin D, nghệ và men vi sinh]]
+
 ## Bài báo
 
 - [[Turmeric for Knee Pain, Ten Trials (Hidayat 2025)]]
