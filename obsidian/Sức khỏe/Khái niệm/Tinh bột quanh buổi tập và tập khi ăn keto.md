@@ -58,6 +58,8 @@ Keto là dưới khoảng 20 đến 50 g tinh bột mỗi ngày. Một chén cơ
 - **Keto** cần bác sĩ theo dõi nếu có [[Ăn uống và vận động khi tiểu đường|tiểu đường]]
 - **Chọn loại tinh bột** xem [[Cơm, bún, phở và khoai]]
 
+- **Viên bổ khi ăn keto:** xem [[Viên bổ khi ăn keto hoặc rất ít tinh bột, điện giải, chất xơ và vitamin]]
+
 ## Bài báo
 
 - [[Carbs and Lifting Performance (Henselmans 2022)]]

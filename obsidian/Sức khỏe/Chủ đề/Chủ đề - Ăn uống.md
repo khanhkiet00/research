@@ -660,6 +660,7 @@ tags: [chu-de]
 - [[Viên bổ khi mất mùi, mất vị, kẽm, vitamin A và omega-3]]: tập ngửi trước, kẽm không giúp rõ nếu không thiếu
 - [[Viên bổ cho phụ nữ khó có con, CoQ10, inositol và vitamin D]]: axit folic cho mọi người, CoQ10 chỉ hợp vài trường hợp
 - [[Viên bổ khi hay viêm họng, viêm amidan, men vi sinh miệng và kẽm]]: men ngậm K12 hứa hẹn, nhưng thiếu thử nghiệm có viên giả
+- [[Viên bổ khi ăn keto hoặc rất ít tinh bột, điện giải, chất xơ và vitamin]]: dễ thiếu chất xơ, B1, kali, viên bổ chỉ lấp một phần
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

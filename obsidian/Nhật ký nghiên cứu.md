@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi ăn keto hoặc rất ít tinh bột, điện giải, chất xơ và vitamin
-2. Viên bổ khi đau cơ xơ hóa, vitamin D, magie và CoQ10
-3. Viên bổ sau sảy thai, sắt, axit folic và vitamin D
-4. Viên bổ cho trẻ thừa cân, vitamin D, chất xơ và omega-3
-5. Viên bổ cho người từng bị cục máu đông, loại nào nên tránh
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi đau cơ xơ hóa, vitamin D, magie và CoQ10
+2. Viên bổ sau sảy thai, sắt, axit folic và vitamin D
+3. Viên bổ cho trẻ thừa cân, vitamin D, chất xơ và omega-3
+4. Viên bổ cho người từng bị cục máu đông, loại nào nên tránh
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1988,3 +1987,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Vitamin, siro ăn ngon và men tiêu hóa cho trẻ, có cần không]] (bổ sung phần lysine và kẽm, 5 bài báo mới)
 - 02/01/2027: [[Viên bổ khi hay viêm họng, viêm amidan, men vi sinh miệng và kẽm]] (12 bài báo mới)
 - 02/01/2027: [[Viên bổ cho người chạy bộ đường dài, sắt, vitamin D và nitrat]] (20 bài báo mới)
+- 02/01/2027: [[Viên bổ khi ăn keto hoặc rất ít tinh bột, điện giải, chất xơ và vitamin]] (13 bài báo mới)
