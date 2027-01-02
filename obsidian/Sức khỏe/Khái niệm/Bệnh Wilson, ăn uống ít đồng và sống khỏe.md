@@ -69,6 +69,8 @@ Bảng món ăn, mẹo uống thuốc, mức tập và cách nói là lời khuy
 - [[Ca cao]]
 - [[Đậu, đậu phụ và các loại hạt]]
 
+- **Viên bổ và cách đọc nhãn:** xem [[Viên bổ khi bị bệnh Wilson hoặc thừa sắt, kẽm, vitamin C và nhãn có đồng]]
+
 ## Bài báo
 - [[Does a Low Copper Diet Treat Wilson (Teufel-Schafer 2022)]]
 - [[Long Copper Restriction in Children (Hizarcioglu-Gulsen 2023)]]

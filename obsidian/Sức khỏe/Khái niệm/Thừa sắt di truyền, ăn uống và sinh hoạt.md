@@ -69,6 +69,8 @@ Mẹo ngày rút máu, mức tập và một phần bảng ăn uống là lời 
 - [[Ăn uống và vận động khi viêm gan B hoặc xơ gan]]
 - [[Gan nhiễm mỡ]]
 
+- **Viên bổ và cách đọc nhãn:** xem [[Viên bổ khi bị bệnh Wilson hoặc thừa sắt, kẽm, vitamin C và nhãn có đồng]]
+
 ## Bài báo
 - [[Asia Pacific Iron Overload Guideline (Crawford 2023)]]
 - [[Diet Tips for Iron Overload (Milman 2021)]]
