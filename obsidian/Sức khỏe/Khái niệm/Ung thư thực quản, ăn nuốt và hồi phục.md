@@ -74,6 +74,8 @@ Lịch ăn, các mốc thời gian, mức tập và mức sụt cân là lời k
 - Nghẹn do bệnh khác: [[Co thắt tâm vị, nuốt nghẹn, ăn uống và tư thế ngủ]]
 - Khi hóa trị, xạ trị: [[Ăn uống khi trị ung thư]], [[Vận động khi trị ung thư và sau mổ]]
 
+- **Viên bổ:** xem [[Viên bổ sau ung thư thực quản hoặc dạ dày, B12, sắt và sữa dinh dưỡng]]
+
 ## Bài báo
 
 - [[Nutrition Drinks After Esophagus Surgery (Xie Hounai 2021)]]

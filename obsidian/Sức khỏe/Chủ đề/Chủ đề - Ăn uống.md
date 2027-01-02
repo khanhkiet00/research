@@ -721,6 +721,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị bệnh Behçet, vitamin D, kẽm và omega-3]]: Kẽm có một thử nghiệm nhỏ 30 người, vitamin D chưa thấy làm bệnh nhẹ hơn. Không viên nào thay thuốc giữ mắt.
 - [[Viên bổ khi cường cận giáp hoặc canxi máu cao, canxi, vitamin D và vitamin A]]: canxi máu cao thì soát mọi lọ có canxi, vitamin D, vitamin A. Đừng cắt canxi trong bữa ăn.
 - [[Viên bổ khi bị xơ phổi, NAC, vitamin D và omega-3]]: chưa viên nào làm xơ phổi chậm lại. NAC không hơn giả dược trong thử nghiệm lớn, thuốc thang có hoàng cầm từng làm hại phổi.
+- [[Viên bổ sau ung thư thực quản hoặc dạ dày, B12, sắt và sữa dinh dưỡng]]: bù B12, sắt, vitamin D theo xét nghiệm, có khi suốt đời. Sữa dinh dưỡng thường là đủ, loại thêm EPA không giữ cân tốt hơn.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

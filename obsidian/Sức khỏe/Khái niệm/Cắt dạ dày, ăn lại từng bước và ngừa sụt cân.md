@@ -93,6 +93,8 @@ Các bậc ăn, lượng mỗi bữa, mức nâng và lịch thử máu là hư�
 
 - **Viên bổ sau mổ dạ dày:** xem [[Viên bổ cho người sau mổ giảm cân hoặc cắt dạ dày, loại nào phải uống suốt đời]]
 
+- **Viên bổ:** xem [[Viên bổ sau ung thư thực quản hoặc dạ dày, B12, sắt và sữa dinh dưỡng]]
+
 ## Bài báo
 
 - [[Nutrition Drinks After Stomach Removal (Choi 2023)]]
