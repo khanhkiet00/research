@@ -59,6 +59,8 @@ Khát nhiều, tiểu nhiều, nôn, thở nhanh: đi cấp cứu.
 
 - **No rất mau, buồn nôn, đường huyết lên xuống khó đoán:** xem [[Liệt dạ dày, bữa nhỏ, món mềm và vận động nhẹ]]
 
+- **Viên bổ khi tiểu đường:** xem [[Người tiểu đường uống viên bổ, loại nào giúp, loại nào coi chừng hạ đường huyết]]
+
 ## Bài báo
 
 - [[Lifestyle Changes Prevent Diabetes (Uusitupa 2019)]]

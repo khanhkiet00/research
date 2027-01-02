@@ -84,6 +84,8 @@ Nếu bị nhiều lần: **khám nội tiết**. Bác sĩ cần **đo được 
 - **Rượu** xem [[Rượu bia]]
 - **Người chạy xe hay ăn thất thường** xem [[Sức khỏe cho tài xế và shipper]]
 
+- **Viên bổ làm tụt đường:** xem [[Người tiểu đường uống viên bổ, loại nào giúp, loại nào coi chừng hạ đường huyết]]
+
 ## Bài báo
 
 - [[Causes of Low Blood Sugar Without Diabetes (Elghobashy 2023)]]
