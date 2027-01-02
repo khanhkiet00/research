@@ -53,6 +53,8 @@ Cá nục, cá trích, cá thu nhỏ, cá mòi, cá hồi: 2 bữa mỗi tuần.
 - **Mỡ máu** xem [[Mỡ máu cao]]
 - **Thuốc chống đông** xem [[Ăn uống khi uống thuốc chống đông máu]]
 
+- **Dầu bị ôi, lẫn kim loại:** xem [[Viên dầu cá bị ôi và lẫn kim loại nặng, kiểm nghiệm nói gì]]
+
 ## Bài báo
 
 - [[Krill or Fish Oil for 12 Weeks (Loukil 2026)]]

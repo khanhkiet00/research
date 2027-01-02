@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên dầu cá bị ôi và lẫn kim loại nặng, kiểm nghiệm nói gì
-2. Người cao huyết áp, viên bổ và thảo dược nào nên tránh
-3. Người tiểu đường uống viên bổ, loại nào giúp, loại nào coi chừng hạ đường huyết
-4. Đang uống thuốc tránh thai, viên bổ nào cần và viên nào làm thuốc kém tác dụng
-5. Viên vitamin A, beta-caroten và dầu gan cá, ai không nên uống
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Người cao huyết áp, viên bổ và thảo dược nào nên tránh
+2. Người tiểu đường uống viên bổ, loại nào giúp, loại nào coi chừng hạ đường huyết
+3. Đang uống thuốc tránh thai, viên bổ nào cần và viên nào làm thuốc kém tác dụng
+4. Viên vitamin A, beta-caroten và dầu gan cá, ai không nên uống
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1895,3 +1894,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Người ăn chay cần uống viên bổ nào, B12, sắt, omega-3 từ tảo]] (6 bài báo mới)
 - 02/01/2027: [[Người tập gym nên mua viên bổ nào trước, xếp theo bằng chứng]] (10 bài báo mới)
 - 02/01/2027: [[Uống thực phẩm chức năng theo lứa tuổi 20, 30, 40, 50, có cần không]] (6 bài báo mới)
+- 02/01/2027: [[Viên dầu cá bị ôi và lẫn kim loại nặng, kiểm nghiệm nói gì]] (8 bài báo mới)

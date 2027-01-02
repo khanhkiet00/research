@@ -56,6 +56,8 @@ Mức 250–500 mg, con số 300 mg trong viên 1000 mg, mẹo đọc nhãn, cá
 - Mỡ trong máu: [[Mỡ máu cao]]
 - Đang uống chống đông: [[Ăn uống khi uống thuốc chống đông máu]]
 
+- **Dầu bị ôi, lẫn kim loại:** xem [[Viên dầu cá bị ôi và lẫn kim loại nặng, kiểm nghiệm nói gì]]
+
 ## Bài báo
 
 - [[Omega-3 and Atrial Fibrillation by Dose (Gencer 2021)]]
