@@ -45,6 +45,8 @@ Phần "Làm gì" là lời khuyên chung. Các bài chủ yếu mới đọc t�
 - Mũi: [[Dị ứng và viêm mũi]]
 - Quầy: [[Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ]]
 
+- **Người bán sách báo cũ** xem [[Người bán sách báo cũ, bụi giấy, ngồi lâu và nấm mốc]]
+
 ## Bài báo
 
 - [[Job Hazards for Archivists (Dou 2025)]]

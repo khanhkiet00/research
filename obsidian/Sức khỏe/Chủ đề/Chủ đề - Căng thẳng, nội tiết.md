@@ -522,4 +522,5 @@ tags: [chu-de]
 - [[Thợ thổi thủy tinh, lò nóng, mắt và phổi]]: uống trước khi khát, kính lọc hồng ngoại khi nhìn lò, không mài khô
 - [[Người đạp xích lô, chở khách, nắng, gối và sức bền]]: yên đủ cao, số nhẹ đạp đều, uống trước khi khát, nghỉ giữa trưa
 - [[Người trồng tiêu, leo thang hái tiêu, nắng và thuốc trừ sâu]]: dời thang thay vì với, phun xuôi gió và che kín, tắm xong mới ôm con
+- [[Người bán sách báo cũ, bụi giấy, ngồi lâu và nấm mốc]]: sách mốc để riêng ngay cửa, lau bụi ngoài trời, 30 phút đứng dậy một lần
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
