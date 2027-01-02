@@ -78,6 +78,8 @@ Phần thực đơn theo ngày, số lần tập cổ, khoảng cách 4 giờ, l
 
 - **Dây thanh yếu hoặc liệt:** xem [[Liệt dây thanh, nuốt an toàn và tập giọng]]
 
+- **Viên bổ:** xem [[Viên bổ khi có nhân tuyến giáp hoặc sau mổ tuyến giáp, canxi, vitamin D và i-ốt]]
+
 ## Bài báo
 
 - [[Neck Stretching After Thyroid Surgery Pooled (Li 2025)]]

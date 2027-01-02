@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi nhân tuyến giáp hoặc sau mổ tuyến giáp, canxi, vitamin D và i-ốt
-2. Viên bổ sau ghép thận, ghép gan, loại nào phải tránh
-3. Viên bổ và polyp đại tràng, canxi, vitamin D và chất xơ
-4. Viên bổ cho người ngáy và ngưng thở khi ngủ, vitamin D và omega-3
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ sau ghép thận, ghép gan, loại nào phải tránh
+2. Viên bổ và polyp đại tràng, canxi, vitamin D và chất xơ
+3. Viên bổ cho người ngáy và ngưng thở khi ngủ, vitamin D và omega-3
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2000,3 +1999,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi hay lo âu, omega-3, magie, oải hương và hoa cúc]] (11 bài báo mới)
 - 02/01/2027: [[Viên bổ cho người bơi lội và chơi thể thao trời nóng ẩm]] (16 bài báo mới)
 - 02/01/2027: [[Viên bổ cho người không ăn cá hoặc dị ứng hải sản, omega-3 từ tảo và i-ốt]] (11 bài báo mới)
+- 02/01/2027: [[Viên bổ khi có nhân tuyến giáp hoặc sau mổ tuyến giáp, canxi, vitamin D và i-ốt]] (9 bài báo mới)

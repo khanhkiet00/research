@@ -612,4 +612,5 @@ tags: [chu-de]
 - [[Người lột dừa, làm xơ dừa, dao sắc, bụi và cúi lâu]]: kê trái dừa khi bổ, găng chống cắt, ngồi ghế thay ngồi xổm, tưới ẩm bụi
 - [[Người trồng thanh long, chong đèn, tỉa cành và gai]]: cúp cầu dao trước khi chạm dây đèn, găng da và kính che gai, ghế nhỏ khi tỉa thấp
 - [[Viên bổ khi hay lo âu, omega-3, magie, oải hương và hoa cúc]]: bằng chứng yếu, không thay được trị liệu, vận động và ngủ
+- [[Viên bổ khi có nhân tuyến giáp hoặc sau mổ tuyến giáp, canxi, vitamin D và i-ốt]]: sau mổ uống canxi đúng toa, không tự uống i-ốt
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
