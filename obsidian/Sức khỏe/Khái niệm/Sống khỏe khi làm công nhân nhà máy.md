@@ -96,6 +96,8 @@ Ngủ đủ **7 giờ**, kể cả ngủ bù ngày nghỉ. Ca đêm: phòng tố
 
 - **Nhà máy xi măng** xem [[Công nhân nhà máy xi măng, bụi, tiếng ồn và ca xoay]]
 
+- **Trực lò hơi, nhà máy điện** xem [[Công nhân vận hành lò hơi, nhà máy điện, nóng, ồn và trực đêm]]
+
 ## Bài báo
 
 - [[Body Pain in Vietnamese Seafood Workers (Tran 2016)]]
