@@ -610,4 +610,5 @@ tags: [chu-de]
 - [[Thợ đốt than củi, hầm than, khói, nóng và khí CO]]: lò nguội và thoáng mới vào, luôn có người đứng ngoài, khẩu trang không lọc được khí CO
 - [[Người chặt mía thuê, nắng gắt, dao và uống nước]]: nghỉ bóng mát mỗi giờ, uống từng ngụm, tuần đầu mùa làm ít, dao bén có bao
 - [[Người lột dừa, làm xơ dừa, dao sắc, bụi và cúi lâu]]: kê trái dừa khi bổ, găng chống cắt, ngồi ghế thay ngồi xổm, tưới ẩm bụi
+- [[Người trồng thanh long, chong đèn, tỉa cành và gai]]: cúp cầu dao trước khi chạm dây đèn, găng da và kính che gai, ghế nhỏ khi tỉa thấp
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

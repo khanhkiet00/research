@@ -93,6 +93,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 
 - **Xay xát lúa gạo** xem [[Người xay xát lúa gạo, bụi trấu, tiếng ồn và máy cuốn]]
 
+- **Trồng thanh long, chong đèn** xem [[Người trồng thanh long, chong đèn, tỉa cành và gai]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]
