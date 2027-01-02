@@ -64,6 +64,8 @@ Sau khi ăn hoặc phun thuốc mà chảy nước miếng, vã mồ hôi, co đ
 - **Rửa rau, thuốc trừ sâu và đồ hữu cơ** đi cùng [[Nấu ăn và bảo quản thức ăn an toàn]]
 - **Rửa rau, thuốc trừ sâu và đồ hữu cơ** liên quan [[Ăn ngoài, đi chợ và đọc nhãn thực phẩm]]
 
+- **Người bay máy phun thuốc** xem [[Người điều khiển máy bay không người lái phun thuốc, mắt, cổ và hóa chất]]
+
 ## Bài báo
 
 - [[Washing Leafy Vegetables (Yang 2022)]]
