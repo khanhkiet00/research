@@ -71,6 +71,8 @@ Nam giới tập tạ tăng trung bình khoảng 1,5 kg cơ trong các nghiên c
 - **Người gầy muốn tăng cân khỏe mạnh** có thể dùng [[Đậu, đậu phụ và các loại hạt]]
 - **Người gầy muốn tăng cân khỏe mạnh** cần loại trừ [[Tuyến giáp, i-ốt và ăn uống|bệnh tuyến giáp]]
 
+- **Viên tăng cân, viên ăn ngon:** xem [[Viên bổ khi thiếu cân, bột tăng cân và viên ăn ngon, có an toàn không]]
+
 ## Bài báo
 
 - [[Energy Surplus for Muscle Gain (Slater 2019)]]

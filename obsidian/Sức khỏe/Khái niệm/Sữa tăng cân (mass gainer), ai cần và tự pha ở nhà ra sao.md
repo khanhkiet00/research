@@ -82,6 +82,8 @@ Năng lượng và đạm gần bằng nửa khẩu phần ở trên, lại có 
 - **Bơ đậu phộng** xem [[Bơ, phô mai và bơ đậu phộng]]
 - **Chọn sữa** xem [[Sữa bò, sữa đậu nành và sữa hạt, chọn loại nào]]
 
+- **Viên tăng cân, viên ăn ngon:** xem [[Viên bổ khi thiếu cân, bột tăng cân và viên ăn ngon, có an toàn không]]
+
 ## Bài báo
 
 - [[Mass Gainer With Training, Six Weeks (Smith 2021)]]
