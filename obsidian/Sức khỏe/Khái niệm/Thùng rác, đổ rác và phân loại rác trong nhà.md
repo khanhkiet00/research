@@ -86,6 +86,8 @@ Cách chia thùng, gói đồ nhọn, khử hôi và xử trí kim đâm là ki�
 
 - **Gián, chuột, kiến** xem [[Gián, chuột, kiến trong nhà và cách trị an toàn]]
 
+- **Giữ an toàn cho người gom rác** xem [[Người thu gom rác, ve chai, đồ bảo hộ và ngừa vết thương]]
+
 ## Bài báo
 
 - [[Waste Sorting Survey in Hai Phong (Khuc 2026)]]
