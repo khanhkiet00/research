@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi ù tai, ginkgo, kẽm và magie, có đỡ không
-2. Viên bổ khi bạch biến và rụng tóc từng mảng, vitamin D, kẽm, ginkgo
-3. Viên bổ khi hay bị nhiệt miệng, B12, kẽm và lysine
-4. Viên bổ khi bị zona và đau sau zona, vitamin C, B12, có đỡ không
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi bạch biến và rụng tóc từng mảng, vitamin D, kẽm, ginkgo
+2. Viên bổ khi hay bị nhiệt miệng, B12, kẽm và lysine
+3. Viên bổ khi bị zona và đau sau zona, vitamin C, B12, có đỡ không
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1947,3 +1946,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi bị trĩ, diosmin, chất xơ và thuốc bôi thảo dược]] (8 bài báo mới)
 - 02/01/2027: [[Viên bổ khi loét dạ dày, nhiễm HP, men vi sinh, nghệ và kẽm]] (18 bài báo mới)
 - 02/01/2027: [[Viên bổ khi da khô, chàm, vitamin D, men vi sinh và dầu hoa anh thảo]] (14 bài báo mới)
+- 02/01/2027: [[Viên bổ khi ù tai, ginkgo, kẽm và magie, có đỡ không]] (6 bài báo mới)

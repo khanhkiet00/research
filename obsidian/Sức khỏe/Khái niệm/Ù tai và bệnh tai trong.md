@@ -75,6 +75,8 @@ Hơi chóng mặt lúc tập là bình thường, nên dịu lại trong khoản
 
 - **Bệnh Ménière** xem kỹ hơn ở [[Bệnh Ménière, ăn mặn, chóng mặt và sinh hoạt]]
 
+- **Viên bổ khi ù tai** xem [[Viên bổ khi ù tai, ginkgo, kẽm và magie, có đỡ không]]
+
 ## Bài báo
 
 - [[Chronic Tinnitus Guideline (Mazurek 2022)]]
