@@ -62,6 +62,8 @@ Có gelatin, nhưng lượng không đều. **Nhiều mỡ và muối.** Ăn vì
 - **Tập cho gân** liên quan [[Đau vai và đau khuỷu tay khi tập]] và [[Đau gót chân, gân gót và cổ chân]]
 - Phần cho da xem [[Collagen, nước uống]]
 
+- **Khi viêm gân:** xem [[Viên bổ khi viêm gân, collagen, vitamin C và nghệ]]
+
 ## Bài báo
 
 - [[Collagen Plus Training Meta-analysis (Bischof 2024)]]
