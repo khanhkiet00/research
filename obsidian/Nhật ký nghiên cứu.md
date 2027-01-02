@@ -10,14 +10,13 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Công nhân nhà máy xi măng, bụi, tiếng ồn và ca xoay
-2. Thợ làm trần thạch cao, bụi bột trét, ngửa cổ và bê tấm
-3. Công nhân làm lốp xe, cao su, hơi nóng và nâng nặng
-4. Người làm kem, nước đá cây, tay lạnh, dậy sớm và sàn trơn
-5. Thợ phụ hồ, trộn vữa, xách nặng, da tay và nắng
-6. Công nhân nhà máy gạch men, sứ vệ sinh, bụi, lò nung và bê nặng
-7. Công nhân kéo sợi, dệt vải, bụi bông, tiếng ồn và ca đêm
-8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thợ làm trần thạch cao, bụi bột trét, ngửa cổ và bê tấm
+2. Công nhân làm lốp xe, cao su, hơi nóng và nâng nặng
+3. Người làm kem, nước đá cây, tay lạnh, dậy sớm và sàn trơn
+4. Thợ phụ hồ, trộn vữa, xách nặng, da tay và nắng
+5. Công nhân nhà máy gạch men, sứ vệ sinh, bụi, lò nung và bê nặng
+6. Công nhân kéo sợi, dệt vải, bụi bông, tiếng ồn và ca đêm
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1816,3 +1815,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Thợ may rèm, lắp rèm, leo thang và khoan tường]] (5 bài báo mới)
 - 02/01/2027: [[Thợ tiện, phay, cơ khí chính xác, dầu cắt gọt và tiếng ồn]] (8 bài báo mới)
 - 02/01/2027: [[Công nhân đóng chai nước, bia, tiếng ồn, kính vỡ và lặp tay]] (7 bài báo mới)
+- 02/01/2027: [[Công nhân nhà máy xi măng, bụi, tiếng ồn và ca xoay]] (6 bài báo mới)
