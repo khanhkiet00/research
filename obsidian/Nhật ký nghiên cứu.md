@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Thợ lò gạch, đúc kim loại, hơi nóng, bụi và uống nước
 3. Làm trong kho lạnh, hàng đông lạnh, tay lạnh và áo ấm
 4. Đan lát mây tre, dệt chiếu, ngồi sàn, đau tay và mắt
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Hộ lý, chăm người bệnh trong viện, đỡ người nặng và giữ sức
+6. Công nhân quét đường, cây xanh, khói bụi, nắng và ca khuya
+7. Thợ sửa điện lạnh, leo mái, gas lạnh và nóng trên trần
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
