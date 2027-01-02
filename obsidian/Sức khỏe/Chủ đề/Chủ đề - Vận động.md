@@ -541,4 +541,5 @@ tags: [chu-de]
 - [[Đau mu bàn chân, viêm gân duỗi, buộc dây giày chặt và cách tập]]: nới dây, chừa ô quanh chỗ đau; đau một điểm trên xương thì ngừng chạy và đi khám.
 - [[Làm việc quỳ gối, thợ lát gạch, đau gối, miếng lót và cách tập]]: quỳ 20–30 phút rồi đổi việc đứng; miếng lót đỡ da và túi dịch, chưa chắc ngừa thoái hóa.
 - [[Cơ chày trước, tập nâng mũi chân cho đỡ vấp và đỡ đau cẳng chân]]: dựa tường nhấc mũi chân, đi bằng gót, tập kèm thăng bằng
+- [[Đau ngón chân thứ hai, sưng gốc ngón, băng ngón và chọn giày]]: đế cứng mũi rộng, băng giữ ngón, ngón chĩa lên thì khám
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

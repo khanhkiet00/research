@@ -55,6 +55,8 @@ Khớp ngón cái **sưng đỏ đột ngột ban đêm** thì nghĩ tới gút.
 
 - **Ngón cái thẳng nhưng cứng và đau:** xem [[Cứng khớp ngón chân cái, đế giày cong, tập và đi bộ]]
 
+- **Đau sưng gốc ngón thứ hai** xem [[Đau ngón chân thứ hai, sưng gốc ngón, băng ngón và chọn giày]]
+
 ## Bài báo
 
 - [[Bunion Care Without Surgery Compared (Ying 2021)]]

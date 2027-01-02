@@ -57,6 +57,8 @@ Chiều cao gót, số tuần và cách tập phần lớn là lời khuyên chu
 - [[Ngón chân cái vẹo, móng quặp và chai chân]]
 - [[Hội chứng ống cổ chân, tê lòng bàn chân và vận động]]
 
+- **Đau ngay gốc ngón thứ hai, không tê** xem [[Đau ngón chân thứ hai, sưng gốc ngón, băng ngón và chọn giày]]
+
 ## Bài báo
 
 - [[Morton Neuroma Without Surgery Pooled (Matthews 2019)]]
