@@ -75,6 +75,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 
 - **Nhân viên quán bar, DJ** xem [[Nhân viên quán bar, DJ, tiếng ồn, khói thuốc và thức khuya]]
 
+- **Đứng máy ép nhựa** xem [[Công nhân ép nhựa, hơi nhựa nóng, tiếng ồn và ca đêm]]
+
 ## Bài báo
 
 - [[Unsafe Listening in Youth (Dillard 2022)]]
