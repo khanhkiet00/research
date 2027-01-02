@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Ngư dân, đi biển đánh cá, áo phao, say sóng và giữ sức
 2. Kho hàng, đóng gói, đi lại nhiều và nâng hàng cho đúng
 3. Tiệm giặt ủi, hơi nóng, hóa chất và đứng lâu
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Lính cứu hỏa và cứu hộ, tập thể lực, tim mạch và giấc ngủ
+5. Nhạc công, đau tay vai, giữ tai và lịch tập đàn
+6. Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
