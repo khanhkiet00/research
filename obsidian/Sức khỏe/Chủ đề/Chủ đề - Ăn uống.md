@@ -590,6 +590,7 @@ tags: [chu-de]
 - [[Viên bổ khi đang hóa trị, xạ trị ung thư, loại nào phải hỏi bác sĩ trước]]: không tự thêm viên nào, nhất là chống oxy hóa liều cao và thảo dược.
 - [[Người uống thuốc mỡ máu hoặc thuốc chống đông, viên bổ nào nên tránh]]: statin tránh men gạo đỏ, chống đông tránh cỏ St. John và ginkgo.
 - [[Viên bổ khi bệnh thận mạn, loại nào nên tránh, loại nào cần]]: tránh vitamin C liều cao, viên kali, thuốc nam không rõ vị.
+- [[Viên bổ cho phụ nữ mãn kinh, ngoài mầm đậu nành còn gì]]: omega-3 và thiên ma Bắc Mỹ không giảm bốc hỏa.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

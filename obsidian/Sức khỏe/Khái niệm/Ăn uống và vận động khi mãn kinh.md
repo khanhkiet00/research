@@ -60,6 +60,8 @@ Từ tuổi này nên đo huyết áp, mỡ máu, đường huyết đều, và 
 
 - **Khô hạn, đau khi quan hệ**: xem [[Khô hạn và đau khi quan hệ, cơ sàn chậu và cách chăm]]
 
+- **Các viên bổ khác khi mãn kinh:** xem [[Viên bổ cho phụ nữ mãn kinh, ngoài mầm đậu nành còn gì]]
+
 ## Bài báo
 
 - [[Exercise and Bone After Menopause (Mohebbi 2023)]]

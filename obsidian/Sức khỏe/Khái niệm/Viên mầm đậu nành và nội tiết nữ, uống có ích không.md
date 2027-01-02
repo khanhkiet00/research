@@ -61,6 +61,8 @@ Một phần là **1 ly sữa đậu nành ít đường, hoặc 1/2 bìa đậu
 - **Chọn sữa** xem [[Sữa bò, sữa đậu nành và sữa hạt, chọn loại nào]]
 - **Quảng cáo** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Các viên bổ khác khi mãn kinh:** xem [[Viên bổ cho phụ nữ mãn kinh, ngoài mầm đậu nành còn gì]]
+
 ## Bài báo
 
 - [[Soy Isoflavones in Menopause (Kang 2022)]]
