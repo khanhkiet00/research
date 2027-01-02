@@ -69,6 +69,8 @@ Ghi chú này không nêu liều thuốc. Phần để dư thuốc, chia túi v�
 - [[Trẻ tiêu chảy, nôn ói và cách pha oresol đúng]]
 - [[Muối]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ tăng sản thượng thận bẩm sinh, muối, vitamin D và loại nên tránh]]
+
 ## Bài báo
 
 - [[Parents Managing Adrenal Crisis in Children (Fleming 2017)]]
