@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Công nhân nhà máy sữa, sàn ướt, lạnh và rửa máy
 2. Công nhân trạm trộn bê tông, bụi xi măng, ồn và xe ra vào
 3. Người trồng rừng, đi dốc, nắng, côn trùng và dao rựa
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Nhân viên mặt đất sân bay, tiếng ồn, nắng và ca xoay
+5. Công nhân nhà máy kính, cắt kính, mảnh vỡ và hơi nóng
+6. Thợ khắc dấu, khắc laser, khói, mắt và ngồi cúi
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
