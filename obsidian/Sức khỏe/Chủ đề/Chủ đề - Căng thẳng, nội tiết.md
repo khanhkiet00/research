@@ -499,4 +499,5 @@ tags: [chu-de]
 - [[Nhân viên trạm thu phí, ngồi cabin, khói xe và ca đêm]]: gió sạch vào cabin, đứng dậy mỗi giờ, chuyển khách nóng cho trưởng ca
 - [[Nấu rượu thủ công, hơi cồn, lửa bếp và nếm thử mỗi ngày]]: nếm thì nhổ ra, hơi cồn tránh lửa, mờ mắt sau uống rượu là cấp cứu
 - [[Thợ sửa đồng hồ, thợ khóa, nhìn gần, tay nhỏ và ngồi cúi]]: nâng món đồ lên gần mắt, rửa tay sau khi cắt chìa đồng
+- [[Nhân viên tư vấn tâm lý, nghe chuyện buồn và giữ sức cho mình]]: 10 phút trống giữa hai ca, có người giám sát, hết giờ thì đóng hồ sơ
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

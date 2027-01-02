@@ -45,6 +45,8 @@ Phần "Làm gì" là lời khuyên chung; con số trong câu nói sẵn chỉ 
 - Tử tế với mình: [[Cầu toàn, so sánh mình với người khác và tử tế với bản thân]]
 - Tập khi buồn: [[Trầm cảm, lo âu và vận động]]
 
+- **Nhà tư vấn tâm lý** xem [[Nhân viên tư vấn tâm lý, nghe chuyện buồn và giữ sức cho mình]]
+
 ## Bài báo
 
 - [[Exhaustion in Social Workers Review (Chaves-Montero 2025)]]
