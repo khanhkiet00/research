@@ -74,6 +74,8 @@ Cách thử nhanh, mốc chơi lại và mẹo phòng là lời khuyên chung. C
 - Ngón kẹt khi gập xem [[Ngón tay cò súng và viêm gân gốc ngón cái]]
 - Đau khớp ngón xem [[Thoái hóa khớp bàn tay và đau ngón tay]]
 
+- **Kẹt khớp giữa, ngón cong** xem [[Kẹt ngón khớp giữa, ngón cong không duỗi được, ngừa cứng và tập tay]]
+
 ## Bài báo
 
 - [[Mallet Finger in Adults Review (Salazar Botero 2016)]]
