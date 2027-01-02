@@ -67,6 +67,8 @@ Bài tập và mẹo ở nhà là lời khuyên chung. Phần lớn bài chỉ �
 - [[Giảm tiểu cầu miễn dịch, vận động an toàn và ăn uống]]
 - [[Tan máu tự miễn, nghỉ ngơi, ăn uống và vận động]]
 
+- **Axit folic, sắt và viên nên tránh:** xem [[Viên bổ khi bị tan máu tự miễn hoặc suy tủy xương, axit folic, sắt và thảo dược nên tránh]]
+
 ## Bài báo
 
 - [[Exercise Trial Plan After Transplant for Aplastic Anemia (Ye 2024)]]

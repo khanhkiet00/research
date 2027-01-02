@@ -66,6 +66,8 @@ Bảng vận động và mẹo hằng ngày là lời khuyên chung. Phần lớ
 - [[Cắt lách, tiêm ngừa và phòng nhiễm trùng khi sống lâu dài]]
 - [[Lạnh tay chân và tuần hoàn kém]]
 
+- **Axit folic, sắt và viên nên tránh:** xem [[Viên bổ khi bị tan máu tự miễn hoặc suy tủy xương, axit folic, sắt và thảo dược nên tránh]]
+
 ## Bài báo
 
 - [[Daily Life With Cold Agglutinin Disease (Joly 2022)]]
