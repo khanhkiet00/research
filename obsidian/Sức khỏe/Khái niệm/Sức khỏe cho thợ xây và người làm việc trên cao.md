@@ -85,6 +85,8 @@ Khám sức khỏe nghề nghiệp, đo thính lực, chụp phổi nếu tiếp
 
 - **Thợ lợp mái** xem [[Thợ lợp mái, chống thấm, nắng nóng và ngã cao]]
 
+- **Phụ hồ** xem [[Thợ phụ hồ, trộn vữa, xách nặng, da tay và nắng]]
+
 ## Bài báo
 
 - [[Exercise for Manual Workers (Bullo 2024)]]

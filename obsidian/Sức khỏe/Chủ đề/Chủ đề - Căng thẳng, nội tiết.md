@@ -565,4 +565,5 @@ tags: [chu-de]
 - [[Thợ làm trần thạch cao, bụi bột trét, ngửa cổ và bê tấm]]: máy nâng tấm, chà nhám có hút bụi, đổi việc mỗi 20 phút, ngắt điện trước khi khoan
 - [[Công nhân làm lốp xe, cao su, hơi nóng và nâng nặng]]: lăn lốp thay vì nhấc, đợi khói tan rồi mới lấy lốp, uống nước, đo phổi mỗi năm
 - [[Người làm kem, nước đá cây, tay lạnh, dậy sớm và sàn trơn]]: mùi khai là chạy ngược gió, kéo đá bằng móc, ủng chống trượt, sưởi tay đều
+- [[Thợ phụ hồ, trộn vữa, xách nặng, da tay và nắng]]: xô vơi, xe rùa, rửa vữa ngay, việc nặng làm sớm, uống nước đều
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
