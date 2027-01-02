@@ -74,6 +74,8 @@ Ho nhẹ, không sốt: đi bộ, tập nhẹ được. **Sốt, tức ngực, k
 
 - **Người dịch nói cả buổi:** xem [[Phiên dịch, biên dịch, nói nhiều, tập trung cao và mệt đầu óc]]
 
+- **Người làm đài, dẫn chương trình** xem [[Biên tập viên, phát thanh viên, người dẫn chương trình, giữ giọng và giờ giấc]]
+
 ## Bài báo
 
 - [[Cough Guideline for Adults (Kardos 2025)]]

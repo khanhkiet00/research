@@ -479,4 +479,5 @@ tags: [chu-de]
 - [[Hộ lý, chăm người bệnh trong viện, đỡ người nặng và giữ sức]]: gọi thêm người, nâng giường ngang hông, trượt thay vì nhấc.
 - [[Công nhân quét đường, cây xanh, khói bụi, nắng và ca khuya]]: áo phản quang, khẩu trang lọc bụi mịn, làm chậm mấy ngày nắng đầu.
 - [[Thợ sửa điện lạnh, leo mái, gas lạnh và nóng trên trần]]: mùi lạ trong phòng kín thì ra ngoài ngay, trần nóng thì chia quãng ngắn
+- [[Biên tập viên, phát thanh viên, người dẫn chương trình, giữ giọng và giờ giấc]]: ngủ đủ, nước trong tầm tay, chừa 5 phút im lặng trước khi lên sóng
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
