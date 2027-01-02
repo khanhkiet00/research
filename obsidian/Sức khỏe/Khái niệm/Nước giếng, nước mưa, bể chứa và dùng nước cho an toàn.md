@@ -70,6 +70,8 @@ Lịch rửa bể, bỏ nước đầu mưa, khoảng cách giếng và cách tr
 - **Sau lụt** xem [[An toàn sức khỏe mùa mưa, ngập lụt và bão]]
 - **Tiêu chảy** xem [[Trẻ tiêu chảy, nôn ói và cách pha oresol đúng]]
 
+- **Thợ khoan giếng, đào giếng** xem [[Thợ khoan giếng, đào giếng, khí ngạt và tiếng ồn]]
+
 ## Bài báo
 
 - [[Rainwater and Diarrhoea in Ha Nam (Pham-Duc 2014)]]

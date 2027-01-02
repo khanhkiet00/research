@@ -511,4 +511,5 @@ tags: [chu-de]
 - [[Người rửa chén thuê, tay ướt, sàn trơn và đứng lâu]]: giày chống trượt, găng có lót vải, kem tay khi tháo găng
 - [[Công nhân làm đường, trải nhựa nóng, bụi và xe chạy sát]]: có rào giữa mình và dòng xe, uống nước trước khi khát
 - [[Người trồng chè, hái chè, đồi dốc, cúi lâu và nắng]]: trút gùi khi nửa đầy, đứng thẳng lưng mỗi cuối luống
+- [[Thợ khoan giếng, đào giếng, khí ngạt và tiếng ồn]]: đo khí trước khi xuống, không nhảy xuống cứu người ngất
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
