@@ -713,6 +713,7 @@ tags: [chu-de]
 - [[Viên bổ cho trẻ sinh non, vitamin D, sắt, DHA và men vi sinh]]: vitamin D và sắt theo đơn, men vi sinh không tự mua.
 - [[Viên bổ khi bị ung thư gan hoặc sau cắt gan, BCAA, vitamin D và thảo dược nên tránh]]: BCAA giúp quanh ca mổ, không chắc ngừa tái phát.
 - [[Viên bổ sau nhồi máu cơ tim hoặc đặt stent, omega-3, CoQ10 và viên dễ chảy máu]]: không viên nào thay được hai thuốc chống tắc.
+- [[Viên bổ khi hẹp động mạch chân, bạch quả, omega-3 và vitamin K2]]: đi bộ tập và bỏ thuốc lá hơn mọi viên.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

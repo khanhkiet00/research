@@ -78,6 +78,8 @@ Có người bị cả hai. Chuột rút ban đêm, đau sau tập lạ là chuy
 - **Chuột rút** xem [[Magie, kali và chuột rút]]
 - **Đau xương chày** xem [[Đau cẳng chân và gãy xương do quá sức]]
 
+- **Viên bổ:** xem [[Viên bổ khi hẹp động mạch chân, bạch quả, omega-3 và vitamin K2]]
+
 ## Bài báo
 
 - [[Exercise Guide for Leg Artery Pain (Harwood 2020)]]
