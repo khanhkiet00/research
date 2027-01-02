@@ -85,6 +85,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 
 - **Cao su, cà phê:** xem [[Cạo mủ cao su, trồng cà phê, dậy đêm, cúi nhiều và hóa chất]]
 
+- **Người trồng chè, hái chè** xem [[Người trồng chè, hái chè, đồi dốc, cúi lâu và nắng]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]

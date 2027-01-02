@@ -510,4 +510,5 @@ tags: [chu-de]
 - [[Người chèo đò, lái xuồng, nắng, nước và vai lưng]]: áo phao cả khi nước lặng, đổi tay chèo sau mỗi chuyến
 - [[Người rửa chén thuê, tay ướt, sàn trơn và đứng lâu]]: giày chống trượt, găng có lót vải, kem tay khi tháo găng
 - [[Công nhân làm đường, trải nhựa nóng, bụi và xe chạy sát]]: có rào giữa mình và dòng xe, uống nước trước khi khát
+- [[Người trồng chè, hái chè, đồi dốc, cúi lâu và nắng]]: trút gùi khi nửa đầy, đứng thẳng lưng mỗi cuối luống
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
