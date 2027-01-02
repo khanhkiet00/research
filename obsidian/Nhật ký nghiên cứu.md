@@ -12,13 +12,16 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 
 1. Viên bổ quanh lúc nhổ răng khôn, vitamin C, kẽm, bromelain và loại cần ngưng
 2. Viên uống khử mùi cơ thể, hôi nách, kẽm, diệp lục và men vi sinh
-3. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-4. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-5. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-6. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-7. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-8. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Viên bổ khi uống metformin hoặc thuốc dạ dày dài ngày, B12, magie và sắt
+4. Viên bổ khi uống thuốc lợi tiểu dài ngày, kali, magie và kẽm
+5. Viên bổ khi bị tiêu chảy kéo dài ở người lớn, kẽm, men vi sinh và oresol
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
