@@ -84,6 +84,8 @@ Mài răng, nhổ răng, niềng răng, tiêm botox hoặc mổ khớp hàm **ch
 
 - **Đau như điện giật từng cơn khi chạm nhẹ:** xem [[Đau dây thần kinh số V, nhai, đánh răng và sinh hoạt]]
 
+- **Viên bổ:** xem [[Viên bổ khi nghiến răng, đau khớp hàm, magie, vitamin D và glucosamine]]
+
 ## Bài báo
 
 - [[Self-Care for Jaw Pain, Review of Reviews (Bijelic 2025)]]
