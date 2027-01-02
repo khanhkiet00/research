@@ -81,6 +81,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 
 - **Nuôi heo gà, bụi chuồng, hầm phân** xem [[Chăn nuôi heo gà, bụi chuồng, phổi và rửa tay sau khi làm]]
 
+- **Nhà kính, vườn hoa** xem [[Trồng hoa, cắm hoa, làm nhà kính, thuốc trừ sâu và nóng]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]

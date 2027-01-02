@@ -70,6 +70,8 @@ Cân nặng đất là ước tính. Cách mở bao đất theo hướng của c
 - [[Muỗi, diệt muỗi và ngủ mùng an toàn]]
 - [[Trẻ té ngã trong nhà, cửa sổ, cầu thang và ban công]]
 
+- **Trồng hoa, cắm hoa làm nghề** xem [[Trồng hoa, cắm hoa, làm nhà kính, thuốc trừ sâu và nóng]]
+
 ## Bài báo
 
 - [[Potting Mix and Lung Infection in New Zealand (Kenagy 2017)]]

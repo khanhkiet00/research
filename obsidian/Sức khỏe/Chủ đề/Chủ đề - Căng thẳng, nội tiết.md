@@ -445,4 +445,5 @@ tags: [chu-de]
 - [[Người giúp việc nhà, giờ nghỉ, tay, lưng và tinh thần]]: thỏa thuận giờ nghỉ từ ngày đầu, mỗi ngày một việc nặng
 - [[Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi]]: đất sét để ướt, pha màu trong hộp kín, 45 phút đứng lên một lần
 - [[Thợ chụp ảnh, quay phim, vác máy, cúi gập và làm việc đêm]]: chân máy gánh thay vai, góc thấp thì quỳ, đặt giờ khóa máy
+- [[Trồng hoa, cắm hoa, làm nhà kính, thuốc trừ sâu và nóng]]: đeo găng khi cắt hoa, đợi hết giờ cách ly, rửa tay trước khi ăn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
