@@ -447,4 +447,5 @@ tags: [chu-de]
 - [[Thợ chụp ảnh, quay phim, vác máy, cúi gập và làm việc đêm]]: chân máy gánh thay vai, góc thấp thì quỳ, đặt giờ khóa máy
 - [[Trồng hoa, cắm hoa, làm nhà kính, thuốc trừ sâu và nóng]]: đeo găng khi cắt hoa, đợi hết giờ cách ly, rửa tay trước khi ăn
 - [[Nhân viên thú y, chăm chó mèo, vết cắn, dị ứng và tinh thần]]: mèo cắn tay thì khám trong ngày, không đậy lại nắp kim
+- [[Dược sĩ, nhân viên nhà thuốc, đứng quầy, ca dài và căng thẳng]]: khoảng một nửa dược sĩ trong khảo sát kiệt sức; soi xong một đơn mới trả lời việc khác, chia nhau nghỉ ngắn.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

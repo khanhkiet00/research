@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Dược sĩ, nhân viên nhà thuốc, đứng quầy, ca dài và căng thẳng
-2. Kế toán, ngân hàng, mùa cao điểm, ngồi nhiều và lo sai sót
-3. Cạo mủ cao su, trồng cà phê, dậy đêm, cúi nhiều và hóa chất
-4. Nha sĩ, phụ tá nha khoa, cúi cổ lâu, tay và mắt
-5. Huấn luyện viên thể hình, dạy nhiều ca, giữ sức và chấn thương
-6. Bán hàng online, livestream khuya, giọng, mắt và giấc ngủ
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Kế toán, ngân hàng, mùa cao điểm, ngồi nhiều và lo sai sót
+2. Cạo mủ cao su, trồng cà phê, dậy đêm, cúi nhiều và hóa chất
+3. Nha sĩ, phụ tá nha khoa, cúi cổ lâu, tay và mắt
+4. Huấn luyện viên thể hình, dạy nhiều ca, giữ sức và chấn thương
+5. Bán hàng online, livestream khuya, giọng, mắt và giấc ngủ
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1689,3 +1688,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Trồng hoa, cắm hoa, làm nhà kính, thuốc trừ sâu và nóng]] (13 bài báo mới)
 - 02/01/2027: [[Lập trình viên, làm máy tính nhiều giờ, mắt, cổ và ngủ trễ]] (13 bài báo mới)
 - 02/01/2027: [[Nhân viên thú y, chăm chó mèo, vết cắn, dị ứng và tinh thần]] (12 bài báo mới)
+- 02/01/2027: [[Dược sĩ, nhân viên nhà thuốc, đứng quầy, ca dài và căng thẳng]] (9 bài báo mới)

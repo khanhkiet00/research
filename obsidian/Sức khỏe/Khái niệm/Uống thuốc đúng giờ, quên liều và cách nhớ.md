@@ -56,6 +56,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Uống thuốc đúng giờ** nên kèm [[Đo huyết áp tại nhà sao cho đúng]]
 - **Uống thuốc đúng giờ** liên quan [[Tập luyện khi uống thuốc huyết áp, mỡ máu]] và [[Ăn uống khi uống thuốc chống đông máu]]
 
+- **Người đứng quầy thuốc** giữ sức và tránh nhầm: xem [[Dược sĩ, nhân viên nhà thuốc, đứng quầy, ca dài và căng thẳng]]
+
 ## Bài báo
 
 - [[Reminders and Taking Medicine (Fenerty 2012)]]
