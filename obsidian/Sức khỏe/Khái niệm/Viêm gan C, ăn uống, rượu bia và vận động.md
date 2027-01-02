@@ -76,6 +76,8 @@ Cách ăn, mức tập, danh sách nên thử máu và các câu nói là lời 
 - Rượu: [[Rượu bia]]
 - Gan mỡ đi kèm: [[Gan nhiễm mỡ]]
 
+- **Viên bổ:** xem [[Viên bổ cho người viêm gan C và sau khi chữa khỏi]]
+
 ## Bài báo
 
 - [[Hepatitis C Care in Vietnam Reviewed (Berto 2017)]]
