@@ -50,6 +50,8 @@ Bảng việc nên làm là lời khuyên chung. Các bài chủ yếu đọc ph
 - Nghề gần: [[Sức khỏe cho thợ xây và người làm việc trên cao]], [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]], [[Thợ lò gạch, đúc kim loại, hơi nóng, bụi và uống nước]]
 - Ca, tai, phổi: [[Sống khỏe khi làm công nhân nhà máy]], [[Tiếng ồn, tai nghe và giữ thính lực]], [[Bỏ thuốc lá]]
 
+- **Trạm trộn bê tông, xe bồn** xem [[Công nhân trạm trộn bê tông, bụi xi măng, ồn và xe ra vào]]
+
 ## Bài báo
 
 - [[Cement Cleaners One Year On (Zeleke 2011)]]

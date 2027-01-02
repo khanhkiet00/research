@@ -591,4 +591,5 @@ tags: [chu-de]
 - [[Thợ viễn thông, kéo cáp, leo trụ, nắng và điện]]: coi dây lạ là có điện, hai móc an toàn, leo trước 10 giờ hoặc sau 15 giờ, giông thì không leo
 - [[Người đo đạc, khảo sát địa hình, đi bộ nắng, côn trùng và lạc đường]]: để lại tuyến đi và giờ về, ủng cao cổ, bản đồ ngoại tuyến, lạc thì dừng
 - [[Công nhân nhà máy sữa, sàn ướt, lạnh và rửa máy]]: không trộn hai chất rửa, kính và găng dài, ủng chống trượt, văng xút thì xả nước 15 tới 20 phút
+- [[Công nhân trạm trộn bê tông, bụi xi măng, ồn và xe ra vào]]: không chui bồn một mình, xịt nước trước khi đục, dính vữa thì rửa ngay
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
