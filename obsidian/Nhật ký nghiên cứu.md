@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi bị đái tháo nhạt hoặc to đầu chi, muối, vitamin D và canxi
-2. Viên bổ sau viêm màng não, kẽm, vitamin D và omega-3
-3. Viên bổ cho người hay bị tic hoặc Tourette, magie, omega-3 và NAC
-4. Viên bổ cho trẻ dị ứng đạm sữa bò, canxi, vitamin D và men vi sinh
-5. Viên bổ cho người từng bị ung thư da, nicotinamide, vitamin D và beta-caroten
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ sau viêm màng não, kẽm, vitamin D và omega-3
+2. Viên bổ cho người hay bị tic hoặc Tourette, magie, omega-3 và NAC
+3. Viên bổ cho trẻ dị ứng đạm sữa bò, canxi, vitamin D và men vi sinh
+4. Viên bổ cho người từng bị ung thư da, nicotinamide, vitamin D và beta-caroten
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2088,3 +2087,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi bị bệnh Gaucher hoặc Pompe, vitamin D, canxi và đạm]] (12 bài báo mới)
 - 02/01/2027: [[Viên bổ cho trẻ từng bị Kawasaki, omega-3, CoQ10 và thuốc chống đông]] (11 bài báo mới)
 - 03/01/2027: [[Viên bổ khi bị hoại tử chỏm xương đùi, vitamin D, canxi và omega-3]] (11 bài báo mới)
+- 03/01/2027: [[Viên bổ khi bị đái tháo nhạt hoặc to đầu chi, muối, vitamin D và canxi]] (10 bài báo mới)

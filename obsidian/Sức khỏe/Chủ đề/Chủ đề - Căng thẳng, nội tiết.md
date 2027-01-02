@@ -617,4 +617,5 @@ tags: [chu-de]
 - [[Viên bổ khi đau bàng quang kéo dài, quercetin, L-arginine, PEA và canxi glycerophosphat]]: chưa viên nào chắc, viên vitamin C có thể làm buốt hơn
 - [[Viên bổ khi suy tuyến thượng thận, DHEA, cam thảo và vitamin D]]: Cam thảo và viên "bổ thượng thận" cần tránh, DHEA chỉ thử khi bác sĩ nội tiết đề nghị.
 - [[Viên bổ khi bị đau dây thần kinh số V, vitamin B12, axit alpha-lipoic và magie]]: chưa viên nào chặn được cơn đau. Uống carbamazepine thì thử natri và vitamin D.
+- [[Viên bổ khi bị đái tháo nhạt hoặc to đầu chi, muối, vitamin D và canxi]]: uống nước theo cơn khát, cẩn thận thuốc giảm đau khi dùng desmopressin, vitamin D bù theo máu.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

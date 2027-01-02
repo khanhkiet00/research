@@ -77,6 +77,8 @@ Bảng dấu hiệu, phần cấp cứu, ngủ, ăn và lưu ý khi tập là l�
 - [[Tê tay và hội chứng ống cổ tay]]: hay đi kèm bệnh này.
 - [[Hội chứng Cushing, cân nặng, cơ xương và tập lại]]: cũng từ tuyến yên, hormone khác.
 
+- **Viên bổ:** xem [[Viên bổ khi bị đái tháo nhạt hoặc to đầu chi, muối, vitamin D và canxi]]
+
 ## Bài báo
 
 - [[Managing Acromegalic Arthropathy (Pelsma 2024)]]

@@ -69,6 +69,8 @@ Các bảng sinh hoạt là lời khuyên chung, không thay chỉ dẫn riêng 
 - [[Mất nước và bù nước]]: dấu hiệu thiếu nước.
 - [[Tiểu đêm, tiểu gấp và cơ sàn chậu]]: nguyên nhân tiểu đêm thường gặp hơn.
 
+- **Viên bổ:** xem [[Viên bổ khi bị đái tháo nhạt hoặc to đầu chi, muối, vitamin D và canxi]]
+
 ## Bài báo
 
 - [[Vasopressin and Oxytocin Deficiency in the Clinic (Atila 2026)]]
