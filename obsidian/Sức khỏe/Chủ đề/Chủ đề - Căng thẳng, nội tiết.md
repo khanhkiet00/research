@@ -502,4 +502,5 @@ tags: [chu-de]
 - [[Nhân viên tư vấn tâm lý, nghe chuyện buồn và giữ sức cho mình]]: 10 phút trống giữa hai ca, có người giám sát, hết giờ thì đóng hồ sơ
 - [[Thợ sửa ống nước, chui gầm bồn, quỳ gối và nước bẩn]]: không một mình xuống hố ga, lót gối khi quỳ, rửa tay trước khi ăn
 - [[Phục vụ tiệc cưới, bưng mâm, đứng lâu và về khuya]]: ăn trước khi tiệc mở, bưng mâm sát người, giày bám sàn
+- [[Người dạy lái xe, ngồi ghế phụ, nói nhiều và căng thẳng]]: xuống xe đi một vòng giữa hai học viên, chỉ dẫn câu ngắn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
