@@ -12,13 +12,16 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 
 1. Viên bổ cho trẻ bại não, vitamin D, canxi, omega-3 và chất xơ
 2. Viên bổ sau ghép tủy xương, vitamin D, kẽm và vì sao coi chừng men vi sinh
-3. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-4. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-5. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-6. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-7. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-8. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Viên bổ khi bị hội chứng thận hư, vitamin D, omega-3 và viên nào nên tránh
+4. Viên bổ khi bị viêm đa cơ hoặc viêm da cơ, creatine, vitamin D và thảo dược
+5. Viên bổ khi bị hội chứng ruột ngắn, B12, magie, kẽm và vitamin tan trong dầu
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
