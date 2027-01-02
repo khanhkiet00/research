@@ -72,6 +72,8 @@ Nhúng **que thử nước tiểu**, ghi sổ cùng cân nặng và thuốc. T�
 - [[Muối]], [[Ăn uống và vận động khi bệnh thận giai đoạn sớm]], [[Thủy đậu, sởi, tay chân miệng và chăm trẻ ốm]]
 - [[Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm]], [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]], [[Vận động cho trẻ em và thiếu niên]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị hội chứng thận hư, vitamin D, omega-3 và viên nào nên tránh]]
+
 ## Bài báo
 
 - [[Guideline for Nephrotic Syndrome in Children (Trautmann 2022)]]
