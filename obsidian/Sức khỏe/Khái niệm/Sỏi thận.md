@@ -45,6 +45,8 @@ Viên sỏi rơi ra được thì giữ lại để xét nghiệm. Mỗi loại 
 
 - **Sỏi tái đi tái lại kèm yếu cơ từng đợt:** xem [[Toan hóa ống thận, ăn uống, xương và vận động]]
 
+- **Viên vitamin C liều cao:** xem [[Viên vitamin C liều cao, cảm lạnh và sỏi thận]]
+
 ## Bài báo
 
 - [[High Fluid Intake and Kidney Stones (Cheungpasitporn 2016)]]

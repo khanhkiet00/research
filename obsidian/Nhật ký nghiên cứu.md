@@ -10,19 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên vitamin C liều cao, cảm lạnh và sỏi thận
-2. Chiết xuất trà xanh dạng viên, giảm cân và lá gan
-3. Melatonin dạng viên, liều nhỏ, lệch múi giờ và mua sao cho đúng
-4. Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6
-5. Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận
-6. Viên axit folic, sắt và DHA cho phụ nữ chuẩn bị mang thai
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Chiết xuất trà xanh dạng viên, giảm cân và lá gan
+2. Melatonin dạng viên, liều nhỏ, lệch múi giờ và mua sao cho đúng
+3. Viên 3B (B1, B6, B12), ai cần và chuyện thừa B6
+4. Viên canxi uống, citrat hay cacbonat, tim mạch và sỏi thận
+5. Viên axit folic, sắt và DHA cho phụ nữ chuẩn bị mang thai
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1881,3 +1880,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên kẽm, ai cần, cảm lạnh và chuyện uống thừa]] (7 bài báo mới)
 - 02/01/2027: [[Biotin và viên mọc tóc, cứng móng, có đáng uống không]] (7 bài báo mới)
 - 02/01/2027: [[Viên magie, loại nào cho ngủ, chuột rút và táo bón]] (10 bài báo mới)
+- 02/01/2027: [[Viên vitamin C liều cao, cảm lạnh và sỏi thận]] (8 bài báo mới)

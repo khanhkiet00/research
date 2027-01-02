@@ -563,6 +563,7 @@ tags: [chu-de]
 - [[Viên curcumin từ nghệ, đau khớp, lá gan và chất tiêu đen]]: nghệ nấu ăn thì cứ dùng, viên liều cao hiếm khi hại gan
 - [[Viên kẽm, ai cần, cảm lạnh và chuyện uống thừa]]: ngậm vài ngày khi cảm thì được, uống liều cao lâu dễ thiếu đồng
 - [[Biotin và viên mọc tóc, cứng móng, có đáng uống không]]: không thiếu thì hầu như không giúp, lại làm sai xét nghiệm
+- [[Viên vitamin C liều cao, cảm lạnh và sỏi thận]]: không ngăn được cảm, liều cao dễ gây sỏi ở nam
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
