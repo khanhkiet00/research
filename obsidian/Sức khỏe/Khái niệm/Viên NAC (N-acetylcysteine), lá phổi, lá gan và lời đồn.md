@@ -46,6 +46,8 @@ Hai phần "Làm gì" và "Hỏi trước khi uống" là kiến thức chung. C
 - Gan: [[Gan nhiễm mỡ]], [[Viên bổ não ginkgo và viên bổ gan cây kế sữa, có đáng uống không]]
 - Dùng thuốc: [[Uống thuốc an toàn]]
 
+- **Viên bổ khi COPD, hậu COVID:** xem [[Viên bổ khi bị COPD và hậu COVID, vitamin D, NAC, đạm, có dễ thở hơn không]]
+
 ## Bài báo
 
 - [[NAC and COPD Flare-Ups, 14 Trials (Cai 2026)]]

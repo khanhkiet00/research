@@ -87,6 +87,8 @@ Hỏi bác sĩ trước buổi đầu. Có thuốc xịt cắt cơn thì mang th
 
 - **Viên NAC có giúp phổi không:** xem [[Viên NAC (N-acetylcysteine), lá phổi, lá gan và lời đồn]]
 
+- **Viên bổ khi COPD, hậu COVID:** xem [[Viên bổ khi bị COPD và hậu COVID, vitamin D, NAC, đạm, có dễ thở hơn không]]
+
 ## Bài báo
 
 - [[Pulmonary Rehab for COPD Overview (Arnold 2020)]]
