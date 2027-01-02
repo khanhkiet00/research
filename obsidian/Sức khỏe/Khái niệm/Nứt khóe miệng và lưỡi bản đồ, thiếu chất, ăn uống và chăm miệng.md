@@ -62,6 +62,8 @@ Mẹo bôi, súc miệng, món ăn và số ngày phần lớn là lời khuyên
 - [[Thiếu máu và thiếu sắt]]
 - [[Răng giả, giữ sạch và ăn uống]]
 
+- **Viên bổ:** xem [[Viên bổ khi nứt môi, nứt khóe miệng, vitamin B2, sắt và kẽm]]
+
 ## Bài báo
 
 - [[Denture Sores and Mouth Lesions (Brantes 2019)]]

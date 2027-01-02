@@ -56,6 +56,8 @@ Các bước ở phần "Làm gì cụ thể" và mục cảnh báo là hướng
 - Kẽm: [[Viên kẽm, ai cần, cảm lạnh và chuyện uống thừa]]
 - Omega-3: [[Viên dầu cá omega-3, ai cần, liều bao nhiêu và cách đọc nhãn]]
 
+- **Nếu nứt ở môi hoặc khóe miệng:** xem [[Viên bổ khi nứt môi, nứt khóe miệng, vitamin B2, sắt và kẽm]]
+
 ## Bài báo
 
 - [[Vitamin D in Recurrent Mouth Ulcers (Safari-Faramani 2023)]]
