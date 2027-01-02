@@ -70,6 +70,8 @@ Bảng bậc tập và phần món ăn là lời khuyên chung, suy từ các ng
 - [[Ăn uống và vận động khi uống corticoid lâu ngày]]: thuốc này cũng có thể làm yếu cơ.
 - [[Xơ cứng bì, giữ ấm, ăn uống và tập tay]]: có người mắc cả hai.
 
+- **Viên bổ, tảo xoắn, creatine:** xem [[Viên bổ khi bị viêm đa cơ hoặc viêm da cơ, creatine, vitamin D và thảo dược]]
+
 ## Bài báo
 
 - [[High-Intensity Resistance Training in Myositis Trial (Jensen 2024)]]

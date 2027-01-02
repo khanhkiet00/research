@@ -694,6 +694,7 @@ tags: [chu-de]
 - [[Viên bổ cho trẻ bại não, vitamin D, canxi, omega-3 và chất xơ]]: lo xương và táo bón trước, chưa viên nào chắc giúp con đi được
 - [[Viên bổ sau ghép tủy xương, vitamin D, kẽm và vì sao coi chừng men vi sinh]]: không tự uống men vi sinh, sắt hay lá cây, thử vitamin D
 - [[Viên bổ khi bị hội chứng thận hư, vitamin D, omega-3 và viên nào nên tránh]]: vitamin D theo đơn, tránh thuốc nam lạ, kem trộn, alpha-lipoic acid
+- [[Viên bổ khi bị viêm đa cơ hoặc viêm da cơ, creatine, vitamin D và thảo dược]]: tránh tảo xoắn và viên tăng miễn dịch, hỏi vitamin D, creatine
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
