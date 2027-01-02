@@ -58,6 +58,8 @@ Các bước tập, mốc phút và cách chườm là lời khuyên chung. Ph�
 - [[Mặc ấm, giữ ấm trong nhà những ngày lạnh]]
 - [[Ngáy và ngưng thở khi ngủ]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị hồng cầu hình liềm, axit folic, omega-3 và glutamin]]
+
 ## Bài báo
 
 - [[Endurance Training in Sickle Cell Disease (Messonnier 2020)]]
