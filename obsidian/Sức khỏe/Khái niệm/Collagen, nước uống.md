@@ -13,6 +13,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Collagen, nước uống** được quảng cáo để chống [[Lão hóa da]]
 - **Collagen, nước uống** kém hiệu quả hơn [[Dưỡng ẩm]]
 
+- **Collagen với sẹo và rạn da:** xem [[Viên bổ khi bị sẹo lồi hoặc rạn da, vitamin E, hành tây và collagen]]
+
 ## Bài báo
 
 - [[Oral Collagen Meta-analysis (Pu 2023)]]: 26 thử nghiệm, 1.721 người: collagen thủy phân cải thiện độ ẩm và đàn hồi da.

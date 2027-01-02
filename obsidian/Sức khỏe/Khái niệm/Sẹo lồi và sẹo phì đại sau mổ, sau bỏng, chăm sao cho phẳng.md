@@ -76,6 +76,8 @@ Bảng phân biệt, phần chăm vết mổ, tập luyện và lời khuyên kh
 - **Sẹo sau mổ cổ** xem [[Mổ tuyến giáp và bướu cổ, ăn uống, giọng nói và sinh hoạt]]
 - **Hút thuốc** làm vết thương lành kém, xem [[Bỏ thuốc lá]]
 
+- **Viên bổ và kem:** xem [[Viên bổ khi bị sẹo lồi hoặc rạn da, vitamin E, hành tây và collagen]]
+
 ## Bài báo
 
 - [[Scar Prevention and Treatment Algorithm (Ogawa 2021)]]
