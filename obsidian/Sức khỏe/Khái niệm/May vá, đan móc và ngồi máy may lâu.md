@@ -69,6 +69,8 @@ Bảng chỗ ngồi, nhịp nghỉ và cách giữ kim là lời khuyên chung. 
 
 - **Dệt, nhuộm vải** xem [[Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi]]
 
+- **Chằm nón, làm lồng đèn** xem [[Người làm nón lá, lồng đèn, khâu tay, ngồi sàn và mắt]]
+
 ## Bài báo
 
 - [[Pain in Garment Workers Worldwide (Gebrye 2025)]]
