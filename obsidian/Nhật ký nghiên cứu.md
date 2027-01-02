@@ -10,19 +10,18 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ cho người bị bạch tạng, vitamin D, lutein và viên chống nắng uống
-2. Viên bổ khi bị porphyria, sắt, vitamin D và thảo dược nên tránh
-3. Viên bổ sau sốt rét, sắt, axit folic và vitamin A
-4. Viên bổ sau điếc đột ngột, magie, kẽm và ginkgo
-5. Viên bổ khi bị liệt chu kỳ do kali, kali, magie và viên tăng lực
-6. Viên bổ cho trẻ bị galactosemia hoặc hội chứng 22q11, canxi và vitamin D
-7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi bị porphyria, sắt, vitamin D và thảo dược nên tránh
+2. Viên bổ sau sốt rét, sắt, axit folic và vitamin A
+3. Viên bổ sau điếc đột ngột, magie, kẽm và ginkgo
+4. Viên bổ khi bị liệt chu kỳ do kali, kali, magie và viên tăng lực
+5. Viên bổ cho trẻ bị galactosemia hoặc hội chứng 22q11, canxi và vitamin D
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2100,3 +2099,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 03/01/2027: [[Viên bổ cho trẻ bị sởi, thủy đậu hoặc tay chân miệng, vitamin A, kẽm và vitamin C]] (13 bài báo mới)
 - 03/01/2027: [[Viên bổ khi bị hội chứng nôn chu kỳ, CoQ10, carnitine và vitamin B2]] (10 bài báo mới)
 - 03/01/2027: [[Viên bổ cho người bị nhiễm giun sán, sắt, vitamin A và kẽm]] (17 bài báo mới)
+- 03/01/2027: [[Viên bổ cho người bị bạch tạng, vitamin D, lutein và viên chống nắng uống]] (10 bài báo mới)

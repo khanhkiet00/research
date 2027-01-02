@@ -68,6 +68,8 @@ Các mẹo ở trường, vận động và nói chuyện là lời khuyên chun
 - Nhìn kém ở trẻ: [[Trẻ khiếm thị hoặc khiếm thính, vận động và ăn uống]]
 - Mắt lác đi kèm: [[Mắt lác ở trẻ và người lớn, đeo kính, tập mắt hay mổ]]
 
+- **Viên bổ:** xem [[Viên bổ cho người bị bạch tạng, vitamin D, lutein và viên chống nắng uống]]
+
 ## Bài báo
 
 - [[Albinism Overview (Gronskov 2007)]]
