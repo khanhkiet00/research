@@ -54,6 +54,8 @@ Bảng việc nên làm là lời khuyên an toàn chung, không phải kết qu
 - Mắt, tay: [[Dị vật và bỏng mắt, xử trí và bảo vệ mắt khi làm việc]], [[Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng]]
 - Nóng, khí than: [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]], [[Ngừa ngộ độc khí CO từ than, bếp và máy phát trong nhà]]
 
+- **Tiện, phay, cơ khí chính xác** xem [[Thợ tiện, phay, cơ khí chính xác, dầu cắt gọt và tiếng ồn]]
+
 ## Bài báo
 
 - [[Copper Bell Makers in Gujarat (Sheth 2026)]]
