@@ -81,6 +81,8 @@ Hỏi bệnh viện về **bảo hiểm y tế** và Hội Rối loạn đông m
 - [[Trẻ em tập tạ và chơi thể thao năng khiếu]], [[Vận động cho trẻ em và thiếu niên]], [[Tập xe đạp cho trẻ và đi xe đạp an toàn]]
 - [[Chảy máu cam và khô mũi]], [[Thay răng sữa, đánh răng và phòng sâu răng cho trẻ]], [[Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm]]
 
+- **Viên bổ:** xem [[Viên bổ cho người máu khó đông, sắt, vitamin K và loại làm dễ chảy máu]]
+
 ## Bài báo
 
 - [[Sports and Children With Hemophilia (Moretti 2021)]]
