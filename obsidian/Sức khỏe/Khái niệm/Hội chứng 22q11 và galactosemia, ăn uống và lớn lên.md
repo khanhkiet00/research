@@ -60,6 +60,8 @@ Thuộc [[Chủ đề - Ăn uống]]. Đây là hai bệnh khác hẳn nhau, đ�
 - [[Không dung nạp lactose và gluten]]
 - [[Canxi từ món Việt không cần sữa]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ bị galactosemia hoặc hội chứng 22q11, canxi và vitamin D]]
+
 ## Bài báo
 
 - [[Guidelines for 22q11 Deletion in the UK (Habel 2014)]]

@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ cho trẻ bị galactosemia hoặc hội chứng 22q11, canxi và vitamin D
-2. Viên bổ cho trẻ hay viêm tai giữa, xylitol, vitamin D, kẽm và men vi sinh
-3. Viên bổ khi bị giác mạc hình chóp hoặc sau ghép giác mạc, vitamin B2, vitamin D và vitamin C
-4. Viên bổ khi chữa bệnh phong, sắt, kẽm, vitamin D và vitamin E
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ cho trẻ hay viêm tai giữa, xylitol, vitamin D, kẽm và men vi sinh
+2. Viên bổ khi bị giác mạc hình chóp hoặc sau ghép giác mạc, vitamin B2, vitamin D và vitamin C
+3. Viên bổ khi chữa bệnh phong, sắt, kẽm, vitamin D và vitamin E
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2103,3 +2102,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 03/01/2027: [[Viên bổ sau sốt rét, sắt, axit folic và vitamin A]] (14 bài báo mới)
 - 03/01/2027: [[Viên bổ sau điếc đột ngột, magie, kẽm và ginkgo]] (10 bài báo mới)
 - 03/01/2027: [[Viên bổ khi bị liệt chu kỳ do kali, kali, magie và viên tăng lực]] (12 bài báo mới)
+- 03/01/2027: [[Viên bổ cho trẻ bị galactosemia hoặc hội chứng 22q11, canxi và vitamin D]] (17 bài báo mới)
