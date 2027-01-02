@@ -542,4 +542,5 @@ tags: [chu-de]
 - [[Người gói bánh chưng, nấu cỗ thuê, nồi lớn, thức đêm và bỏng]]: chia ca canh nồi, nấu củi ngoài trời, thức trắng thì không lái xe
 - [[Người quét vôi, trét tường, bụi vôi, mắt và giơ tay cao]]: kính kín, can nước rửa mắt sẵn, cho vôi vào nước, kê giàn ngang ngực
 - [[Thợ in lụa, in áo, hơi mực, đứng lâu và cổ tay]]: mực gốc nước, rửa khung ngoài trời, găng nitrile, không hút dung môi bằng miệng
+- [[Nhân viên photocopy, đóng sách, bụi mực, đứng máy và nóng]]: máy gần cửa, lau mực bằng khăn ẩm, ngồi lúc máy chạy
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

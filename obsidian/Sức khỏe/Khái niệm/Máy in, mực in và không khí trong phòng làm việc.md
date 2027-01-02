@@ -68,6 +68,8 @@ Chỗ đặt máy, cách thay mực và bảng nhịp mở cửa là lời khuy�
 
 - **Người làm trong nhà in** xem [[Thợ in, nhà in, mùi mực, tiếng ồn và đứng máy]]
 
+- **Làm ở tiệm photocopy** xem [[Nhân viên photocopy, đóng sách, bụi mực, đứng máy và nóng]]
+
 ## Bài báo
 
 - [[Printer and Copier Particles Review (Pirela 2017)]]
