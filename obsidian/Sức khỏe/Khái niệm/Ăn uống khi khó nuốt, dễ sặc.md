@@ -91,6 +91,8 @@ Sa sút trí tuệ giai đoạn cuối: **đút tay từ từ, ăn vì thích** 
 
 - **Hay mắc nghẹn thịt, bánh mì dù còn trẻ:** xem [[Viêm thực quản tăng bạch cầu ái toan, ăn uống và nuốt dễ hơn]]
 
+- **Viên bổ và chuyện nghiền viên:** xem [[Viên bổ khi khó nuốt, viên nào được nghiền và dạng nước, bột thay thế]]
+
 ## Bài báo
 
 - [[Thickened Drinks and Hydration (Vinas 2022)]]

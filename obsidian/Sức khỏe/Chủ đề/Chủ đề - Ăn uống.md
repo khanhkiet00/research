@@ -687,6 +687,7 @@ tags: [chu-de]
 - [[Viên bổ cho người bị xơ nang, vitamin tan trong dầu, omega-3 và kẽm]]: vitamin A, D, E, K uống cùng bữa và men tụy, đổi thuốc thì thử lại
 - [[Viên bổ cho trẻ có hội chứng Down, kẽm, vitamin D và viên quảng cáo tăng trí]]: chưa viên nào giúp thông minh hơn, thử tuyến giáp và vitamin D trước
 - [[Viên bổ cho người chấn thương tủy sống ngồi xe lăn, vitamin D, omega-3 và cranberry]]: hay thiếu vitamin D, cranberry chưa ngừa được nhiễm trùng tiểu
+- [[Viên bổ khi khó nuốt, viên nào được nghiền và dạng nước, bột thay thế]]: đa vitamin và canxi to dễ gây nghẹn, không tự nghiền
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
