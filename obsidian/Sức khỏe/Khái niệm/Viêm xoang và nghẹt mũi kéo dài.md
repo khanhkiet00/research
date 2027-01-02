@@ -62,6 +62,8 @@ Chưa có món nào chữa viêm xoang. Uống đủ nước, canh ấm dễ ch�
 
 - **Mất mùi, tập ngửi lại**: xem [[Mất mùi, mất vị, tập ngửi lại và ăn cho ngon]]
 
+- **Viên bổ cho viêm xoang:** xem [[Viên bổ khi viêm xoang mạn, bromelain, quercetin và NAC]]
+
 ## Bài báo
 
 - [[Nasal Irrigation Guideline (Park 2022)]]

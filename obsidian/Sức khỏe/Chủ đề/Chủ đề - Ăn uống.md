@@ -647,6 +647,7 @@ tags: [chu-de]
 - [[Viên bổ khi cường giáp, bệnh Graves, selen, L-carnitine và i-ốt]]: tránh tự uống i-ốt, tảo bẹ, biotin liều cao. Selen không giúp lui bệnh.
 - [[Viên bổ khi ốm nghén và thiếu máu trong thai kỳ, gừng, B6 và sắt]]: gừng và B6 đỡ nghén, nôn không giữ được nước thì đi bệnh viện.
 - [[Viên bổ khi đang uống thuốc lao, B6, vitamin D, kẽm và chuyện gan]]: B6 theo đơn, viên bổ gan không tự uống
+- [[Viên bổ khi viêm xoang mạn, bromelain, quercetin và NAC]]: rửa mũi hơn viên bổ, vitamin D khi thiếu
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
