@@ -533,4 +533,5 @@ tags: [chu-de]
 - [[Chạy sớm, chạy tối ngoài phố, đèn, áo phản quang và chạy an toàn một mình]]: đường có đèn, phản quang ở cổ chân cổ tay, chạy ngược chiều xe và báo người nhà giờ về.
 - [[Đau gân khoeo, đau sau ngoài gối khi chạy xuống dốc và cách tập]]: ít gặp, đau ngoài hơi ra sau gối lúc xuống dốc; nghỉ dốc 2–3 tuần, tập quanh gối, quay lại bằng bước ngắn và chậm.
 - [[Ngón tay búa, đứt gân gấp ngón khi chơi bóng, nẹp đúng và tập lại]]: đầu ngón cụp thì nẹp thẳng suốt 6–8 tuần; đầu ngón không gập được thì khám trong vài ngày.
+- [[Gai xương gót trên phim chụp, có phải cạo không và tập sao cho đỡ]]: gai trên phim hay có mà không đau; tập kéo giãn, nhón gót và đổi dép 3 tháng trước khi nghĩ tới can thiệp.
 - [[Đi bộ và ngồi ít lại]]: Lợi ích lớn nhất khi đi từ rất ít lên khoảng 6.000 bước mỗi ngày.

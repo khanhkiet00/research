@@ -69,6 +69,8 @@ Chưa đỡ sau khoảng 3 tháng tập đều thì hỏi bác sĩ về sóng xu
 
 - **Đau ngay giữa gót, đi sàn cứng đau hơn** xem [[Đệm mỡ gót mỏng, đau giữa gót khi đi sàn cứng, chọn dép và miếng lót]]
 
+- **Phim ghi "gai gót"** xem [[Gai xương gót trên phim chụp, có phải cạo không và tập sao cho đỡ]]
+
 ## Bài báo
 
 - [[Heel Pain Best Practice (Morrissey 2021)]]

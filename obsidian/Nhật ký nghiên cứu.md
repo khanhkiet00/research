@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Gai xương gót trên phim chụp, có phải cạo không và tập sao cho đỡ
-2. Đi chữ bát, mũi chân hướng ra hoặc hướng vào, có cần sửa không
-3. Giày bảo hộ lao động, đau chân và chọn sao cho đỡ mỏi
-4. Nhịp bước khi chạy, bước ngắn hay dài và có nên đổi cách đáp chân
-5. Kẹt cổ chân phía trước, squat không xuống được và cách tập mềm cổ chân
-6. Kẹt ngón khớp giữa, ngón cong không duỗi được, ngừa cứng và tập tay
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Đi chữ bát, mũi chân hướng ra hoặc hướng vào, có cần sửa không
+2. Giày bảo hộ lao động, đau chân và chọn sao cho đỡ mỏi
+3. Nhịp bước khi chạy, bước ngắn hay dài và có nên đổi cách đáp chân
+4. Kẹt cổ chân phía trước, squat không xuống được và cách tập mềm cổ chân
+5. Kẹt ngón khớp giữa, ngón cong không duỗi được, ngừa cứng và tập tay
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1650,3 +1649,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Chạy sớm, chạy tối ngoài phố, đèn, áo phản quang và chạy an toàn một mình]] (13 bài báo mới)
 - 02/01/2027: [[Đau gân khoeo, đau sau ngoài gối khi chạy xuống dốc và cách tập]] (12 bài báo mới)
 - 02/01/2027: [[Ngón tay búa, đứt gân gấp ngón khi chơi bóng, nẹp đúng và tập lại]] (10 bài báo mới)
+- 02/01/2027: [[Gai xương gót trên phim chụp, có phải cạo không và tập sao cho đỡ]] (12 bài báo mới)
