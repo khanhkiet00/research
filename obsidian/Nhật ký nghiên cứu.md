@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Nhân viên cây xăng, hơi xăng, đứng ngoài đường và ca đêm
-2. Thợ lặn, lặn bắt hải sản, tai, khớp và lên mặt nước chậm
-3. Nghiên cứu sinh, nhà khoa học, áp lực đăng bài, thức khuya và ngồi nhiều
-4. Kỹ thuật viên xét nghiệm, đứng nhỏ mẫu, hóa chất, cổ tay và ca trực
-5. Tài xế xe tải đường dài, container, ăn quán, ngủ cabin và buồn ngủ
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Thợ lặn, lặn bắt hải sản, tai, khớp và lên mặt nước chậm
+2. Nghiên cứu sinh, nhà khoa học, áp lực đăng bài, thức khuya và ngồi nhiều
+3. Kỹ thuật viên xét nghiệm, đứng nhỏ mẫu, hóa chất, cổ tay và ca trực
+4. Tài xế xe tải đường dài, container, ăn quán, ngủ cabin và buồn ngủ
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1714,3 +1713,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Thư ký, công chức, việc hành chính, ngồi lâu và tiếp dân]] (9 bài báo mới)
 - 02/01/2027: [[Thợ mỏ, làm trong hầm, bụi đá, phổi và giữ sức]] (11 bài báo mới)
 - 02/01/2027: [[Thợ đóng giày, thuộc da, keo dán, hơi dung môi và ngồi cúi]] (9 bài báo mới)
+- 02/01/2027: [[Nhân viên cây xăng, hơi xăng, đứng ngoài đường và ca đêm]] (10 bài báo mới)

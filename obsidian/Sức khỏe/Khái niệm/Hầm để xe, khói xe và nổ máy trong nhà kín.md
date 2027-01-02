@@ -64,6 +64,8 @@ Các bước ở nhà ống, hầm xe và trong ô tô là lời khuyên chung d
 
 - **Làm nghề sửa xe** xem [[Thợ sửa xe, dầu nhớt, xăng, da tay và tư thế làm việc]]
 
+- **Đứng bơm xăng mỗi ngày:** xem [[Nhân viên cây xăng, hơi xăng, đứng ngoài đường và ca đêm]]
+
 ## Bài báo
 
 - [[Air in a University Parking Garage (Gonzalez 2022)]]
