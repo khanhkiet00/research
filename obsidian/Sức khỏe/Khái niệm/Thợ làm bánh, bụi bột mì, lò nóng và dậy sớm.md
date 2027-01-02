@@ -64,6 +64,8 @@ Cách ngủ, giờ đổi khâu và phần lớn mẹo giảm bụi là **kiến
 
 - **Làm bún, bánh tráng** xem [[Làm bún, bánh tráng, hơi nóng, dậy sớm và tay ướt]]
 
+- **Làm kẹo, mứt thủ công** xem [[Người làm kẹo, mứt thủ công, đường nóng, bỏng và đứng lâu]]
+
 ## Bài báo
 
 - [[Flour Dust at Work Review (Stobnicka 2015)]]
