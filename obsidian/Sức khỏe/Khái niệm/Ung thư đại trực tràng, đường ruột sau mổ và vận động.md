@@ -74,6 +74,8 @@ Cách ăn, cách tập, mốc thời gian và các câu nói là lời khuyên y
 - Nội soi: [[Nội soi dạ dày, đại tràng, chuẩn bị ruột và sau khi soi]]
 - Khi chữa ung thư: [[Ăn uống khi trị ung thư]], [[Vận động khi trị ung thư và sau mổ]]
 
+- **Viên bổ:** xem [[Viên bổ sau mổ cắt ruột, B12, magie, kẽm, sắt và men vi sinh]]
+
 ## Bài báo
 
 - [[Active Colon Cancer Patients and Neighbors (Brown 2025)]]

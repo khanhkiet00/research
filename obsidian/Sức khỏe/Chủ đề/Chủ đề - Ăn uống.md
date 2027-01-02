@@ -677,6 +677,7 @@ tags: [chu-de]
 - [[Viên bổ khi dễ bầm tím, hay chảy máu cam, vitamin C, vitamin K và viên làm loãng máu]]: thử công thức máu trước, viên C và K chỉ giúp khi thiếu thật
 - [[Viên bổ khi khó tiêu, đầy hơi, gừng, artichoke, bạc hà và men tiêu hóa]]: bạc hà kèm caraway và gừng kèm artichoke đỡ hơn giả dược, nhưng thử HP trước
 - [[Viên bổ khi hay lạnh tay chân hoặc bị Raynaud, dầu cá, ginkgo, sắt và vitamin D]]: tìm thiếu sắt, suy giáp trước, viên hoạt huyết cho kết quả trái ngược
+- [[Viên bổ sau mổ cắt ruột, B12, magie, kẽm, sắt và men vi sinh]]: mất đoạn cuối ruột non thì theo dõi B12, viên magie có thể làm tiêu lỏng thêm
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

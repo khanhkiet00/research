@@ -106,6 +106,8 @@ Bảng ăn, số kg, mốc tập và cách chăm túi là lời khuyên chung th
 
 - **Trẻ sinh ra không có hậu môn:** xem [[Không có hậu môn bẩm sinh, đi cầu và lớn lên sau mổ]]
 
+- **Viên bổ:** xem [[Viên bổ sau mổ cắt ruột, B12, magie, kẽm, sắt và men vi sinh]]
+
 ## Bài báo
 
 - [[Eating With a High-Output Ileostomy (Wang 2025)]]
