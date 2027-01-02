@@ -512,4 +512,5 @@ tags: [chu-de]
 - [[Công nhân làm đường, trải nhựa nóng, bụi và xe chạy sát]]: có rào giữa mình và dòng xe, uống nước trước khi khát
 - [[Người trồng chè, hái chè, đồi dốc, cúi lâu và nắng]]: trút gùi khi nửa đầy, đứng thẳng lưng mỗi cuối luống
 - [[Thợ khoan giếng, đào giếng, khí ngạt và tiếng ồn]]: đo khí trước khi xuống, không nhảy xuống cứu người ngất
+- [[Họa sĩ, vẽ tranh, màu vẽ, dung môi và ngồi lâu]]: không ngậm cọ, mở cửa khi dùng dầu thông, đứng dậy mỗi 30 phút
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

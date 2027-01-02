@@ -48,6 +48,8 @@ Vậy không cần sách tô màu đắt tiền. **Chưa tìm thấy** thử ngh
 
 - Cho trẻ: [[Trẻ học lập trình, robot và trò lắp ráp]]
 
+- **Họa sĩ, vẽ tranh** xem [[Họa sĩ, vẽ tranh, màu vẽ, dung môi và ngồi lâu]]
+
 ## Bài báo
 
 - [[Jigsaw Puzzles and Aging Minds (Fissler 2018)]]
