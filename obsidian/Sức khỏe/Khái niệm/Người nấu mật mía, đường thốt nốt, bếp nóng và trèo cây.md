@@ -50,6 +50,8 @@ Bảng việc nên làm là lời khuyên chung. Các bài chủ yếu đọc ph
 - Nóng, bỏng: [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]], [[Bỏng nhẹ, vết bỏng nắng và chăm sóc tại nhà]], [[Phòng bỏng cho trẻ và an toàn trong bếp]]
 - Khói, đường: [[Khói nhang, khói bếp và thông gió trong nhà]], [[Đường phèn, đường thốt nốt, mật ong và các loại đường]]
 
+- **Nhà máy đường** xem [[Công nhân nhà máy đường, bã mía, nóng, ồn và mùa vụ]]
+
 ## Bài báo
 
 - [[Sugar Fields and Mills in Costa Rica (Crowe 2009)]]

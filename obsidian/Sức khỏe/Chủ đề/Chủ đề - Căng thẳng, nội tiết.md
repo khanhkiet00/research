@@ -586,4 +586,5 @@ tags: [chu-de]
 - [[Công nhân giàn khoan dầu khí, ca dài ngày, xa nhà và ngủ]]: giữ một kiểu ca cả đợt, bịt mắt nút tai, tập 20 phút, về bờ chừa vài ngày lấy lại nhịp
 - [[Công nhân sơn tĩnh điện, bụi sơn, lò sấy và mặc đồ kín]]: chọn bột không TGIC, hút gió, nối đất, không thổi khí nén lên người, nghỉ cởi đồ kín
 - [[Công nhân nhà máy thuốc lá, bụi lá, mùi và đứng chuyền]]: găng nitrile, lau ẩm, thay áo trước khi về, có thai thì xin chuyển khâu sớm
+- [[Công nhân nhà máy đường, bã mía, nóng, ồn và mùa vụ]]: phun ẩm bã mía, nghỉ chỗ mát mỗi giờ, nước điện giải, khám phổi và thận sau mùa
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
