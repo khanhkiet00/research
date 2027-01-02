@@ -98,6 +98,8 @@ Trẻ lớn: ăn như cả nhà, đủ đạm, bớt mặn. Con đã mổ tốt 
 
 - **Chỉ có một thất, đã mổ Fontan:** xem [[Sống với trái tim một thất sau mổ Fontan, tập và ăn uống]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ tim bẩm sinh, sắt, vitamin D và năng lượng thêm]]
+
 ## Bài báo
 
 - [[Sport for Children With Heart Defects (Dold 2023)]]

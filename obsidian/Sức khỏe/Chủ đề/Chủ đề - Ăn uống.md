@@ -723,6 +723,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị xơ phổi, NAC, vitamin D và omega-3]]: chưa viên nào làm xơ phổi chậm lại. NAC không hơn giả dược trong thử nghiệm lớn, thuốc thang có hoàng cầm từng làm hại phổi.
 - [[Viên bổ sau ung thư thực quản hoặc dạ dày, B12, sắt và sữa dinh dưỡng]]: bù B12, sắt, vitamin D theo xét nghiệm, có khi suốt đời. Sữa dinh dưỡng thường là đủ, loại thêm EPA không giữ cân tốt hơn.
 - [[Viên bổ khi bị phù bạch huyết, selen, diosmin và vitamin E]]: chưa viên nào thay được băng ép và tập. Selen có lợi là loại truyền trong viện, thử nghiệm chỉ 26 người.
+- [[Viên bổ cho trẻ tim bẩm sinh, sắt, vitamin D và năng lượng thêm]]: đủ năng lượng và đạm theo ê-kíp tim quan trọng nhất. Bé tim tím có thể cạn sắt dù hồng cầu không thấp.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
