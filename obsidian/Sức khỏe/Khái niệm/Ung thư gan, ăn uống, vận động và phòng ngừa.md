@@ -73,6 +73,8 @@ Cách chia bữa, mức tập, lịch nhắc và lời dặn về đồ sống l
 - Gan nhiễm mỡ: [[Gan nhiễm mỡ]]
 - Khi chữa ung thư: [[Ăn uống khi trị ung thư]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị ung thư gan hoặc sau cắt gan, BCAA, vitamin D và thảo dược nên tránh]]
+
 ## Bài báo
 
 - [[Breathing Training After Liver Surgery (Pereira 2023)]]
