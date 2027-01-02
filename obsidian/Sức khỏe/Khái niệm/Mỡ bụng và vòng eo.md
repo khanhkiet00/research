@@ -69,6 +69,8 @@ Mốc hay dùng cho người châu Á: từ **90 cm ở nam, 80 cm ở nữ** l�
 - **Mỡ bụng và vòng eo** đi cùng [[Gan nhiễm mỡ]] và [[Ăn uống và vận động khi tiểu đường]]
 - **Ngủ thiếu** làm tăng mỡ bụng, xem [[Ngủ đủ]]
 
+- **Viên bổ:** xem [[Viên bổ khi tiền tiểu đường và mỡ bụng, vitamin D, quế, nghệ và berberin]]
+
 ## Bài báo
 
 - [[Central Fatness and Mortality (Jayedi 2020)]]

@@ -65,6 +65,8 @@ HbA1c hoặc đường huyết đói **mỗi năm**, có người cần 6 tháng
 
 [[Ăn uống và vận động khi tiểu đường]] · [[Đọc kết quả xét nghiệm máu]] · [[Giảm cân bền và giữ cân]] · [[Mỡ bụng và vòng eo]] · [[Cơm, bún, phở và khoai]] · [[Kháng lực và tăng cơ]] · [[Vận động ngắn trong ngày]] · [[Gan nhiễm mỡ]] · [[Buồng trứng đa nang, ăn uống và vận động]] · [[Ngủ đủ]] · [[Uống gì mỗi ngày]]
 
+- **Viên bổ:** xem [[Viên bổ khi tiền tiểu đường và mỡ bụng, vitamin D, quế, nghệ và berberin]]
+
 ## Bài báo
 
 - [[Should Prediabetes Be Treated (Winter 2026)]]
