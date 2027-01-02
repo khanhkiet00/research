@@ -79,6 +79,8 @@ Bảng so sánh, cách thử món, món Việt và phần sinh hoạt là lời 
 - **Cà phê, trà** xem [[Caffeine]]
 - **Buồn, lo** xem [[Trầm cảm, lo âu và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi đau bàng quang kéo dài, quercetin, L-arginine, PEA và canxi glycerophosphat]]
+
 ## Bài báo
 
 - [[Food Triggers in Veterans With Bladder Pain (Jarman 2023)]]

@@ -614,4 +614,5 @@ tags: [chu-de]
 - [[Viên bổ khi hay lo âu, omega-3, magie, oải hương và hoa cúc]]: bằng chứng yếu, không thay được trị liệu, vận động và ngủ
 - [[Viên bổ khi có nhân tuyến giáp hoặc sau mổ tuyến giáp, canxi, vitamin D và i-ốt]]: sau mổ uống canxi đúng toa, không tự uống i-ốt
 - [[Viên bổ khi nghiến răng, đau khớp hàm, magie, vitamin D và glucosamine]]: chưa có thử nghiệm magie chữa nghiến răng, vitamin D chỉ bù khi thiếu
+- [[Viên bổ khi đau bàng quang kéo dài, quercetin, L-arginine, PEA và canxi glycerophosphat]]: chưa viên nào chắc, viên vitamin C có thể làm buốt hơn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
