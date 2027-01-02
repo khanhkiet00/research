@@ -86,6 +86,8 @@ Ngủ đủ **7 giờ**, kể cả ngủ bù ngày nghỉ. Ca đêm: phòng tố
 - **Tiếng ồn** xem [[Tiếng ồn, tai nghe và giữ thính lực]]
 - **Tập nhanh** xem [[Tập luyện khi bận rộn]]
 
+- **Giày bảo hộ cấn chân, nóng, trơn** xem [[Giày bảo hộ lao động, đau chân và chọn sao cho đỡ mỏi]]
+
 ## Bài báo
 
 - [[Body Pain in Vietnamese Seafood Workers (Tran 2016)]]

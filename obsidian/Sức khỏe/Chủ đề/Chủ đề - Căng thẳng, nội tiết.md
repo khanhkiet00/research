@@ -426,4 +426,5 @@ tags: [chu-de]
 - [[Sốt Địa Trung Hải gia đình, ăn uống, căng thẳng và vận động]]: sốt kèm đau bụng 1–3 ngày lặp lại; uống thuốc đều, giảm căng thẳng, tránh bưởi chùm.
 - [[Cảm giác vướng họng kéo dài, ăn uống, căng thẳng và trào ngược]]: ăn uống vẫn trôi thì thường lành; nhấp nước thay vì hắng giọng, nuốt nghẹn thì đi khám.
 - [[Hội chứng nôn chu kỳ, giấc ngủ, căng thẳng và ăn uống]]: nôn từng cơn, giữa cơn khỏe hẳn; ngủ đều, không bỏ bữa, ghi sổ cơn
+- [[Giày bảo hộ lao động, đau chân và chọn sao cho đỡ mỏi]]: vừa bề rộng, chừa 1 cm trước mũi cứng, đế chống trượt, thay khi chỗ mòn to hơn đầu cục pin.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
