@@ -642,6 +642,7 @@ tags: [chu-de]
 - [[Viên bổ khi đi du lịch, say xe, tiêu chảy và lệch giờ, gừng, men vi sinh]]: mang oresol, men vi sinh chỉ bớt tiêu chảy khoảng 15%
 - [[Viên bổ khi hay hôi miệng, khô miệng, kẽm, men vi sinh và viên bạc hà]]: kẽm có ích ở dạng súc miệng, cạo lưỡi vẫn là chính.
 - [[Viên bổ khi run tay, ra mồ hôi tay chân, B1, magie và viên an thần thảo dược]]: xem lại cà phê, viên tăng lực, viên giảm cân trước khi mua thêm viên.
+- [[Viên bổ khi cúm, sốt xuất huyết, sau ốm dậy, loại nào có ích, loại nào nên tránh]]: chưa loại trừ sốt xuất huyết thì không aspirin, ibuprofen, tạm ngưng viên dễ chảy máu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

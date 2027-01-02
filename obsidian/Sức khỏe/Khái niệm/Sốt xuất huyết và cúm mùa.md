@@ -70,6 +70,8 @@ Hết sốt, ăn uống được, đi lại không mệt thì bắt đầu bằn
 
 - **Mùa cúm gia cầm, gà vịt ốm chết:** xem [[Cúm gia cầm, nuôi gà vịt và ăn trứng thịt an toàn]]
 
+- **Viên bổ lúc sốt, loại nào nên tránh:** xem [[Viên bổ khi cúm, sốt xuất huyết, sau ốm dậy, loại nào có ích, loại nào nên tránh]]
+
 ## Bài báo
 
 - [[Dengue Review for Emergency Clinicians (Pajor 2024)]]

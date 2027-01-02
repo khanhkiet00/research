@@ -10,17 +10,16 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi cúm, sốt xuất huyết, sau ốm dậy, loại nào có ích, loại nào nên tránh
-2. Viên bổ khi bị sỏi mật hoặc đã cắt túi mật, lecithin, nghệ và dầu cá
-3. Viên bổ khi cường giáp, bệnh Graves, selen, L-carnitine và i-ốt
-4. Viên bổ khi ốm nghén và thiếu máu trong thai kỳ, gừng, B6 và sắt
-5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi bị sỏi mật hoặc đã cắt túi mật, lecithin, nghệ và dầu cá
+2. Viên bổ khi cường giáp, bệnh Graves, selen, L-carnitine và i-ốt
+3. Viên bổ khi ốm nghén và thiếu máu trong thai kỳ, gừng, B6 và sắt
+4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1965,3 +1964,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi đi du lịch, say xe, tiêu chảy và lệch giờ, gừng, men vi sinh]] (6 bài báo mới)
 - 02/01/2027: [[Viên bổ khi hay hôi miệng, khô miệng, kẽm, men vi sinh và viên bạc hà]] (11 bài báo mới)
 - 02/01/2027: [[Viên bổ khi run tay, ra mồ hôi tay chân, B1, magie và viên an thần thảo dược]] (14 bài báo mới)
+- 02/01/2027: [[Viên bổ khi cúm, sốt xuất huyết, sau ốm dậy, loại nào có ích, loại nào nên tránh]] (13 bài báo mới)

@@ -49,6 +49,8 @@ Trẻ em Việt Nam bị tiêu chảy thường được bác sĩ cho thêm kẽ
 
 - Cho trẻ nhỏ, xem riêng: [[Trẻ tiêu chảy, nôn ói và cách pha oresol đúng]]
 
+- **Viên bổ khi cúm, sốt xuất huyết:** xem [[Viên bổ khi cúm, sốt xuất huyết, sau ốm dậy, loại nào có ích, loại nào nên tránh]]
+
 ## Bài báo
 
 - [[Childhood Diarrhea Guidelines Compared (Lo Vecchio 2016)]]
