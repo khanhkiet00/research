@@ -65,6 +65,8 @@ Thể nhẹ nằm viện thường được **ăn mềm sớm** khi hết nôn v
 
 - **Ung thư tụy, men tụy** xem [[Ung thư tụy, ăn uống, men tụy và giữ cơ]]
 
+- **Men tụy, vitamin và viên nào phải tránh** xem [[Viên bổ khi viêm tụy mạn, men tụy và vitamin tan trong dầu]]
+
 ## Bài báo
 
 - [[Eating Early After Mild Pancreatitis (Zhang 2019)]]

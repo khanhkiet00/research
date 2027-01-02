@@ -635,6 +635,7 @@ tags: [chu-de]
 - [[Viên bổ cho người hút thuốc hoặc uống nhiều rượu, B1, vitamin C và beta-caroten]]: hút thuốc thì tránh viên beta-caroten, uống rượu nhiều thì cần B1
 - [[Viên bổ khi đục thủy tinh thể và tăng nhãn áp, lutein, ginkgo, vitamin C]]: không viên nào thay được thuốc nhỏ mắt hay ca mổ
 - [[Viên bổ khi hay bị mụn rộp môi, lysine, kẽm và keo ong]]: lysine không hơn giả dược, bôi kem sớm có lý hơn
+- [[Viên bổ khi viêm tụy mạn, men tụy và vitamin tan trong dầu]]: men tụy theo toa trước, vitamin thì đo rồi mới bù
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
