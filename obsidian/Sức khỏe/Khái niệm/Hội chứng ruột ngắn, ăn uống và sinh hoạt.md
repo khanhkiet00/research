@@ -71,6 +71,8 @@ Món ăn cụ thể, cách ghi chép và lời khuyên đi xa là lời khuyên 
 - [[Nuôi ăn qua ống tại nhà, chuẩn bị món và ngừa sặc]]
 - [[Sỏi thận]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị hội chứng ruột ngắn, B12, magie, kẽm và vitamin tan trong dầu]]
+
 ## Bài báo
 
 - [[Diet for Adults With Short Bowel (Pogatschnik 2025)]]
