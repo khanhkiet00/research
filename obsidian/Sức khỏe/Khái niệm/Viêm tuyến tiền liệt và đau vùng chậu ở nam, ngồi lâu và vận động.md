@@ -59,6 +59,8 @@ Nhịp đi bộ, mốc ngắt ngồi, cách thử bớt đồ cay và chỉnh b�
 - Đau kéo dài: [[Đau cơ xơ hóa và đau mạn, vận động, ngủ và ăn uống]]
 - Thuốc: [[Thuốc kháng sinh, khi nào cần và uống sao cho đúng]]
 
+- **Viên bổ:** xem [[Viên bổ khi viêm tuyến tiền liệt và đau vùng chậu ở nam, phấn hoa, quercetin và cọ lùn]]
+
 ## Bài báo
 
 - [[Treatments for Chronic Prostatitis Meta-analysis (Cohen 2012)]]
