@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Công nhân chế biến thủy sản, lạnh, tay ướt, đứng lâu và dị ứng
 3. Công nhân ép nhựa, hơi nhựa nóng, tiếng ồn và ca đêm
 4. Công nhân làm bao bì carton, máy cắt, bụi giấy và cuộn nặng
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Thợ vẽ tranh tường, đứng giàn, sơn và ngửa cổ
+6. Người phát tờ rơi, đứng nắng, đi bộ nhiều và bị từ chối
+7. Thợ may rèm, lắp rèm, leo thang và khoan tường
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
