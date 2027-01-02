@@ -83,6 +83,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 
 - **Nhà kính, vườn hoa** xem [[Trồng hoa, cắm hoa, làm nhà kính, thuốc trừ sâu và nóng]]
 
+- **Cao su, cà phê:** xem [[Cạo mủ cao su, trồng cà phê, dậy đêm, cúi nhiều và hóa chất]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]
