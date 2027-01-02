@@ -89,6 +89,8 @@ Chăm da, bảng tập, cách mang đồ ép và phần sinh hoạt là lời kh
 
 - **Ngừa sưng chân sau mổ phụ khoa** xem [[Ung thư buồng trứng và nội mạc tử cung, hồi phục và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị phù bạch huyết, selen, diosmin và vitamin E]]
+
 ## Bài báo
 
 - [[Home Band Exercise for Arm Lymphedema (Aydin 2026)]]
