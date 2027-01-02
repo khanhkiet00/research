@@ -54,6 +54,8 @@ Bảng việc nên làm là lời khuyên chung, không phải kết quả thử
 - Cổ, tay: [[Đau cổ vai gáy và đau lưng khi ngồi nhiều]], [[Tê tay và hội chứng ống cổ tay]]
 - Chì: [[Nhiễm độc chì trong nhà, nguồn chì và ăn uống]]
 
+- **Thợ khắc dấu, khắc laser** xem [[Thợ khắc dấu, khắc laser, khói, mắt và ngồi cúi]]
+
 ## Bài báo
 
 - [[Lead in Key Cutters (Kondrashov 2005)]]
