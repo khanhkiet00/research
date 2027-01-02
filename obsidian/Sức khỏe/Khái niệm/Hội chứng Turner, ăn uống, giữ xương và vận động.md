@@ -86,6 +86,8 @@ Phần món ăn, bài tập cụ thể và câu nói sẵn là lời khuyên chu
 
 - **Trẻ có hội chứng Noonan:** xem [[Hội chứng Noonan, ăn uống, lớn lên và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi có hội chứng Turner hoặc Klinefelter, canxi, vitamin D giữ xương]]
+
 ## Bài báo
 
 - [[Turner Syndrome Care Guideline (Gravholt 2024)]]

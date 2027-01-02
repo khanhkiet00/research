@@ -65,6 +65,8 @@ Các con số tập, món ăn, cách hỗ trợ ở lớp và lời nói mẫu l
 - Khó có con: [[Chuẩn bị có con và hiếm muộn, ăn uống và vận động]]
 - Hội chứng nhiễm sắc thể giới tính ở nữ: [[Hội chứng Turner, ăn uống, giữ xương và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi có hội chứng Turner hoặc Klinefelter, canxi, vitamin D giữ xương]]
+
 ## Bài báo
 
 - [[Klinefelter Beyond Hypogonadism (Anaforoglu 2026)]]
