@@ -65,6 +65,8 @@ Cách phun ẩm, thay ủng, lùa heo và lịch tập là **kiến thức chung
 
 - **Nuôi bò, vắt sữa** xem [[Nuôi bò, vắt sữa bò, cổ tay, bị bò đá và dậy sớm]]
 
+- **Người nuôi chim yến** xem [[Người nuôi chim yến, nhà yến, bụi phân chim và phổi]]
+
 ## Bài báo
 
 - [[Livestock Farming and Lungs European Paper (Sigsgaard 2020)]]
