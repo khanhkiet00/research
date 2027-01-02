@@ -598,4 +598,5 @@ tags: [chu-de]
 - [[Thợ khắc dấu, khắc laser, khói, mắt và ngồi cúi]]: chờ vài phút mới mở nắp, không khắc nhựa PVC, kính đúng bước sóng, kính lúp để khỏi cúi
 - [[Nhân viên xe cấp cứu, ca đêm, khiêng cáng và chuyện nặng lòng]]: nâng theo nhịp đếm, chợp mắt ở trạm, hộp đồ ăn mang theo, nói chuyện sau ca nặng
 - [[Thợ giàn giáo, cốt pha, leo cao, vác ống và dây an toàn]]: luôn còn một móc dây, gắn lan can ngay, ngủ đủ, không ai đứng dưới khi tháo
+- [[Công nhân nhà máy đồ hộp, trái cây, hơi nóng và tay ướt]]: găng có lót thay giữa ca, đổi khâu cho cổ tay nghỉ, nồi hấp hết áp mới mở
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

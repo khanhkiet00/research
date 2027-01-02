@@ -49,6 +49,8 @@ Bảng việc nên làm là lời khuyên chung. Các bài chủ yếu đọc ph
 - Nghề gần: [[Người làm nước mắm, thùng chượp, khí ngạt và nâng nặng]], [[Người rửa chén thuê, tay ướt, sàn trơn và đứng lâu]]
 - Đứng, da: [[Chân khỏe để leo cầu thang và đứng lâu]], [[Chăm sóc da tay và chai tay]]
 
+- **Nhà máy đồ hộp, trái cây** xem [[Công nhân nhà máy đồ hộp, trái cây, hơi nóng và tay ướt]]
+
 ## Bài báo
 
 - [[Asthma in Greenland Seafood Plants (Laustsen 2021)]]
