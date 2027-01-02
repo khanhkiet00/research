@@ -54,6 +54,8 @@ Dùng từ **3 lọ thuốc cắt cơn trong một năm** là dấu hiệu nguy 
 
 - **Cách dùng bình xịt** xem [[Bình xịt hen và COPD, xịt đúng cách và sống khỏe]]
 
+- **Viên bổ cho hen và viêm mũi:** xem [[Viên bổ cho người hen và viêm mũi dị ứng, vitamin D, quercetin, men vi sinh]]
+
 ## Bài báo
 
 - [[Exercise Improves Asthma Control Trial (Jaakkola 2019)]]

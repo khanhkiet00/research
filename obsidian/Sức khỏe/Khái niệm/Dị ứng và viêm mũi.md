@@ -56,6 +56,8 @@ Triệu chứng trên 4 ngày mỗi tuần, mất ngủ, nghẹt một bên kéo
 
 - **Ngứa, đỏ mắt** xem [[Ngứa mắt dị ứng theo mùa, dụi mắt và sinh hoạt]]
 
+- **Viên bổ cho hen và viêm mũi:** xem [[Viên bổ cho người hen và viêm mũi dị ứng, vitamin D, quercetin, men vi sinh]]
+
 ## Bài báo
 
 - [[Allergic Rhinitis Consensus (Wise 2018)]]
