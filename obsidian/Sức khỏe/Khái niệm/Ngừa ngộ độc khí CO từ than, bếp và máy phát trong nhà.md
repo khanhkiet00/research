@@ -70,6 +70,8 @@ Bảng từng nguồn và cách đặt máy báo là lời khuyên an toàn chun
 - [[Mặc ấm, giữ ấm trong nhà những ngày lạnh]]
 - [[Bếp gas hay bếp từ, chọn và dùng cho an toàn]]
 
+- **Người làm nghề đốt than** xem [[Thợ đốt than củi, hầm than, khói, nóng và khí CO]]
+
 ## Bài báo
 
 - [[CO Hospital Visits in the US (Stearns 2019)]]

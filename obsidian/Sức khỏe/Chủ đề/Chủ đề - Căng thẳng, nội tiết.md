@@ -607,4 +607,5 @@ tags: [chu-de]
 - [[Người lái ca nô, xuồng du lịch, sóng dằn, nắng và áo phao]]: tắt máy khi có người dưới nước, khách yếu ngồi phía sau, áo phao cài khóa mới chạy
 - [[Công nhân nhà máy mỹ phẩm, nước hoa, mùi hương và da tay]]: đậy nắp, hút hơi, đổi găng khi ngứa, kem dưỡng không mùi sau ca
 - [[Thợ làm răng giả, labo nha khoa, bụi, hóa chất và ngồi cúi]]: hút bụi ngay đầu mũi mài, lau ướt, không chạm nhựa lỏng bằng tay trần
+- [[Thợ đốt than củi, hầm than, khói, nóng và khí CO]]: lò nguội và thoáng mới vào, luôn có người đứng ngoài, khẩu trang không lọc được khí CO
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
