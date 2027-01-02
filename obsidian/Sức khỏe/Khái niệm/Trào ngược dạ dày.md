@@ -50,6 +50,8 @@ Ngồi thẳng, hít vào cho bụng phồng 4 giây, thở ra 6 giây. 10–15 
 
 - **Vướng họng kéo dài:** xem [[Cảm giác vướng họng kéo dài, ăn uống, căng thẳng và trào ngược]]
 
+- **Viên bổ nào làm ợ nóng nặng thêm** xem [[Viên bổ khi trào ngược dạ dày, ợ nóng, loại nào làm nặng thêm]]
+
 ## Bài báo
 
 - [[ACG Guideline for Reflux (Katz 2022)]]
