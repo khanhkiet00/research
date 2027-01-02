@@ -56,6 +56,8 @@ Bảng trên là lời khuyên chung về an toàn lao động. Các bài chỉ 
 
 - **Công nhân làm đường, trải nhựa** xem [[Công nhân làm đường, trải nhựa nóng, bụi và xe chạy sát]]
 
+- **Người cắt cỏ thuê** xem [[Người cắt cỏ thuê, máy cắt cỏ, tiếng ồn và đá văng]]
+
 ## Bài báo
 
 - [[Street Sweepers and Office Staff in Zahedan (Habybabady 2018)]]

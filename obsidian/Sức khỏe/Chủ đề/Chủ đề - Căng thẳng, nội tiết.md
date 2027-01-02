@@ -513,4 +513,5 @@ tags: [chu-de]
 - [[Người trồng chè, hái chè, đồi dốc, cúi lâu và nắng]]: trút gùi khi nửa đầy, đứng thẳng lưng mỗi cuối luống
 - [[Thợ khoan giếng, đào giếng, khí ngạt và tiếng ồn]]: đo khí trước khi xuống, không nhảy xuống cứu người ngất
 - [[Họa sĩ, vẽ tranh, màu vẽ, dung môi và ngồi lâu]]: không ngậm cọ, mở cửa khi dùng dầu thông, đứng dậy mỗi 30 phút
+- [[Người cắt cỏ thuê, máy cắt cỏ, tiếng ồn và đá văng]]: đeo kính và tấm che mặt, có người tới gần thì nhả ga
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
