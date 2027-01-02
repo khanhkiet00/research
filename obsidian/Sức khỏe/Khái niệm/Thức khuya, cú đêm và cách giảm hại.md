@@ -82,6 +82,8 @@ Thử 4–6 tuần không dời được mà ảnh hưởng học, làm. Ngáy t
 
 - Riêng cho học sinh: [[Tuổi teen thiếu ngủ, giờ vào học và điện thoại ban đêm]]
 
+- **Livestream, bán hàng online buổi tối:** xem [[Bán hàng online, livestream khuya, giọng, mắt và giấc ngủ]]
+
 ## Bài báo
 
 - [[One Week of Short Sleep in Men (Buxton 2010)]]

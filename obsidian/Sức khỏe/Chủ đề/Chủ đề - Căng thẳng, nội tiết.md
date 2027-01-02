@@ -451,4 +451,5 @@ tags: [chu-de]
 - [[Kế toán, ngân hàng, mùa cao điểm, ngồi nhiều và lo sai sót]]: ngồi trên 8 giờ đi kèm đau cơ xương nhiều hơn; vài lần đi bộ liền 10 phút và đo huyết áp định kỳ.
 - [[Cạo mủ cao su, trồng cà phê, dậy đêm, cúi nhiều và hóa chất]]: cạo thấp hơn đầu gối đi kèm đau lưng; quỳ hoặc ngồi thấp, che muỗi từ chạng vạng, đèn và ủng khi vào vườn đêm.
 - [[Nha sĩ, phụ tá nha khoa, cúi cổ lâu, tay và mắt]]: gần tám trong mười người từng đau cơ xương; chỉnh bệnh nhân vừa tầm, kính lúp hoặc gương, tập khỏe thân mình.
+- [[Bán hàng online, livestream khuya, giọng, mắt và giấc ngủ]]: chốt giờ live cố định, cho giọng nghỉ giữa buổi, tắt đèn lớn ngay khi xong và để tin nhắn tới sáng.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
