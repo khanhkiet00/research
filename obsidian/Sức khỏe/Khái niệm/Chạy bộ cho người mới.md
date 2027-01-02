@@ -60,6 +60,8 @@ Thấy mệt thì **lặp lại tuần đó**. Nhiều người bỏ giữa ch�
 
 - **Chạy lúc trời tối hoặc chạy một mình** xem [[Chạy sớm, chạy tối ngoài phố, đèn, áo phản quang và chạy an toàn một mình]]
 
+- **Nhịp bước và cách đáp chân** xem [[Nhịp bước khi chạy, bước ngắn hay dài và có nên đổi cách đáp chân]]
+
 ## Bài báo
 
 - [[Running and Longevity (Lee 2014)]]
