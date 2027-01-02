@@ -83,6 +83,8 @@ Chuyện này dễ gây căng thẳng cho cả hai. **Không phải lỗi của 
 
 - **Giãn tĩnh mạch tinh**: xem [[Giãn tĩnh mạch tinh, tập tạ và chuyện có con]]
 
+- **Viên bổ cho nam giới khó có con:** xem [[Viên bổ cho nam giới khó có con, kẽm, CoQ10 và axit folic, có giúp không]]
+
 ## Bài báo
 
 - [[Weight Loss Before Conception (Caldwell 2024)]]

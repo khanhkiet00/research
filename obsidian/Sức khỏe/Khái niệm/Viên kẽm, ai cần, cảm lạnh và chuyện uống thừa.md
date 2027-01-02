@@ -47,6 +47,8 @@ Bảng "Nên làm", mức 40 mg, cách đọc nhãn và câu về loại xịt m
 - Cộng nhãn nhiều viên: [[Uống nhiều viên bổ cùng lúc, tương tác và giờ uống trong ngày]]
 - Nguồn từ món ăn: [[Đậu, đậu phụ và các loại hạt]]
 
+- **Viên bổ cho nam giới khó có con:** xem [[Viên bổ cho nam giới khó có con, kẽm, CoQ10 và axit folic, có giúp không]]
+
 ## Bài báo
 
 - [[Zinc for Colds, 28 Trials (Hunter 2021)]]
