@@ -70,6 +70,8 @@ Bảng tập, cách chia bữa, lái xe và chia ca là lời khuyên chung. Mì
 
 - **Về nhà còn ống ở cổ** xem [[Mở khí quản tại nhà, nói, ăn uống và vệ sinh]]
 
+- **Viên bổ:** xem [[Viên bổ sau nằm hồi sức dài ngày, đạm, vitamin D và HMB]]
+
 ## Bài báo
 
 - [[Physical Rehab in Critical Illness (Wang 2026)]]
