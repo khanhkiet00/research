@@ -101,6 +101,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Người rửa chén thuê** xem [[Người rửa chén thuê, tay ướt, sàn trơn và đứng lâu]]
 
+- **Gói bánh chưng, nấu cỗ thuê** xem [[Người gói bánh chưng, nấu cỗ thuê, nồi lớn, thức đêm và bỏng]]
+
 ## Bài báo
 
 - [[Aches in Restaurant Workers (Makki 2026)]]
