@@ -66,6 +66,8 @@ Gọi là **hội chứng sau huyết khối**. Cách sống chung:
 
 - **Máu đặc vì quá nhiều hồng cầu:** xem [[Đa hồng cầu, uống nước, vận động và ngừa cục máu đông]]
 
+- **Viên bổ:** xem [[Viên bổ cho người từng bị cục máu đông, loại nào nên tránh]]
+
 ## Bài báo
 
 - [[Exercise Advice After Clots (Chan 2025)]]
