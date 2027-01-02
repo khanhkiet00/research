@@ -91,6 +91,8 @@ Các bậc ăn, lượng mỗi bữa, mức nâng và lịch thử máu là hư�
 - B12 → [[Vitamin tổng hợp và vitamin B12]]
 - Trước mổ → [[Chuẩn bị cơ thể trước khi mổ, tập thở, đi bộ và ăn đủ đạm]]
 
+- **Viên bổ sau mổ dạ dày:** xem [[Viên bổ cho người sau mổ giảm cân hoặc cắt dạ dày, loại nào phải uống suốt đời]]
+
 ## Bài báo
 
 - [[Nutrition Drinks After Stomach Removal (Choi 2023)]]

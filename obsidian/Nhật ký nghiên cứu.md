@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ cho người sau mổ giảm cân hoặc cắt dạ dày, loại nào phải uống suốt đời
-2. Viên bổ khi tê tay chân, axit alpha-lipoic, B12 và những loại gây tê thêm
-3. Viên bổ khi viêm loét đại tràng hoặc Crohn, sắt, vitamin D, nghệ và men vi sinh
-4. Viên bổ khi vảy nến, vitamin D, omega-3 và nghệ, có đỡ không
-5. Viên bổ cho người suy giáp, viêm giáp Hashimoto, selen, sắt và i-ốt
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi tê tay chân, axit alpha-lipoic, B12 và những loại gây tê thêm
+2. Viên bổ khi viêm loét đại tràng hoặc Crohn, sắt, vitamin D, nghệ và men vi sinh
+3. Viên bổ khi vảy nến, vitamin D, omega-3 và nghệ, có đỡ không
+4. Viên bổ cho người suy giáp, viêm giáp Hashimoto, selen, sắt và i-ốt
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1932,3 +1931,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ khi lupus hoặc đa xơ cứng, vitamin D, omega-3 và viên tăng đề kháng]] (13 bài báo mới)
 - 02/01/2027: [[Viên bổ khi lạc nội mạc tử cung và u xơ, vitamin D, trà xanh, omega-3]] (13 bài báo mới)
 - 02/01/2027: [[Viên bổ khi bị COPD và hậu COVID, vitamin D, NAC, đạm, có dễ thở hơn không]] (10 bài báo mới)
+- 02/01/2027: [[Viên bổ cho người sau mổ giảm cân hoặc cắt dạ dày, loại nào phải uống suốt đời]] (8 bài báo mới)

@@ -81,6 +81,8 @@ Thuốc nói ở đây là nhóm **GLP-1** như semaglutide, liraglutide và thu
 - **Tính đạm** xem [[Tính calo và đạm cho bản thân]]
 - **Vitamin** xem [[Vitamin tổng hợp và vitamin B12]]
 
+- **Viên bổ sau mổ dạ dày:** xem [[Viên bổ cho người sau mổ giảm cân hoặc cắt dạ dày, loại nào phải uống suốt đời]]
+
 ## Bài báo
 
 - [[Weight Regain After Stopping Semaglutide (Wilding 2022)]]
