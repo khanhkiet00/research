@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Bưu tá, nhân viên giao thư, đi bộ nhiều, chó cắn và mang túi
 3. Pha chế cà phê, đứng quầy, cổ tay, tiếng ồn và uống nhiều cà phê
 4. Trọng tài thể thao, chạy nhiều, bị la mắng và giữ thể lực
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Nhà báo, phóng viên, giờ giấc thất thường, tin buồn và ăn uống
+6. Kiến trúc sư, người vẽ thiết kế, chạy hạn, thức trắng và ngồi nhiều
+7. Thủ thư, người làm thư viện, bê sách, bụi giấy và ngồi quầy
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
