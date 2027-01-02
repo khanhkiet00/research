@@ -10,12 +10,11 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Kẹt cổ chân phía trước, squat không xuống được và cách tập mềm cổ chân
-2. Kẹt ngón khớp giữa, ngón cong không duỗi được, ngừa cứng và tập tay
-3. Đau mu bàn chân, viêm gân duỗi, buộc dây giày chặt và cách tập
-4. Làm việc quỳ gối, thợ lát gạch, đau gối, miếng lót và cách tập
-5. Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng
-6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Kẹt ngón khớp giữa, ngón cong không duỗi được, ngừa cứng và tập tay
+2. Đau mu bàn chân, viêm gân duỗi, buộc dây giày chặt và cách tập
+3. Làm việc quỳ gối, thợ lát gạch, đau gối, miếng lót và cách tập
+4. Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng
+5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1653,3 +1652,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Đi chữ bát, mũi chân hướng ra hoặc hướng vào, có cần sửa không]] (9 bài báo mới)
 - 02/01/2027: [[Giày bảo hộ lao động, đau chân và chọn sao cho đỡ mỏi]] (12 bài báo mới)
 - 02/01/2027: [[Nhịp bước khi chạy, bước ngắn hay dài và có nên đổi cách đáp chân]] (13 bài báo mới)
+- 02/01/2027: [[Kẹt cổ chân phía trước, squat không xuống được và cách tập mềm cổ chân]] (9 bài báo mới)

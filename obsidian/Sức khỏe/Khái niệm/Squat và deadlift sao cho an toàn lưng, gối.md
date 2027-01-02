@@ -79,6 +79,8 @@ Mới mổ lưng, gối. Gãy xương do loãng xương. Phình động mạch. 
 - [[Đau khớp gối và thoái hóa khớp]]
 - [[Ngồi xổm, ngồi bệt và độ linh hoạt của khớp]]
 
+- **Cổ chân cứng, xuống không sâu** xem [[Kẹt cổ chân phía trước, squat không xuống được và cách tập mềm cổ chân]]
+
 ## Bài báo
 
 - [[Deadlift and Low Back Injury Prevention (Cherni 2026)]]
