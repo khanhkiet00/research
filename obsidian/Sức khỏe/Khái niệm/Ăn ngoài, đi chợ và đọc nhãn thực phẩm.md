@@ -52,6 +52,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 - **Ăn ngoài, đi chợ và đọc nhãn thực phẩm** đi cùng [[Thực đơn một tuần kiểu Việt]]
 - **Ăn ngoài, đi chợ và đọc nhãn thực phẩm** giúp chọn [[Uống gì mỗi ngày|đồ uống]]
 
+- **Ăn ngoài vì tiếp khách:** xem [[Môi giới, nhân viên bảo hiểm, gặp khách nhiều, ăn ngoài và áp lực doanh số]]
+
 ## Bài báo
 
 - [[Eating Out Scoping Review (Gesteiro 2022)]]
