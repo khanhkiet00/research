@@ -59,6 +59,8 @@ Danh sách món, số phút và số tuần phần lớn là lời khuyên chung
 - [[Men vi sinh và men tiêu hóa, khi nào nên uống]]
 - [[Dính ruột sau mổ, ăn uống và đi lại]]
 
+- **Viên bổ:** xem [[Viên bổ khi vi khuẩn phát triển quá mức ở ruột non, men vi sinh, tinh dầu và B12]]
+
 ## Bài báo
 
 - [[SIBO Diet Advice Worldwide (Jodkiewicz 2026)]]

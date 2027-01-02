@@ -681,6 +681,7 @@ tags: [chu-de]
 - [[Viên bổ khi hay thèm ngọt, crom, dây thìa canh, saffron và chất xơ]]: kẹo dây thìa canh chỉ giúp ngay lúc ngậm, crom chưa chắc, ngủ đủ trước
 - [[Viên bổ khi bị túi thừa đại tràng, chất xơ, men vi sinh và vitamin D]]: chưa viên nào ngừa được viêm tái phát, ăn đủ xơ từ món ăn là nền
 - [[Viên bổ khi viêm tuyến tiền liệt và đau vùng chậu ở nam, phấn hoa, quercetin và cọ lùn]]: phấn hoa và cọ lùn mới khả quan, loại trừ nhiễm trùng trước
+- [[Viên bổ khi vi khuẩn phát triển quá mức ở ruột non, men vi sinh, tinh dầu và B12]]: bù B12, sắt khi thiếu, thảo dược diệt khuẩn ruột chưa đủ bằng chứng
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
