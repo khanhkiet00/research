@@ -68,6 +68,8 @@ Lịch tập theo giai đoạn, phần ăn, mức cân và các câu nói là l�
 - Tay sưng: [[Phù bạch huyết ở tay, chân, vận động và chăm da]]
 - Đang hóa trị: [[Ăn uống khi trị ung thư]], [[Vận động khi trị ung thư và sau mổ]]
 
+- **Viên bổ:** xem [[Viên bổ sau điều trị ung thư vú, vitamin D, omega-3, đậu nành và nghệ]]
+
 ## Bài báo
 
 - [[Which Exercise Helps Most After Breast Cancer (Zhao Xiangyu 2026)]]
