@@ -40,6 +40,8 @@ Retinoid và benzoyl peroxide có thể làm vùng đang bong vảy rát hơn. N
 - **Viêm da dầu và gàu** hay đi cùng da dầu và có thể đi cùng [[Mụn]]
 - [[Căng thẳng]] có thể làm **Viêm da dầu và gàu** bùng lên
 
+- **Viên bổ cho gàu:** xem [[Viên bổ khi nhiều gàu, da đầu dầu ngứa, kẽm, men vi sinh và vitamin B]]
+
 ## Bài báo
 
 - [[Topical Antifungals for Seborrhoeic Dermatitis Cochrane (Okokon 2015)]]
