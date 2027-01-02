@@ -75,6 +75,8 @@ Danh sách món ăn, cách chăm miệng, mức tập và mốc sốt là lời 
 
 - **Tủy làm ít máu nhưng không phải ung thư:** xem [[Suy tủy xương, ăn uống an toàn và vận động nhẹ]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị đa u tủy hoặc u lympho, vitamin D, trà xanh và vitamin C]]
+
 ## Bài báo
 
 - [[Supervised Exercise During Leukemia Chemo (Alibhai 2012)]]
