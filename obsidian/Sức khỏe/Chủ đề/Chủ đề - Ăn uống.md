@@ -746,6 +746,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị viêm màng bồ đào, omega-3, vitamin D và nghệ]]: thuốc của bác sĩ là chính. Thử vitamin D, nghệ và dầu cá chưa đủ bằng chứng.
 - [[Viên bổ cho trẻ bị xương thủy tinh hoặc còi xương, canxi và vitamin D]]: còi xương thì bù đúng liều. Xương thủy tinh thì giữ đủ, uống dư không cứng xương hơn.
 - [[Viên bổ khi bị bệnh Gaucher hoặc Pompe, vitamin D, canxi và đạm]]: giữ đủ vitamin D và canxi. Gaucher đừng tự uống sắt, Pompe ăn đủ đạm.
+- [[Viên bổ cho trẻ từng bị Kawasaki, omega-3, CoQ10 và thuốc chống đông]]: chưa viên nào giữ được mạch vành. Đang uống aspirin, warfarin thì hỏi trước khi cho thêm.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

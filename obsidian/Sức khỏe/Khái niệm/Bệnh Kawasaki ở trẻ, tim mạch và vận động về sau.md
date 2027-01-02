@@ -67,6 +67,8 @@ Bảng sau ra viện, lời khuyên cho trường học và phần ăn uống ph
 - [[Tiêm chủng cho trẻ, bớt đau và chăm sau tiêm]]
 - [[Thấp tim sau viêm họng, phòng và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ cho trẻ từng bị Kawasaki, omega-3, CoQ10 và thuốc chống đông]]
+
 ## Bài báo
 - [[Kawasaki Update for Doctors (Jamieson 2013)]]
 - [[Kawasaki Management Review (Eleftheriou 2014)]]
