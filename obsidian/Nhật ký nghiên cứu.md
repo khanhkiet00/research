@@ -12,13 +12,16 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 
 1. Đang uống thuốc tránh thai, viên bổ nào cần và viên nào làm thuốc kém tác dụng
 2. Viên vitamin A, beta-caroten và dầu gan cá, ai không nên uống
-3. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-4. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-5. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-6. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-7. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-8. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+3. Uống viên bổ khi đang dùng kháng sinh, thuốc tuyến giáp và thuốc dạ dày, cách bao lâu
+4. Sữa bột và sữa dinh dưỡng pha sẵn cho người lớn, khi nào đáng mua
+5. Người hay uống rượu bia, viên giải rượu và viên bổ gan, có giúp gì không
+6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
