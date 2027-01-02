@@ -70,6 +70,8 @@ Không tự cắt sữa, trứng, hải sản. Khi nghi dị ứng thật, xem [
 
 - Ngứa không phải chàm: [[Ghẻ, chốc lở và da ngứa ở trẻ, chăm tại nhà]]
 
+- **Men vi sinh, vitamin D cho trẻ bị chàm** xem [[Viên bổ khi da khô, chàm, vitamin D, men vi sinh và dầu hoa anh thảo]]
+
 ## Bài báo
 
 - [[Daily Summer Baths in Eczema (Kim 2012)]]

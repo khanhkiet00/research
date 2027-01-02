@@ -66,6 +66,8 @@ Hay gặp ở người lớn tuổi, phòng máy lạnh, tắm nước nóng lâ
 
 - **Da khô đóng vảy từ nhỏ, gần như quanh năm:** xem [[Bệnh vảy cá ở da, tắm, dưỡng ẩm và sinh hoạt]]
 
+- **Viên bổ khi bị chàm** xem [[Viên bổ khi da khô, chàm, vitamin D, men vi sinh và dầu hoa anh thảo]]
+
 ## Bài báo
 
 - [[Steroid Cream Safety in Eczema (Axon 2021)]]
