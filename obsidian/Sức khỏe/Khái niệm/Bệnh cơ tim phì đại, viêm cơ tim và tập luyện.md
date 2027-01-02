@@ -52,6 +52,8 @@ Vài ngày đến vài tuần sau cảm cúm, COVID mà thấy: **tức ngực, 
 
 [[Bệnh van tim, tim bẩm sinh và vận động]] · [[Kiểm tra trước khi tập khi có bệnh nền]] · [[Rung nhĩ, hồi hộp tim và vận động]] · [[Ăn uống và vận động khi suy tim]] · [[Động kinh và hay ngất, ăn uống và vận động]] · [[Đau ngực, đau thành ngực hay đau tim]] · [[Nhịp tim khi tập và zone 2]] · [[Sơ cứu tại nhà]] · [[Nước tăng lực và nước thể thao]]
 
+- **Viên bổ:** xem [[Viên bổ khi bệnh cơ tim phì đại hoặc viêm cơ tim, CoQ10, magie và viên trước tập]]
+
 ## Bài báo
 
 - [[Vigorous Exercise in Hypertrophic Cardiomyopathy LIVE-HCM (Lampert 2023)]]
