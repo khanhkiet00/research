@@ -52,6 +52,8 @@ Cạo vôi 6–12 tháng một lần. Đi sớm khi: đau răng, buốt kéo dà
 
 - **Răng ê, mòn vì đồ chua:** xem [[Mòn men răng do đồ chua, nước ngọt, giờ chải răng và cách ăn]]
 
+- **Viên bổ và xylitol ngừa sâu răng:** xem [[Viên bổ khi hay bị sâu răng, vitamin D, men vi sinh và xylitol]]
+
 ## Bài báo
 
 - [[Sugary Foods and Tooth Decay in Children (Large 2024)]]

@@ -81,6 +81,8 @@ Lần đầu khoảng 1 tuổi, rồi mỗi 6 tháng. Hỏi về **vecni fluor**
 
 - Con sợ nha sĩ: [[Đưa con đi nha sĩ lần đầu và trẻ sợ khám răng]]
 
+- **Vitamin D, men vi sinh, xylitol:** xem [[Viên bổ khi hay bị sâu răng, vitamin D, men vi sinh và xylitol]]
+
 ## Bài báo
 
 - [[Tooth Decay in Sa Pa Schoolchildren (Le 2025)]]
