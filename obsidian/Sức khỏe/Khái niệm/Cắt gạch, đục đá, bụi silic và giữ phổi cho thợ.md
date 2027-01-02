@@ -62,6 +62,8 @@ Cách chọn mặt nạ, lịch khám và cách dọn là **kiến thức chung*
 - [[Ăn uống và vận động khi bị lao hoặc sau viêm phổi]]
 - [[Máy khoan, máy cắt và dụng cụ sửa nhà, dùng sao cho an toàn]]
 
+- **Làm trong hầm mỏ:** xem [[Thợ mỏ, làm trong hầm, bụi đá, phổi và giữ sức]]
+
 ## Bài báo
 
 - [[Wet Blade Plus Suction When Cutting Stone (Cooper 2015)]]
