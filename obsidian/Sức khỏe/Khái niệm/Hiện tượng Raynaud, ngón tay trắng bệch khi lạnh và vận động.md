@@ -78,6 +78,8 @@ Cách xử lý lúc có cơn, mẹo trong nhà, lịch tập và phần ăn uố
 
 - **Ngón trắng, tê ở người dùng máy rung** xem [[Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng]]
 
+- **Làm trong kho lạnh** xem [[Làm trong kho lạnh, hàng đông lạnh, tay lạnh và áo ấm]]
+
 ## Bài báo
 - [[How Common Is Raynaud (Garner 2015)]]
 - [[Non-drug Care for Raynaud in Scleroderma (Kumar 2026)]]

@@ -474,4 +474,5 @@ tags: [chu-de]
 - [[Kiểm lâm, đi rừng dài ngày, muỗi vắt và giữ sức]]: võng có mùng tẩm thuốc, ống quần nhét vào vớ, không đi một mình, sốt sau chuyến rừng là thử máu.
 - [[Tạc tượng, đá mỹ nghệ, bụi đá, rung tay và tiếng ồn]]: đá ướt, máy có hút, mặt nạ ôm kín, không quét khô, thay áo trước khi bế con.
 - [[Thợ lò gạch, đúc kim loại, hơi nóng, bụi và uống nước]]: uống đều từ đầu ca, nghỉ chỗ mát trước khi choáng, khẩu trang lọc bụi mịn.
+- [[Làm trong kho lạnh, hàng đông lạnh, tay lạnh và áo ấm]]: găng khô, nghỉ đủ lâu cho tay ấm lại, không làm một mình trong kho đông.
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

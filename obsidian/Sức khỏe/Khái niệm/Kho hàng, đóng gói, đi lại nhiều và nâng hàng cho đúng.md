@@ -71,6 +71,8 @@ Cách sắp kệ, tư thế nhấc và lịch tập là **kiến thức chung**.
 - [[Chân khỏe để leo cầu thang và đứng lâu]]
 - [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]]
 
+- **Làm kho lạnh, hàng đông** xem [[Làm trong kho lạnh, hàng đông lạnh, tay lạnh và áo ấm]]
+
 ## Bài báo
 
 - [[Guideline to Cut Lifting Load at Work (Kuijer 2014)]]
