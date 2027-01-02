@@ -10,18 +10,17 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi rối loạn cương, L-arginine, nhân sâm và hàng trộn thuốc
-2. Viên bổ khi hay lo âu, magie, omega-3, oải hương và cây nữ lang
-3. Viên bổ cho người bơi lội và chơi thể thao nóng ẩm, sắt, điện giải và vitamin D
-4. Viên bổ cho người bỏ ăn cá hoặc dị ứng hải sản, omega-3 từ tảo và i-ốt
-5. Viên bổ khi nhân tuyến giáp hoặc sau mổ tuyến giáp, canxi, vitamin D và i-ốt
-6. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-7. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-8. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-9. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-10. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-11. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-12. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ khi hay lo âu, magie, omega-3, oải hương và cây nữ lang
+2. Viên bổ cho người bơi lội và chơi thể thao nóng ẩm, sắt, điện giải và vitamin D
+3. Viên bổ cho người bỏ ăn cá hoặc dị ứng hải sản, omega-3 từ tảo và i-ốt
+4. Viên bổ khi nhân tuyến giáp hoặc sau mổ tuyến giáp, canxi, vitamin D và i-ốt
+5. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+6. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+7. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+8. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+9. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+10. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+11. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1997,3 +1996,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 02/01/2027: [[Viên bổ cho người đang lọc máu, vitamin tan trong nước, sắt và loại phải tránh]] (14 bài báo mới)
 - 02/01/2027: [[Viên bổ cho người viêm gan C và sau khi chữa khỏi]] (7 bài báo mới)
 - 02/01/2027: [[Viên bổ khi viêm gân, collagen, vitamin C và nghệ]] (11 bài báo mới)
+- 02/01/2027: [[Viên bổ khi rối loạn cương, L-arginine, nhân sâm và hàng trộn thuốc]] (8 bài báo mới)

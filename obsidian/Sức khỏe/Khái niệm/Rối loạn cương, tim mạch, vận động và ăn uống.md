@@ -93,6 +93,8 @@ Phần kế hoạch tập, ăn uống và câu nói là lời khuyên chung. Cá
 
 - **Xuất tinh sớm**: xem [[Xuất tinh sớm, cơ sàn chậu, vận động và tâm lý]]
 
+- **Viên bổ:** xem [[Viên bổ khi rối loạn cương, L-arginine, nhân sâm và hàng trộn thuốc]]
+
 ## Bài báo
 
 - [[Exercise and Erection Problems Review (Patoulias 2022)]]
