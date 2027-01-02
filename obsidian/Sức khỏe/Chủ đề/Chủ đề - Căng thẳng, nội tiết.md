@@ -505,4 +505,5 @@ tags: [chu-de]
 - [[Người dạy lái xe, ngồi ghế phụ, nói nhiều và căng thẳng]]: xuống xe đi một vòng giữa hai học viên, chỉ dẫn câu ngắn
 - [[Nhân viên sở thú, chăm thú lớn, vết cắn và dị ứng]]: không vào chuồng thú dữ một mình, rửa tay sau mỗi chuồng
 - [[Thợ lắp pin mặt trời, mái nóng, điện và đi lại trên cao]]: có nắng là tấm pin có điện, móc dây trước khi bước lên mái
+- [[Thợ lợp mái, chống thấm, nắng nóng và ngã cao]]: chưa móc dây thì chưa bước lên mái
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

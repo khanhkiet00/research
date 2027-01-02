@@ -83,6 +83,8 @@ Khám sức khỏe nghề nghiệp, đo thính lực, chụp phổi nếu tiếp
 
 - **Bụi khi cắt gạch, đục bê tông** xem [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]]
 
+- **Thợ lợp mái** xem [[Thợ lợp mái, chống thấm, nắng nóng và ngã cao]]
+
 ## Bài báo
 
 - [[Exercise for Manual Workers (Bullo 2024)]]
