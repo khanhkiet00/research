@@ -606,6 +606,7 @@ tags: [chu-de]
 - [[Viên bổ khi viêm khớp dạng thấp, omega-3, nghệ và vitamin D, có bớt sưng không]]: omega-3, curcumin chỉ phụ thêm cho thuốc, coi chừng corticoid giấu kín.
 - [[Viên bổ khi thiếu cân, bột tăng cân và viên ăn ngon, có an toàn không]]: viên tăng cân cấp tốc hay giấu thuốc, nên ăn thêm bữa phụ và tập sức mạnh.
 - [[Viên bổ cho trẻ tăng động và trẻ tự kỷ, omega-3, magie, melatonin, có giúp không]]: omega-3 giúp rất ít, không viên nào thay được can thiệp và thuốc.
+- [[Viên bổ khi mệt mỏi kéo dài, sắt, B12, CoQ10 và viên tăng lực]]: tìm nguyên nhân trước, sắt và B12 chỉ giúp khi thiếu.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

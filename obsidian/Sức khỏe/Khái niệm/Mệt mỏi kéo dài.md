@@ -68,6 +68,8 @@ Công thức máu, đường huyết hoặc HbA1c, tuyến giáp, thận, gan. T
 
 - **Mệt do bệnh sarcoid** xem [[Bệnh sarcoid, mệt mỏi, ăn uống và vận động]]
 
+- **Viên bổ khi mệt:** xem [[Viên bổ khi mệt mỏi kéo dài, sắt, B12, CoQ10 và viên tăng lực]]
+
 ## Bài báo
 
 - [[Causes of Tiredness in Primary Care (Stadje 2016)]]

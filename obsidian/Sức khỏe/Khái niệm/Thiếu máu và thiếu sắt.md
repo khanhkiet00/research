@@ -65,6 +65,8 @@ Người bị thalassemia có thể thừa sắt, nên không tự uống sắt.
 
 - **Uống sắt mãi không lên:** xem [[Viêm dạ dày tự miễn, thiếu B12, ăn uống và mệt mỏi]]
 
+- **Viên bổ khi mệt:** xem [[Viên bổ khi mệt mỏi kéo dài, sắt, B12, CoQ10 và viên tăng lực]]
+
 ## Bài báo
 
 - [[Iron Deficiency Expert Recommendations (Benson 2025)]]
