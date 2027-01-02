@@ -438,4 +438,5 @@ tags: [chu-de]
 - [[Chăn nuôi heo gà, bụi chuồng, phổi và rửa tay sau khi làm]]: không xuống hầm phân cứu người, làm ướt trước khi quét, thay ủng và rửa tay
 - [[Cắt gạch, đục đá, bụi silic và giữ phổi cho thợ]]: không cắt khô, hút bụi tại máy, mặt nạ ôm kín, khám phổi định kỳ
 - [[Thợ làm bánh, bụi bột mì, lò nóng và dậy sớm]]: đậy nắp khi trộn, lau ướt, hắt hơi trong ca thì đi khám sớm
+- [[Cô giữ trẻ, bế trẻ nhiều, hay lây bệnh và giữ sức]]: để trẻ tự leo, mở thoáng, rửa tay sau thay tã, lại gần rồi nói
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

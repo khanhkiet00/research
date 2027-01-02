@@ -69,6 +69,8 @@ Rửa tay sau tiết, mở cửa sổ, tiêm cúm mỗi năm. Kiểm tra mũi s�
 - **Căng thẳng** xem [[Căng thẳng]]
 - **Tiếng ồn** xem [[Tiếng ồn, tai nghe và giữ thính lực]]
 
+- **Cô giữ trẻ, cô mầm non** xem [[Cô giữ trẻ, bế trẻ nhiều, hay lây bệnh và giữ sức]]
+
 ## Bài báo
 
 - [[Body Pain in Teachers (Tahernejad 2024)]]

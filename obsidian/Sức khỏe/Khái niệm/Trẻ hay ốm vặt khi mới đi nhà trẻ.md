@@ -57,6 +57,8 @@ Có một dấu hiệu chưa có nghĩa là mắc bệnh, chỉ là nên đượ
 - Thuốc tăng đề kháng: [[Viên tăng đề kháng, có giúp bớt bệnh vặt không]]
 - Trẻ kén ăn: [[Trẻ biếng ăn, kén ăn và cách cho ăn không ép]]
 
+- **Giữ sức cho cô giữ trẻ** xem [[Cô giữ trẻ, bế trẻ nhiều, hay lây bệnh và giữ sức]]
+
 ## Bài báo
 
 - [[Sick Days After Starting Daycare (Schuez-Havupalo 2017)]]
