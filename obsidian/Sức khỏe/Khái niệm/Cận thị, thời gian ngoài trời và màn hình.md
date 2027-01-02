@@ -50,6 +50,8 @@ Không món nào chữa cận. Ăn đủ rau xanh, cá, trứng tốt cho mắt 
 
 - **Nghĩ tới mổ cận** xem [[Mổ cận bằng laser, có nên làm và chăm mắt sau mổ]]
 
+- **Viên bổ mắt cho trẻ:** xem [[Viên bổ mắt cho trẻ cận thị, lutein, dầu cá và việt quất]]
+
 ## Bài báo
 
 - [[Outdoor Time and Myopia in Chinese Children (Dai 2026)]]
