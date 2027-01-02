@@ -52,6 +52,8 @@ Bảng việc nên làm là lời khuyên chung. Các bài chủ yếu đọc ph
 - Nghề gần: [[Người nấu mật mía, đường thốt nốt, bếp nóng và trèo cây]], [[Công nhân vận hành lò hơi, nhà máy điện, nóng, ồn và trực đêm]], [[Công nhân nhà máy giấy, hơi nóng, ồn, ca xoay và cuộn lớn]]
 - Giữ sức: [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]], [[Mất nước và bù nước]], [[Tiếng ồn, tai nghe và giữ thính lực]]
 
+- **Người chặt mía ngoài đồng** xem [[Người chặt mía thuê, nắng gắt, dao và uống nước]]
+
 ## Bài báo
 
 - [[Bagasse Dust in Ethiopian Sugar Factories (Debela 2023)]]

@@ -10,13 +10,12 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Người chặt mía thuê, nắng gắt, dao và uống nước
-2. Người lột dừa, làm xơ dừa, dao sắc, bụi và cúi lâu
-3. Người trồng thanh long, chong đèn, tỉa cành và gai
-4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Người lột dừa, làm xơ dừa, dao sắc, bụi và cúi lâu
+2. Người trồng thanh long, chong đèn, tỉa cành và gai
+3. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+4. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+5. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+6. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1863,3 +1862,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Công nhân nhà máy mỹ phẩm, nước hoa, mùi hương và da tay]] (5 bài báo mới)
 - 02/01/2027: [[Thợ làm răng giả, labo nha khoa, bụi, hóa chất và ngồi cúi]] (7 bài báo mới)
 - 02/01/2027: [[Thợ đốt than củi, hầm than, khói, nóng và khí CO]] (4 bài báo mới)
+- 02/01/2027: [[Người chặt mía thuê, nắng gắt, dao và uống nước]] (7 bài báo mới)

@@ -608,4 +608,5 @@ tags: [chu-de]
 - [[Công nhân nhà máy mỹ phẩm, nước hoa, mùi hương và da tay]]: đậy nắp, hút hơi, đổi găng khi ngứa, kem dưỡng không mùi sau ca
 - [[Thợ làm răng giả, labo nha khoa, bụi, hóa chất và ngồi cúi]]: hút bụi ngay đầu mũi mài, lau ướt, không chạm nhựa lỏng bằng tay trần
 - [[Thợ đốt than củi, hầm than, khói, nóng và khí CO]]: lò nguội và thoáng mới vào, luôn có người đứng ngoài, khẩu trang không lọc được khí CO
+- [[Người chặt mía thuê, nắng gắt, dao và uống nước]]: nghỉ bóng mát mỗi giờ, uống từng ngụm, tuần đầu mùa làm ít, dao bén có bao
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
