@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Biên tập viên, phát thanh viên, người dẫn chương trình, giữ giọng và giờ giấc
 3. Lái tàu hỏa, lái phà, ca đêm, ngồi lâu và giữ tỉnh táo
 4. Thợ in, nhà in, mùi mực, tiếng ồn và đứng máy
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Bán vé số dạo, đi bộ cả ngày, nắng mưa và bữa ăn
+6. Thợ nhôm kính, khoan cắt, mảnh kính và leo cao
+7. Người làm nghề mai táng, giữ tinh thần, vệ sinh và khiêng nặng
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
