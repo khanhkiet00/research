@@ -67,6 +67,8 @@ Bảng ăn, phần vận động và các mốc giờ phần lớn là lời khu
 - [[Uống viên sắt sao cho đỡ khó chịu bụng]]
 - [[Loét dạ dày, vi khuẩn HP và ăn uống]]
 
+- **Viên bổ, chọn dạng B12 và sắt:** xem [[Viên bổ khi bị viêm dạ dày tự miễn, B12 uống hay tiêm, sắt và vitamin D]]
+
 ## Bài báo
 
 - [[Atrophic Gastritis Expert Advice (Shah 2021)]]
