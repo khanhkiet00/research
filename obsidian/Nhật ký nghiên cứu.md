@@ -10,11 +10,10 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym trước.
 
-1. Thợ chụp ảnh, quay phim, vác máy, cúi gập và làm việc đêm
-2. Trồng hoa, cắm hoa, làm nhà kính, thuốc trừ sâu và nóng
-3. Lập trình viên, làm máy tính nhiều giờ, mắt, cổ và ngủ trễ
-4. Nhân viên thú y, chăm chó mèo, vết cắn, dị ứng và tinh thần
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Trồng hoa, cắm hoa, làm nhà kính, thuốc trừ sâu và nóng
+2. Lập trình viên, làm máy tính nhiều giờ, mắt, cổ và ngủ trễ
+3. Nhân viên thú y, chăm chó mèo, vết cắn, dị ứng và tinh thần
+4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -1683,3 +1682,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 - 02/01/2027: [[Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi]] (11 bài báo mới)
 - 02/01/2027: [[Tiếp viên, phi công, bay nhiều, lệch giờ và ăn ngủ]] (12 bài báo mới)
 - 02/01/2027: [[Hướng dẫn viên du lịch, đi nhiều, nói nhiều và ăn uống thất thường]] (11 bài báo mới)
+- 02/01/2027: [[Thợ chụp ảnh, quay phim, vác máy, cúi gập và làm việc đêm]] (9 bài báo mới)

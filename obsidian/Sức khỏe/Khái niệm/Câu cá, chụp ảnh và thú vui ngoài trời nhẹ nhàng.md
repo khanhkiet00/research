@@ -75,6 +75,8 @@ Không có gì chứng minh thú vui này thay được điều trị trầm c�
 - [[Đi bộ và ngồi ít lại]]
 - [[Nhiễm giun sán và ăn uống an toàn]]
 
+- **Chụp ảnh, quay phim làm nghề** xem [[Thợ chụp ảnh, quay phim, vác máy, cúi gập và làm việc đêm]]
+
 ## Bài báo
 
 - [[Fishing, Stress and Sleep in Spain (Pita 2022)]]

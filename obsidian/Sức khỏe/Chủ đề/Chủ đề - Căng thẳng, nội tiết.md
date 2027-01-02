@@ -444,4 +444,5 @@ tags: [chu-de]
 - [[Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ]]: hiểu khách thật thay vì cười gượng, câu nói sẵn khi khách giận
 - [[Người giúp việc nhà, giờ nghỉ, tay, lưng và tinh thần]]: thỏa thuận giờ nghỉ từ ngày đầu, mỗi ngày một việc nặng
 - [[Làm gốm, dệt vải, nhuộm vải, bụi, màu và tư thế ngồi]]: đất sét để ướt, pha màu trong hộp kín, 45 phút đứng lên một lần
+- [[Thợ chụp ảnh, quay phim, vác máy, cúi gập và làm việc đêm]]: chân máy gánh thay vai, góc thấp thì quỳ, đặt giờ khóa máy
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

@@ -65,6 +65,8 @@ Thuộc [[Chủ đề - Vận động]]
 - **Đi bộ có tải** xem [[Đi bộ nhanh, leo dốc và đi bộ có tải]]
 - **Trẻ em** xem [[Vận động cho trẻ em và thiếu niên]]
 
+- **Vác máy quay, túi máy ảnh** xem [[Thợ chụp ảnh, quay phim, vác máy, cúi gập và làm việc đêm]]
+
 ## Bài báo
 
 - [[Preventing Back Pain in Office Workers (Eisele-Metzger 2023)]]
