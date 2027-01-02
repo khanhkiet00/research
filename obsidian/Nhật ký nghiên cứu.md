@@ -13,13 +13,16 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 1. Viên NAC (N-acetylcysteine), lá phổi, lá gan và lời đồn
 2. Bột rau xanh và viên rau củ, có thay được rau không
 3. Viên vitamin E, tim mạch và nguy cơ chảy máu
-4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Kiểm nghiệm, GMP và tem trên hộp thực phẩm chức năng, tin tới đâu
+5. Thực phẩm chức năng và lá gan, lá thận, dấu hiệu phải ngừng ngay
+6. Người cao tuổi uống nhiều viên bổ, lợi ít hay hại nhiều
+7. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+8. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+9. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+10. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+11. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+12. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+13. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
