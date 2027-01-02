@@ -67,6 +67,8 @@ Lịch dừng, thực đơn và chỉnh ghế là **kiến thức chung**. Giờ
 - [[Ngồi lâu trên xe khách, máy bay và cách vận động]]
 - [[Bê đồ nặng và đau lưng cấp]]
 
+- **Lái máy xúc, xe cẩu:** xem [[Lái máy xúc, xe cẩu, rung toàn thân, ngồi cabin lâu và mắt]]
+
 ## Bài báo
 
 - [[Truckers Keeping Weight Off at 18 Months (Olson 2025)]]
