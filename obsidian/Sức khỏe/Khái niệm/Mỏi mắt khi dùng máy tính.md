@@ -51,6 +51,8 @@ Quy tắc 20-20-20 chưa được chứng minh rõ, nhưng nghỉ thường xuy�
 
 - **Trên 40 tuổi, khó đọc gần** xem [[Kính lão và mắt nhìn gần sau 40 tuổi]]
 
+- **Nghề lập trình** xem [[Lập trình viên, làm máy tính nhiều giờ, mắt, cổ và ngủ trễ]]
+
 ## Bài báo
 
 - [[Computer Vision Syndrome Review (Kahal 2025)]]

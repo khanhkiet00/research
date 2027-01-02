@@ -69,6 +69,8 @@ Nếu dùng: **đứng 15–30 phút rồi ngồi**, đổi qua lại. Đừng �
 
 - **Ngồi quầy tiếp khách** xem [[Lễ tân, ngồi quầy, cười suốt ca và giữ lưng cổ]]
 
+- **Lập trình viên, làm quá giờ** xem [[Lập trình viên, làm máy tính nhiều giờ, mắt, cổ và ngủ trễ]]
+
 ## Bài báo
 
 - [[Sit Less at Work Trial (Edwardson 2022)]]
