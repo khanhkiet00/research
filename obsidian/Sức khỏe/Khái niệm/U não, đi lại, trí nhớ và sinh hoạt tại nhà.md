@@ -77,6 +77,8 @@ Cách sơ cứu, xếp nhà, mẹo nhớ và bài tập là lời khuyên y khoa
 - Phục hồi: [[Sống khỏe sau đột quỵ và nhồi máu cơ tim]]
 - Khi chữa ung thư: [[Vận động khi trị ung thư và sau mổ]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị u não, omega-3, nhũ hương và vitamin D]]
+
 ## Bài báo
 
 - [[Exercise and Thinking in Stable Glioma (Gehring 2020)]]

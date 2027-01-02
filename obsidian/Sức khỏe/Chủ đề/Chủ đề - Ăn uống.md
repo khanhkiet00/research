@@ -736,6 +736,7 @@ tags: [chu-de]
 - [[Viên bổ khi đang điều trị bệnh bạch cầu cấp, vitamin D, men vi sinh và thảo dược]]: không tự uống men vi sinh, axit folic hay thảo dược khi hóa trị. Xin đo vitamin D.
 - [[Viên bổ khi bị bệnh ty thể, CoQ10, creatine và vitamin B2]]: B2 và CoQ10 giúp rõ ở vài thể bệnh hiếm, còn lại chưa chứng minh được. Hỏi mình thuộc thể nào.
 - [[Viên bổ khi bị hồng cầu hình liềm, axit folic, omega-3 và glutamin]]: axit folic theo đơn, thử vitamin D, không tự uống sắt. Chưa viên bổ nào thay được thuốc nền.
+- [[Viên bổ khi bị u não, omega-3, nhũ hương và vitamin D]]: chưa viên nào trị được u. Nhũ hương có thể bớt phù khi xạ trị, chỉ dùng khi bác sĩ theo dõi.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
