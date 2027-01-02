@@ -76,6 +76,8 @@ Cách ăn, cách tập, mốc thời gian và các câu nói là lời khuyên y
 
 - **Viên bổ:** xem [[Viên bổ sau mổ cắt ruột, B12, magie, kẽm, sắt và men vi sinh]]
 
+- **Vitamin D, omega-3, canxi có ngăn tái phát không:** xem [[Viên bổ sau ung thư đại trực tràng, canxi, vitamin D, omega-3 và chất xơ]]
+
 ## Bài báo
 
 - [[Active Colon Cancer Patients and Neighbors (Brown 2025)]]
