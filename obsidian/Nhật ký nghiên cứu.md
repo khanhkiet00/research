@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Ca sĩ, diễn viên, người mẫu, giọng, cân nặng và giờ diễn khuya
 3. Cứu hộ hồ bơi, nắng, tỉnh táo và thể lực bơi
 4. Thợ kim hoàn, làm việc tỉ mỉ, mắt, cổ và hóa chất
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Môi giới, nhân viên bảo hiểm, gặp khách nhiều, ăn ngoài và áp lực doanh số
+6. Diêm dân, người làm muối, nắng gắt, da tay và mắt
+7. Trồng nấm, trồng rau nhà lưới, hơi ẩm, bụi bào tử và cúi lâu
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
