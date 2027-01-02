@@ -63,6 +63,8 @@ Bảng món, bài tập và mẹo là lời khuyên chung. Phần lớn bài ch�
 - [[Tập luyện khi loãng xương và sau gãy xương]]
 - [[Cường giáp và nhân tuyến giáp, ăn uống và vận động]]
 
+- **Viên bổ:** xem [[Viên bổ khi cường cận giáp hoặc canxi máu cao, canxi, vitamin D và vitamin A]]
+
 ## Bài báo
 
 - [[Medical Care of Primary Hyperparathyroidism (Dandurand 2021)]]

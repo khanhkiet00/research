@@ -719,6 +719,7 @@ tags: [chu-de]
 - [[Viên bổ sau nằm hồi sức dài ngày, đạm, vitamin D và HMB]]: Sau hồi sức, tập có hướng dẫn giúp cơ khỏe lại, viên HMB hầu như không. Kiểm tra thiếu máu trước khi mua viên sắt.
 - [[Viên bổ khi bệnh van tim hoặc đã thay van tim, vitamin K, omega-3 và thảo dược loãng máu]]: Van cơ học thì không viên nào thay được warfarin, và vitamin K2 không làm van bớt vôi hóa.
 - [[Viên bổ khi bị bệnh Behçet, vitamin D, kẽm và omega-3]]: Kẽm có một thử nghiệm nhỏ 30 người, vitamin D chưa thấy làm bệnh nhẹ hơn. Không viên nào thay thuốc giữ mắt.
+- [[Viên bổ khi cường cận giáp hoặc canxi máu cao, canxi, vitamin D và vitamin A]]: canxi máu cao thì soát mọi lọ có canxi, vitamin D, vitamin A. Đừng cắt canxi trong bữa ăn.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.
