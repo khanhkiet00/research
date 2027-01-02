@@ -54,6 +54,8 @@ Bảng việc nên làm là lời khuyên an toàn chung, không phải kết qu
 - Vết thương: [[Giẫm đinh, dằm đâm và vết thương sâu, khi nào cần tiêm uốn ván]], [[Chó mèo cắn, tiêm phòng dại và dạy trẻ chơi với chó]]
 - Uống sữa: [[Sữa bò, sữa đậu nành và sữa hạt, chọn loại nào]]
 
+- **Nhà máy sữa** xem [[Công nhân nhà máy sữa, sàn ướt, lạnh và rửa máy]]
+
 ## Bài báo
 
 - [[Carpal Tunnel in Italian Milkers (Masci 2019)]]
