@@ -602,6 +602,7 @@ tags: [chu-de]
 - [[Viên bổ khi đau bụng kinh và khó chịu trước kỳ, magie, B6, omega-3]]: chườm ấm và vận động trước, vitamin D khi thiếu.
 - [[Viên bổ cho người hen và viêm mũi dị ứng, vitamin D, quercetin, men vi sinh]]: không thay bình xịt, bù vitamin D khi thiếu, tránh phấn hoa và sữa ong chúa.
 - [[Viên bổ và trí nhớ tuổi già, vitamin B, omega-3 và viên tổng hợp, có ngừa lẫn không]]: chưa viên nào ngừa được lẫn, nên kiểm B12, tuyến giáp, huyết áp, thính lực.
+- [[Viên bổ cho người Parkinson, đậu mèo, CoQ10, vitamin B6 và giờ uống đạm]]: đậu mèo chứa thuốc levodopa nên không tự uống, kiểm B12 và B6.
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

@@ -76,6 +76,8 @@ Bỏ thảm trượt, đèn đêm, tay vịn nhà tắm, giày đế bám. Đứ
 - **Táo bón** xem [[Táo bón, đầy hơi và đường ruột]]
 - **Tuyến giáp** xem [[Tuyến giáp, i-ốt và ăn uống]]
 
+- **Viên bổ, đậu mèo và giờ ăn đạm:** xem [[Viên bổ cho người Parkinson, đậu mèo, CoQ10, vitamin B6 và giờ uống đạm]]
+
 ## Bài báo
 
 - [[Exercise and Falls in Parkinson (Camicioli 2023)]]
