@@ -616,6 +616,7 @@ tags: [chu-de]
 - [[Viên bổ khi tê tay chân, axit alpha-lipoic, B12 và những loại gây tê thêm]]: tìm nguyên nhân trước, thừa B6 và thừa kẽm lại gây tê.
 - [[Viên bổ khi viêm loét đại tràng hoặc Crohn, sắt, vitamin D, nghệ và men vi sinh]]: bù sắt và vitamin D khi thiếu, không bỏ thuốc để uống thảo dược
 - [[Viên bổ khi vảy nến, vitamin D, omega-3 và nghệ, có đỡ không]]: chưa viên nào đủ bằng chứng, coi chừng thảo dược hại gan
+- [[Viên bổ cho người suy giáp, viêm giáp Hashimoto, selen, sắt và i-ốt]]: thuốc giáp là chính, đo ferritin nếu còn mệt, tránh viên hỗ trợ tuyến giáp
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

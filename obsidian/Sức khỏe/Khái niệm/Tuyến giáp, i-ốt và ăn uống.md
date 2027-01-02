@@ -61,6 +61,8 @@ Thuộc [[Chủ đề - Ăn uống]]
 
 - **Viên i-ốt, viên tảo bẹ:** xem [[Viên i-ốt và viên tảo bẹ (kelp), vì sao dễ làm rối tuyến giáp]]
 
+- **Viên bổ khi suy giáp, Hashimoto** xem [[Viên bổ cho người suy giáp, viêm giáp Hashimoto, selen, sắt và i-ốt]]
+
 ## Bài báo
 
 - [[Nutrition and Thyroid Myths and Facts (Ruggeri 2026)]]

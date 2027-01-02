@@ -69,6 +69,8 @@ Viên "đẹp tóc móng", "tăng đề kháng", vitamin tổng hợp, viên cho
 - [[Vitamin tổng hợp và vitamin B12]]
 - [[Vitamin A, C, E, K, thiếu và thừa]]
 
+- **Selen cho viêm giáp Hashimoto** xem [[Viên bổ cho người suy giáp, viêm giáp Hashimoto, selen, sắt và i-ốt]]
+
 ## Bài báo
 
 - [[Selenium Upper Limit (EFSA 2023)]]
