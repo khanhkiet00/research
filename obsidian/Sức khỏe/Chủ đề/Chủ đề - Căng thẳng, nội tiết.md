@@ -563,4 +563,5 @@ tags: [chu-de]
 - [[Công nhân đóng chai nước, bia, tiếng ồn, kính vỡ và lặp tay]]: nút tai từ cửa xưởng, chai vỡ không nhặt tay, đo khí trước khi vào bồn
 - [[Công nhân nhà máy xi măng, bụi, tiếng ồn và ca xoay]]: hút bụi thay vì quét khô, khẩu trang kín, nút tai, đo phổi mỗi năm
 - [[Thợ làm trần thạch cao, bụi bột trét, ngửa cổ và bê tấm]]: máy nâng tấm, chà nhám có hút bụi, đổi việc mỗi 20 phút, ngắt điện trước khi khoan
+- [[Công nhân làm lốp xe, cao su, hơi nóng và nâng nặng]]: lăn lốp thay vì nhấc, đợi khói tan rồi mới lấy lốp, uống nước, đo phổi mỗi năm
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.

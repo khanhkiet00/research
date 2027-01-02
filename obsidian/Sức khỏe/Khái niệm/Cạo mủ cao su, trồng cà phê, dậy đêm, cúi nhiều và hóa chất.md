@@ -48,6 +48,8 @@ Phần "Làm gì" là lời khuyên chung, chưa có thử nghiệm trực tiế
 
 - **Người trồng tiêu** xem [[Người trồng tiêu, leo thang hái tiêu, nắng và thuốc trừ sâu]]
 
+- **Nhà máy làm lốp** xem [[Công nhân làm lốp xe, cao su, hơi nóng và nâng nặng]]
+
 ## Bài báo
 
 - [[Low Back Pain in Thai Rubber Farmers (Udom 2016)]]
