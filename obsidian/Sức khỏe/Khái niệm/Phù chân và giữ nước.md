@@ -65,6 +65,8 @@ Khoảng **1 trên 10 người lớn tuổi** dùng amlodipine bị phù chân. 
 
 - **Phù bạch huyết, nhất là sau mổ hạch** xem [[Phù bạch huyết ở tay, chân, vận động và chăm da]]
 
+- **Viên bổ và trà lợi tiểu:** xem [[Viên bổ khi hay phù chân, magie, B6 và các viên lợi tiểu thảo dược]]
+
 ## Bài báo
 
 - [[Finding the Cause of Leg Swelling (Gasparis 2020)]]
