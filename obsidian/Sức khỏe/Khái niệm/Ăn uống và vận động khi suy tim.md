@@ -75,6 +75,8 @@ Chỉ khi **ổn định**: không phù tăng, không khó thở lúc nghỉ, th
 - **Kiểm tra trước khi tập** xem [[Kiểm tra trước khi tập khi có bệnh nền]]
 - **Sau nhồi máu** xem [[Sống khỏe sau đột quỵ và nhồi máu cơ tim]]
 
+- **Viên bổ khi bệnh tim:** xem [[Viên bổ khi suy tim và rung nhĩ, CoQ10, magie, omega-3, ai nên tránh]]
+
 ## Bài báo
 
 - [[Salt Targets in Heart Failure (Safiya 2026)]]

@@ -81,6 +81,8 @@ Tập theo chương trình giúp **tái phát ít hơn khoảng 23%** và đi xa
 
 - **Có máy trong người** xem [[Máy tạo nhịp tim và máy khử rung, sinh hoạt và tập luyện]]
 
+- **Viên bổ khi bệnh tim:** xem [[Viên bổ khi suy tim và rung nhĩ, CoQ10, magie, omega-3, ai nên tránh]]
+
 ## Bài báo
 
 - [[Exercise Rehab for Atrial Fibrillation (Shen 2026)]]
