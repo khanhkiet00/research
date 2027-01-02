@@ -54,6 +54,8 @@ Bảng việc nên làm là lời khuyên chung, không phải kết quả thử
 - Vai, lưng: [[Chèo thuyền, máy chèo và đạp xe tại chỗ]], [[Đau vai và đau khuỷu tay khi tập]]
 - Nắng, mắt: [[Kem chống nắng]], [[Mộng thịt ở mắt, nắng, gió bụi và sau khi mổ]], [[Say nắng, kiệt sức vì nóng và làm việc trời nóng]]
 
+- **Lái ca nô, xuồng du lịch** xem [[Người lái ca nô, xuồng du lịch, sóng dằn, nắng và áo phao]]
+
 ## Bài báo
 
 - [[Outrigger Paddlers and Their Shoulders (Haley 2009)]]
