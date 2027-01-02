@@ -14,7 +14,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 2. Thợ sơn nhà, sơn xe, hơi dung môi, vai và đứng thang
 3. Thư ký, công chức, việc hành chính, ngồi lâu và tiếp dân
 4. Thợ mỏ, làm trong hầm, bụi đá, phổi và giữ sức
-5. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+5. Thợ đóng giày, thuộc da, keo dán, hơi dung môi và ngồi cúi
+6. Nhân viên cây xăng, hơi xăng, đứng ngoài đường và ca đêm
+7. Thợ lặn, lặn bắt hải sản, tai, khớp và lên mặt nước chậm
+8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
