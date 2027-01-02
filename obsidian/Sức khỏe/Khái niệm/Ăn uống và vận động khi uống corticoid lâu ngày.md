@@ -75,6 +75,8 @@ Cân và huyết áp mỗi tuần. Đường huyết, kali, mỡ máu, mắt và
 
 - **Uống corticoid vì viêm mạch máu** xem [[Viêm mạch máu tự miễn, mệt mỏi, ăn uống và vận động]]
 
+- **Viên bổ khi uống corticoid:** xem [[Viên bổ khi uống corticoid dài ngày, canxi, vitamin D và kali]]
+
 ## Bài báo
 
 - [[Stopping Long-Term Steroids Guideline (Beuschlein 2024)]]
