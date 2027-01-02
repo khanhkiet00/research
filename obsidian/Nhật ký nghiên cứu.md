@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Dược sĩ, nhân viên nhà thuốc, đứng quầy, ca dài và căng thẳng
 2. Kế toán, ngân hàng, mùa cao điểm, ngồi nhiều và lo sai sót
 3. Cạo mủ cao su, trồng cà phê, dậy đêm, cúi nhiều và hóa chất
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Nha sĩ, phụ tá nha khoa, cúi cổ lâu, tay và mắt
+5. Huấn luyện viên thể hình, dạy nhiều ca, giữ sức và chấn thương
+6. Bán hàng online, livestream khuya, giọng, mắt và giấc ngủ
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
