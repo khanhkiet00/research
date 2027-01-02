@@ -64,6 +64,8 @@ Trên 65 tuổi, có thai, hen, COPD, bệnh tim, tiểu đường, đang dùng 
 - **Cúm và sốt xuất huyết** xem [[Sốt xuất huyết và cúm mùa]]
 - **Lịch tiêm** xem [[Khám sức khỏe và tiêm ngừa cho người lớn]]
 
+- **Kẽm khi bị cảm:** xem [[Viên kẽm, ai cần, cảm lạnh và chuyện uống thừa]]
+
 ## Bài báo
 
 - [[Hand Washing and Masks Review (Jefferson 2023)]]
