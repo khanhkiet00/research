@@ -78,6 +78,8 @@ Xin giấy bác sĩ. Buồn, mất hứng thú trên 2 tuần thì đi khám.
 
 - **Cảnh sát giao thông** xem [[Cảnh sát giao thông, đứng đường, khói xe, ca kíp và căng thẳng]]
 
+- **Trông bảo tàng, đứng lâu** xem [[Nhân viên trông bảo tàng, đứng lâu, đi chậm và buồn chán]]
+
 ## Bài báo
 
 - [[Night Shifts and Heart Disease (Xi 2025)]]

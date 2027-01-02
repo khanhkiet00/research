@@ -535,4 +535,5 @@ tags: [chu-de]
 - [[Nhân viên rạp chiếu phim, ca tối, tiếng ồn và đứng quầy]]: nghỉ ít nhất 11 giờ giữa hai ca, đèn khi dọn phòng, không đứng sát loa
 - [[Người đánh giày, sửa giày dạo, cúi lâu và hơi xi, keo]]: dán keo chỗ thoáng, đậy nắp ngay, ghế thấp và hộp gác giày
 - [[Người trồng lan, cây cảnh, bê chậu, tưới nước và cắt tỉa]]: xe đẩy chậu, bàn ngang hông, kéo bén, găng khi có gai và khi trộn giá thể
+- [[Nhân viên trông bảo tàng, đứng lâu, đi chậm và buồn chán]]: đi một vòng mỗi 15 phút, ngồi vài phút mỗi giờ, đổi phòng giữa ca
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
