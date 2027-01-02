@@ -63,6 +63,8 @@ Món ăn, môn tập và mẹo phần lớn là lời khuyên chung. Phần lớ
 - [[Kiểu ăn Địa Trung Hải với nguyên liệu Việt]]
 - [[Bỏ thuốc lá]]
 
+- **Viên bổ, sắt và thảo dược loãng máu:** xem [[Viên bổ khi tăng tiểu cầu nguyên phát, dầu cá, sắt và thảo dược loãng máu]]
+
 ## Bài báo
 
 - [[Fatigue Stories in Slow Blood Cancers (Bradford 2022)]]
