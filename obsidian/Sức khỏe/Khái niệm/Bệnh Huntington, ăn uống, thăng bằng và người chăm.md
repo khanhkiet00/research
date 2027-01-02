@@ -70,6 +70,8 @@ Phần món ăn, nhà cửa và cách nói chuyện là lời khuyên chung, suy
 - [[Thăng bằng và ngừa té ngã]]: sắp xếp nhà cửa.
 - [[Người gầy muốn tăng cân khỏe mạnh]]: món nhiều năng lượng.
 
+- **Viên bổ:** xem [[Viên bổ khi bị bệnh Huntington, creatine, CoQ10 và omega-3]]
+
 ## Bài báo
 
 - [[Exercise and Physical Therapy in Huntington Disease Review (Fritz 2017)]]
