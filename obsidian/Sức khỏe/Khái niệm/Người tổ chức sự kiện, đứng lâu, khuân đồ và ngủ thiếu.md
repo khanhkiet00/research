@@ -49,6 +49,8 @@ Bảng việc là lời khuyên chung. Các bài ở đây mới đọc tóm t�
 - Đám đông: [[Chỗ đông người, chen lấn và giữ an toàn]]
 - Thức khuya: [[Thức khuya, cú đêm và cách giảm hại]]
 
+- **Thợ dựng rạp, dựng sân khấu** xem [[Người dựng rạp, dựng sân khấu, khiêng khung, điện và leo cao]]
+
 ## Bài báo
 
 - [[Teams Kept Awake for 62 Hours (Greer 2026)]]
