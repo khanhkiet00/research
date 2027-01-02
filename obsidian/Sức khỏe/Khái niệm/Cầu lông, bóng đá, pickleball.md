@@ -63,6 +63,8 @@ Kiểu khởi động này ở bóng đá (FIFA 11+) giảm khoảng 30–46% ch
 
 - **Đau mặt trong đùi sau cú sút** xem [[Căng cơ khép háng khi đá bóng, bài tập phòng ngừa và trở lại sân]]
 
+- **Người cầm còi:** xem [[Trọng tài thể thao, chạy nhiều, bị la mắng và giữ thể lực]]
+
 ## Bài báo
 
 - [[Health Benefits of Different Sports (Oja 2024)]]
