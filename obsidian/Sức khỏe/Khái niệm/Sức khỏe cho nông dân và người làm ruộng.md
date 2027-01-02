@@ -89,6 +89,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 
 - **Người trèo dừa, hái trái cây trên cao** xem [[Người trèo dừa, hái trái cây trên cao và ngã cây]]
 
+- **Người chăn vịt, chăn trâu** xem [[Người chăn vịt chạy đồng, chăn trâu, nắng, nước ruộng và ngủ chòi]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]

@@ -528,4 +528,5 @@ tags: [chu-de]
 - [[Người làm nước mắm, thùng chượp, khí ngạt và nâng nặng]]: không chui thùng chượp một mình, thấy người ngất thì không nhảy xuống, gọi 114
 - [[Người đan lưới, vá lưới, ngồi sàn, ngón tay và mắt]]: treo lưới ngang ngực, làm 25 phút nghỉ 5 phút, ghim cán to
 - [[Người cào nghêu, bắt ốc, ngâm nước, cúi lâu và da tay chân]]: xem giờ con nước, cào cán dài, rửa nước ngọt và lau khô tay chân
+- [[Người chăn vịt chạy đồng, chăn trâu, nắng, nước ruộng và ngủ chòi]]: mang ủng, băng kín vết xước, nghe sấm là rời đồng, rửa tay trước khi ăn
 - [[Chánh niệm]]: Các chương trình tập chánh niệm làm giảm căng thẳng tự cảm nhận ở mức vừa. Tác dụng lên hormone chưa chắc chắn.
