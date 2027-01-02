@@ -87,6 +87,8 @@ Lịch tập, cách thở, bữa ăn, cách giữ thuốc và giảm bụi là h
 - Phổi tắc nghẽn → [[Phổi khỏe khi bị COPD và hậu COVID]]
 - Thuốc lá → [[Bỏ thuốc lá]]
 
+- **Phổi viêm dị ứng ở người trồng nấm:** xem [[Trồng nấm, trồng rau nhà lưới, hơi ẩm, bụi bào tử và cúi lâu]]
+
 ## Bài báo
 
 - [[Which Exercise Helps Scarred Lungs (Li Yaozong 2026)]]
