@@ -83,6 +83,8 @@ Thuộc [[Chủ đề - Vận động]]
 
 - **Nhân viên trạm thu phí** xem [[Nhân viên trạm thu phí, ngồi cabin, khói xe và ca đêm]]
 
+- **Nhân viên siêu thị, xếp kệ** xem [[Nhân viên siêu thị, xếp kệ, đứng quầy và ca tối]]
+
 ## Bài báo
 
 - [[Health Programs for Call Agents (Bell 2024)]]
