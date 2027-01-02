@@ -10,16 +10,15 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
-1. Viên bổ khi hay đau đầu căng cơ, magie, vitamin D và caffeine
-2. Viên bổ quanh lúc nhổ răng khôn, vitamin C, kẽm, bromelain và loại cần ngưng
-3. Viên uống khử mùi cơ thể, hôi nách, kẽm, diệp lục và men vi sinh
-4. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-5. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-6. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-7. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-8. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-9. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-10. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+1. Viên bổ quanh lúc nhổ răng khôn, vitamin C, kẽm, bromelain và loại cần ngưng
+2. Viên uống khử mùi cơ thể, hôi nách, kẽm, diệp lục và men vi sinh
+3. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+4. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+5. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+6. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+7. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+8. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+9. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
@@ -2135,3 +2134,4 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thự
 - 03/01/2027: [[Viên bổ khi bị mộng thịt, mắt đỏ vì gió bụi, omega-3, vitamin C và nước mắt nhân tạo]] (16 bài báo mới)
 - 03/01/2027: [[Viên bổ khi đang cai thuốc lá, NAC, vitamin C và omega-3]] (15 bài báo mới)
 - 03/01/2027: [[Viên bổ khi lên vùng núi cao, sắt, bạch quả và chất chống oxy hóa]] (11 bài báo mới)
+- 03/01/2027: [[Viên bổ khi hay đau đầu căng cơ, magie, vitamin D và caffeine]] (15 bài báo mới)

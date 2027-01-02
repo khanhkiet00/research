@@ -54,6 +54,8 @@ Dấu hiệu nguy hiểm, mẹo sinh hoạt và lưu ý về thận, warfarin l�
 - CoQ10: [[CoQ10 cho tim, cơ bắp và người uống statin, có đáng mua không]]
 - Gan: [[Thực phẩm chức năng và lá gan, lá thận, dấu hiệu phải ngừng ngay]]
 
+- **Đau đầu căng cơ:** xem [[Viên bổ khi hay đau đầu căng cơ, magie, vitamin D và caffeine]]
+
 ## Bài báo
 
 - [[Three-in-One Pill for Migraine (Gaul 2015)]]
