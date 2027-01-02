@@ -75,6 +75,8 @@ Giữ cổ tay thẳng khi đẩy tạ, thanh tạ nằm ở gốc bàn tay. Hí
 
 - **Nhỏ mẫu trong phòng xét nghiệm:** xem [[Kỹ thuật viên xét nghiệm, đứng nhỏ mẫu, hóa chất, cổ tay và ca trực]]
 
+- **Viên bổ:** xem [[Viên bổ khi bị hội chứng ống cổ tay, vitamin B6, B12 và axit alpha-lipoic]]
+
 ## Bài báo
 
 - [[Work Factors and Carpal Tunnel (Kozak 2015)]]
