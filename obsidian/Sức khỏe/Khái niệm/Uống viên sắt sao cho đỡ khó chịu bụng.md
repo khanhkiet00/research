@@ -72,6 +72,8 @@ Bảng gỡ khó chịu, số giờ cách các món và phần ai không tự mu
 - Có thai → [[Ăn uống khi mang thai]]
 - Trẻ em → [[Trẻ thiếu sắt, thiếu vitamin D và còi xương]]
 
+- **Viên sắt khi mang thai:** xem [[Viên bổ khi ốm nghén và thiếu máu trong thai kỳ, gừng, B6 và sắt]]
+
 ## Bài báo
 
 - [[Gut Side Effects of Iron Tablets (Tolkien 2015)]]

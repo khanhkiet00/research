@@ -74,6 +74,8 @@ Cách ăn, mốc 24 giờ, cách nghỉ và các câu nói là lời khuyên y k
 - Buồn nôn khi đi xe: [[Say tàu xe và buồn nôn]]
 - Ra máu, đau bụng trong ba tháng đầu: [[Sau sảy thai, nghỉ ngơi, ăn uống và vận động lại]]
 
+- **Gừng, B6, B1 và viên sắt lúc nghén:** xem [[Viên bổ khi ốm nghén và thiếu máu trong thai kỳ, gừng, B6 và sắt]]
+
 ## Bài báo
 
 - [[Food Pyramid for Morning Sickness (Rondanelli 2025)]]
