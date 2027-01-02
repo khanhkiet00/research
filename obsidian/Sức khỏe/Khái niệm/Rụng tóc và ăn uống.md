@@ -74,6 +74,8 @@ Tóc dài khoảng 1 cm mỗi tháng, nên **cần 3–6 tháng mới thấy k�
 - **Buồng trứng đa nang** xem [[Buồng trứng đa nang, ăn uống và vận động]]
 - **Quảng cáo** xem [[Nhận biết thực phẩm bổ sung quảng cáo sai]]
 
+- **Riêng về viên biotin:** xem [[Biotin và viên mọc tóc, cứng móng, có đáng uống không]]
+
 ## Bài báo
 
 - [[Vitamins and Minerals in Hair Loss (Almohanna 2018)]]
