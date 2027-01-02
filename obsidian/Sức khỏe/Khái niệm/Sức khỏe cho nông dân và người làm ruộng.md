@@ -87,6 +87,8 @@ Huyết áp, đường huyết, chức năng thận, da có đốm lạ, mắt, 
 
 - **Người trồng chè, hái chè** xem [[Người trồng chè, hái chè, đồi dốc, cúi lâu và nắng]]
 
+- **Người trèo dừa, hái trái cây trên cao** xem [[Người trèo dừa, hái trái cây trên cao và ngã cây]]
+
 ## Bài báo
 
 - [[Pain in Farm Workers (Shivakumar 2023)]]
