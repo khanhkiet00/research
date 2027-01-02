@@ -13,7 +13,10 @@ Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên gym t
 1. Nhịp bước khi chạy, bước ngắn hay dài và có nên đổi cách đáp chân
 2. Kẹt cổ chân phía trước, squat không xuống được và cách tập mềm cổ chân
 3. Kẹt ngón khớp giữa, ngón cong không duỗi được, ngừa cứng và tập tay
-4. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+4. Đau mu bàn chân, viêm gân duỗi, buộc dây giày chặt và cách tập
+5. Làm việc quỳ gối, thợ lát gạch, đau gối, miếng lót và cách tập
+6. Máy rung cầm tay, tê ngón ở thợ máy, thợ đục và cách phòng
+7. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
