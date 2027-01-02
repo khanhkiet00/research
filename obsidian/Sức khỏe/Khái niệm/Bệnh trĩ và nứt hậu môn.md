@@ -75,6 +75,8 @@ Rất hay gặp và thường đỡ sau sinh. Chất xơ, nước, ngâm ấm, n
 
 - **Viên bổ khi bị trĩ** xem [[Viên bổ khi bị trĩ, diosmin, chất xơ và thuốc bôi thảo dược]]
 
+- **Viên bổ khi nứt hậu môn:** xem [[Viên bổ khi bị nứt kẽ hậu môn, chất xơ, magie và ăn uống]]
+
 ## Bài báo
 
 - [[Phone on the Toilet and Hemorrhoids (Karpuzcu 2026)]]

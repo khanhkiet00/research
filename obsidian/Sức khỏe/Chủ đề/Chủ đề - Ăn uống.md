@@ -773,6 +773,7 @@ tags: [chu-de]
 - [[Viên bổ khi bị viêm tụy cấp, men vi sinh, omega-3 và khi nào ăn lại]]: đang bệnh thì không tự uống men vi sinh; ăn lại sớm khi bác sĩ cho
 - [[Viên bổ khi bị mụn cóc, hạt cơm, kẽm uống và những cách chữa khác]]: axit salicylic bôi trước; kẽm liều cao chỉ khi bác sĩ kê
 - [[Viên bổ khi hay bị viêm âm đạo do vi khuẩn, men vi sinh và vitamin D]]: men vi sinh dùng thêm sau thuốc; vitamin D không ngăn tái phát
+- [[Viên bổ khi bị nứt kẽ hậu môn, chất xơ, magie và ăn uống]]: chất xơ kèm nước và ngâm ấm trước; quá 6–8 tuần thì cần thuốc bôi
 - [[Dầu ăn, mỡ và chất béo]]: Nấu bằng dầu thực vật, dùng ít, không chiên đi chiên lại.
 - [[Mỡ máu cao]]: LDL cao thì bớt mỡ động vật, thêm chất xơ. Triglycerid cao thì bớt đường và rượu bia.
 - [[Gan nhiễm mỡ]]: Giảm 5–10% cân nặng, bỏ nước ngọt và rượu bia, đi nhanh 150 phút mỗi tuần.

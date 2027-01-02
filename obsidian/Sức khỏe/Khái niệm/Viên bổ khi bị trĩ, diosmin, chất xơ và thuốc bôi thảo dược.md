@@ -54,6 +54,8 @@ Các bước ở phần "Làm gì cụ thể" và mục cảnh báo là hướng
 - Chất xơ: [[Chất xơ psyllium và thuốc nhuận tràng, dùng sao cho an toàn]]
 - Táo bón: [[Táo bón, đầy hơi và đường ruột]]
 
+- **Nếu là vết nứt:** xem [[Viên bổ khi bị nứt kẽ hậu môn, chất xơ, magie và ăn uống]]
+
 ## Bài báo
 
 - [[Micronized Flavonoids for Hemorrhoids Pooled (Sheikh 2020)]]
