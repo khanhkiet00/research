@@ -50,6 +50,8 @@ Bảng "Làm trước", mức cần mỗi ngày và mốc 3 tháng là kiến th
 - Thừa selen: [[Selen trong cá, trứng, hạt Brazil, thiếu và thừa]]
 - Nhìn toàn cảnh: [[Bản đồ thực phẩm chức năng, loại nào đáng mua, loại nào nên bỏ qua]]
 
+- **Móng giòn nói kỹ hơn:** xem [[Viên bổ khi móng giòn, móng dễ gãy, biotin, sắt và collagen]]
+
 ## Bài báo
 
 - [[What Is in Hair and Nail Pills (Perez-Sanchez 2020a)]]

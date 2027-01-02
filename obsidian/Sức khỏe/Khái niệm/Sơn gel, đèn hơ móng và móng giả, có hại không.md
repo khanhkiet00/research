@@ -58,6 +58,8 @@ Thuộc [[Chủ đề - Căng thẳng, nội tiết]]
 - **Cắn móng** xem [[Cắn móng, ăn vặt vô thức và cách bỏ một thói quen]]
 - **Hóa chất làm tóc** xem [[Nhuộm tóc, uốn duỗi tóc và hóa chất ở tiệm tóc, an toàn tới đâu]]
 
+- **Móng yếu và viên bổ:** xem [[Viên bổ khi móng giòn, móng dễ gãy, biotin, sắt và collagen]]
+
 ## Bài báo
 
 - [[Nail Lamps Scoping Review (Beylin 2025)]]
