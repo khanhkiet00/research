@@ -11,13 +11,19 @@ Mỗi vòng làm trọn một chủ đề hẹp, rồi ghi một dòng vào đâ
 Trục chính: **dinh dưỡng, sinh hoạt và vận động**, ưu tiên thực phẩm chức năng trước, rồi tới gym.
 
 1. Nước điện giải, viên điện giải và gói bù muối, khi nào cần
-2. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
-3. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
-4. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
-5. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
-6. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
-7. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
-8. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
+2. Người uống thuốc mỡ máu hoặc thuốc chống đông, viên bổ nào nên tránh
+3. Viên bổ khi bệnh thận mạn, loại nào nên tránh, loại nào cần
+4. Viên bổ cho phụ nữ mãn kinh, ngoài mầm đậu nành còn gì
+5. Viên bổ khi bị gút, vitamin C, anh đào và những lời đồn
+6. Sụn vi cá mập, dầu gan cá mập và squalene, có đáng uống không
+7. Viên bổ cho người đau nửa đầu, magie, B2 và CoQ10
+8. Người nặn tò he, làm đồ chơi dân gian, ngồi lề đường và nắng
+9. Thợ hút hầm cầu, làm trong khoang kín, khí độc và rửa tay
+10. Người làm đũa tre, tăm tre, bụi tre, dao và lặp tay
+11. Người trồng sầu riêng, leo cây, thụ phấn đêm và trái rơi
+12. Người làm cá khô, khô mực, phơi nắng, muối và tay nứt
+13. Thợ đúc đồng, làm lư, lò nóng, khói kim loại và mài bóng
+14. Bộ nhớ dài hạn cho agent so với nhồi hết vào ngữ cảnh
 
 ## Đã xong
 
